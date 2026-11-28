@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "KR",
- "version": 2026112810,
+ "version": 2026112818,
  "defaultTiles": [
   "kr.ytn",
   "kr.yonhap",
@@ -10,8 +10,8 @@
   "kr.sbs",
   "kr.jtbc",
   "kr.channela",
-  "kr.tvchosun",
-  "kr.mbn"
+  "kr.wowtv",
+  "kr.mbn_economy"
  ],
  "channels": [
   {
@@ -59,7 +59,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCTHCOPwqNfZ0uiKOvFyhGwg",
-   "youtubeVideoId": "HAeyL_tb8Qo",
+   "youtubeVideoId": "3jo7uPhHywI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16162835",
@@ -89,7 +89,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCF4Wxdo3inmxP-Y59wXDsFw",
-   "youtubeVideoId": "7n4OTKQsqZg",
+   "youtubeVideoId": "VSUiUnaZiRY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q6495373",
@@ -163,7 +163,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCsU-I-vHLiaMfV_ceaYz5rQ",
-   "youtubeVideoId": "dOY-OAV58G0",
+   "youtubeVideoId": "v8ro2GRffE0",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -228,7 +228,7 @@
    "youtubeChannelId": "UCWlV3Lz_55UaX4JsMj-z__Q",
    "youtubeVideoId": "7OF8mWzVVPc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -246,7 +246,7 @@
    "youtubeChannelId": "UCG9aFJTZ-lMCHAiO1KJsirg",
    "youtubeVideoId": "JVoqglg3BjE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -426,7 +426,7 @@
    "youtubeChannelId": "UCz2tPcPyYNpTHHd3FdRduVA",
    "youtubeVideoId": "xYTxMm8sq14",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q11664010",
    "description": {
     "ja": "韓国・道路交通公団が運営するラジオ放送ネットワーク",

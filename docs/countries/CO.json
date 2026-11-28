@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2026112810,
+ "version": 2026112818,
  "defaultTiles": [
   "co.ntn24",
   "co.noticiascaracol",
@@ -10,7 +10,8 @@
   "co.caracoltv",
   "co.citytv",
   "co.rcnradio",
-  "co.bluradio"
+  "co.bluradio",
+  "co.teleantioquia"
  ],
  "channels": [
   {
@@ -382,9 +383,9 @@
     "es"
    ],
    "youtubeChannelId": "UCeq_SgWZDF8h-ujzwBXI5jQ",
-   "youtubeVideoId": "yZ4oLptZ9uw",
+   "youtubeVideoId": "VvdEgx9RvMs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6140409",
    "description": {
     "en": "Colombian television network",
@@ -474,9 +475,9 @@
     "es"
    ],
    "youtubeChannelId": "UCoIrkYZ161GtRP9yl_F-YRA",
-   "youtubeVideoId": "YZfZ8NFDvPk",
+   "youtubeVideoId": "13YAPMRgIis",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6140430",
    "description": {
     "en": "Colombian public television channel",
@@ -523,7 +524,7 @@
     "es"
    ],
    "youtubeChannelId": "UCUYokk2dJxFZf7NgxTL-ROg",
-   "youtubeVideoId": "9nrPr4m500k",
+   "youtubeVideoId": "xIEpdj8iukQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4672090",
@@ -551,9 +552,9 @@
     "es"
    ],
    "youtubeChannelId": "UCNAJlRrXYFi8jo889TbxPiw",
-   "youtubeVideoId": "TbVf-6k3Cmg",
+   "youtubeVideoId": "IgMdnGgFWwk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4382447",
    "description": {
     "en": "radio network in Colombia",

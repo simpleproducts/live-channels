@@ -1,13 +1,9 @@
 {
  "schema": 2,
  "code": "HK",
- "version": 2026112810,
+ "version": 2026112818,
  "defaultTiles": [
-  "hk.phoenixtv",
-  "hk.cablenews",
-  "hk.nownews",
-  "hk.passiontimeshk",
-  "hk.rthk"
+  "hk.phoenixtv"
  ],
  "channels": [
   {
@@ -56,7 +52,7 @@
    "youtubeChannelId": "UC_q7e5XYJB0JDGagcF0KW0w",
    "youtubeVideoId": "EOggg-ybFGQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -74,7 +70,7 @@
    "youtubeChannelId": "UCg8EwsqYmiw7G267xxPyXsg",
    "youtubeVideoId": "T_e9H_S9m2I",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10883984",
    "description": {
     "en": "news website based in Taiwan",
@@ -101,7 +97,7 @@
    "youtubeChannelId": "UCoAf_IAZKhnUb0AajE5VSyA",
    "youtubeVideoId": "qelc01BGQ3E",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q15904208",
    "description": {
     "en": "Hong Kong news company",
@@ -237,7 +233,7 @@
    "youtubeChannelId": "UC6of7UYhctnYmqABjUqzuxw",
    "youtubeVideoId": "4xkZI386dtM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1153480",
    "description": {
     "en": "Hong Kong public broadcaster",

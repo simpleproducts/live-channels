@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "TW",
- "version": 2026112810,
+ "version": 2026112818,
  "defaultTiles": [
   "tw.chungtientelevision",
   "tw.formosatvnewsnetwork",
@@ -10,8 +10,8 @@
   "tw.inews",
   "tw.globlenewschannel",
   "tw.mnews",
-  "tw.nexttv",
-  "tw.ettodaynews"
+  "tw.ustv",
+  "tw.57"
  ],
  "channels": [
   {
@@ -141,7 +141,7 @@
    "youtubeChannelId": "UC6hWBu1hfbNNk8Yeokd5aZQ",
    "youtubeVideoId": "7T_DwkHKqXQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10931647",
    "description": {
     "en": "Taiwanese television station",
@@ -169,7 +169,7 @@
    "youtubeChannelId": "UCl3aKvzB7uC5mTlVEWiCogA",
    "youtubeVideoId": "3SpdY5bLLkA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10847025",
    "description": {
     "en": "Taiwanese news website",
@@ -195,7 +195,7 @@
    "youtubeChannelId": "UC2M61YK4ntt9iK-23XhDwcw",
    "youtubeVideoId": "QHmcXpOgNhY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q697153",
    "description": {
     "en": "newspaper in Taiwan",
@@ -234,7 +234,7 @@
    "youtubeChannelId": "UCrbctXCueK60wHFE2o8YL-Q",
    "youtubeVideoId": "vS0ENq15Bzg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q697462",
    "description": {
     "en": "Taiwanese daily newspaper",
@@ -275,7 +275,7 @@
    "youtubeChannelId": "UC7ymKGCl6EVLh7z6sq7TBZA",
    "youtubeVideoId": "EgKXQZ1J_3w",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q697130",
    "description": {
     "en": "Taiwan's state-owned news agency",
@@ -338,7 +338,7 @@
    "youtubeChannelId": "UCHBv5vSp3pETSLq8oWTsmqA",
    "youtubeVideoId": "03CkdiWvcts",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5384778",
    "description": {
     "en": "Taiwanese television channel",
@@ -726,7 +726,7 @@
    "youtubeChannelId": "UCS5EoJjZ3vZzjoPCezowCdA",
    "youtubeVideoId": "HY39GoYwhYY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10956162",
    "description": {
     "en": "Taiwanese radio station",

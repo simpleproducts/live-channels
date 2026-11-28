@@ -1,11 +1,10 @@
 {
  "schema": 2,
  "code": "CN",
- "version": 2026112810,
+ "version": 2026112818,
  "defaultTiles": [
   "cn.cgtneurope",
-  "cn.cgtnfr",
-  "cn.cgtnafrica"
+  "cn.cgtnfr"
  ],
  "channels": [
   {
@@ -229,7 +228,7 @@
    "youtubeChannelId": "UCMeYPU1YfXjxsUa6QXWsfjg",
    "youtubeVideoId": "IsKxrL5-8oE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10872818",
    "description": {
     "en": "television channel",
