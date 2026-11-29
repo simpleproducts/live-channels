@@ -1,13 +1,10 @@
 {
  "schema": 2,
  "code": "ZA",
- "version": 2026112908,
+ "version": 2026112917,
  "defaultTiles": [
-  "za.sabcnews",
-  "za.newzroom",
   "za.cnbcafrica",
-  "za.radio702",
-  "za.sabcsport"
+  "za.radio702"
  ],
  "channels": [
   {
@@ -20,7 +17,7 @@
    "youtubeChannelId": "UC8yH-uI81UUtEMDsowQyx1g",
    "youtubeVideoId": "AdK_tk7YJ1U",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q48767445",
    "description": {
     "en": "news channel owned by the South African Broadcasting Corporation",
@@ -67,7 +64,7 @@
    "youtubeChannelId": "UCQMML3hAsx-Mz9j9ZN0tThQ",
    "youtubeVideoId": "Mmc8b_V04-4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -210,7 +207,7 @@
    "youtubeChannelId": "UCfqRpFJSVSUKMO-LwrvPUOw",
    "youtubeVideoId": "2AN2dcRakTw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q107584236",
    "description": {
     "en": "South African television channel"

@@ -4,8 +4,8 @@
  "defaultTiles": ["pbo", "larepublica", "rpp", "latina", "willax", "tvperunoticias", "atv", "panamericana", "congreso"],
  "channels": [
   {"id": "pbo", "name": "PBO", "category": "news", "youtubeChannelId": "UCgR0st4ZLABi-LQcWNu3wnQ", "youtubeVideoId": "3HYfsKARXcA", "embeddable": true, "live": false},
-  {"id": "larepublica", "name": "La República", "category": "news", "youtubeChannelId": "UC-B7Xv56uNRDkj0vC3QW8Cg", "youtubeVideoId": "SLcbt347fwg", "embeddable": true, "live": false, "wikidata": "Q1330217"},
-  {"id": "rpp", "name": "RPP", "category": "news", "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA", "youtubeVideoId": "R-2wj2IDxqg", "embeddable": true, "live": false, "wikidata": "Q3090686"},
+  {"id": "larepublica", "name": "La República", "category": "news", "youtubeChannelId": "UC-B7Xv56uNRDkj0vC3QW8Cg", "youtubeVideoId": "iqxu16DlcMY", "embeddable": true, "live": true, "liveSince": "2026-11-29T14:49:15Z", "wikidata": "Q1330217"},
+  {"id": "rpp", "name": "RPP", "category": "news", "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA", "youtubeVideoId": "olQUevZUHqA", "embeddable": true, "live": true, "liveSince": "2026-11-29T15:32:27Z", "wikidata": "Q3090686"},
   {"id": "latina", "name": "Latina Noticias", "category": "news", "youtubeChannelId": "UCpSJ5fGhmAME9Kx2D3ZvN3Q", "youtubeVideoId": "sLzfveqNEJc", "embeddable": true, "live": true, "liveSince": "2026-08-07T01:28:32Z"},
   {"id": "willax", "name": "Willax", "category": "news", "youtubeChannelId": "UCort3mldTtMErPqprSlSfng", "youtubeVideoId": "9nb3J-tgvuQ", "embeddable": true, "live": false, "wikidata": "Q24038962"},
   {"id": "tvperunoticias", "name": "TV Perú Noticias", "category": "news", "youtubeChannelId": "UCkZCoc42IipR1ucqJmIehsA", "youtubeVideoId": "BOko0nSu4Bw", "embeddable": true, "live": false, "wikidata": "Q17630941"},
@@ -19,7 +19,7 @@
   {"id": "latinatv", "name": "Latina Televisión", "category": "broadcast", "youtubeChannelId": "UC3rDtLrcgr3JS3_3JOW4BAw", "youtubeVideoId": "2E3jmmiEl08", "embeddable": true, "live": false, "wikidata": "Q967752"},
   {"id": "congreso", "name": "Congreso del Perú", "category": "government", "youtubeChannelId": "UC9HLcODpEZuBRLSKXZx5igw", "youtubeVideoId": "daJUZZf5dfE", "embeddable": true, "live": true, "liveSince": "2026-11-23T19:19:34Z", "wikidata": "Q1357543"},
   {"id": "exitosa", "name": "Exitosa", "category": "radio", "youtubeChannelId": "UCxgO_rak_BKZP8VNVmYqbWg", "youtubeVideoId": "ah6-C9J09jA", "embeddable": true, "live": false},
-  {"id": "radionacional", "name": "Radio Nacional", "category": "radio", "youtubeChannelId": "UCVW7J-lF26d3G3X8i2zmKow", "youtubeVideoId": "W21wqU_rM34", "embeddable": true, "live": false, "languages": ["es"]},
+  {"id": "radionacional", "name": "Radio Nacional", "category": "radio", "youtubeChannelId": "UCVW7J-lF26d3G3X8i2zmKow", "youtubeVideoId": "-mjKKktRjzE", "embeddable": true, "live": true, "liveSince": "2026-11-29T17:05:20Z", "languages": ["es"]},
   {"id": "lazona", "name": "La Zona", "category": "radio", "youtubeChannelId": "UCycOAX62Pwuo-g_OSbh5hyw", "youtubeVideoId": "CVgSUXChdCQ", "embeddable": true, "live": false, "languages": ["es"]},
   {"id": "arzobispadolima", "name": "Arzobispado de Lima", "category": "religious", "youtubeChannelId": "UCkKMN1EphToEMcVeUrHHaMA", "youtubeVideoId": "2oNDfkMl-yo", "embeddable": true, "live": false}
  ]

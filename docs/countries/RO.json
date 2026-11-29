@@ -1,9 +1,10 @@
 {
  "schema": 2,
  "code": "RO",
- "version": 2026112818,
+ "version": 2026112917,
  "defaultTiles": [
   "ro.romaniatv",
+  "ro.gandul",
   "ro.trinitastv"
  ],
  "channels": [
@@ -87,9 +88,9 @@
     "ro"
    ],
    "youtubeChannelId": "UCQDHc1PDTAxM-8ca9ssR0bQ",
-   "youtubeVideoId": "2U15DF2Tejw",
+   "youtubeVideoId": "cK9__B8m8zk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q954232",
    "description": {
     "en": "Romanian online newspaper",

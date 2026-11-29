@@ -1,10 +1,13 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026112908,
+ "version": 2026112917,
  "defaultTiles": [
   "pe.latina",
-  "pe.congreso"
+  "pe.larepublica",
+  "pe.rpp",
+  "pe.congreso",
+  "pe.radionacional"
  ],
  "channels": [
   {
@@ -33,9 +36,9 @@
     "es"
    ],
    "youtubeChannelId": "UC-B7Xv56uNRDkj0vC3QW8Cg",
-   "youtubeVideoId": "SLcbt347fwg",
+   "youtubeVideoId": "iqxu16DlcMY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1330217",
    "description": {
     "en": "Peruvian newspaper",
@@ -66,9 +69,9 @@
     "es"
    ],
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
-   "youtubeVideoId": "R-2wj2IDxqg",
+   "youtubeVideoId": "olQUevZUHqA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3090686",
    "description": {
     "en": "Peruvian radio network",
@@ -482,9 +485,9 @@
     "es"
    ],
    "youtubeChannelId": "UCVW7J-lF26d3G3X8i2zmKow",
-   "youtubeVideoId": "W21wqU_rM34",
+   "youtubeVideoId": "-mjKKktRjzE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6096493",
    "description": {
     "en": "radio station",

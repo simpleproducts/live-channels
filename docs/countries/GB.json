@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026112908,
+ "version": 2026112917,
  "defaultTiles": [
   "gb.bbcnews",
   "gb.gbnews",
   "gb.talktv",
   "gb.thesun",
-  "gb.skynews",
   "gb.bbcnewsarabic",
   "gb.alhiwartv",
-  "gb.ibctamil",
-  "gb.timesradio"
+  "gb.timesradio",
+  "gb.babytvnurseryrhymescarto",
+  "gb.talksport"
  ],
  "channels": [
   {
@@ -24,7 +24,7 @@
    "youtubeChannelId": "UCoMdktPbSTixAyNGwb-UYkQ",
    "youtubeVideoId": "XyNpGu7mm8o",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q217228",
    "description": {
     "en": "British 24-hour television news channel",
@@ -502,7 +502,7 @@
     "en"
    ],
    "youtubeChannelId": "UCIzXayRP7-P0ANpq-nD-h5g",
-   "youtubeVideoId": "fBeT-CKAID4",
+   "youtubeVideoId": "giYXRB3Nzvo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q208875",
@@ -576,7 +576,7 @@
    "youtubeChannelId": "UCZinho9wu3iAeRpUXvAMzBQ",
    "youtubeVideoId": "nE4mEQ45WHM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q12978896",
    "description": {
     "en": "London-based multimedia company",

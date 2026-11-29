@@ -1,15 +1,10 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026112908,
+ "version": 2026112917,
  "defaultTiles": [
   "ph.untv",
-  "ph.abscbn",
-  "ph.anc",
-  "ph.dzrh",
-  "ph.teleradyo",
-  "ph.aksyonradyoiloilo",
-  "ph.tv5philippines"
+  "ph.dzrh"
  ],
  "channels": [
   {
@@ -23,7 +18,7 @@
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
    "youtubeVideoId": "KNWWSl_t1aw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4261635",
    "description": {
     "en": "cable news TV channel of ABS-CBN Corporation",
@@ -88,7 +83,7 @@
    "youtubeChannelId": "UCvi6hEzLM-Z_unKPSuuzKvg",
    "youtubeVideoId": "V5StJVb_eys",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -396,7 +391,7 @@
    "youtubeChannelId": "UCiFx0kZFjR29u0uJxTSq5MQ",
    "youtubeVideoId": "G1uoMGskhuo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4015057",
    "description": {
     "en": "commercial television network in the Philippines",
@@ -603,7 +598,7 @@
    "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
    "youtubeVideoId": "yH8mWFauyeU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -712,7 +707,7 @@
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
    "youtubeVideoId": "Zji8Mcb-8T8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5206882",
    "description": {
     "en": "radio station in Iloilo City, Philippines",

@@ -1,13 +1,13 @@
 {
  "schema": 2,
  "code": "EG",
- "version": 2026112908,
+ "version": 2026112917,
  "defaultTiles": [
   "eg.alqahera",
   "eg.alghad",
   "eg.extranews",
-  "eg.alkaherawalnas",
-  "eg.ctvegypt"
+  "eg.elwatannews",
+  "eg.alkaherawalnas"
  ],
  "channels": [
   {
@@ -83,9 +83,9 @@
     "ar"
    ],
    "youtubeChannelId": "UChCCLbpmrhgCI1rS3-1GLjQ",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "EyOp_uIP4U4",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q12205286",
    "description": {
     "en": "Egyptian Newspaper",
@@ -276,7 +276,7 @@
    "youtubeChannelId": "UCYohbAToXhhGvZONgZ1xAGw",
    "youtubeVideoId": "5_6gSz6ehn4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q847733",
    "description": {
     "en": "Egyptian TV channel",
