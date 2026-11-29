@@ -1,10 +1,14 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026112818,
+ "version": 2026112900,
  "defaultTiles": [
   "ph.untv",
-  "ph.dzrh"
+  "ph.dzxlnews",
+  "ph.dzrh",
+  "ph.ptv",
+  "ph.teleradyo",
+  "ph.dyvlaksyonradyo819khz"
  ],
  "channels": [
   {
@@ -280,9 +284,9 @@
     "en"
    ],
    "youtubeChannelId": "UC0x58b8W1OdhFcr3RJmJbmg",
-   "youtubeVideoId": "e5SOvS8bjq8",
+   "youtubeVideoId": "tLGAdHU0cRI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3551666",
    "description": {
     "en": "radio station in Mega Manila",
@@ -305,9 +309,9 @@
     "en"
    ],
    "youtubeChannelId": "UCJCUbMaY593_4SN1QPG7NFQ",
-   "youtubeVideoId": "PjQoMTEs6R4",
+   "youtubeVideoId": "26b4VpEyI4g",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3550660",
    "description": {
     "en": "state television network in the Philippines",
@@ -596,9 +600,9 @@
     "en"
    ],
    "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
-   "youtubeVideoId": "iJE5-d89ri8",
+   "youtubeVideoId": "glKwawL8vF4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -658,9 +662,9 @@
     "en"
    ],
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
-   "youtubeVideoId": "k1ADzI8ifmc",
+   "youtubeVideoId": "krZsfyA91Jc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q85755437",
    "description": {
     "en": "radio station in Palo"

@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "BR",
- "version": 2026112818,
+ "version": 2026112900,
  "defaultTiles": [
-  "br.recordnews",
   "br.jovempan",
+  "br.recordnews",
   "br.cnnbrasil",
   "br.sbtnews",
   "br.canalrural",
+  "br.tv247",
   "br.tvthsbtvale",
   "br.canalgov",
-  "br.riotvcamara",
-  "br.gaucha"
+  "br.riotvcamara"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCuiLR4p6wQ3xLEm15pEn1Xw",
-   "youtubeVideoId": "fADL3mx8NYM",
+   "youtubeVideoId": "N17i5vKfBb8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3056409",
@@ -52,7 +52,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCvdwhh_fDyWccR42-rReZLw",
-   "youtubeVideoId": "uqU21SbzK0M",
+   "youtubeVideoId": "hewd0NmOPUo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q61037218",
@@ -136,7 +136,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC376n347Ob5Lwzq2WGzF1AA",
-   "youtubeVideoId": "foMeyzgiYBA",
+   "youtubeVideoId": "lWrY_X7zdgQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q135520615",
@@ -265,9 +265,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCRuy5PigeeBuecKnwqhM4yg",
-   "youtubeVideoId": "bp1V6cTo_h0",
+   "youtubeVideoId": "sEx35kGMpow",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q9663951",
    "description": {
     "en": "digital newspaper",
@@ -1527,7 +1527,7 @@
    "youtubeChannelId": "UCbiGwU0-W1XCDUrt3BTVrag",
    "youtubeVideoId": "e96JH-yFoF8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7385857",
    "description": {
     "en": "Brazilian news radio network",
@@ -1555,7 +1555,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCWijW6tW0iI5ghsAbWDFtTg",
-   "youtubeVideoId": "6qDjlBP2HEQ",
+   "youtubeVideoId": "_YjEye68cdY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4854200",
@@ -1610,7 +1610,7 @@
    "youtubeChannelId": "UCF453hXTROcm9CfCERYUjtQ",
    "youtubeVideoId": "WUb0l0K3vAo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7385855",
    "description": {
     "en": "Brazilian radio network",
@@ -1727,7 +1727,7 @@
    "youtubeChannelId": "UCs11lqGV02Y-gu2f6G1r4ug",
    "youtubeVideoId": "tLdmsbjI5oY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10279069",
    "description": {
     "en": "radio station in Brazil",
@@ -1800,7 +1800,7 @@
    "youtubeChannelId": "UCIkAO7iHS6R9AtcABE9MdRQ",
    "youtubeVideoId": "Nvq5KGGVz10",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10272846",
    "description": {
     "en": "radio station in São Paulo, Brazil",

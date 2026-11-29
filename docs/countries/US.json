@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026112818,
+ "version": 2026112900,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
+  "us.nbcnews",
   "us.newsmax",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
-  "us.nbcnews",
   "us.livenow",
-  "us.nmasunivision"
+  "us.realamerica39svoice"
  ],
  "channels": [
   {
@@ -1210,9 +1210,9 @@
     "en"
    ],
    "youtubeChannelId": "UCMGZ8pfQHgZ6Yj0-92PMENg",
-   "youtubeVideoId": "f5VIEW8XJ28",
+   "youtubeVideoId": "Kddi36m67Go",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q111426457",
    "description": {
     "en": "American conservative television channel",
@@ -3132,9 +3132,9 @@
     "en"
    ],
    "youtubeChannelId": "UCwY9B5_8QDGP8niZhBtTh8w",
-   "youtubeVideoId": "G1m-EDNXY7g",
+   "youtubeVideoId": "4V6UfVL1aZA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7672568",
    "description": {
     "en": "podcast network",
@@ -3319,7 +3319,7 @@
    "youtubeChannelId": "UCUscE8qWnagk8wu5zIbC6Gw",
    "youtubeVideoId": "s1zvHSHrKfY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q17031421",
    "description": {
     "en": "religious broadcasting network that claims to be the largest African-American religious network in the world"
@@ -3363,9 +3363,9 @@
     "en"
    ],
    "youtubeChannelId": "UC57YZqlPU8c3wQWLvncjzqQ",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "BU2Jydoq9ak",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q7310975",
    "description": {
     "en": "Catholic talk radio network in the United States"

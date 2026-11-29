@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "IL",
- "version": 2026112818,
+ "version": 2026112900,
  "defaultTiles": [
-  "il.c14",
-  "il.9"
+  "il.i24he",
+  "il.c14"
  ],
  "channels": [
   {
@@ -92,6 +92,24 @@
    "city": "Tel Aviv"
   },
   {
+   "id": "il.i24he",
+   "name": "i24NEWS עברית",
+   "category": "news",
+   "languages": [
+    "he"
+   ],
+   "youtubeChannelId": "UCisowXt5wZkp2sR3rFh9lnQ",
+   "youtubeVideoId": "AvF1A0-CC2A",
+   "embeddable": true,
+   "live": true,
+   "wikidata": "Q136932915",
+   "description": {},
+   "wikipedia": {},
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/LOGO_i24NEWS.png?width=256",
+   "website": "https://www.i24news.tv/he",
+   "city": null
+  },
+  {
    "id": "il.c14",
    "name": "ערוץ 14",
    "category": "news",
@@ -135,7 +153,7 @@
    "youtubeChannelId": "UCixtbfonx_QIjS1DB96zcFg",
    "youtubeVideoId": "YRr5jUqG1ZA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2910200",
    "description": {
     "en": "Russian-speaking Israeli television channel",

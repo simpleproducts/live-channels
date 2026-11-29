@@ -1,12 +1,11 @@
 {
  "schema": 2,
  "code": "IT",
- "version": 2026112818,
+ "version": 2026112900,
  "defaultTiles": [
   "it.euronewsit",
   "it.camera",
-  "it.senato",
-  "it.inter"
+  "it.senato"
  ],
  "channels": [
   {
@@ -410,7 +409,7 @@
    "youtubeChannelId": "UCvXzEblUa0cfny4HAJ_ZOWw",
    "youtubeVideoId": "z_qtxIM4jHU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2259328",
    "description": {
     "en": "subscription-based channel, entirely dedicated to the Italian professional football club Inter",

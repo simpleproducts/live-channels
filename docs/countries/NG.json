@@ -1,14 +1,15 @@
 {
  "schema": 2,
  "code": "NG",
- "version": 2026112810,
+ "version": 2026112900,
  "defaultTiles": [
   "ng.channelstv",
   "ng.arisenews",
   "ng.tvcnews",
   "ng.ntalive",
   "ng.trusttvnews",
-  "ng.nta"
+  "ng.nta",
+  "ng.ait"
  ],
  "channels": [
   {
@@ -116,9 +117,9 @@
     "en"
    ],
    "youtubeChannelId": "UCBJvTeuSKEpZZV3E5EKEd4g",
-   "youtubeVideoId": "ZW5E20jOSKM",
+   "youtubeVideoId": "JzcePiou2DA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q979027",
    "description": {
     "en": "broadcast network",

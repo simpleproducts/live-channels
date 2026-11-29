@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "TW",
- "version": 2026112818,
+ "version": 2026112900,
  "defaultTiles": [
   "tw.chungtientelevision",
   "tw.formosatvnewsnetwork",
@@ -10,8 +10,8 @@
   "tw.inews",
   "tw.globlenewschannel",
   "tw.mnews",
-  "tw.ustv",
-  "tw.57"
+  "tw.ctitvnews",
+  "tw.nexttv"
  ],
  "channels": [
   {
@@ -55,9 +55,9 @@
     "zh"
    ],
    "youtubeChannelId": "UCpu3bemTQwAU8PqM4kJdoEQ",
-   "youtubeVideoId": "W_7YZtS_iXs",
+   "youtubeVideoId": "iJadSzWE8dA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5014664",
    "description": {
     "en": "Pro-People's Republic of China online news channels in the Republic of China (Taiwan)",
@@ -139,9 +139,9 @@
     "zh"
    ],
    "youtubeChannelId": "UC6hWBu1hfbNNk8Yeokd5aZQ",
-   "youtubeVideoId": "7T_DwkHKqXQ",
+   "youtubeVideoId": "KRO5SUuK_IA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q10931647",
    "description": {
     "en": "Taiwanese television station",
@@ -336,9 +336,9 @@
     "zh"
    ],
    "youtubeChannelId": "UCHBv5vSp3pETSLq8oWTsmqA",
-   "youtubeVideoId": "03CkdiWvcts",
+   "youtubeVideoId": "jWKe0yToIYk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5384778",
    "description": {
     "en": "Taiwanese television channel",

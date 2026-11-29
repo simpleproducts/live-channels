@@ -1,15 +1,14 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026112818,
+ "version": 2026112900,
  "defaultTiles": [
   "pe.latina",
-  "pe.pbo",
-  "pe.rpp",
   "pe.willax",
   "pe.tvperunoticias",
   "pe.congreso",
-  "pe.tvperu"
+  "pe.panamericana",
+  "pe.exitosa"
  ],
  "channels": [
   {
@@ -22,7 +21,7 @@
    "youtubeChannelId": "UCgR0st4ZLABi-LQcWNu3wnQ",
    "youtubeVideoId": "3HYfsKARXcA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -73,7 +72,7 @@
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
    "youtubeVideoId": "R-2wj2IDxqg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3090686",
    "description": {
     "en": "Peruvian radio network",
@@ -145,7 +144,7 @@
     "es"
    ],
    "youtubeChannelId": "UCkZCoc42IipR1ucqJmIehsA",
-   "youtubeVideoId": "0eM_M2sXbP8",
+   "youtubeVideoId": "BOko0nSu4Bw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q17630941",
@@ -326,9 +325,9 @@
     "es"
    ],
    "youtubeChannelId": "UCOyD-kV3zB8Cm4LI4qtd9tA",
-   "youtubeVideoId": "_SXaaFAJDQ0",
+   "youtubeVideoId": "55Q265tv7w8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q586523",
    "description": {
     "en": "Peruvian free-to-air television station",
@@ -361,7 +360,7 @@
    "youtubeChannelId": "UCrAb_x80PtTiN3lCkQOSFPg",
    "youtubeVideoId": "81p1qa1jZ18",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3076196",
    "description": {
     "en": "Peruvian State-owned television broadcaster, owned by the government",
@@ -463,9 +462,9 @@
     "es"
    ],
    "youtubeChannelId": "UCxgO_rak_BKZP8VNVmYqbWg",
-   "youtubeVideoId": "kEVm20ojSgE",
+   "youtubeVideoId": "ah6-C9J09jA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q24035627",
    "description": {
     "en": "Peruvian radio station",
