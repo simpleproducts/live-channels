@@ -1,14 +1,15 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026112900,
+ "version": 2026112908,
  "defaultTiles": [
   "ph.untv",
-  "ph.dzxlnews",
+  "ph.abscbn",
+  "ph.anc",
   "ph.dzrh",
-  "ph.ptv",
   "ph.teleradyo",
-  "ph.dyvlaksyonradyo819khz"
+  "ph.aksyonradyoiloilo",
+  "ph.tv5philippines"
  ],
  "channels": [
   {
@@ -20,9 +21,9 @@
     "en"
    ],
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
-   "youtubeVideoId": "X6hAp7H5tTs",
+   "youtubeVideoId": "KNWWSl_t1aw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4261635",
    "description": {
     "en": "cable news TV channel of ABS-CBN Corporation",
@@ -85,9 +86,9 @@
     "en"
    ],
    "youtubeChannelId": "UCvi6hEzLM-Z_unKPSuuzKvg",
-   "youtubeVideoId": "aVCREYL_2hA",
+   "youtubeVideoId": "V5StJVb_eys",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -286,7 +287,7 @@
    "youtubeChannelId": "UC0x58b8W1OdhFcr3RJmJbmg",
    "youtubeVideoId": "tLGAdHU0cRI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3551666",
    "description": {
     "en": "radio station in Mega Manila",
@@ -311,7 +312,7 @@
    "youtubeChannelId": "UCJCUbMaY593_4SN1QPG7NFQ",
    "youtubeVideoId": "26b4VpEyI4g",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3550660",
    "description": {
     "en": "state television network in the Philippines",
@@ -393,9 +394,9 @@
     "en"
    ],
    "youtubeChannelId": "UCiFx0kZFjR29u0uJxTSq5MQ",
-   "youtubeVideoId": "bJKHgxBEKL4",
+   "youtubeVideoId": "G1uoMGskhuo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4015057",
    "description": {
     "en": "commercial television network in the Philippines",
@@ -600,7 +601,7 @@
     "en"
    ],
    "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
-   "youtubeVideoId": "glKwawL8vF4",
+   "youtubeVideoId": "yH8mWFauyeU",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -664,7 +665,7 @@
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
    "youtubeVideoId": "krZsfyA91Jc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q85755437",
    "description": {
     "en": "radio station in Palo"
@@ -709,9 +710,9 @@
     "en"
    ],
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
-   "youtubeVideoId": "GRwA19IIDpM",
+   "youtubeVideoId": "Zji8Mcb-8T8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5206882",
    "description": {
     "en": "radio station in Iloilo City, Philippines",

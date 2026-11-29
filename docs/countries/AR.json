@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "AR",
- "version": 2026112900,
+ "version": 2026112908,
  "defaultTiles": [
   "ar.tn",
   "ar.c5n",
   "ar.lnmas",
   "ar.a24",
+  "ar.canal26",
   "ar.cronica",
   "ar.canalrural",
   "ar.argentina12",
-  "ar.canal26",
-  "ar.eltribunodejujuy"
+  "ar.tvpublica"
  ],
  "channels": [
   {
@@ -274,7 +274,7 @@
    "youtubeChannelId": "UCMywWPYWcnMqkgIOdyeYgyA",
    "youtubeVideoId": "kwJb9MrlSl8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q135812278",
    "description": {
     "en": "Argentine daily newspaper",
@@ -975,7 +975,7 @@
    "youtubeChannelId": "UCI5RY8G0ar-hLIaUJvx58Lw",
    "youtubeVideoId": "gGLKQyWZf9Q",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q31147931",
    "description": {
     "en": "Argentine sports television channel",
@@ -1133,7 +1133,7 @@
    "youtubeChannelId": "UCgLBmUFPO8JtZ1nPIBQGMlQ",
    "youtubeVideoId": "UBwBAgbSkXo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1285,7 +1285,7 @@
     "es"
    ],
    "youtubeChannelId": "UCLAj5TzCrNbqe3LosSKHLcQ",
-   "youtubeVideoId": "VnA1kRwbIY0",
+   "youtubeVideoId": "L5gudly4G6c",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -1323,7 +1323,7 @@
    "youtubeChannelId": "UCz9Z9Qu-eZDkDnQ6lgI1YSQ",
    "youtubeVideoId": "O3_n65mfwUQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1551,7 +1551,7 @@
    "youtubeChannelId": "UCTJ0n6Hal7PpHERq4To6iHg",
    "youtubeVideoId": "0V5eu_OzpwQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q136091881",
    "description": {
     "en": "Argentine radio station",
