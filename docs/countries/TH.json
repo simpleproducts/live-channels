@@ -1,16 +1,11 @@
 {
  "schema": 2,
  "code": "TH",
- "version": 2026113008,
+ "version": 2026113022,
  "defaultTiles": [
   "th.thaipbs",
   "th.thairath",
-  "th.ch3news",
-  "th.pptv",
-  "th.topnews",
-  "th.9mcot",
-  "th.8thaich8",
-  "th.tpchannel"
+  "th.ch7news"
  ],
  "channels": [
   {
@@ -21,7 +16,7 @@
     "th"
    ],
    "youtubeChannelId": "UC5TOFhyb_LxL2VG_Zenhpzw",
-   "youtubeVideoId": "ZbROG3hu1EQ",
+   "youtubeVideoId": "nzGrvNohpcE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2603792",
@@ -71,7 +66,7 @@
     "th"
    ],
    "youtubeChannelId": "UCrFDdD-EE05N7gjwZho2wqw",
-   "youtubeVideoId": "EVDvUUT2gXM",
+   "youtubeVideoId": "OGjihF8tAn4",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -91,7 +86,7 @@
    "youtubeChannelId": "UCirZPTc9IoKM_DsA9aKbc4g",
    "youtubeVideoId": "HTb3j-N3Wzw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -107,9 +102,9 @@
     "th"
    ],
    "youtubeChannelId": "UC2OtDM92rLjt4mm43ED1Q-w",
-   "youtubeVideoId": "evWZWjTWMkw",
+   "youtubeVideoId": "Lb6WrVKnH6I",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -145,7 +140,7 @@
    "youtubeChannelId": "UC7FCQJFK1sfwD_uobB45Xng",
    "youtubeVideoId": "I1dET-npaUA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q16306127",
    "description": {
     "en": "Thai television station",
@@ -225,7 +220,7 @@
    "youtubeChannelId": "UCeF5sxjXSdWq80n3RA9gBpw",
    "youtubeVideoId": "gnzUmtkvzQA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -320,7 +315,7 @@
    "youtubeChannelId": "UC59st8OON3dV50gHefqUlsg",
    "youtubeVideoId": "JaHDfM60hIQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1087488",
    "description": {
     "en": "Thai free-to-air television network",
@@ -417,7 +412,7 @@
    "youtubeChannelId": "UCtBu8Wb2BUoduUXJS9Uss7Q",
    "youtubeVideoId": "FCDDYqf9Ni8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q16307715",
    "description": {
     "en": "television channel in Thailand",
@@ -489,7 +484,7 @@
    "youtubeChannelId": "UC6O1yfOqU2BCkpegGMish7A",
    "youtubeVideoId": "gGQ7M7cvfks",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

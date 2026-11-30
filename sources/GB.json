@@ -3,7 +3,7 @@
  "languages": ["en"],
  "defaultTiles": ["skynews", "bbcnews", "gbnews", "reuters", "talktv", "bbcnewsarabic", "telegraph", "parliament", "timesradio"],
  "channels": [
-  {"id": "skynews", "name": "Sky News", "category": "news", "youtubeChannelId": "UCoMdktPbSTixAyNGwb-UYkQ", "youtubeVideoId": "6ZdKJdVsosk", "embeddable": true, "live": true, "liveSince": "2026-11-30T06:00:30Z"},
+  {"id": "skynews", "name": "Sky News", "category": "news", "youtubeChannelId": "UCoMdktPbSTixAyNGwb-UYkQ", "youtubeVideoId": "4NYzDbX0gOg", "embeddable": true, "live": true, "liveSince": "2026-11-30T21:57:21Z"},
   {"id": "bbcnews", "name": "BBC News", "category": "news", "youtubeChannelId": "UC16niRr50-MSBwiO3YDb3RA", "youtubeVideoId": "PmmEevogFZg", "embeddable": true, "live": true, "liveSince": "2026-10-15T10:00:14Z"},
   {"id": "gbnews", "name": "GB News", "category": "news", "youtubeChannelId": "UC0vn8ISa4LKMunLbzaXLnOQ", "youtubeVideoId": "EDbWwVR7i9Q", "embeddable": true, "live": true, "liveSince": "2026-10-12T11:02:06Z"},
   {"id": "reuters", "name": "Reuters", "category": "news", "youtubeChannelId": "UChqUTb7kYRX8-EiaN3XFrSQ", "youtubeVideoId": "aImPqBavIAI", "embeddable": true, "live": false},
@@ -16,7 +16,7 @@
   {"id": "mirror", "name": "The Mirror", "category": "news", "youtubeChannelId": "UC3EmxrWVl7K8xBH_UVIWY4Q", "youtubeVideoId": "Ob5c4g_KXdY", "embeddable": true, "live": false},
   {"id": "thesun", "name": "The Sun", "category": "news", "youtubeChannelId": "UCIzXayRP7-P0ANpq-nD-h5g", "youtubeVideoId": "giYXRB3Nzvo", "embeddable": true, "live": false},
   {"id": "express", "name": "Daily Express", "category": "news", "youtubeChannelId": "UCz8omIXCPabFEgblrC_VIfA", "youtubeVideoId": "sah7bpqDtu8", "embeddable": true, "live": false},
-  {"id": "ibctamil", "name": "IBC Tamil", "category": "news", "youtubeChannelId": "UCZinho9wu3iAeRpUXvAMzBQ", "youtubeVideoId": "SyC46oRtlso", "embeddable": true, "live": true, "liveSince": "2026-11-30T07:23:03Z", "languages": ["ta"], "wikidata": "Q12978896"},
+  {"id": "ibctamil", "name": "IBC Tamil", "category": "news", "youtubeChannelId": "UCZinho9wu3iAeRpUXvAMzBQ", "youtubeVideoId": "SyC46oRtlso", "embeddable": true, "live": false, "languages": ["ta"], "wikidata": "Q12978896"},
   {"id": "bbcnews2", "name": "BBC News Україна", "category": "news", "youtubeChannelId": "UCZctsW8Tpx8Tz9Ln4KUmR3g", "live": false, "languages": ["uk"], "wikidata": "Q3631725"},
   {"id": "thenewarab", "name": "The New Arab", "category": "news", "youtubeChannelId": "UCtTSYCBRRUStmL2oQLaqbDQ", "live": false, "languages": ["ar"], "wikidata": "Q20389499"},
   {"id": "manchestereveningnews", "name": "Manchester Evening News", "category": "news", "youtubeChannelId": "UCPFSLlkwCqpy23jwYDwAPrg", "youtubeVideoId": "wBwAurZL2yQ", "embeddable": true, "live": false, "wikidata": "Q3070672"},

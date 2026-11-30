@@ -3,9 +3,9 @@
  "languages": ["en"],
  "defaultTiles": [],
  "channels": [
-  {"id": "sabcnews", "name": "SABC News", "category": "news", "youtubeChannelId": "UC8yH-uI81UUtEMDsowQyx1g", "youtubeVideoId": "JTPQ3KYaML8", "embeddable": true, "live": true, "liveSince": "2026-11-30T08:07:39Z"},
-  {"id": "enca", "name": "eNCA", "category": "news", "youtubeChannelId": "UCI3RT5PGmdi1KVp9FG_CneA", "youtubeVideoId": "HXmTpMzh1co", "embeddable": true, "live": true, "liveSince": "2026-11-30T07:30:43Z"},
-  {"id": "newzroom", "name": "Newzroom Afrika", "category": "news", "youtubeChannelId": "UCQMML3hAsx-Mz9j9ZN0tThQ", "youtubeVideoId": "EYq4BYhayoE", "embeddable": true, "live": true, "liveSince": "2026-11-30T08:00:36Z"},
+  {"id": "sabcnews", "name": "SABC News", "category": "news", "youtubeChannelId": "UC8yH-uI81UUtEMDsowQyx1g", "youtubeVideoId": "JTPQ3KYaML8", "embeddable": true, "live": false},
+  {"id": "enca", "name": "eNCA", "category": "news", "youtubeChannelId": "UCI3RT5PGmdi1KVp9FG_CneA", "youtubeVideoId": "HXmTpMzh1co", "embeddable": true, "live": false},
+  {"id": "newzroom", "name": "Newzroom Afrika", "category": "news", "youtubeChannelId": "UCQMML3hAsx-Mz9j9ZN0tThQ", "youtubeVideoId": "EYq4BYhayoE", "embeddable": true, "live": false},
   {"id": "news24", "name": "News24", "category": "news", "youtubeChannelId": "UC_vRepQuzI527GtEP1pGYZw", "youtubeVideoId": "aXaB9_v7M9k", "embeddable": true, "live": false, "wikidata": "Q2909223"},
   {"id": "cnbcafrica", "name": "CNBC Africa", "category": "economy", "youtubeChannelId": "UCsba91UGiQLFOb5DN3Z_AdQ", "youtubeVideoId": "pKqpK_E1Vb8", "embeddable": true, "live": true, "liveSince": "2026-11-25T07:21:14Z", "wikidata": "Q4259574"},
   {"id": "parliament", "name": "Parliament of South Africa", "category": "government", "youtubeChannelId": "UC-JR9Voq8LwxPCxKwqieRpQ", "youtubeVideoId": "NPsGwR0jtwI", "embeddable": true, "live": false, "wikidata": "Q2185780"},

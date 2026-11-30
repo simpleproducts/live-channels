@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "UA",
- "version": 2026113008,
+ "version": 2026113022,
  "defaultTiles": [
   "ua.suspilne",
   "ua.espreso",
-  "ua.united24",
   "ua.tv",
   "ua.tsn",
   "ua.faktyictv",
-  "ua.kyiv24",
-  "ua.pryamiy",
-  "ua.5kanal"
+  "ua.5kanal",
+  "ua.united24",
+  "ua.ukrainianindependentinfo",
+  "ua.freedom"
  ],
  "channels": [
   {
@@ -45,7 +45,7 @@
     "uk"
    ],
    "youtubeChannelId": "UCXoJ8kY9zpLBEz-8saaT3ew",
-   "youtubeVideoId": "TgICaF7dcM0",
+   "youtubeVideoId": "pVngt6cJPSo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4449066",
@@ -77,7 +77,7 @@
     "uk"
    ],
    "youtubeChannelId": "UCG26bSkEjJc7SqGsxoHNnbA",
-   "youtubeVideoId": "rkbly6xUjDU",
+   "youtubeVideoId": "ONJ92USCkzI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4041002",
@@ -147,7 +147,7 @@
    "youtubeChannelId": "UCT8m5Ltxs5tkhRzvHeAPrtA",
    "youtubeVideoId": "eDYEKFvn1Ik",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -163,7 +163,7 @@
     "ru"
    ],
    "youtubeChannelId": "UCt3igz3aIXfS108KV_jZsMA",
-   "youtubeVideoId": "TUc6oNXlbWQ",
+   "youtubeVideoId": "nCb_Aoo39yA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q27638992",
@@ -193,7 +193,7 @@
    "youtubeChannelId": "UCH9H_b9oJtSHBovh94yB5HA",
    "youtubeVideoId": "JMWullftcsg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q38633974",
    "description": {
     "en": "Ukrainian TV channel",
@@ -217,7 +217,7 @@
     "uk"
    ],
    "youtubeChannelId": "UCkyrSWEcjZKpIwMxiPfOcgg",
-   "youtubeVideoId": "OYgXZ2YpB48",
+   "youtubeVideoId": "PBCevRvSt_8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2987894",
@@ -253,7 +253,7 @@
    "youtubeChannelId": "UCEC4D0dTTJr_EEnEJz15hnQ",
    "youtubeVideoId": "65b13hOu460",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4030314",
    "description": {
     "en": "Ukrainian 24-hour news TV channel",
@@ -280,7 +280,7 @@
     "uk"
    ],
    "youtubeChannelId": "UCX-xHRN9CnoXto5gcPskANA",
-   "youtubeVideoId": "oGvn8UqLEKE",
+   "youtubeVideoId": "4MLXQAdS-dc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q111841082",
@@ -450,7 +450,7 @@
     "ru"
    ],
    "youtubeChannelId": "UC1sx9fpIKKs780MrgWH41JQ",
-   "youtubeVideoId": "RLq-U-61K3o",
+   "youtubeVideoId": "kILkJk4IqX0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q12096008",
@@ -877,7 +877,7 @@
    "youtubeChannelId": "UCVoPOHZYyNUr1GiVnRVm2ig",
    "youtubeVideoId": "7Wl7zepsmQo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q50398001",
    "description": {
     "en": "radio station in Ukraine",

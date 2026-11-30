@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026113008,
+ "version": 2026113022,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
-  "us.nbcnews",
+  "us.livenow",
   "us.newsmax",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
-  "us.livenow",
-  "us.ap"
+  "us.nbcnews",
+  "us.pbsnewshour"
  ],
  "channels": [
   {
@@ -189,7 +189,7 @@
     "en"
    ],
    "youtubeChannelId": "UCeY0bbntWzzVIaj2z3QigXg",
-   "youtubeVideoId": "0vNukUbpBbU",
+   "youtubeVideoId": "nbMuqzlWh6o",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2877626",
@@ -429,9 +429,9 @@
     "en"
    ],
    "youtubeChannelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-   "youtubeVideoId": "CfsGyfdf-lI",
+   "youtubeVideoId": "cJNnQOc4ibM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7118447",
    "description": {
     "en": "daily public television news program in the United States",
@@ -493,7 +493,7 @@
    "youtubeChannelId": "UC52X5wxOL_s5yw0dQk7NtgA",
    "youtubeVideoId": "bu_rkz9B0Eo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q40469",
    "description": {
     "en": "American not-for-profit news agency",
@@ -763,9 +763,9 @@
     "en"
    ],
    "youtubeChannelId": "UCg40OxZ1GYh3u3jBntB6DLg",
-   "youtubeVideoId": "Yov6ZwszG7g",
+   "youtubeVideoId": "VxrcqX5eutc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1210,9 +1210,9 @@
     "en"
    ],
    "youtubeChannelId": "UCMGZ8pfQHgZ6Yj0-92PMENg",
-   "youtubeVideoId": "m0M60IdvMQE",
+   "youtubeVideoId": "pMIG88nKHs8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q111426457",
    "description": {
     "en": "American conservative television channel",
@@ -2081,7 +2081,7 @@
     "en"
    ],
    "youtubeChannelId": "UCNXjJ4Igw2Ir8774eBNb4yA",
-   "youtubeVideoId": "xMCUqsENSWs",
+   "youtubeVideoId": "7xN4F90_RrA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q6336552",
@@ -2416,9 +2416,9 @@
     "en"
    ],
    "youtubeChannelId": "UCWElIIlFx2JiyI9UVrbrEcw",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "jPEYYJUfENk",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q7949690",
    "description": {
     "en": "Independent television station in Atlanta",
@@ -2621,7 +2621,7 @@
     "en"
    ],
    "youtubeChannelId": "UC1_tbS2W2Pn2cAhnxiDAa2w",
-   "youtubeVideoId": "tdDb-vXU8hI",
+   "youtubeVideoId": "Rm5POBbRGDc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q6328929",
@@ -3317,9 +3317,9 @@
     "en"
    ],
    "youtubeChannelId": "UCUscE8qWnagk8wu5zIbC6Gw",
-   "youtubeVideoId": "s1zvHSHrKfY",
+   "youtubeVideoId": "6faAOsOl0iY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q17031421",
    "description": {
     "en": "religious broadcasting network that claims to be the largest African-American religious network in the world"
@@ -3710,7 +3710,7 @@
     "en"
    ],
    "youtubeChannelId": "UC8Y-jrV8oR3s2Ix4viDkZtA",
-   "youtubeVideoId": "VaolUdgzS5k",
+   "youtubeVideoId": "db2gOpGNp9Y",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1435969",
@@ -3756,9 +3756,9 @@
     "en"
    ],
    "youtubeChannelId": "UCo5E9pEhK_9kWG7-5HHcyRg",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "AWIQAM3eckw",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q60656247",
    "description": {
     "en": "American digital broadcast television network",

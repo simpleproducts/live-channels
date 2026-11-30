@@ -1,11 +1,8 @@
 {
  "schema": 2,
  "code": "ZA",
- "version": 2026113008,
+ "version": 2026113022,
  "defaultTiles": [
-  "za.sabcnews",
-  "za.enca",
-  "za.newzroom",
   "za.cnbcafrica",
   "za.radio702"
  ],
@@ -20,7 +17,7 @@
    "youtubeChannelId": "UC8yH-uI81UUtEMDsowQyx1g",
    "youtubeVideoId": "JTPQ3KYaML8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q48767445",
    "description": {
     "en": "news channel owned by the South African Broadcasting Corporation",
@@ -44,7 +41,7 @@
    "youtubeChannelId": "UCI3RT5PGmdi1KVp9FG_CneA",
    "youtubeVideoId": "HXmTpMzh1co",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5323690",
    "description": {
     "en": "24-hour television news broadcaster owned by e.tv",
@@ -67,7 +64,7 @@
    "youtubeChannelId": "UCQMML3hAsx-Mz9j9ZN0tThQ",
    "youtubeVideoId": "EYq4BYhayoE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026113008,
+ "version": 2026113022,
  "defaultTiles": [
   "ph.untv",
   "ph.abscbn",
   "ph.gma",
-  "ph.oneph",
   "ph.net25",
-  "ph.rappler",
-  "ph.onenewsph",
   "ph.dzxlnews",
-  "ph.anc"
+  "ph.anc",
+  "ph.dzrh",
+  "ph.ptv",
+  "ph.teleradyo"
  ],
  "channels": [
   {
@@ -23,7 +23,7 @@
     "en"
    ],
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
-   "youtubeVideoId": "1d4D3NeMCb8",
+   "youtubeVideoId": "kQKS40JrW_o",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4261635",
@@ -60,7 +60,7 @@
     "en"
    ],
    "youtubeChannelId": "UCqYw-CTd1dU2yGI71sEyqNw",
-   "youtubeVideoId": "83-aGMaYkxY",
+   "youtubeVideoId": "8bxf8tQ_0Ls",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5513725",
@@ -88,7 +88,7 @@
     "en"
    ],
    "youtubeChannelId": "UCvi6hEzLM-Z_unKPSuuzKvg",
-   "youtubeVideoId": "-7C4CCoknUI",
+   "youtubeVideoId": "AjcXZAhdEyc",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -109,7 +109,7 @@
    "youtubeChannelId": "UCi-D5IxBR2HahDyfJfqy7jA",
    "youtubeVideoId": "oIh4RhR83mk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q65074302",
    "description": {
     "en": "Philippine television channel",
@@ -174,7 +174,7 @@
     "en"
    ],
    "youtubeChannelId": "UCnYlMfpbCIg54cEyUiE42vw",
-   "youtubeVideoId": "kHFJ7deUvg8",
+   "youtubeVideoId": "KRjMn1ykTGU",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -195,7 +195,7 @@
    "youtubeChannelId": "UCdnZdQxYXnbN4uWJg96oGxw",
    "youtubeVideoId": "5TrI3D6Ji5o",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q14903716",
    "description": {
     "en": "news website company in the Philippines",
@@ -243,7 +243,7 @@
    "youtubeChannelId": "UCvRAX-ujvZ0eTMLGG2vki9w",
    "youtubeVideoId": "gyhGu5LcybA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q97657682",
    "description": {
     "en": "News website from the Philippines"
@@ -264,7 +264,7 @@
    "youtubeChannelId": "UCzEAC4xGrhpShopTYgBhGJA",
    "youtubeVideoId": "eGbKoRG8H6A",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q55627576",
    "description": {
     "en": "news channel in the Philippines",
@@ -287,7 +287,7 @@
     "en"
    ],
    "youtubeChannelId": "UC0x58b8W1OdhFcr3RJmJbmg",
-   "youtubeVideoId": "RaK3eOK22kc",
+   "youtubeVideoId": "Iz0H5N9SGWU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3551666",
@@ -312,9 +312,9 @@
     "en"
    ],
    "youtubeChannelId": "UCJCUbMaY593_4SN1QPG7NFQ",
-   "youtubeVideoId": "26b4VpEyI4g",
+   "youtubeVideoId": "5OKLA0R3IlY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3550660",
    "description": {
     "en": "state television network in the Philippines",
@@ -372,7 +372,7 @@
     "en"
    ],
    "youtubeChannelId": "UCZTlGPEnQ66TFG0m6Wa3KFQ",
-   "youtubeVideoId": "Znjdn8vemg8",
+   "youtubeVideoId": "gucHBY-dokI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3547823",
@@ -396,7 +396,7 @@
     "en"
    ],
    "youtubeChannelId": "UCiFx0kZFjR29u0uJxTSq5MQ",
-   "youtubeVideoId": "Dn_ddceLACM",
+   "youtubeVideoId": "y2nlg8zIRo8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4015057",
@@ -603,7 +603,7 @@
     "en"
    ],
    "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
-   "youtubeVideoId": "NrehTV7iwpw",
+   "youtubeVideoId": "4sktfkeacjs",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -624,7 +624,7 @@
    "youtubeChannelId": "UCVVw9u0pZ3nnWxx7WyE8YkQ",
    "youtubeVideoId": "0eUIqZVkC14",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -641,7 +641,7 @@
     "en"
    ],
    "youtubeChannelId": "UC934DvzBQQnB5qBJpc50obg",
-   "youtubeVideoId": "0EX6ONrScDY",
+   "youtubeVideoId": "kEyy3u50oWE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q6691186",
@@ -665,7 +665,7 @@
     "en"
    ],
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
-   "youtubeVideoId": "0mbWPvnJfDs",
+   "youtubeVideoId": "cdYDPYZ7jT0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q85755437",
@@ -688,7 +688,7 @@
     "en"
    ],
    "youtubeChannelId": "UC1f5yN0Hdibzm3JqqUswKvA",
-   "youtubeVideoId": "HBTsJ37HUDc",
+   "youtubeVideoId": "R3Zuio5kqPk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3545756",
@@ -712,9 +712,9 @@
     "en"
    ],
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
-   "youtubeVideoId": "L6GqhaeUXtU",
+   "youtubeVideoId": "UIDfP59uN8g",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5206882",
    "description": {
     "en": "radio station in Iloilo City, Philippines",
@@ -736,7 +736,7 @@
     "en"
    ],
    "youtubeChannelId": "UCBb8SMaygsCq8Mo0cJA0b9g",
-   "youtubeVideoId": "lok2bvhrsgw",
+   "youtubeVideoId": "CpkMkF5TiSY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q141126212",
