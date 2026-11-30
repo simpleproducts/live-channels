@@ -1,14 +1,11 @@
 {
  "schema": 2,
  "code": "IL",
- "version": 2026112917,
+ "version": 2026113000,
  "defaultTiles": [
-  "il.c14",
   "il.i24he",
-  "il.i24en",
-  "il.9",
-  "il.knesset",
-  "il.hidabroot"
+  "il.c14",
+  "il.knesset"
  ],
  "channels": [
   {
@@ -21,7 +18,7 @@
    "youtubeChannelId": "UCvHDpsWKADrDia0c99X37vg",
    "youtubeVideoId": "73InanW8k7M",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q13612085",
    "description": {
     "en": "International television news channel",
@@ -103,7 +100,7 @@
     "he"
    ],
    "youtubeChannelId": "UCisowXt5wZkp2sR3rFh9lnQ",
-   "youtubeVideoId": "g6FxY8zuvwM",
+   "youtubeVideoId": "1SZnJt-GjC8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q136932915",
@@ -121,7 +118,7 @@
     "he"
    ],
    "youtubeChannelId": "UCKEImtWikw9usC1pl_9m1nQ",
-   "youtubeVideoId": "HGjRJgkJX70",
+   "youtubeVideoId": "PHlZ8V_MIU0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16341431",
@@ -157,7 +154,7 @@
    "youtubeChannelId": "UCixtbfonx_QIjS1DB96zcFg",
    "youtubeVideoId": "x_-OcVyS_1c",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2910200",
    "description": {
     "en": "Russian-speaking Israeli television channel",
@@ -323,7 +320,7 @@
    "youtubeChannelId": "UCzqiIOm_TUH0lG3pwlbMkyA",
    "youtubeVideoId": "9JpjM6_y8EA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6691090",
    "description": {
     "en": "Jewish organization"

@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026112917,
+ "version": 2026113000,
  "defaultTiles": [
   "gb.bbcnews",
   "gb.gbnews",
   "gb.talktv",
-  "gb.thesun",
   "gb.bbcnewsarabic",
   "gb.alhiwartv",
   "gb.timesradio",
   "gb.babytvnurseryrhymescarto",
-  "gb.talksport"
+  "gb.talksport",
+  "gb.mtaonline1"
  ],
  "channels": [
   {
@@ -504,7 +504,7 @@
    "youtubeChannelId": "UCIzXayRP7-P0ANpq-nD-h5g",
    "youtubeVideoId": "giYXRB3Nzvo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q208875",
    "description": {
     "en": "British tabloid newspaper",

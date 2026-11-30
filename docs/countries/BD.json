@@ -1,14 +1,13 @@
 {
  "schema": 2,
  "code": "BD",
- "version": 2026112917,
+ "version": 2026113000,
  "defaultTiles": [
   "bd.atnnews",
   "bd.independenttelevision",
   "bd.channel24",
   "bd.ekhontv",
   "bd.somoytv",
-  "bd.banglavisionnews",
   "bd.jamunatv"
  ],
  "channels": [
@@ -22,7 +21,7 @@
    "youtubeChannelId": "UCA4y9g_GRdNrZLH_u5LLSdw",
    "youtubeVideoId": "7JLjvOcxcCs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3346898",
    "description": {
     "en": "Bangladeshi TV channel",

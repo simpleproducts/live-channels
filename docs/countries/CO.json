@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2026112917,
+ "version": 2026113000,
  "defaultTiles": [
   "co.ntn24",
   "co.noticiascaracol",
   "co.noticiasrcn",
   "co.eltiempo",
-  "co.noticiasuno",
   "co.caracoltv",
   "co.citytv",
   "co.rcnradio",
-  "co.canalcapital"
+  "co.canalcapital",
+  "co.teleantioquianoticias"
  ],
  "channels": [
   {
@@ -184,7 +184,7 @@
    "youtubeChannelId": "UC3NUgxBBl05tthfGBS6kPkA",
    "youtubeVideoId": "nSOFDRyPvmA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7063021",
    "description": {
     "en": "television series",
@@ -365,9 +365,9 @@
     "es"
    ],
    "youtubeChannelId": "UC6bwdK-GgRTE1C4Sc9Pe3kg",
-   "youtubeVideoId": "YahSzrxHi0o",
+   "youtubeVideoId": "LEr1WJnuZiA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -499,9 +499,9 @@
     "es"
    ],
    "youtubeChannelId": "UC8xfBVSEAryXew78mZbFZFg",
-   "youtubeVideoId": "iosF14ybFSo",
+   "youtubeVideoId": "1x2etBTeF6Q",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q8200525",
    "description": {
     "en": "radio station in Colombia",
@@ -524,7 +524,7 @@
     "es"
    ],
    "youtubeChannelId": "UCUYokk2dJxFZf7NgxTL-ROg",
-   "youtubeVideoId": "viA-WKnUfcc",
+   "youtubeVideoId": "r2wOkzFMigM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4672090",
@@ -552,9 +552,9 @@
     "es"
    ],
    "youtubeChannelId": "UCNAJlRrXYFi8jo889TbxPiw",
-   "youtubeVideoId": "i68FoBoVa3w",
+   "youtubeVideoId": "-yxLMC7jFNM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4382447",
    "description": {
     "en": "radio network in Colombia",
@@ -581,9 +581,9 @@
     "es"
    ],
    "youtubeChannelId": "UC6GkkHjigCzoVgvtYg8UB9g",
-   "youtubeVideoId": "RBqpxAS3Xec",
+   "youtubeVideoId": "z3f-oHdsuzc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2840179",
    "description": {
     "en": "radio station",
@@ -721,9 +721,9 @@
     "es"
    ],
    "youtubeChannelId": "UCiVHAfsq_UPsw8cm0sylDRw",
-   "youtubeVideoId": "4vEYrA7FhR0",
+   "youtubeVideoId": "WLz9hhcuk-E",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5964328",
    "description": {
     "en": "Colombian radio station",

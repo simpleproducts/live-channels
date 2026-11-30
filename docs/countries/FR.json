@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "FR",
- "version": 2026112917,
+ "version": 2026113000,
  "defaultTiles": [
   "fr.france24",
   "fr.franceinfo",
   "fr.bfmtv",
   "fr.euronewsfr",
-  "fr.tv5monde",
   "fr.france24en",
   "fr.euronews",
   "fr.france24es",
-  "fr.france24ar"
+  "fr.france24ar",
+  "fr.rfi"
  ],
  "channels": [
   {
@@ -442,7 +442,7 @@
    "youtubeChannelId": "UCzKH70qfN_yuXq3s91fdwmg",
    "youtubeVideoId": "hqwWfufTTQE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2138163",
    "description": {
     "en": "French-speaking television network",
@@ -676,7 +676,7 @@
     "fr"
    ],
    "youtubeChannelId": "UCafjyDNKyp3_gpiFgU42Slg",
-   "youtubeVideoId": "FOyI9kiw4Tg",
+   "youtubeVideoId": "ctDGzlJtei4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2935872",
@@ -1068,7 +1068,7 @@
    "youtubeChannelId": "UCg0L6cPMNLv1gjsyzYqMG7g",
    "youtubeVideoId": "QPiKzNLbQ38",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q539409",
    "description": {
     "en": "French catholic TV channel",

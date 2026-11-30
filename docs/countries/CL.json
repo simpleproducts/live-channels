@@ -1,16 +1,17 @@
 {
  "schema": 2,
  "code": "CL",
- "version": 2026112917,
+ "version": 2026113000,
  "defaultTiles": [
   "cl.24horas",
+  "cl.chvnoticias",
   "cl.t13",
   "cl.meganoticias",
-  "cl.chvnoticias",
+  "cl.cnnchile",
   "cl.tvn",
   "cl.senado",
   "cl.cooperativa",
-  "cl.agricultura"
+  "cl.adn"
  ],
  "channels": [
   {
@@ -21,7 +22,7 @@
     "es"
    ],
    "youtubeChannelId": "UCkccyEbqhhM3uKOI6Shm-4Q",
-   "youtubeVideoId": "GzK9ErhOAj0",
+   "youtubeVideoId": "ir4vATQ8dlE",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -102,9 +103,9 @@
     "es"
    ],
    "youtubeChannelId": "UCpOAcjJNAp0Y0fhznRrXIJQ",
-   "youtubeVideoId": "0owpFXL8HnI",
+   "youtubeVideoId": "c07WONA6wZ4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2931771",
    "description": {
     "en": "Chilean television news channel",
@@ -525,9 +526,9 @@
     "es"
    ],
    "youtubeChannelId": "UCczkrFICr0xEgDsk51zZojA",
-   "youtubeVideoId": "M5CtGUHVJeo",
+   "youtubeVideoId": "CzwCC5L5aGw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5653556",
    "description": {
     "en": "radio station in Chile",
@@ -590,7 +591,7 @@
    "youtubeChannelId": "UCBkkqRIsRTbio4W7MwAZiEw",
    "youtubeVideoId": "sDraEwwg8nU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

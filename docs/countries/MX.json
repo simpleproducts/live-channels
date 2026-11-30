@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026112917,
+ "version": 2026113000,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
@@ -9,8 +9,7 @@
   "mx.multimedios",
   "mx.canalonce",
   "mx.distritocomedia",
-  "mx.gobmx",
-  "mx.canalcongreso",
+  "mx.canal14",
   "mx.radioformula"
  ],
  "channels": [
@@ -351,9 +350,9 @@
     "es"
    ],
    "youtubeChannelId": "UCvKhnicGlLpJWfgAcmX8zXQ",
-   "youtubeVideoId": "z-WOoYuBF18",
+   "youtubeVideoId": "6yh4P7i8F-8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q15623489",
    "description": {
     "en": "Mexican public TV network",
@@ -545,7 +544,7 @@
    "youtubeChannelId": "UCvzHrtf9by1-UY67SfZse8w",
    "youtubeVideoId": "scsReXrauG0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5440529",
    "description": {
     "en": "national government of the United Mexican States",
@@ -571,7 +570,7 @@
    "youtubeChannelId": "UC0qf7R7Vq3H8JSNYfIs3uKg",
    "youtubeVideoId": "GOUpyu2l0B4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5746883",
    "description": {
     "en": "Mexican television channel covering congressional proceedings",
@@ -616,7 +615,7 @@
     "es"
    ],
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
-   "youtubeVideoId": "-1UtEcFxSL8",
+   "youtubeVideoId": "MI-gRwFYDsk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q20847624",

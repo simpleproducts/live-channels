@@ -3,7 +3,7 @@
  "languages": ["bn"],
  "defaultTiles": ["banglavisionnews", "atnnews", "boishakhitvnews", "independenttelevision", "jamunatv", "rtvnews", "ntvnews", "channel24", "maasranganews"],
  "channels": [
-  {"id": "banglavisionnews", "name": "BanglaVision NEWS", "category": "news", "youtubeChannelId": "UCA4y9g_GRdNrZLH_u5LLSdw", "youtubeVideoId": "7JLjvOcxcCs", "embeddable": true, "live": true, "liveSince": "2026-11-29T17:31:28Z", "wikidata": "Q3346898"},
+  {"id": "banglavisionnews", "name": "BanglaVision NEWS", "category": "news", "youtubeChannelId": "UCA4y9g_GRdNrZLH_u5LLSdw", "youtubeVideoId": "7JLjvOcxcCs", "embeddable": true, "live": false, "wikidata": "Q3346898"},
   {"id": "atnnews", "name": "ATN News", "category": "news", "youtubeChannelId": "UC9Rgo0CrNyd7OWliLekqqGA", "youtubeVideoId": "B1vkvU81FGY", "embeddable": true, "live": true, "liveSince": "2026-11-25T06:14:00Z", "wikidata": "Q4654772"},
   {"id": "boishakhitvnews", "name": "Boishakhi Tv News", "category": "news", "youtubeChannelId": "UCTSvHZkOStz5Ak2J_q6YRlA", "live": false, "wikidata": "Q4938489"},
   {"id": "independenttelevision", "name": "Independent Television", "category": "news", "youtubeChannelId": "UCATUkaOHwO9EP_W87zCiPbA", "youtubeVideoId": "iWq2kH0iq2Q", "embeddable": true, "live": true, "liveSince": "2026-10-06T08:33:15Z", "wikidata": "Q334694"},

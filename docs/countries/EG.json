@@ -1,13 +1,14 @@
 {
  "schema": 2,
  "code": "EG",
- "version": 2026112917,
+ "version": 2026113000,
  "defaultTiles": [
   "eg.alqahera",
-  "eg.alghad",
   "eg.extranews",
-  "eg.elwatannews",
-  "eg.alkaherawalnas"
+  "eg.alghad",
+  "eg.alkaherawalnas",
+  "eg.aghapytv",
+  "eg.ctvegypt"
  ],
  "channels": [
   {
@@ -85,7 +86,7 @@
    "youtubeChannelId": "UChCCLbpmrhgCI1rS3-1GLjQ",
    "youtubeVideoId": "EyOp_uIP4U4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q12205286",
    "description": {
     "en": "Egyptian Newspaper",
@@ -248,9 +249,9 @@
     "ar"
    ],
    "youtubeChannelId": "UC97YtaFaO3lUTcG4dCmgr5Q",
-   "youtubeVideoId": "g8nq2fvOc1I",
+   "youtubeVideoId": "LHSQv9UYfks",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q390496",
    "description": {
     "en": "Coptic Christian TV channel",
@@ -274,9 +275,9 @@
     "ar"
    ],
    "youtubeChannelId": "UCYohbAToXhhGvZONgZ1xAGw",
-   "youtubeVideoId": "5_6gSz6ehn4",
+   "youtubeVideoId": "U0tdJEEUWCU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q847733",
    "description": {
     "en": "Egyptian TV channel",

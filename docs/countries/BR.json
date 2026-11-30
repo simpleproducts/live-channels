@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "BR",
- "version": 2026112917,
+ "version": 2026113000,
  "defaultTiles": [
-  "br.recordnews",
   "br.jovempan",
+  "br.recordnews",
   "br.cnnbrasil",
   "br.sbtnews",
-  "br.canalrural",
   "br.tv247",
   "br.tvthsbtvale",
   "br.canalgov",
-  "br.tvsenado"
+  "br.tvsenado",
+  "br.riotvcamara"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCuiLR4p6wQ3xLEm15pEn1Xw",
-   "youtubeVideoId": "N17i5vKfBb8",
+   "youtubeVideoId": "lYATt1gTod0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3056409",
@@ -52,7 +52,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCvdwhh_fDyWccR42-rReZLw",
-   "youtubeVideoId": "CJ4qa3jcBco",
+   "youtubeVideoId": "asg0RG6Zy-0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q61037218",
@@ -136,7 +136,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC376n347Ob5Lwzq2WGzF1AA",
-   "youtubeVideoId": "lWrY_X7zdgQ",
+   "youtubeVideoId": "TsBF_GS086s",
    "embeddable": true,
    "live": true,
    "wikidata": "Q135520615",
@@ -161,7 +161,7 @@
    "youtubeChannelId": "UCcmbSgSpK0dQhw3IBaBGo-g",
    "youtubeVideoId": "WLPzkGQQrIs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q9693797",
    "description": {
     "pt-BR": "emissora de televisão brasileira"
@@ -265,7 +265,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCRuy5PigeeBuecKnwqhM4yg",
-   "youtubeVideoId": "dk3OBm5kq8U",
+   "youtubeVideoId": "PwL2Oel5SSU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q9663951",
@@ -528,7 +528,7 @@
    "youtubeChannelId": "UCjOJvvYe6tyEHY21OD33h8A",
    "youtubeVideoId": "1QbPowOYrkQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3069919",
    "description": {
     "en": "Brazilian public television network",
@@ -1272,7 +1272,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC3croy4Mmkr_CpssQihMytw",
-   "youtubeVideoId": "P9B7lEBAvww",
+   "youtubeVideoId": "s_lwawLVLeQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q10377135",
@@ -1525,7 +1525,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCbiGwU0-W1XCDUrt3BTVrag",
-   "youtubeVideoId": "k1pHeWUhkv0",
+   "youtubeVideoId": "Q7CYPWfBKEE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7385857",
@@ -1555,7 +1555,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCWijW6tW0iI5ghsAbWDFtTg",
-   "youtubeVideoId": "xeQoLr4K14g",
+   "youtubeVideoId": "dHYMlfnThVk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4854200",
@@ -1608,7 +1608,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCF453hXTROcm9CfCERYUjtQ",
-   "youtubeVideoId": "unLFGMGFac8",
+   "youtubeVideoId": "jZlZTKHgu1U",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7385855",
@@ -1824,9 +1824,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCEmUHwR_7CXNttDPGJuujpA",
-   "youtubeVideoId": "po9fj7Z8gIE",
+   "youtubeVideoId": "9ZfSl1dyZm4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q10377200",
    "description": {
     "en": "television station in Pará, Brazil",
