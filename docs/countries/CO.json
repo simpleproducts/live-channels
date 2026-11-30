@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2026113000,
+ "version": 2026113008,
  "defaultTiles": [
   "co.ntn24",
   "co.noticiascaracol",
@@ -10,8 +10,7 @@
   "co.caracoltv",
   "co.citytv",
   "co.rcnradio",
-  "co.canalcapital",
-  "co.teleantioquianoticias"
+  "co.bluradio"
  ],
  "channels": [
   {
@@ -341,7 +340,7 @@
    "youtubeChannelId": "UCeSx6aU8UGIIHxGCQPbYY_A",
    "youtubeVideoId": "_E3ymc5hmNI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5030992",
    "description": {
     "en": "Colombian channel television",
@@ -367,7 +366,7 @@
    "youtubeChannelId": "UC6bwdK-GgRTE1C4Sc9Pe3kg",
    "youtubeVideoId": "LEr1WJnuZiA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -501,7 +500,7 @@
    "youtubeChannelId": "UC8xfBVSEAryXew78mZbFZFg",
    "youtubeVideoId": "1x2etBTeF6Q",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q8200525",
    "description": {
     "en": "radio station in Colombia",
@@ -524,7 +523,7 @@
     "es"
    ],
    "youtubeChannelId": "UCUYokk2dJxFZf7NgxTL-ROg",
-   "youtubeVideoId": "r2wOkzFMigM",
+   "youtubeVideoId": "_-WnVliObRw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4672090",
@@ -554,7 +553,7 @@
    "youtubeChannelId": "UCNAJlRrXYFi8jo889TbxPiw",
    "youtubeVideoId": "-yxLMC7jFNM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4382447",
    "description": {
     "en": "radio network in Colombia",
@@ -583,7 +582,7 @@
    "youtubeChannelId": "UC6GkkHjigCzoVgvtYg8UB9g",
    "youtubeVideoId": "z3f-oHdsuzc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2840179",
    "description": {
     "en": "radio station",
@@ -723,7 +722,7 @@
    "youtubeChannelId": "UCiVHAfsq_UPsw8cm0sylDRw",
    "youtubeVideoId": "WLz9hhcuk-E",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5964328",
    "description": {
     "en": "Colombian radio station",

@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026113000,
+ "version": 2026113008,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
@@ -11,7 +11,7 @@
   "us.foxnews",
   "us.salemnewschannel",
   "us.livenow",
-  "us.realamerica39svoice"
+  "us.ap"
  ],
  "channels": [
   {
@@ -491,9 +491,9 @@
     "en"
    ],
    "youtubeChannelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-   "youtubeVideoId": "BNe1VyZphFM",
+   "youtubeVideoId": "bu_rkz9B0Eo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q40469",
    "description": {
     "en": "American not-for-profit news agency",
@@ -1212,7 +1212,7 @@
    "youtubeChannelId": "UCMGZ8pfQHgZ6Yj0-92PMENg",
    "youtubeVideoId": "m0M60IdvMQE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q111426457",
    "description": {
     "en": "American conservative television channel",
@@ -2578,7 +2578,7 @@
    "youtubeChannelId": "UCqdOvfSmM2NKRNE0FSbATuw",
    "youtubeVideoId": "LPvYE4GUKxg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7956506",
    "description": {
     "en": "Fox-owned television station in Philadelphia, Pennsylvania",
@@ -3134,7 +3134,7 @@
    "youtubeChannelId": "UCwY9B5_8QDGP8niZhBtTh8w",
    "youtubeVideoId": "bcQGldexYbU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7672568",
    "description": {
     "en": "podcast network",
