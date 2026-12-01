@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "ES",
- "version": 2026113022,
+ "version": 2026120111,
  "defaultTiles": [
   "es.rtve24h",
   "es.euronewses",
   "es.libertaddigital",
+  "es.elpais",
+  "es.elmundo",
   "es.eltorotv",
-  "es.canalred",
+  "es.theobjective",
   "es.3cat324",
-  "es.canalsur",
-  "es.eitb",
-  "es.rtvcanarias"
+  "es.canalsur"
  ],
  "channels": [
   {
@@ -97,9 +97,9 @@
     "en"
    ],
    "youtubeChannelId": "UCnsvJeZO4RigQ898WdDNoBw",
-   "youtubeVideoId": "CQPezRXeOyQ",
+   "youtubeVideoId": "nJOZiujZFc4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q50009",
    "description": {
     "en": "Spanish newspaper",
@@ -169,9 +169,9 @@
     "es"
    ],
    "youtubeChannelId": "UCGXbLrVe8vnkiFv7q2vYv3w",
-   "youtubeVideoId": "KNJK7v1IosE",
+   "youtubeVideoId": "0R2JdRd0y2c",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q921217",
    "description": {
     "en": "Spanish daily newspaper",
@@ -324,7 +324,7 @@
     "es"
    ],
    "youtubeChannelId": "UC2T6NU6-JLWzAzaGdqvNyzA",
-   "youtubeVideoId": "8vu8GJ6dVhY",
+   "youtubeVideoId": "i0u6D6aB4xg",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3064786",
@@ -402,9 +402,9 @@
     "es"
    ],
    "youtubeChannelId": "UCkCYv06O4w0GOfdW2Ey8jvg",
-   "youtubeVideoId": "lPYebFzt_BM",
+   "youtubeVideoId": "Ky1TxTRASnM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q30034736",
    "description": {
     "en": "Spanish online newspaper",
@@ -452,7 +452,7 @@
    "youtubeChannelId": "UC3PhLH0Rj2e_-0hNvwTLxGA",
    "youtubeVideoId": "HcIz3JMzBxU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q119628658",
    "description": {
     "en": "television channel",
@@ -813,9 +813,9 @@
     "es"
    ],
    "youtubeChannelId": "UCvux6CMNQuTBRZn3aaoTH7w",
-   "youtubeVideoId": "AVj5ZIPcoao",
+   "youtubeVideoId": "0G14Q_QDwjc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q855343",
    "description": {
     "en": "upper house of Spain's parliament, the Cortes Generales",
@@ -916,9 +916,9 @@
     "es"
    ],
    "youtubeChannelId": "UCXISYK3xagaK5DHnhQ4X0hw",
-   "youtubeVideoId": "e5hwkwdr_NY",
+   "youtubeVideoId": "kkmAOhEUGS8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q719880",
    "description": {
     "en": "Spanish sports newspaper",
@@ -966,9 +966,9 @@
     "es"
    ],
    "youtubeChannelId": "UCQ2Fej5pr1ipVeBWTX8Sc_Q",
-   "youtubeVideoId": "TqBZsVsuaUQ",
+   "youtubeVideoId": "A-xVC5_T7Ro",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1025113",
    "description": {
     "en": "radio station",
@@ -1013,7 +1013,7 @@
    "youtubeChannelId": "UCPd-Lf5gQkAJD5XdTmT_GGA",
    "youtubeVideoId": "L1Olquc_8Ls",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2748448",
    "description": {
     "en": "Spanish radio station",
@@ -1077,7 +1077,7 @@
     "es"
    ],
    "youtubeChannelId": "UC1IYhBFQbBWIxirTRbcfIUw",
-   "youtubeVideoId": "BnBCp0CHoyA",
+   "youtubeVideoId": "tlZMQtp30wE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3390195",

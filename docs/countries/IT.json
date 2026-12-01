@@ -1,11 +1,12 @@
 {
  "schema": 2,
  "code": "IT",
- "version": 2026112900,
+ "version": 2026120111,
  "defaultTiles": [
   "it.euronewsit",
   "it.camera",
-  "it.senato"
+  "it.senato",
+  "it.ilsole24ore"
  ],
  "channels": [
   {
@@ -266,9 +267,9 @@
     "it"
    ],
    "youtubeChannelId": "UCCuZicOOisRgknWUSQArudg",
-   "youtubeVideoId": "uOooc3zhx6Y",
+   "youtubeVideoId": "fHI5LYXG6Hc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1658262",
    "description": {
     "en": "Italian financial daily newspaper",
