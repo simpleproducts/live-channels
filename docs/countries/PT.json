@@ -1,9 +1,11 @@
 {
  "schema": 2,
  "code": "PT",
- "version": 2026120111,
+ "version": 2026120210,
  "defaultTiles": [
-  "pt.euronewspt"
+  "pt.euronewspt",
+  "pt.observador",
+  "pt.canalparlamento"
  ],
  "channels": [
   {
@@ -70,9 +72,9 @@
     "pt"
    ],
    "youtubeChannelId": "UC35F6ktZodINwjQZjuwLcjg",
-   "youtubeVideoId": "LtCTtj2G3-s",
+   "youtubeVideoId": "rjYYx5hzOeo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q25442845",
    "description": {
     "en": "Portuguese electronic newspaper",
@@ -221,9 +223,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCmlT0qh6pKr5b8gQ6LUO35A",
-   "youtubeVideoId": "FyjKFpH9GiE",
+   "youtubeVideoId": "hEeZZm3UfZ8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

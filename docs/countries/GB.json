@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026120111,
+ "version": 2026120210,
  "defaultTiles": [
   "gb.bbcnews",
   "gb.gbnews",
   "gb.talktv",
-  "gb.independent",
-  "gb.mirror",
-  "gb.express",
-  "gb.manchestereveningnews",
+  "gb.skynews",
   "gb.bbcnewsarabic",
-  "gb.alhiwartv"
+  "gb.alhiwartv",
+  "gb.ibctamil",
+  "gb.timesradio",
+  "gb.babytvnurseryrhymescarto"
  ],
  "channels": [
   {
@@ -22,9 +22,9 @@
     "en"
    ],
    "youtubeChannelId": "UCoMdktPbSTixAyNGwb-UYkQ",
-   "youtubeVideoId": "4NYzDbX0gOg",
+   "youtubeVideoId": "A8Rw3MYAEGk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q217228",
    "description": {
     "en": "British 24-hour television news channel",
@@ -430,7 +430,7 @@
    "youtubeChannelId": "UCshwRhftzkiov5wKR7M_LsQ",
    "youtubeVideoId": "ZdWdbhytD90",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q11149",
    "description": {
     "en": "British national daily newspaper",
@@ -486,7 +486,7 @@
    "youtubeChannelId": "UC3EmxrWVl7K8xBH_UVIWY4Q",
    "youtubeVideoId": "khciaVt1HWw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -558,7 +558,7 @@
    "youtubeChannelId": "UCz8omIXCPabFEgblrC_VIfA",
    "youtubeVideoId": "bq8xYpY2gNY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -574,7 +574,7 @@
     "ta"
    ],
    "youtubeChannelId": "UCZinho9wu3iAeRpUXvAMzBQ",
-   "youtubeVideoId": "3mOQ58Rz9BM",
+   "youtubeVideoId": "NSJaFstPQxo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q12978896",
@@ -664,7 +664,7 @@
    "youtubeChannelId": "UCPFSLlkwCqpy23jwYDwAPrg",
    "youtubeVideoId": "EVD_aOtUktE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3070672",
    "description": {
     "en": "newspaper covering the Manchester area of the United Kingdom",
@@ -721,9 +721,9 @@
     "en"
    ],
    "youtubeChannelId": "UCMasyWuE1P2AaEKw_FkGq9g",
-   "youtubeVideoId": "mtLQzgRq6ug",
+   "youtubeVideoId": "C3t17qU2Um4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q11010",
    "description": {
     "en": "supreme legislative body of the United Kingdom",

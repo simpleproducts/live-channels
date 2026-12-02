@@ -1,14 +1,14 @@
 {
  "schema": 2,
  "code": "DE",
- "version": 2026120111,
+ "version": 2026120210,
  "defaultTiles": [
   "de.euronewsde",
   "de.welt",
+  "de.phoenix",
   "de.dwnews",
   "de.dwespanol",
   "de.dw",
-  "de.echo",
   "de.tvberlin",
   "de.sat1"
  ],
@@ -21,7 +21,7 @@
     "de"
    ],
    "youtubeChannelId": "UCZMsvbAhhRblVGXmEXW8TSA",
-   "youtubeVideoId": "Az_bkhn_Cw8",
+   "youtubeVideoId": "5_z2iXXkUcs",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1959672",
@@ -63,15 +63,15 @@
     "de"
    ],
    "youtubeChannelId": "UCwyiPnNlT8UABRmGmU0T9jg",
-   "youtubeVideoId": "alGwIRVdH3E",
+   "youtubeVideoId": "ieqE1fbelRE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3381361",
    "description": {
     "en": "television station in Germany",
     "ja": "テレビの公共放送局（1997年-、ドイツ）",
     "fr": "chaîne de télévision",
-    "ru": "«Phoenix» — немецкая специализированная (парламентская) телепрограмма, совместная телепрограмма организаций всех немецких земель и Второго германского телевидения, координируемая Западно-Германским радио",
+    "ru": "«Phoenix» (Фёникс) — финансируемый государством совместный канал общественных немецких телевещателей ARD и ZDF.",
     "nl": "televisiezender",
     "pl": "Phoenix – kanał informacyjny i dokumentalny niemieckich nadawców publicznych ARD i ZDF.",
     "sv": "Phoenix är en offentligt ägd TV-kanal i Tyskland.",
@@ -430,7 +430,7 @@
    "youtubeChannelId": "UCs8I8inqV5b-_UY0Hm7K0Jg",
    "youtubeVideoId": "e-90W2au9BU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q114398988",
    "description": {
     "en": "Russian-language online media",

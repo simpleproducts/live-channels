@@ -1,8 +1,9 @@
 {
  "schema": 2,
  "code": "AZ",
- "version": 2026120111,
+ "version": 2026120210,
  "defaultTiles": [
+  "az.tvmusavat",
   "az.bakutv"
  ],
  "channels": [
@@ -14,9 +15,9 @@
     "az"
    ],
    "youtubeChannelId": "UCtvU8QAYnxFGCH7v9-dUOYw",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "WBuYABAsaDY",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q12847974",
    "description": {
     "en": "newspaper in Azerbaijan"
@@ -129,7 +130,7 @@
     "az"
    ],
    "youtubeChannelId": "UCINwqO8Scgq___xJAVjfn7g",
-   "youtubeVideoId": "1nnQNkwgMMo",
+   "youtubeVideoId": "ZPbR2BWukwc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q119252675",

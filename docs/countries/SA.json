@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "SA",
- "version": 2026112917,
+ "version": 2026120210,
  "defaultTiles": [
   "sa.alekhbariya",
   "sa.asharq",
@@ -9,7 +9,8 @@
   "sa.ksasports",
   "sa.quran",
   "sa.sunnah",
-  "sa.iqraatv"
+  "sa.iqraatv",
+  "sa.almajdtvnetwork"
  ],
  "channels": [
   {
@@ -185,9 +186,9 @@
     "ar"
    ],
    "youtubeChannelId": "UCwrOzs_R_1zmb5HZr3DDilg",
-   "youtubeVideoId": "8Z1I-zLuW2w",
+   "youtubeVideoId": "DZBCj4WRDG0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4121863",
    "description": {
     "en": "Television Saudi Network",

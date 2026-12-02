@@ -1,11 +1,10 @@
 {
  "schema": 2,
  "code": "RO",
- "version": 2026120111,
+ "version": 2026120210,
  "defaultTiles": [
   "ro.romaniatv",
-  "ro.trinitastv",
-  "ro.digifmnewsicradio"
+  "ro.trinitastv"
  ],
  "channels": [
   {
@@ -16,7 +15,7 @@
     "ro"
    ],
    "youtubeChannelId": "UC5Bb0itu0pB46xykW32ck0g",
-   "youtubeVideoId": "l8hqS9wZJ1o",
+   "youtubeVideoId": "xdH4jppTi7s",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7363432",
@@ -204,7 +203,7 @@
    "youtubeChannelId": "UCRWXfuZFnbyF5waJJao1YEg",
    "youtubeVideoId": "k2Sm3ZQlRY8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q25462988",
    "description": {
     "en": "Romanian radio station"

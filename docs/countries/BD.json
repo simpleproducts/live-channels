@@ -1,16 +1,17 @@
 {
  "schema": 2,
  "code": "BD",
- "version": 2026120111,
+ "version": 2026120210,
  "defaultTiles": [
   "bd.atnnews",
+  "bd.jamunatv",
   "bd.channel24",
   "bd.ekhontv",
   "bd.somoytv",
-  "bd.jamunatv",
   "bd.rtvnews",
-  "bd.dailyjugantor",
-  "bd.tsports"
+  "bd.ntvnews",
+  "bd.jagonews",
+  "bd.mytvbangladesh"
  ],
  "channels": [
   {
@@ -134,7 +135,7 @@
     "bn"
    ],
    "youtubeChannelId": "UC2P5Fd5g41Gtdqf0Uzh8Qaw",
-   "youtubeVideoId": "vp3clvyNlM8",
+   "youtubeVideoId": "ol8thlG5Zuw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7277893",
@@ -156,9 +157,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCUDQdVsKssximyFwg4IxnOQ",
-   "youtubeVideoId": "Y8ZAGlkLLto",
+   "youtubeVideoId": "rCrCvdtTeaM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7025410",
    "description": {
     "en": "Bangladeshi television channel",
@@ -272,7 +273,7 @@
    "youtubeChannelId": "UCKbhCXpZwAmFN4UHeT8HTjA",
    "youtubeVideoId": "Qh_IM7Wi0OY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6304791",
    "description": {
     "en": "Bangladeshi daily newspaper",
@@ -358,9 +359,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCWJkfdG6J2HUxOHrORuHZ2g",
-   "youtubeVideoId": "rBk1bNy_jmc",
+   "youtubeVideoId": "zBscB1wTeVs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q61362171",
    "description": {
     "en": "Bangladeshi online news portal",
@@ -430,9 +431,9 @@
     "bn"
    ],
    "youtubeChannelId": "UC9zgYOQB6zkleAQjW53DLeQ",
-   "youtubeVideoId": "eXGqFrFiLXA",
+   "youtubeVideoId": "hs3HAVQSQAU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q192284",
    "description": {
     "en": "Bangladeshi Television channel"
@@ -474,9 +475,9 @@
     "bn"
    ],
    "youtubeChannelId": "UClzwimpLoZu9us9MwalLbtA",
-   "youtubeVideoId": "KxtFjfDtabc",
+   "youtubeVideoId": "u_Dvlk3uVG0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3348663",
    "description": {
     "en": "National Television channel of Bangladesh",
@@ -518,9 +519,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCPczt8v8G_NtXh8vbTUOh6Q",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "EYYchwDfs24",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q19739647",
    "description": {
     "en": "Bengali daily newspaper in Bangladesh"
@@ -540,7 +541,7 @@
     "bn"
    ],
    "youtubeChannelId": "UC2t9imwIR7xlDfma3CmRKJQ",
-   "youtubeVideoId": "RSAJCAWrYII",
+   "youtubeVideoId": "Gt8crxp7xIs",
    "embeddable": true,
    "live": true,
    "wikidata": "Q102037696",

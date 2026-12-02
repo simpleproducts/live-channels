@@ -1,14 +1,15 @@
 {
  "schema": 2,
  "code": "ID",
- "version": 2026120111,
+ "version": 2026120210,
  "defaultTiles": [
   "id.kompastv",
   "id.cnnid",
   "id.metrotv",
   "id.inews",
   "id.beritasatu",
-  "id.tvri"
+  "id.tvri",
+  "id.rcti"
  ],
  "channels": [
   {
@@ -193,7 +194,7 @@
     "id"
    ],
    "youtubeChannelId": "UCqLsfkQSM0yfyGvONAGWd3Q",
-   "youtubeVideoId": "R3mB9xHD0M8",
+   "youtubeVideoId": "YuNTUKnPkcM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q317541",
@@ -315,7 +316,7 @@
     "id"
    ],
    "youtubeChannelId": "UCyIMsCzDRm8_y_6wM26_PWQ",
-   "youtubeVideoId": "8tjkdGziJww",
+   "youtubeVideoId": "Bp2AZB16oaQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1973495",
@@ -365,9 +366,9 @@
     "id"
    ],
    "youtubeChannelId": "UCE9-bV_MCGgLnH7v4HSApDg",
-   "youtubeVideoId": "k5cPzqJ6cpI",
+   "youtubeVideoId": "_dAa3eFUFiI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5257835",
    "description": {
     "en": "television network in Indonesia",

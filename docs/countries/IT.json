@@ -1,12 +1,13 @@
 {
  "schema": 2,
  "code": "IT",
- "version": 2026120111,
+ "version": 2026120210,
  "defaultTiles": [
   "it.euronewsit",
+  "it.ansa",
   "it.camera",
   "it.senato",
-  "it.ilsole24ore"
+  "it.radiodeejay"
  ],
  "channels": [
   {
@@ -73,9 +74,9 @@
     "it"
    ],
    "youtubeChannelId": "UC7dCZ28JQUZYno7TSlLKNoQ",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "JQ_NNByjGTk",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q392934",
    "description": {
     "en": "news agency",
@@ -269,7 +270,7 @@
    "youtubeChannelId": "UCCuZicOOisRgknWUSQArudg",
    "youtubeVideoId": "fHI5LYXG6Hc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1658262",
    "description": {
     "en": "Italian financial daily newspaper",
@@ -442,9 +443,9 @@
     "it"
    ],
    "youtubeChannelId": "UCuNnpwvG5E-hGKM2F-U5YRg",
-   "youtubeVideoId": "46dcDwT06n0",
+   "youtubeVideoId": "ZmMNwprDwRw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1567359",
    "description": {
     "en": "radio station in Italy",
