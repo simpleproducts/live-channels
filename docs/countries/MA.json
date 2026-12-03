@@ -1,9 +1,11 @@
 {
  "schema": 2,
  "code": "MA",
- "version": 2026120300,
+ "version": 2026120313,
  "defaultTiles": [
-  "ma.m24tv"
+  "ma.m24tv",
+  "ma.radiochadafm",
+  "ma.radiomars"
  ],
  "channels": [
   {
@@ -63,9 +65,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCr_1Tio_MlHkWeEABoyg-QA",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "tkqnUMjruR8",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q2947458",
    "description": {
     "en": "radio station in Morocco",
@@ -91,9 +93,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCGBuA7vzbaAzrImRWmI8Iwg",
-   "youtubeVideoId": "nka9Zz984DU",
+   "youtubeVideoId": "GotRSIyNGPg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3416731",
    "description": {
     "en": "Moroccan sports radio station",

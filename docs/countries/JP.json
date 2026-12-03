@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "JP",
- "version": 2026120300,
+ "version": 2026120313,
  "defaultTiles": [
   "jp.fnn",
   "jp.ann",
+  "jp.tbs",
   "jp.ntvnews",
   "jp.weathernews",
   "jp.nhkworld",
   "jp.mbs",
   "jp.satv",
-  "jp.ytv",
-  "jp.ktv"
+  "jp.ytv"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCGCZAYq5Xxojl_tSXcVJhiQ",
-   "youtubeVideoId": "wJQ6s9xFlHU",
+   "youtubeVideoId": "tpjiuQT5pH8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q843772",
@@ -60,9 +60,9 @@
     "ja"
    ],
    "youtubeChannelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
-   "youtubeVideoId": "Dak7Y2fBbzo",
+   "youtubeVideoId": "EcisLqukjsE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q16143608",
    "description": {
     "en": "Internet news website",
@@ -87,7 +87,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCuTAXTexrhetbOe3zgskJBQ",
-   "youtubeVideoId": "Zncs7dA3eeg",
+   "youtubeVideoId": "wD3DRYSiKWw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q11504671",
@@ -189,7 +189,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCNsidkYpIAQ4QaufptQBPHQ",
-   "youtubeVideoId": "paPh2gjAwD0",
+   "youtubeVideoId": "aYOh-nzoyAg",
    "embeddable": true,
    "live": true,
    "wikidata": "Q492412",
@@ -317,7 +317,7 @@
     "ar": "صحيفة يابانية يومية وطنية تُعدّ من بين أكبر خمس صحف من حيث الانتشار في اليابان",
     "tr": "Sankei Shimbun, Japonya'da beş ana ulusal gazeteden biridir.",
     "pl": "Sankei Shimbun – japoński dziennik wydawany przez Sankei Shimbun Co., Ltd.",
-    "sv": "Sankei Shimbun är en japansk dagstidning grundad 1933.",
+    "sv": "japansk dagstidning",
     "id": "Sankei Shimbun (産経新聞) atau nama lengkap: Sangyō Keizai Shimbun (産業経済新聞) adalah surat kabar nasional Jepang yang diterbitkan oleh penerbit Sankei Shimbun Company dari Fujisankei Communications Group.",
     "de": "japanische Tageszeitung"
    },
@@ -370,7 +370,7 @@
     "tr": "gazete",
     "nl": "Japanse krant",
     "pl": "Asahi Shimbun – japońska gazeta wydawana w Tokio, Osace, Nagoi i kilku innych głównych miastach Japonii.",
-    "sv": "Asahi Shimbun är en av de tre största japanska dagstidningarna.",
+    "sv": "japansk dagstidning",
     "id": "Asahi Shimbun (朝日新聞) adalah surat kabar nasional Jepang yang diterbitkan oleh penerbit The Asahi Shimbun.",
     "de": "zweitgrößte Zeitung Japans",
     "ms": "Asahi Shimbun adalah salah satu daripada akhbar di Jepun."
@@ -598,7 +598,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCgrmHAblzN-QzMMgl2oNRog",
-   "youtubeVideoId": "UwJavjgOvE8",
+   "youtubeVideoId": "dQ-QruLRZOo",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -718,7 +718,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCzeRR8rMI8IkjqGx_MFlUjQ",
-   "youtubeVideoId": "SBzfLt7E8E8",
+   "youtubeVideoId": "URK6DBbM5AI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q843432",
@@ -754,7 +754,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCF5te9Y8oBT7oVJNyQkhWWQ",
-   "youtubeVideoId": "1RQhMjVM2SU",
+   "youtubeVideoId": "usuomGDIk0o",
    "embeddable": true,
    "live": true,
    "wikidata": "Q843469",
@@ -966,7 +966,7 @@
    "youtubeChannelId": "UCtK2jtkcUh59o3RdfinlZ4Q",
    "youtubeVideoId": "uY1PoRDEfGs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q843448",
    "description": {
     "en": "radio station in Tokyo",

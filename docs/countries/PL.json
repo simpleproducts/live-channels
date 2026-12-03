@@ -1,13 +1,15 @@
 {
  "schema": 2,
  "code": "PL",
- "version": 2026120300,
+ "version": 2026120313,
  "defaultTiles": [
   "pl.tvpinfo",
   "pl.republika",
   "pl.wpolsce24",
   "pl.tvpworld",
-  "pl.radiozet"
+  "pl.radiozet",
+  "pl.sejm",
+  "pl.europeanradioforbelarus"
  ],
  "channels": [
   {
@@ -211,9 +213,9 @@
     "pl"
    ],
    "youtubeChannelId": "UCN5seY_Oy_GiJRhF06GfRlw",
-   "youtubeVideoId": "EyQwkrZq2ik",
+   "youtubeVideoId": "CHLJfvSU9VY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q98964",
    "description": {
     "en": "lower house of Polish parliament",
@@ -401,9 +403,9 @@
     "be"
    ],
    "youtubeChannelId": "UC1v_dekbxqgQjBQ2fg39uBg",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "3n67EsC3PwA",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q1374265",
    "description": {
     "en": "radio station",

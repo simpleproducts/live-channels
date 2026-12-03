@@ -1,10 +1,16 @@
 {
  "schema": 2,
  "code": "VN",
- "version": 2026120300,
+ "version": 2026120313,
  "defaultTiles": [
   "vn.antv",
-  "vn.baotienphongnews"
+  "vn.qpvn",
+  "vn.thanhnien",
+  "vn.tuoitre",
+  "vn.baotienphongnews",
+  "vn.htvnews",
+  "vn.hanoitv",
+  "vn.htvthethao"
  ],
  "channels": [
   {
@@ -15,7 +21,7 @@
     "vi"
    ],
    "youtubeChannelId": "UCIg56SgvoZF8Qg0Jx_gh6Pg",
-   "youtubeVideoId": "_aRrX0BzhcU",
+   "youtubeVideoId": "Nt02mqiBfkM",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -33,9 +39,9 @@
     "vi"
    ],
    "youtubeChannelId": "UCnOk3kjev4rLlkC6_jzXUfw",
-   "youtubeVideoId": "Xul0K4Xycmg",
+   "youtubeVideoId": "tNbUMirnmcg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -51,9 +57,9 @@
     "vi"
    ],
    "youtubeChannelId": "UCIW9cGgoRuGJnky3K3tbzNg",
-   "youtubeVideoId": "L4NeIOHGopg",
+   "youtubeVideoId": "hIYGVojkt4M",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7710368",
    "description": {
     "en": "Vietnamese newspaper",
@@ -84,9 +90,9 @@
     "vi"
    ],
    "youtubeChannelId": "UC47WI-kZXFf0H_f7pvaNCEQ",
-   "youtubeVideoId": "yLTmi7Qj6ys",
+   "youtubeVideoId": "d5EftexoOAg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7853413",
    "description": {
     "en": "daily newspaper in Vietnam",
@@ -138,7 +144,7 @@
     "vi"
    ],
    "youtubeChannelId": "UCotkNLf_Y3jfbLWuSFUCSBQ",
-   "youtubeVideoId": "BbdLX0GQgR0",
+   "youtubeVideoId": "lqoQa7OFQgA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7801032",
@@ -280,9 +286,9 @@
     "vi"
    ],
    "youtubeChannelId": "UCZYKmEA2iQOSbyKc6xj5Vfw",
-   "youtubeVideoId": "lukvVK1lpc0",
+   "youtubeVideoId": "bwhbAVju824",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -298,9 +304,9 @@
     "vi"
    ],
    "youtubeChannelId": "UC7_mgS3z22z0WhR7COJ8E2w",
-   "youtubeVideoId": "UDcupaBO3K0",
+   "youtubeVideoId": "8cAwKQnMMVM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5649326",
    "description": {
     "en": "Vietnamese radio and television network",
@@ -373,9 +379,9 @@
     "vi"
    ],
    "youtubeChannelId": "UC_OBG47Y3PswSHnMWSlrgZA",
-   "youtubeVideoId": "8svQ1qcoDeI",
+   "youtubeVideoId": "tDleKPNGFp8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q16480856",
    "description": {
     "en": "Vietnamese television channel",

@@ -1,13 +1,17 @@
 {
  "schema": 2,
  "code": "BD",
- "version": 2026120300,
+ "version": 2026120313,
  "defaultTiles": [
   "bd.atnnews",
   "bd.jamunatv",
   "bd.channel24",
   "bd.ekhontv",
-  "bd.somoytv"
+  "bd.somoytv",
+  "bd.rtvnews",
+  "bd.ntvnews",
+  "bd.jagonews",
+  "bd.bangladeshtelevision"
  ],
  "channels": [
   {
@@ -131,9 +135,9 @@
     "bn"
    ],
    "youtubeChannelId": "UC2P5Fd5g41Gtdqf0Uzh8Qaw",
-   "youtubeVideoId": "ol8thlG5Zuw",
+   "youtubeVideoId": "rCG5qJfmuWk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7277893",
    "description": {
     "en": "television channel from Bangladesh"
@@ -153,9 +157,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCUDQdVsKssximyFwg4IxnOQ",
-   "youtubeVideoId": "rCrCvdtTeaM",
+   "youtubeVideoId": "bl1zwzli4R8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7025410",
    "description": {
     "en": "Bangladeshi television channel",
@@ -355,9 +359,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCWJkfdG6J2HUxOHrORuHZ2g",
-   "youtubeVideoId": "zBscB1wTeVs",
+   "youtubeVideoId": "21UcBPUG_y4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q61362171",
    "description": {
     "en": "Bangladeshi online news portal",
@@ -471,9 +475,9 @@
     "bn"
    ],
    "youtubeChannelId": "UClzwimpLoZu9us9MwalLbtA",
-   "youtubeVideoId": "u_Dvlk3uVG0",
+   "youtubeVideoId": "1x4X4imffxI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3348663",
    "description": {
     "en": "National Television channel of Bangladesh",

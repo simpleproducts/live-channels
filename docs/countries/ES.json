@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "code": "ES",
- "version": 2026120300,
+ "version": 2026120313,
  "defaultTiles": [
   "es.rtve24h",
   "es.euronewses",
   "es.libertaddigital",
-  "es.canalred",
+  "es.elpais",
   "es.3cat324",
   "es.canalsur",
   "es.eitb",
@@ -97,9 +97,9 @@
     "en"
    ],
    "youtubeChannelId": "UCnsvJeZO4RigQ898WdDNoBw",
-   "youtubeVideoId": "nJOZiujZFc4",
+   "youtubeVideoId": "7TOuo0sSctM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q50009",
    "description": {
     "en": "Spanish newspaper",
@@ -452,7 +452,7 @@
    "youtubeChannelId": "UC3PhLH0Rj2e_-0hNvwTLxGA",
    "youtubeVideoId": "lan1FD4W61k",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q119628658",
    "description": {
     "en": "television channel",
@@ -736,9 +736,9 @@
     "ca"
    ],
    "youtubeChannelId": "UCZsjqc-ue4XUXwckuIopKmg",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "3dB5iBpIWBo",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q11704187",
    "description": {
     "en": "regional TV station in Catalan",
@@ -1013,7 +1013,7 @@
    "youtubeChannelId": "UCPd-Lf5gQkAJD5XdTmT_GGA",
    "youtubeVideoId": "aIorL-rXJQ4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2748448",
    "description": {
     "en": "Spanish radio station",
@@ -1077,9 +1077,9 @@
     "es"
    ],
    "youtubeChannelId": "UC1IYhBFQbBWIxirTRbcfIUw",
-   "youtubeVideoId": "BZPNi3uwoFI",
+   "youtubeVideoId": "9NE4OsASQDI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3390195",
    "description": {
     "en": "network of private radio stations",

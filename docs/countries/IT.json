@@ -1,11 +1,13 @@
 {
  "schema": 2,
  "code": "IT",
- "version": 2026120300,
+ "version": 2026120313,
  "defaultTiles": [
   "it.euronewsit",
   "it.camera",
-  "it.senato"
+  "it.senato",
+  "it.rai",
+  "it.radiodeejay"
  ],
  "channels": [
   {
@@ -210,9 +212,9 @@
     "it"
    ],
    "youtubeChannelId": "UCKUzdt2sELyxd6mz-bAx3bA",
-   "youtubeVideoId": "y5RaQVx9-OM",
+   "youtubeVideoId": "hWN4IWkIJ-s",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q19616",
    "description": {
     "en": "state-owned Italian broadcasting company",
@@ -416,7 +418,7 @@
     "ja": "インテル・ミラノ・チャンネルとは、イタリアのサッカー・セリエAに属するインテル・ミラノのクラブ公認テレビ番組である。2008-09シーズンよりスカイ・A sports+で放送されている。",
     "fr": "chaîne de télévision nationale italienne",
     "it": "canale televisivo tematico a pagamento di proprietà della società calcistica italiana Inter",
-    "ru": "«Inter TV» — итальянский телевизионный канал, базирующийся в Милане (Ломбардия), посвящённый футбольному клубу «Интернационале».",
+    "ru": "«Inter Channel» — итальянский телевизионный канал, базирующийся в Милане (Ломбардия), посвящённый футбольному клубу «Интернационале».",
     "ar": "قناة تلفزيونية مدفوعة الأجر مخصصة كليةً لنادي كرة القدم المحترف إنتر",
     "id": "Inter TV adalah saluran berlangganan yang sepenuhnya didedikasikan untuk klub sepak bola profesional Italia, Inter.",
     "de": "Fernsehkanal"
@@ -441,9 +443,9 @@
     "it"
    ],
    "youtubeChannelId": "UCuNnpwvG5E-hGKM2F-U5YRg",
-   "youtubeVideoId": "ZmMNwprDwRw",
+   "youtubeVideoId": "VqhFHesj_ss",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1567359",
    "description": {
     "en": "radio station in Italy",

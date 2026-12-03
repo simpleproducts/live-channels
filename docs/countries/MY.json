@@ -1,13 +1,12 @@
 {
  "schema": 2,
  "code": "MY",
- "version": 2026120300,
+ "version": 2026120313,
  "defaultTiles": [
   "my.awani",
   "my.beritartm",
   "my.suriamalaysia",
-  "my.aifm",
-  "my.988"
+  "my.aifm"
  ],
  "channels": [
   {
@@ -312,7 +311,7 @@
     "zh"
    ],
    "youtubeChannelId": "UCywk3jQt1NzS4iSdyCYa45g",
-   "youtubeVideoId": "vh5qpLG-QlA",
+   "youtubeVideoId": "9NCPWLETjEc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1705610",
@@ -345,7 +344,7 @@
    "youtubeChannelId": "UCvR1KNsnS5qxKIMdOEuF9nA",
    "youtubeVideoId": "SGznh_g5zNc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4646210",
    "description": {
     "en": "Malaysian radio station",

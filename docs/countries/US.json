@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026120300,
+ "version": 2026120313,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
+  "us.livenow",
   "us.newsmax",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
   "us.cbsnews",
-  "us.nbcnews",
-  "us.livenow"
+  "us.nbcnews"
  ],
  "channels": [
   {
@@ -133,7 +133,7 @@
     "en"
    ],
    "youtubeChannelId": "UC8p1vwvWtl6T73JiExfWs1g",
-   "youtubeVideoId": "jdHz0TWnD6E",
+   "youtubeVideoId": "Q4rw5HT71nQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q861764",
@@ -189,7 +189,7 @@
     "en"
    ],
    "youtubeChannelId": "UCeY0bbntWzzVIaj2z3QigXg",
-   "youtubeVideoId": "ZYmuT63cguU",
+   "youtubeVideoId": "AThsrfhRVJg",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2877626",
@@ -291,9 +291,9 @@
     "en"
    ],
    "youtubeChannelId": "UCTln5ss6h6L_xNfMeujfPbg",
-   "youtubeVideoId": "NbbxsHcCgIU",
+   "youtubeVideoId": "QJrLZZqBTWE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q16957649",
    "description": {
     "en": "United States news network",
@@ -475,7 +475,7 @@
    "youtubeChannelId": "UCCjG8NtOig0USdrT5D1FpxQ",
    "youtubeVideoId": "G3yNhvXxFko",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -781,7 +781,7 @@
     "en"
    ],
    "youtubeChannelId": "UC8Ioh4atNDO5a0Vy2qFmauQ",
-   "youtubeVideoId": "DTxjrT5C7Gs",
+   "youtubeVideoId": "sndzpIo_sW4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1334450",
@@ -1093,7 +1093,7 @@
    "youtubeChannelId": "UC588htN7jqso3D80OnGGrAw",
    "youtubeVideoId": "gkW5rH2ZzMg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q103844322",
    "description": {
     "en": "American news website",
@@ -1144,7 +1144,7 @@
    "youtubeChannelId": "UCNbIDJNNgaRrXOD7VllIMRQ",
    "youtubeVideoId": "XliHqfyxhrI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q17107494",
    "description": {
     "en": "American television news channel",
@@ -1210,7 +1210,7 @@
     "en"
    ],
    "youtubeChannelId": "UCMGZ8pfQHgZ6Yj0-92PMENg",
-   "youtubeVideoId": "1QrvizHH7NA",
+   "youtubeVideoId": "SJ1vQ41-ugw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q111426457",
@@ -1691,9 +1691,9 @@
     "en"
    ],
    "youtubeChannelId": "UCqMdEOPBZbGPykVOhUqWqfA",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "udfis7oSnkk",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q3564661",
    "description": {
     "en": "NBC affiliate in Detroit",
@@ -2070,9 +2070,9 @@
     "en"
    ],
    "youtubeChannelId": "UCmZJz1J64RD7Ur7tI09s-FA",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "DhNwP132ltU",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q6339150",
    "description": {
     "en": "NBC television affiliate in El Paso, Texas, United States",
@@ -2544,7 +2544,7 @@
    "youtubeChannelId": "UCqdOvfSmM2NKRNE0FSbATuw",
    "youtubeVideoId": "ks6i5yyvWP8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7956506",
    "description": {
     "en": "Fox-owned television station in Philadelphia, Pennsylvania",
@@ -3100,7 +3100,7 @@
    "youtubeChannelId": "UCwY9B5_8QDGP8niZhBtTh8w",
    "youtubeVideoId": "BUlcXumgXUg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7672568",
    "description": {
     "en": "podcast network",
@@ -3196,7 +3196,7 @@
    "youtubeChannelId": "UC1_JSuk0BSA_FWzSvMsezGg",
    "youtubeVideoId": "siTq3cZfRn8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q826862",
    "description": {
     "en": "television station",

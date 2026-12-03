@@ -1,9 +1,11 @@
 {
  "schema": 2,
  "code": "HK",
- "version": 2026120300,
+ "version": 2026120313,
  "defaultTiles": [
-  "hk.phoenixtv"
+  "hk.phoenixtv",
+  "hk.cablenews",
+  "hk.nownews"
  ],
  "channels": [
   {
@@ -50,9 +52,9 @@
     "zh"
    ],
    "youtubeChannelId": "UC_q7e5XYJB0JDGagcF0KW0w",
-   "youtubeVideoId": "w-uLzQCsYJ4",
+   "youtubeVideoId": "VKhxfVvIc6s",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -68,9 +70,9 @@
     "zh"
    ],
    "youtubeChannelId": "UCg8EwsqYmiw7G267xxPyXsg",
-   "youtubeVideoId": "T_e9H_S9m2I",
+   "youtubeVideoId": "tkhKcRqNnhY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q10883984",
    "description": {
     "en": "news website based in Taiwan",
@@ -159,6 +161,7 @@
     "tr": "https://tr.wikipedia.org/wiki/South_China_Morning_Post",
     "nl": "https://nl.wikipedia.org/wiki/South_China_Morning_Post",
     "pl": "https://pl.wikipedia.org/wiki/South_China_Morning_Post",
+    "sv": "https://sv.wikipedia.org/wiki/South_China_Morning_Post",
     "id": "https://id.wikipedia.org/wiki/South_China_Morning_Post",
     "de": "https://de.wikipedia.org/wiki/South_China_Morning_Post",
     "ms": "https://ms.wikipedia.org/wiki/South_China_Morning_Post"

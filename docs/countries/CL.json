@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "CL",
- "version": 2026120300,
+ "version": 2026120313,
  "defaultTiles": [
-  "cl.24horas",
   "cl.t13",
   "cl.meganoticias",
+  "cl.24horas",
   "cl.chvnoticias",
-  "cl.cnnchile",
   "cl.biobio",
+  "cl.senado",
+  "cl.cooperativa",
   "cl.tvn",
-  "cl.chilevision",
-  "cl.senado"
+  "cl.chilevision"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "es"
    ],
    "youtubeChannelId": "UCkccyEbqhhM3uKOI6Shm-4Q",
-   "youtubeVideoId": "B7RJEWRNynk",
+   "youtubeVideoId": "gnOwtWvIV2U",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -40,7 +40,7 @@
     "es"
    ],
    "youtubeChannelId": "UCTXNz3gjAypWp3EhlIATEJQ",
-   "youtubeVideoId": "zdxQbykGHtw",
+   "youtubeVideoId": "Le72IKRy5aE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2935885",
@@ -67,7 +67,7 @@
     "es"
    ],
    "youtubeChannelId": "UCRsUoZYC1ULUspipMRnMhwg",
-   "youtubeVideoId": "mbfVggjFILQ",
+   "youtubeVideoId": "le1bC1Haq8Y",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -105,7 +105,7 @@
    "youtubeChannelId": "UCpOAcjJNAp0Y0fhznRrXIJQ",
    "youtubeVideoId": "Ey_Ovdih20c",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2931771",
    "description": {
     "en": "Chilean television news channel",
@@ -137,7 +137,7 @@
     "es"
    ],
    "youtubeChannelId": "UCuvM3c8rmdApmk-g22shZ7w",
-   "youtubeVideoId": "jFwtNE_bwc8",
+   "youtubeVideoId": "TZfMGtilbmc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q6096198",
@@ -168,7 +168,7 @@
     "es"
    ],
    "youtubeChannelId": "UCaVaCaiG6qRzDiJDuEGKOhQ",
-   "youtubeVideoId": "H-AJt-0qbWg",
+   "youtubeVideoId": "6VN-cyVNh2A",
    "embeddable": true,
    "live": true,
    "wikidata": "Q597933",
@@ -224,7 +224,7 @@
     "es"
    ],
    "youtubeChannelId": "UC8EdTmyUaFIfZvVttJ9lgIA",
-   "youtubeVideoId": "_zIGAirv8f4",
+   "youtubeVideoId": "0XUf2q9r6e8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q600815",
@@ -266,7 +266,7 @@
     "es"
    ],
    "youtubeChannelId": "UCEpId-jtRABuZyX6D2z6FZQ",
-   "youtubeVideoId": "MBltWM6xOMs",
+   "youtubeVideoId": "UL9D4EelX9U",
    "embeddable": true,
    "live": true,
    "wikidata": "Q597946",
@@ -320,7 +320,7 @@
     "es"
    ],
    "youtubeChannelId": "UCd4D3LfXC_9MY2zSv_3gMgw",
-   "youtubeVideoId": "YmmKp9fvtJo",
+   "youtubeVideoId": "EiBRfKHhq68",
    "embeddable": true,
    "live": true,
    "wikidata": "Q600805",
@@ -478,9 +478,9 @@
     "es"
    ],
    "youtubeChannelId": "UCYd5k2TyOyOmUJNx0SH17KA",
-   "youtubeVideoId": "vqTTtig9xgA",
+   "youtubeVideoId": "yU-8hhY026E",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2119518",
    "description": {
     "en": "Lower house of Chile's National Congress",
@@ -526,7 +526,7 @@
     "es"
    ],
    "youtubeChannelId": "UCczkrFICr0xEgDsk51zZojA",
-   "youtubeVideoId": "VtJ2-bWTNOM",
+   "youtubeVideoId": "IcvG3Oe7q0Y",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5653556",
@@ -589,9 +589,9 @@
     "es"
    ],
    "youtubeChannelId": "UCBkkqRIsRTbio4W7MwAZiEw",
-   "youtubeVideoId": "TAECmr06XJw",
+   "youtubeVideoId": "OO4d0CKb4NE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -607,7 +607,7 @@
     "es"
    ],
    "youtubeChannelId": "UCqRSHnlmSRcHEnr0TjmmKow",
-   "youtubeVideoId": "NGAJdmUKOfc",
+   "youtubeVideoId": "nwRRTEA1x98",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -627,7 +627,7 @@
    "youtubeChannelId": "UC4ZQZFCySssx8rM21sZ5z4A",
    "youtubeVideoId": "rv0mXbq4H0A",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -697,7 +697,7 @@
     "es"
    ],
    "youtubeChannelId": "UC2XAmdUgYy23fkg5nC6Spag",
-   "youtubeVideoId": "1YuZAZVWiNo",
+   "youtubeVideoId": "HI5inP1M4lI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q17462578",

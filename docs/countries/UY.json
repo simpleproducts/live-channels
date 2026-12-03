@@ -1,13 +1,15 @@
 {
  "schema": 2,
  "code": "UY",
- "version": 2026120300,
+ "version": 2026120313,
  "defaultTiles": [
-  "uy.elobservadoruy",
   "uy.ladiaria",
+  "uy.elpaisuy",
   "uy.carve",
-  "uy.vtv",
+  "uy.delsol",
+  "uy.sarandi",
   "uy.tvciudad",
+  "uy.parlamento",
   "uy.universal"
  ],
  "channels": [
@@ -21,7 +23,7 @@
    "youtubeChannelId": "UCLvbVJDsVX4-qoyladIiVaQ",
    "youtubeVideoId": "7RplG5jttC4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q892935",
    "description": {
     "en": "Uruguayan newspaper",
@@ -53,7 +55,7 @@
     "es"
    ],
    "youtubeChannelId": "UCu0rrtxKLExB_fNSAJ_SU9A",
-   "youtubeVideoId": "m9etwxQJMbQ",
+   "youtubeVideoId": "2x_FQAn5eqU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1292957",
@@ -83,9 +85,9 @@
     "es"
    ],
    "youtubeChannelId": "UC3QAqpAruUVvqKuWOzmkItg",
-   "youtubeVideoId": "fBHM_wzwUes",
+   "youtubeVideoId": "-p2_PmJWGbo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -212,7 +214,7 @@
    "youtubeChannelId": "UCA4VRT895OOPPHq-pc2V2CQ",
    "youtubeVideoId": "c7H0XlDPlxk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -228,7 +230,7 @@
     "es"
    ],
    "youtubeChannelId": "UCcEFFCUo9fD5DK1FcclyKUA",
-   "youtubeVideoId": "hmTp_-sBaMA",
+   "youtubeVideoId": "0Nvm2dganCg",
    "embeddable": true,
    "live": true,
    "wikidata": "Q17630938",
@@ -254,9 +256,9 @@
     "es"
    ],
    "youtubeChannelId": "UCvy9D0ZwbNmvNfyQUl3RQnQ",
-   "youtubeVideoId": "ylCoqnSgNOc",
+   "youtubeVideoId": "QrhbAC39HJM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1501988",
    "description": {
     "en": "Bicameral legislature of Uruguay",
@@ -302,7 +304,7 @@
     "es"
    ],
    "youtubeChannelId": "UC8Ax1knAw4A1Gbwfg4chaKQ",
-   "youtubeVideoId": "Z-G86837rS8",
+   "youtubeVideoId": "nNUzPaxyU-w",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16953379",
@@ -327,9 +329,9 @@
     "es"
    ],
    "youtubeChannelId": "UCwxfiP2WBmLEblsrGgwWNMA",
-   "youtubeVideoId": "_yiKeXWwj4w",
+   "youtubeVideoId": "C10IVH-lUAk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -345,9 +347,9 @@
     "es"
    ],
    "youtubeChannelId": "UC0HcjuycMRw7SbZ7s4CnaGQ",
-   "youtubeVideoId": "nFGVL1lpQls",
+   "youtubeVideoId": "GQPywjSiPmw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -363,7 +365,7 @@
     "es"
    ],
    "youtubeChannelId": "UCYfmi4AKY-kMDkt7BtvOKxg",
-   "youtubeVideoId": "6MZkmryNaOI",
+   "youtubeVideoId": "FH6XyqzEKm0",
    "embeddable": true,
    "live": true,
    "wikidata": null,

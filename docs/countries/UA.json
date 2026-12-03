@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "UA",
- "version": 2026120300,
+ "version": 2026120313,
  "defaultTiles": [
   "ua.suspilne",
   "ua.espreso",
   "ua.5kanal",
   "ua.united24",
   "ua.tv",
+  "ua.tsn",
   "ua.faktyictv",
-  "ua.myukraina",
-  "ua.ukrainianindependentinfo",
-  "ua.tv2"
+  "ua.kyiv24",
+  "ua.obozua"
  ],
  "channels": [
   {
@@ -45,9 +45,9 @@
     "uk"
    ],
    "youtubeChannelId": "UCXoJ8kY9zpLBEz-8saaT3ew",
-   "youtubeVideoId": "t9iQSe61UgQ",
+   "youtubeVideoId": "fo4zgFa8qbE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4449066",
    "description": {
     "en": "news division of the Ukrainian television network 1+1",
@@ -77,7 +77,7 @@
     "uk"
    ],
    "youtubeChannelId": "UCG26bSkEjJc7SqGsxoHNnbA",
-   "youtubeVideoId": "6gVvOGYISm4",
+   "youtubeVideoId": "ZLy02bBldUc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4041002",
@@ -145,9 +145,9 @@
     "uk"
    ],
    "youtubeChannelId": "UCT8m5Ltxs5tkhRzvHeAPrtA",
-   "youtubeVideoId": "QJiZMv8XAtU",
+   "youtubeVideoId": "8bKSwpmvQoQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -163,7 +163,7 @@
     "ru"
    ],
    "youtubeChannelId": "UCt3igz3aIXfS108KV_jZsMA",
-   "youtubeVideoId": "-rH5V2261KU",
+   "youtubeVideoId": "tl69FrS8Ewc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q27638992",
@@ -340,7 +340,7 @@
    "youtubeChannelId": "UCEduOt4TK8TtOaznB45TrhA",
    "youtubeVideoId": "OZDHGtZJOQw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q115118046",
    "description": {
     "en": "Ukrainian information channel",
@@ -473,9 +473,9 @@
     "en"
    ],
    "youtubeChannelId": "UC97O_ce8Rm7rE0hjE82joaA",
-   "youtubeVideoId": "CZMr0m7BWvg",
+   "youtubeVideoId": "OrbbKwvjBtI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4329488",
    "description": {
     "en": "leading Ukrainian online news and media platform covering politics, economy, entertainment, sports, and lifestyle.",
@@ -503,7 +503,7 @@
    "youtubeChannelId": "UCKCVeAihEfJr-pGH7B73Wyg",
    "youtubeVideoId": "_-f-GDq-TPQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2095222",
    "description": {
     "en": "Ukrainian news agency",
@@ -791,7 +791,7 @@
     "uk"
    ],
    "youtubeChannelId": "UCwALNfmBX8f2XKt2xe4PMBA",
-   "youtubeVideoId": "zQqun25IONo",
+   "youtubeVideoId": "L7vEZIKi3y8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q65155990",
@@ -875,9 +875,9 @@
     "uk"
    ],
    "youtubeChannelId": "UCVoPOHZYyNUr1GiVnRVm2ig",
-   "youtubeVideoId": "YAR3pLF4f0A",
+   "youtubeVideoId": "86CcpzniP7k",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q50398001",
    "description": {
     "en": "radio station in Ukraine",

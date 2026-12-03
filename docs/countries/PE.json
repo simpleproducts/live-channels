@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026120300,
+ "version": 2026120313,
  "defaultTiles": [
   "pe.latina",
   "pe.pbo",
+  "pe.larepublica",
   "pe.rpp",
   "pe.willax",
   "pe.tvperunoticias",
+  "pe.atv",
   "pe.elcomercio",
-  "pe.congreso",
-  "pe.latinatv",
-  "pe.exitosa"
+  "pe.panamericana"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "es"
    ],
    "youtubeChannelId": "UCgR0st4ZLABi-LQcWNu3wnQ",
-   "youtubeVideoId": "3iR0NPX7VWw",
+   "youtubeVideoId": "EcjTBCApDM8",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -40,9 +40,9 @@
     "es"
    ],
    "youtubeChannelId": "UC-B7Xv56uNRDkj0vC3QW8Cg",
-   "youtubeVideoId": "iqxu16DlcMY",
+   "youtubeVideoId": "qsgPCs8L0OY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1330217",
    "description": {
     "en": "Peruvian newspaper",
@@ -51,6 +51,7 @@
     "pt-BR": "jornal peruano com sede em Lima",
     "it": "quotidiano peruviano",
     "nl": "periodiek",
+    "sv": "peruansk dagstidning",
     "de": "linksliberale peruanische Tageszeitung"
    },
    "wikipedia": {
@@ -59,6 +60,7 @@
     "fr": "https://fr.wikipedia.org/wiki/La_Rep%C3%BAblica_(P%C3%A9rou)",
     "pt-BR": "https://pt.wikipedia.org/wiki/La_Rep%C3%BAblica",
     "nl": "https://nl.wikipedia.org/wiki/La_Rep%C3%BAblica_(Peru)",
+    "sv": "https://sv.wikipedia.org/wiki/La_Rep%C3%BAblica",
     "de": "https://de.wikipedia.org/wiki/La_Rep%C3%BAblica_(Peru)"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Rep%C3%BAblica_Logo.svg?width=256",
@@ -73,7 +75,7 @@
     "es"
    ],
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
-   "youtubeVideoId": "J5UXTxqoMgo",
+   "youtubeVideoId": "fsNBF7zShkw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3090686",
@@ -121,7 +123,7 @@
     "es"
    ],
    "youtubeChannelId": "UCort3mldTtMErPqprSlSfng",
-   "youtubeVideoId": "NiH2K8_OxT4",
+   "youtubeVideoId": "xnEOSZZQ9YA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q24038962",
@@ -147,7 +149,7 @@
     "es"
    ],
    "youtubeChannelId": "UCkZCoc42IipR1ucqJmIehsA",
-   "youtubeVideoId": "qEdaw2-ZXmw",
+   "youtubeVideoId": "HBEadfaeHvs",
    "embeddable": true,
    "live": true,
    "wikidata": "Q17630941",
@@ -171,9 +173,9 @@
     "es"
    ],
    "youtubeChannelId": "UCYG5uXS3xdsoaXIxum1pAEw",
-   "youtubeVideoId": "U1YkqtMMesE",
+   "youtubeVideoId": "WZc7rSAwQt0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -214,7 +216,7 @@
     "es"
    ],
    "youtubeChannelId": "UCLtGUPjKLqa3zgdmhKCZONg",
-   "youtubeVideoId": "b2Xi_OqDGQI",
+   "youtubeVideoId": "w2c9-T5HKKQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1324020",
@@ -328,9 +330,9 @@
     "es"
    ],
    "youtubeChannelId": "UCOyD-kV3zB8Cm4LI4qtd9tA",
-   "youtubeVideoId": "D2CqiivHvkw",
+   "youtubeVideoId": "ch1AP1JQOnY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q586523",
    "description": {
     "en": "Peruvian free-to-air television station",
@@ -392,7 +394,7 @@
    "youtubeChannelId": "UC3rDtLrcgr3JS3_3JOW4BAw",
    "youtubeVideoId": "pfgb0ySpi-A",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q967752",
    "description": {
     "en": "Peruvian free-to-air television network",
@@ -425,7 +427,7 @@
    "youtubeChannelId": "UC9HLcODpEZuBRLSKXZx5igw",
    "youtubeVideoId": "VxqGedOKhu8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1357543",
    "description": {
     "en": "unicameral body that has assumed legislative power in Peru from 1995 to 2026",
@@ -465,7 +467,7 @@
     "es"
    ],
    "youtubeChannelId": "UCxgO_rak_BKZP8VNVmYqbWg",
-   "youtubeVideoId": "9gcU3sMyIYU",
+   "youtubeVideoId": "8aku5Xbq_OE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q24035627",
@@ -489,7 +491,7 @@
     "es"
    ],
    "youtubeChannelId": "UCVW7J-lF26d3G3X8i2zmKow",
-   "youtubeVideoId": "YDQEqpGcpLA",
+   "youtubeVideoId": "WqCJdeKKrJI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q6096493",
@@ -517,9 +519,9 @@
     "es"
    ],
    "youtubeChannelId": "UCycOAX62Pwuo-g_OSbh5hyw",
-   "youtubeVideoId": "CVgSUXChdCQ",
+   "youtubeVideoId": "bXNz5H7PQiQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
