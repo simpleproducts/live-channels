@@ -1,9 +1,10 @@
 {
  "schema": 2,
  "code": "AL",
- "version": 2026120210,
+ "version": 2026120300,
  "defaultTiles": [
-  "al.rtsh"
+  "al.teve1",
+  "al.syritv"
  ],
  "channels": [
   {
@@ -98,7 +99,7 @@
    "youtubeChannelId": "UCpiewjt_Bvzkebn6l1hwWOg",
    "youtubeVideoId": "HJyS6g-6qHs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1334457",
    "description": {
     "en": "Albanian public broadcasting company",

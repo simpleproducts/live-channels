@@ -1,15 +1,14 @@
 {
  "schema": 2,
  "code": "NG",
- "version": 2026120210,
+ "version": 2026120300,
  "defaultTiles": [
   "ng.channelstv",
   "ng.arisenews",
   "ng.tvcnews",
   "ng.ntalive",
-  "ng.ait",
   "ng.nta",
-  "ng.businessdaytelevision"
+  "ng.ait"
  ],
  "channels": [
   {
@@ -79,7 +78,7 @@
     "en"
    ],
    "youtubeChannelId": "UCaiRlJZKn0bMRNutRWArrrg",
-   "youtubeVideoId": "X-Uh48AX5FY",
+   "youtubeVideoId": "LK_M9Q3IuQo",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -117,7 +116,7 @@
     "en"
    ],
    "youtubeChannelId": "UCBJvTeuSKEpZZV3E5EKEd4g",
-   "youtubeVideoId": "GTevFLjpkM8",
+   "youtubeVideoId": "c7vQD-b4HQ8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q979027",
@@ -161,7 +160,7 @@
    "youtubeChannelId": "UCsVZWCV-LutMa89JgR8-KGw",
    "youtubeVideoId": "MXeg2GaC-Vk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q16733394",
    "description": {
     "en": "Nigerian business newspaper",

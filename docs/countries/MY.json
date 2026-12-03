@@ -1,14 +1,13 @@
 {
  "schema": 2,
  "code": "MY",
- "version": 2026120210,
+ "version": 2026120300,
  "defaultTiles": [
   "my.awani",
   "my.beritartm",
-  "my.buletintv3",
-  "my.sinarharian",
   "my.suriamalaysia",
-  "my.parlimen"
+  "my.aifm",
+  "my.988"
  ],
  "channels": [
   {
@@ -85,7 +84,7 @@
    "youtubeChannelId": "UC2p8wkJVSjsMsRv0MjTikgA",
    "youtubeVideoId": "ZA0ZOxZxrLQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1087303",
    "description": {
     "en": "Malaysian private television station",
@@ -135,7 +134,7 @@
    "youtubeChannelId": "UCY4WxCgJjIJghSQifLSs3yg",
    "youtubeVideoId": "0sG9WvkiA9k",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7521805",
    "description": {
     "en": "Malay language newspaper published in Shah Alam, Selangor, Malaysia",
@@ -238,7 +237,7 @@
     "ms"
    ],
    "youtubeChannelId": "UCjDM2C3nXPGD_cGDyrrBT6w",
-   "youtubeVideoId": "RS2JPqF9ppU",
+   "youtubeVideoId": "OvBnlw7Q27o",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7646260",
@@ -265,7 +264,7 @@
    "youtubeChannelId": "UCu2I5HXcZudP59E5Ld10K_g",
    "youtubeVideoId": "vxpgkMuDmDA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2986392",
    "description": {
     "en": "Bicameral legislature of Malaysia",
@@ -313,9 +312,9 @@
     "zh"
    ],
    "youtubeChannelId": "UCywk3jQt1NzS4iSdyCYa45g",
-   "youtubeVideoId": "iMl7243pQnU",
+   "youtubeVideoId": "vh5qpLG-QlA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1705610",
    "description": {
     "en": "Malaysian radio station",
@@ -344,9 +343,9 @@
     "zh"
    ],
    "youtubeChannelId": "UCvR1KNsnS5qxKIMdOEuF9nA",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "SGznh_g5zNc",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q4646210",
    "description": {
     "en": "Malaysian radio station",

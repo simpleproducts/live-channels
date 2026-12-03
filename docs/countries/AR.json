@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "AR",
- "version": 2026120210,
+ "version": 2026120300,
  "defaultTiles": [
   "ar.tn",
   "ar.c5n",
@@ -10,8 +10,8 @@
   "ar.cronica",
   "ar.canalrural",
   "ar.argentina12",
-  "ar.canal26",
-  "ar.infobae"
+  "ar.infobae",
+  "ar.tvpublica"
  ],
  "channels": [
   {
@@ -122,7 +122,7 @@
    "youtubeChannelId": "UCrpMfcQNog595v5gAS-oUsQ",
    "youtubeVideoId": "JQj4LvqZe70",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q389108",
    "description": {
     "en": "Argentine news television channel",
@@ -195,7 +195,7 @@
     "es"
    ],
    "youtubeChannelId": "UCvsU0EGXN7Su7MfNqcTGNHg",
-   "youtubeVideoId": "NOh9p3-xya0",
+   "youtubeVideoId": "lLk4A4JQ3Lg",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5915760",
@@ -318,9 +318,9 @@
     "es"
    ],
    "youtubeChannelId": "UCHc3el42hXKKhjs_1vzWk9A",
-   "youtubeVideoId": "btIlI66SqwU",
+   "youtubeVideoId": "7KXubIZBHxk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1143518",
    "description": {
     "en": "Argentine television network",
@@ -598,7 +598,7 @@
    "youtubeChannelId": "UCD4OTQquAFMT8DinS4U9J7A",
    "youtubeVideoId": "6ZFD0r8jWdU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -645,7 +645,7 @@
    "youtubeChannelId": "UCW1sJwBOGgPhSPXJ-6pjF6w",
    "youtubeVideoId": "CAd8s6JkniQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5072300",
    "description": {
     "en": "television channel from Rosario, Santa Fe province, Argentina",
@@ -668,7 +668,7 @@
     "es"
    ],
    "youtubeChannelId": "UCuJvDPQIaUhvdHiH275WjNA",
-   "youtubeVideoId": "XAHmue7bycM",
+   "youtubeVideoId": "wlJfVfoqfaA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16490085",
@@ -928,9 +928,9 @@
     "es"
    ],
    "youtubeChannelId": "UCPlRurmY1Vn_lfwn-vKX6BQ",
-   "youtubeVideoId": "JZSTB8E-Yt0",
+   "youtubeVideoId": "Owu8zAPP7ec",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -973,9 +973,9 @@
     "es"
    ],
    "youtubeChannelId": "UCI5RY8G0ar-hLIaUJvx58Lw",
-   "youtubeVideoId": "7X3suACkc14",
+   "youtubeVideoId": "6Tku3pmnHT4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q31147931",
    "description": {
     "en": "Argentine sports television channel",
@@ -1001,7 +1001,7 @@
    "youtubeChannelId": "UCTHaNTsP7hsVgBxARZTuajw",
    "youtubeVideoId": "nd9HUX3Wwh0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1017,7 +1017,7 @@
     "es"
    ],
    "youtubeChannelId": "UC7mJ2EDXFomeDIRFu5FtEbA",
-   "youtubeVideoId": "dzgchmFP3Zs",
+   "youtubeVideoId": "epBqgALwYP4",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -1055,7 +1055,7 @@
    "youtubeChannelId": "UCWSfXECGo1qK_H7SXRaUSMg",
    "youtubeVideoId": "xiSPPNJgaQU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1071,9 +1071,9 @@
     "es"
    ],
    "youtubeChannelId": "UC4mdhKZXjrKoq5aVG6juHEg",
-   "youtubeVideoId": "o6Jnin6b6gI",
+   "youtubeVideoId": "YubP5tSx3XI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1091,7 +1091,7 @@
    "youtubeChannelId": "UCgn6r0aGRBnEQm02tE_jzbw",
    "youtubeVideoId": "xZwC9jANbIw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q42912634",
    "description": {
     "en": "Argentine radio station",
@@ -1113,9 +1113,9 @@
     "es"
    ],
    "youtubeChannelId": "UCxHSIJgKZ8xVXwLGaGZEmKg",
-   "youtubeVideoId": "5utd1qmUUH0",
+   "youtubeVideoId": "JioHODoDbg4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1341,7 +1341,7 @@
    "youtubeChannelId": "UCgcUYL6ODQniPuwD4N-Tlvg",
    "youtubeVideoId": "yWTkTuJbji8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5961729",
    "description": {
     "en": "Public AM radio station in Buenos Aires",
@@ -1363,7 +1363,7 @@
     "es"
    ],
    "youtubeChannelId": "UCxDteokWBemJvLI_I0VUGdA",
-   "youtubeVideoId": "UlmR79hZeow",
+   "youtubeVideoId": "bcKe5dYOQ_o",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -1401,7 +1401,7 @@
    "youtubeChannelId": "UC2zO2jZCDplwm8SVsXUcxCQ",
    "youtubeVideoId": "59xpqVpPEtI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5961871",
    "description": {
     "en": "radio station in Argentina",
@@ -1492,7 +1492,7 @@
    "youtubeChannelId": "UC-rI_XNppHJO-Ga4RW_CDKw",
    "youtubeVideoId": "wohUq4ys9wY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1595,7 +1595,7 @@
    "youtubeChannelId": "UCOdvb87kehTSzs1pfVExHwA",
    "youtubeVideoId": "1CBoHc5UI28",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q136099181",
    "description": {
     "en": "Argentine radio station",

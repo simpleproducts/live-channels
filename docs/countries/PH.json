@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026120210,
+ "version": 2026120300,
  "defaultTiles": [
   "ph.untv",
   "ph.abscbn",
   "ph.gma",
-  "ph.oneph",
   "ph.net25",
-  "ph.rappler",
-  "ph.onenewsph",
   "ph.dzxlnews",
-  "ph.anc"
+  "ph.anc",
+  "ph.dzrh",
+  "ph.loveradio",
+  "ph.dyvlaksyonradyo819khz"
  ],
  "channels": [
   {
@@ -23,7 +23,7 @@
     "en"
    ],
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
-   "youtubeVideoId": "WH_QAasrBck",
+   "youtubeVideoId": "3w6eI-1b9wY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4261635",
@@ -60,7 +60,7 @@
     "en"
    ],
    "youtubeChannelId": "UCqYw-CTd1dU2yGI71sEyqNw",
-   "youtubeVideoId": "4FznhUMtWq0",
+   "youtubeVideoId": "fxgvlr3y0EQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5513725",
@@ -88,7 +88,7 @@
     "en"
    ],
    "youtubeChannelId": "UCvi6hEzLM-Z_unKPSuuzKvg",
-   "youtubeVideoId": "Py-MRt1yByk",
+   "youtubeVideoId": "F3w8KuSbvNQ",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -109,7 +109,7 @@
    "youtubeChannelId": "UCi-D5IxBR2HahDyfJfqy7jA",
    "youtubeVideoId": "LJEsyo6i-q0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q65074302",
    "description": {
     "en": "Philippine television channel",
@@ -174,7 +174,7 @@
     "en"
    ],
    "youtubeChannelId": "UCnYlMfpbCIg54cEyUiE42vw",
-   "youtubeVideoId": "cjWasYdJpic",
+   "youtubeVideoId": "ZMkBdNy8chQ",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -195,7 +195,7 @@
    "youtubeChannelId": "UCdnZdQxYXnbN4uWJg96oGxw",
    "youtubeVideoId": "r1sa9NpOsAA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q14903716",
    "description": {
     "en": "news website company in the Philippines",
@@ -243,7 +243,7 @@
    "youtubeChannelId": "UCvRAX-ujvZ0eTMLGG2vki9w",
    "youtubeVideoId": "_-E_rBQh2uI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q97657682",
    "description": {
     "en": "News website from the Philippines"
@@ -264,7 +264,7 @@
    "youtubeChannelId": "UCzEAC4xGrhpShopTYgBhGJA",
    "youtubeVideoId": "XYvWmAkmbbc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q55627576",
    "description": {
     "en": "news channel in the Philippines",
@@ -287,7 +287,7 @@
     "en"
    ],
    "youtubeChannelId": "UC0x58b8W1OdhFcr3RJmJbmg",
-   "youtubeVideoId": "35BcyvqOxns",
+   "youtubeVideoId": "TFkWJrAK6Bs",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3551666",
@@ -314,7 +314,7 @@
    "youtubeChannelId": "UCJCUbMaY593_4SN1QPG7NFQ",
    "youtubeVideoId": "aJA9O5Pi-FA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3550660",
    "description": {
     "en": "state television network in the Philippines",
@@ -372,7 +372,7 @@
     "en"
    ],
    "youtubeChannelId": "UCZTlGPEnQ66TFG0m6Wa3KFQ",
-   "youtubeVideoId": "XsK2QvUQGuA",
+   "youtubeVideoId": "KH7-AoGaUuI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3547823",
@@ -396,7 +396,7 @@
     "en"
    ],
    "youtubeChannelId": "UCiFx0kZFjR29u0uJxTSq5MQ",
-   "youtubeVideoId": "aZo_NIWYvc4",
+   "youtubeVideoId": "Uqj1jPAy94A",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4015057",
@@ -453,7 +453,7 @@
    "youtubeChannelId": "UCPJWi44tskVVMNyKzYrPoGg",
    "youtubeVideoId": "F0tkuRmr3kA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1418426",
    "description": {
     "en": "upper house of the Congress of the Philippines",
@@ -506,7 +506,7 @@
    "youtubeChannelId": "UCtGmCfZ4O1zrl9c8BEhGvRg",
    "youtubeVideoId": "JJpg0RiMWCo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q678545",
    "description": {
     "en": "lower house of the Congress of the Philippines",
@@ -561,7 +561,7 @@
    "youtubeChannelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
    "youtubeVideoId": "oh4HpiwOPsQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q60769590",
    "description": {
     "en": "Philippine sports television network",
@@ -605,7 +605,7 @@
    "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
    "youtubeVideoId": "8PtcKsTzS9E",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -624,7 +624,7 @@
    "youtubeChannelId": "UCVVw9u0pZ3nnWxx7WyE8YkQ",
    "youtubeVideoId": "M5jl2k0_uXA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -641,7 +641,7 @@
     "en"
    ],
    "youtubeChannelId": "UC934DvzBQQnB5qBJpc50obg",
-   "youtubeVideoId": "2hRFtFoMeVk",
+   "youtubeVideoId": "dtamfiL-YD4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q6691186",
@@ -665,7 +665,7 @@
     "en"
    ],
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
-   "youtubeVideoId": "xX6y56W6uzg",
+   "youtubeVideoId": "7VoV2kH5JK4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q85755437",
@@ -688,7 +688,7 @@
     "en"
    ],
    "youtubeChannelId": "UC1f5yN0Hdibzm3JqqUswKvA",
-   "youtubeVideoId": "I182pm3NW4Y",
+   "youtubeVideoId": "Q6SUXSBs4oY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3545756",
@@ -712,7 +712,7 @@
     "en"
    ],
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
-   "youtubeVideoId": "-kzHRAsV9xY",
+   "youtubeVideoId": "geTT2buWudg",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5206882",
@@ -736,7 +736,7 @@
     "en"
    ],
    "youtubeChannelId": "UCBb8SMaygsCq8Mo0cJA0b9g",
-   "youtubeVideoId": "Zfuk8ouQw2U",
+   "youtubeVideoId": "qOjrWAzyx-M",
    "embeddable": true,
    "live": true,
    "wikidata": "Q141126212",

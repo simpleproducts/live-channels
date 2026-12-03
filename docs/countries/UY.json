@@ -1,11 +1,13 @@
 {
  "schema": 2,
  "code": "UY",
- "version": 2026120210,
+ "version": 2026120300,
  "defaultTiles": [
+  "uy.elobservadoruy",
   "uy.ladiaria",
   "uy.carve",
-  "uy.sarandi",
+  "uy.vtv",
+  "uy.tvciudad",
   "uy.universal"
  ],
  "channels": [
@@ -17,9 +19,9 @@
     "es"
    ],
    "youtubeChannelId": "UCLvbVJDsVX4-qoyladIiVaQ",
-   "youtubeVideoId": "DDBB3KVN2bg",
+   "youtubeVideoId": "7RplG5jttC4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q892935",
    "description": {
     "en": "Uruguayan newspaper",
@@ -208,9 +210,9 @@
     "es"
    ],
    "youtubeChannelId": "UCA4VRT895OOPPHq-pc2V2CQ",
-   "youtubeVideoId": "h8jbyO-aRAs",
+   "youtubeVideoId": "c7H0XlDPlxk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -226,9 +228,9 @@
     "es"
    ],
    "youtubeChannelId": "UCcEFFCUo9fD5DK1FcclyKUA",
-   "youtubeVideoId": "3FLUkRkZEjs",
+   "youtubeVideoId": "hmTp_-sBaMA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q17630938",
    "description": {
     "en": "Television channel of Montevideo",
@@ -300,7 +302,7 @@
     "es"
    ],
    "youtubeChannelId": "UC8Ax1knAw4A1Gbwfg4chaKQ",
-   "youtubeVideoId": "klRdOOUn9Hs",
+   "youtubeVideoId": "Z-G86837rS8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16953379",
@@ -345,7 +347,7 @@
    "youtubeChannelId": "UC0HcjuycMRw7SbZ7s4CnaGQ",
    "youtubeVideoId": "nFGVL1lpQls",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -361,7 +363,7 @@
     "es"
    ],
    "youtubeChannelId": "UCYfmi4AKY-kMDkt7BtvOKxg",
-   "youtubeVideoId": "6LFD3lStnBk",
+   "youtubeVideoId": "6MZkmryNaOI",
    "embeddable": true,
    "live": true,
    "wikidata": null,

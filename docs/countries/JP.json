@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "JP",
- "version": 2026120210,
+ "version": 2026120300,
  "defaultTiles": [
   "jp.fnn",
   "jp.ann",
-  "jp.tbs",
   "jp.ntvnews",
   "jp.weathernews",
   "jp.nhkworld",
   "jp.mbs",
   "jp.satv",
-  "jp.ytv"
+  "jp.ytv",
+  "jp.ktv"
  ],
  "channels": [
   {
@@ -62,7 +62,7 @@
    "youtubeChannelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
    "youtubeVideoId": "Dak7Y2fBbzo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q16143608",
    "description": {
     "en": "Internet news website",
@@ -87,7 +87,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCuTAXTexrhetbOe3zgskJBQ",
-   "youtubeVideoId": "KpF6oGd7hlw",
+   "youtubeVideoId": "Zncs7dA3eeg",
    "embeddable": true,
    "live": true,
    "wikidata": "Q11504671",
@@ -189,7 +189,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCNsidkYpIAQ4QaufptQBPHQ",
-   "youtubeVideoId": "J3ATmLFt9-Q",
+   "youtubeVideoId": "paPh2gjAwD0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q492412",
@@ -825,7 +825,7 @@
    "youtubeChannelId": "UCFUbielypfKRLADGekw0TnA",
    "youtubeVideoId": "E9QuZM-h0D4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q843723",
    "description": {
     "en": "Sendai, Japan, TV/radio station",
@@ -964,9 +964,9 @@
     "ja"
    ],
    "youtubeChannelId": "UCtK2jtkcUh59o3RdfinlZ4Q",
-   "youtubeVideoId": "dfOkzgomvVo",
+   "youtubeVideoId": "uY1PoRDEfGs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q843448",
    "description": {
     "en": "radio station in Tokyo",

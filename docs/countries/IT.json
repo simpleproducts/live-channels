@@ -1,13 +1,11 @@
 {
  "schema": 2,
  "code": "IT",
- "version": 2026120210,
+ "version": 2026120300,
  "defaultTiles": [
   "it.euronewsit",
-  "it.ansa",
   "it.camera",
-  "it.senato",
-  "it.radiodeejay"
+  "it.senato"
  ],
  "channels": [
   {
@@ -76,7 +74,7 @@
    "youtubeChannelId": "UC7dCZ28JQUZYno7TSlLKNoQ",
    "youtubeVideoId": "JQ_NNByjGTk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q392934",
    "description": {
     "en": "news agency",
@@ -445,7 +443,7 @@
    "youtubeChannelId": "UCuNnpwvG5E-hGKM2F-U5YRg",
    "youtubeVideoId": "ZmMNwprDwRw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1567359",
    "description": {
     "en": "radio station in Italy",

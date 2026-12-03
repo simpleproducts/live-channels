@@ -1,17 +1,13 @@
 {
  "schema": 2,
  "code": "BD",
- "version": 2026120210,
+ "version": 2026120300,
  "defaultTiles": [
   "bd.atnnews",
   "bd.jamunatv",
   "bd.channel24",
   "bd.ekhontv",
-  "bd.somoytv",
-  "bd.rtvnews",
-  "bd.ntvnews",
-  "bd.jagonews",
-  "bd.mytvbangladesh"
+  "bd.somoytv"
  ],
  "channels": [
   {
@@ -137,7 +133,7 @@
    "youtubeChannelId": "UC2P5Fd5g41Gtdqf0Uzh8Qaw",
    "youtubeVideoId": "ol8thlG5Zuw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7277893",
    "description": {
     "en": "television channel from Bangladesh"
@@ -159,7 +155,7 @@
    "youtubeChannelId": "UCUDQdVsKssximyFwg4IxnOQ",
    "youtubeVideoId": "rCrCvdtTeaM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7025410",
    "description": {
     "en": "Bangladeshi television channel",
@@ -361,7 +357,7 @@
    "youtubeChannelId": "UCWJkfdG6J2HUxOHrORuHZ2g",
    "youtubeVideoId": "zBscB1wTeVs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q61362171",
    "description": {
     "en": "Bangladeshi online news portal",
@@ -433,7 +429,7 @@
    "youtubeChannelId": "UC9zgYOQB6zkleAQjW53DLeQ",
    "youtubeVideoId": "hs3HAVQSQAU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q192284",
    "description": {
     "en": "Bangladeshi Television channel"
@@ -477,7 +473,7 @@
    "youtubeChannelId": "UClzwimpLoZu9us9MwalLbtA",
    "youtubeVideoId": "u_Dvlk3uVG0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3348663",
    "description": {
     "en": "National Television channel of Bangladesh",
@@ -521,7 +517,7 @@
    "youtubeChannelId": "UCPczt8v8G_NtXh8vbTUOh6Q",
    "youtubeVideoId": "EYYchwDfs24",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q19739647",
    "description": {
     "en": "Bengali daily newspaper in Bangladesh"
@@ -543,7 +539,7 @@
    "youtubeChannelId": "UC2t9imwIR7xlDfma3CmRKJQ",
    "youtubeVideoId": "Gt8crxp7xIs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q102037696",
    "description": {
     "en": "Bangladesh's first sports channel"

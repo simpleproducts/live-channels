@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026120210,
+ "version": 2026120300,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
-  "us.livenow",
   "us.newsmax",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
+  "us.cbsnews",
   "us.nbcnews",
-  "us.realamerica39svoice"
+  "us.livenow"
  ],
  "channels": [
   {
@@ -133,9 +133,9 @@
     "en"
    ],
    "youtubeChannelId": "UC8p1vwvWtl6T73JiExfWs1g",
-   "youtubeVideoId": "vVieIWEkISc",
+   "youtubeVideoId": "jdHz0TWnD6E",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q861764",
    "description": {
     "en": "news division of the American television and radio service CBS",
@@ -189,7 +189,7 @@
     "en"
    ],
    "youtubeChannelId": "UCeY0bbntWzzVIaj2z3QigXg",
-   "youtubeVideoId": "HcrlHjeZl34",
+   "youtubeVideoId": "ZYmuT63cguU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2877626",
@@ -239,7 +239,7 @@
     "en"
    ],
    "youtubeChannelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
-   "youtubeVideoId": "kejM28TkVQU",
+   "youtubeVideoId": "3o_duOZCHsY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q121917610",
@@ -473,9 +473,9 @@
     "en"
    ],
    "youtubeChannelId": "UCCjG8NtOig0USdrT5D1FpxQ",
-   "youtubeVideoId": "vRk1nmvhj7w",
+   "youtubeVideoId": "G3yNhvXxFko",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -727,7 +727,7 @@
     "nl": "Amerikaanse krant",
     "pl": "czasopismo",
     "sv": "amerikansk dagstidning",
-    "id": "Untuk kegunaan lain, lihat USA Today .",
+    "id": "USA Today adalah surat kabar harian pasar menengah dan perusahaan penyiaran berita asal Amerika Serikat.",
     "de": "US-amerikanische Tageszeitung",
     "ms": "USA Today merupakan surat kabar kebangsaan Amerika Syarikat yang diterbitkan oleh Gannett Corporation."
    },
@@ -781,9 +781,9 @@
     "en"
    ],
    "youtubeChannelId": "UC8Ioh4atNDO5a0Vy2qFmauQ",
-   "youtubeVideoId": "P8jwNb7rnqY",
+   "youtubeVideoId": "DTxjrT5C7Gs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1334450",
    "description": {
     "en": "television station",
@@ -1091,9 +1091,9 @@
     "en"
    ],
    "youtubeChannelId": "UC588htN7jqso3D80OnGGrAw",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "gkW5rH2ZzMg",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q103844322",
    "description": {
     "en": "American news website",
@@ -1142,9 +1142,9 @@
     "en"
    ],
    "youtubeChannelId": "UCNbIDJNNgaRrXOD7VllIMRQ",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "XliHqfyxhrI",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q17107494",
    "description": {
     "en": "American television news channel",
@@ -1210,7 +1210,7 @@
     "en"
    ],
    "youtubeChannelId": "UCMGZ8pfQHgZ6Yj0-92PMENg",
-   "youtubeVideoId": "8ri7NKZXhz4",
+   "youtubeVideoId": "1QrvizHH7NA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q111426457",
@@ -1844,40 +1844,6 @@
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Iowa_PBS_2020.svg?width=256",
    "website": "http://site.iptv.org/",
    "city": "Iowa"
-  },
-  {
-   "id": "us.fox5newyork",
-   "name": "FOX 5 New York",
-   "category": "regional",
-   "languages": [
-    "en"
-   ],
-   "youtubeChannelId": "UCIjSUWHWp6KohfnR5OQTXnQ",
-   "youtubeVideoId": "tFuciq0hm6o",
-   "embeddable": true,
-   "live": false,
-   "wikidata": "Q1540364",
-   "description": {
-    "en": "Fox flagship television station in New York City",
-    "es": "estación de la cadena FOX en la Ciudad de Nueva York, Nueva York",
-    "ja": "Fox社の旗艦テレビ局（ニューヨーク市）",
-    "fr": "station de télévision à New York affiliée au réseau Fox",
-    "pt-BR": "emissora de televisão estadunidense de Nova Iorque, NY, Estados Unidos",
-    "id": "WNYW, saluran 5, adalah stasiun televisi flagship dari jaringan televisi Amerika Serikat Fox Broadcasting Company, yang berlokasi di New York City.",
-    "de": "amerikanischer Fernsehsender"
-   },
-   "wikipedia": {
-    "en": "https://en.wikipedia.org/wiki/WNYW",
-    "es": "https://es.wikipedia.org/wiki/WNYW",
-    "ja": "https://ja.wikipedia.org/wiki/WNYW",
-    "fr": "https://fr.wikipedia.org/wiki/WNYW",
-    "pt-BR": "https://pt.wikipedia.org/wiki/WNYW",
-    "id": "https://id.wikipedia.org/wiki/WNYW",
-    "de": "https://de.wikipedia.org/wiki/WNYW"
-   },
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Fts-new-york-a.svg?width=256",
-   "website": "https://www.fox5ny.com/",
-   "city": "New York City"
   },
   {
    "id": "us.kvue",
@@ -2576,9 +2542,9 @@
     "en"
    ],
    "youtubeChannelId": "UCqdOvfSmM2NKRNE0FSbATuw",
-   "youtubeVideoId": "LPvYE4GUKxg",
+   "youtubeVideoId": "ks6i5yyvWP8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7956506",
    "description": {
     "en": "Fox-owned television station in Philadelphia, Pennsylvania",
@@ -3132,9 +3098,9 @@
     "en"
    ],
    "youtubeChannelId": "UCwY9B5_8QDGP8niZhBtTh8w",
-   "youtubeVideoId": "bcQGldexYbU",
+   "youtubeVideoId": "BUlcXumgXUg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7672568",
    "description": {
     "en": "podcast network",
@@ -3228,9 +3194,9 @@
     "en"
    ],
    "youtubeChannelId": "UC1_JSuk0BSA_FWzSvMsezGg",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "siTq3cZfRn8",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q826862",
    "description": {
     "en": "television station",

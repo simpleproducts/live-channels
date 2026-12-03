@@ -1,17 +1,14 @@
 {
  "schema": 2,
  "code": "TH",
- "version": 2026120210,
+ "version": 2026120300,
  "defaultTiles": [
+  "th.thaipbs",
   "th.thairath",
   "th.ch7news",
-  "th.ch3news",
   "th.tnn",
-  "th.pptv",
   "th.workpoint",
-  "th.topnews",
-  "th.thestandard",
-  "th.prachatai"
+  "th.topnews"
  ],
  "channels": [
   {
@@ -22,9 +19,9 @@
     "th"
    ],
    "youtubeChannelId": "UC5TOFhyb_LxL2VG_Zenhpzw",
-   "youtubeVideoId": "-_-MlYhZ85I",
+   "youtubeVideoId": "jT23iHVHSD4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2603792",
    "description": {
     "en": "Thai public service broadcaster",
@@ -72,7 +69,7 @@
     "th"
    ],
    "youtubeChannelId": "UCrFDdD-EE05N7gjwZho2wqw",
-   "youtubeVideoId": "4cT22KdJpY8",
+   "youtubeVideoId": "-qCKdxQ54tg",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -92,7 +89,7 @@
    "youtubeChannelId": "UCirZPTc9IoKM_DsA9aKbc4g",
    "youtubeVideoId": "XztdrzSOlhs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -108,7 +105,7 @@
     "th"
    ],
    "youtubeChannelId": "UC2OtDM92rLjt4mm43ED1Q-w",
-   "youtubeVideoId": "gzZQgAIAKs8",
+   "youtubeVideoId": "MwRajBHU2s0",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -126,7 +123,7 @@
     "th"
    ],
    "youtubeChannelId": "UCqUBA96OsqMgSFvTwLXY9yw",
-   "youtubeVideoId": "PSuK-RgibwE",
+   "youtubeVideoId": "PeAls8ED0Ak",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -146,7 +143,7 @@
    "youtubeChannelId": "UC7FCQJFK1sfwD_uobB45Xng",
    "youtubeVideoId": "o83D1PTFGHo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q16306127",
    "description": {
     "en": "Thai television station",
@@ -206,7 +203,7 @@
     "th"
    ],
    "youtubeChannelId": "UC3WyfUir0HD8sFI4AVAl6SQ",
-   "youtubeVideoId": "EQiZWSNn6mA",
+   "youtubeVideoId": "jfDe2OxbA5o",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -224,7 +221,7 @@
     "th"
    ],
    "youtubeChannelId": "UCeF5sxjXSdWq80n3RA9gBpw",
-   "youtubeVideoId": "0QPdC3TBJYA",
+   "youtubeVideoId": "l_WE4tKvebg",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -262,7 +259,7 @@
    "youtubeChannelId": "UCk1v3FzlMu3r34LYgoHpH2w",
    "youtubeVideoId": "R-C7cXOskkI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -299,7 +296,7 @@
    "youtubeChannelId": "UCCKjgCudsO_Q52HJrmeb1wQ",
    "youtubeVideoId": "ZX7EtOwMb8g",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6579863",
    "description": {
     "en": "Thai independent online newspaper"
@@ -490,7 +487,7 @@
    "youtubeChannelId": "UC6O1yfOqU2BCkpegGMish7A",
    "youtubeVideoId": "gnhOUap2res",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

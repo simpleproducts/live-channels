@@ -1,12 +1,16 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026120210,
+ "version": 2026120300,
  "defaultTiles": [
   "pe.latina",
   "pe.pbo",
-  "pe.atv",
-  "pe.panamericana",
+  "pe.rpp",
+  "pe.willax",
+  "pe.tvperunoticias",
+  "pe.elcomercio",
+  "pe.congreso",
+  "pe.latinatv",
   "pe.exitosa"
  ],
  "channels": [
@@ -18,7 +22,7 @@
     "es"
    ],
    "youtubeChannelId": "UCgR0st4ZLABi-LQcWNu3wnQ",
-   "youtubeVideoId": "GlGtcnuiaus",
+   "youtubeVideoId": "3iR0NPX7VWw",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -69,9 +73,9 @@
     "es"
    ],
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
-   "youtubeVideoId": "Wm040wBgcp8",
+   "youtubeVideoId": "J5UXTxqoMgo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3090686",
    "description": {
     "en": "Peruvian radio network",
@@ -117,9 +121,9 @@
     "es"
    ],
    "youtubeChannelId": "UCort3mldTtMErPqprSlSfng",
-   "youtubeVideoId": "yboaThHy31I",
+   "youtubeVideoId": "NiH2K8_OxT4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q24038962",
    "description": {
     "en": "Peruvian free-to-air television channel",
@@ -143,9 +147,9 @@
     "es"
    ],
    "youtubeChannelId": "UCkZCoc42IipR1ucqJmIehsA",
-   "youtubeVideoId": "5zEgL2Ho76w",
+   "youtubeVideoId": "qEdaw2-ZXmw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q17630941",
    "description": {
     "en": "Peruvian news television channel",
@@ -169,7 +173,7 @@
    "youtubeChannelId": "UCYG5uXS3xdsoaXIxum1pAEw",
    "youtubeVideoId": "U1YkqtMMesE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -210,9 +214,9 @@
     "es"
    ],
    "youtubeChannelId": "UCLtGUPjKLqa3zgdmhKCZONg",
-   "youtubeVideoId": "5IXsInArg5s",
+   "youtubeVideoId": "b2Xi_OqDGQI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1324020",
    "description": {
     "en": "newspaper from Peru",
@@ -326,7 +330,7 @@
    "youtubeChannelId": "UCOyD-kV3zB8Cm4LI4qtd9tA",
    "youtubeVideoId": "D2CqiivHvkw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q586523",
    "description": {
     "en": "Peruvian free-to-air television station",
@@ -386,9 +390,9 @@
     "es"
    ],
    "youtubeChannelId": "UC3rDtLrcgr3JS3_3JOW4BAw",
-   "youtubeVideoId": "2E3jmmiEl08",
+   "youtubeVideoId": "pfgb0ySpi-A",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q967752",
    "description": {
     "en": "Peruvian free-to-air television network",
@@ -419,9 +423,9 @@
     "es"
    ],
    "youtubeChannelId": "UC9HLcODpEZuBRLSKXZx5igw",
-   "youtubeVideoId": "GZVHA_oNka4",
+   "youtubeVideoId": "VxqGedOKhu8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1357543",
    "description": {
     "en": "unicameral body that has assumed legislative power in Peru from 1995 to 2026",
@@ -461,7 +465,7 @@
     "es"
    ],
    "youtubeChannelId": "UCxgO_rak_BKZP8VNVmYqbWg",
-   "youtubeVideoId": "50M3lElFCNQ",
+   "youtubeVideoId": "9gcU3sMyIYU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q24035627",
@@ -485,9 +489,9 @@
     "es"
    ],
    "youtubeChannelId": "UCVW7J-lF26d3G3X8i2zmKow",
-   "youtubeVideoId": "ECtOtDD1JNs",
+   "youtubeVideoId": "YDQEqpGcpLA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6096493",
    "description": {
     "en": "radio station",

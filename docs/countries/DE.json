@@ -1,11 +1,9 @@
 {
  "schema": 2,
  "code": "DE",
- "version": 2026120210,
+ "version": 2026120300,
  "defaultTiles": [
   "de.euronewsde",
-  "de.welt",
-  "de.phoenix",
   "de.dwnews",
   "de.dwespanol",
   "de.dw",
@@ -23,7 +21,7 @@
    "youtubeChannelId": "UCZMsvbAhhRblVGXmEXW8TSA",
    "youtubeVideoId": "5_z2iXXkUcs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1959672",
    "description": {
     "en": "television station",
@@ -65,7 +63,7 @@
    "youtubeChannelId": "UCwyiPnNlT8UABRmGmU0T9jg",
    "youtubeVideoId": "ieqE1fbelRE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3381361",
    "description": {
     "en": "television station in Germany",

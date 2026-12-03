@@ -1,11 +1,10 @@
 {
  "schema": 2,
  "code": "KZ",
- "version": 2026120210,
+ "version": 2026120300,
  "defaultTiles": [
   "kz.24kz",
-  "kz.qazaqstantv",
-  "kz.qazsporttvtv"
+  "kz.qazaqstantv"
  ],
  "channels": [
   {
@@ -113,7 +112,7 @@
    "youtubeChannelId": "UC5H6wThXeNmhScP-eJgyDQA",
    "youtubeVideoId": "0ThuYpy4N9Q",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q15779281",
    "description": {
     "en": "television channel",
