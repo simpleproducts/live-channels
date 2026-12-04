@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "FR",
- "version": 2026120313,
+ "version": 2026120408,
  "defaultTiles": [
   "fr.france24",
   "fr.franceinfo",
   "fr.bfmtv",
   "fr.euronewsfr",
+  "fr.laprovence",
+  "fr.afp",
   "fr.france24en",
   "fr.euronews",
-  "fr.france24es",
-  "fr.france24ar",
-  "fr.rfi"
+  "fr.france24es"
  ],
  "channels": [
   {
@@ -495,9 +495,9 @@
     "fr"
    ],
    "youtubeChannelId": "UC2i-BljAg1w_MMMA1JuFm7w",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "rf2sCFswuH4",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q1799045",
    "description": {
     "en": "French newspaper belonging to CMA CGM",
@@ -534,9 +534,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCckz6n8QccTd6K_xdwKqa0A",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "MK-df0lK0JA",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q40464",
    "description": {
     "en": "international news agency headquartered in Paris",
@@ -651,7 +651,7 @@
     "fr"
    ],
    "youtubeChannelId": "UCHKib3PFscrSEFOINC2ZJCQ",
-   "youtubeVideoId": "L_v2sHkaPco",
+   "youtubeVideoId": "C5NRehkS27o",
    "embeddable": true,
    "live": true,
    "wikidata": "Q99205506",
@@ -743,7 +743,7 @@
     "fr"
    ],
    "youtubeChannelId": "UCnflyRN1KOXDp6VM-_EZJgw",
-   "youtubeVideoId": "UOlHrIicOKw",
+   "youtubeVideoId": "MTicXKGiLkg",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -763,7 +763,7 @@
    "youtubeChannelId": "UCHGFbA0KWBgf6gMbyUCZeCQ",
    "youtubeVideoId": "9JalNTepMyg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3205960",
    "description": {
     "en": "French National Assembly TV channel",
@@ -1006,9 +1006,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCIA3flGw7EPkw9c7S-qGjbQ",
-   "youtubeVideoId": "VfoyPEMnZwk",
+   "youtubeVideoId": "VMReCIy029g",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2209224",
    "description": {
     "en": "French radio station and cultural associative union",

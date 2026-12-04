@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "ES",
- "version": 2026120313,
+ "version": 2026120408,
  "defaultTiles": [
   "es.rtve24h",
   "es.euronewses",
   "es.libertaddigital",
-  "es.elpais",
+  "es.eltorotv",
+  "es.canalred",
   "es.3cat324",
   "es.canalsur",
   "es.eitb",
-  "es.rtvcanarias",
-  "es.laseptima"
+  "es.rtvcanarias"
  ],
  "channels": [
   {
@@ -99,7 +99,7 @@
    "youtubeChannelId": "UCnsvJeZO4RigQ898WdDNoBw",
    "youtubeVideoId": "7TOuo0sSctM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q50009",
    "description": {
     "en": "Spanish newspaper",
@@ -324,9 +324,9 @@
     "es"
    ],
    "youtubeChannelId": "UC2T6NU6-JLWzAzaGdqvNyzA",
-   "youtubeVideoId": "i0u6D6aB4xg",
+   "youtubeVideoId": "XSlkQ2fa7-s",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3064786",
    "description": {
     "en": "Spanish television network",
@@ -450,9 +450,9 @@
     "es"
    ],
    "youtubeChannelId": "UC3PhLH0Rj2e_-0hNvwTLxGA",
-   "youtubeVideoId": "lan1FD4W61k",
+   "youtubeVideoId": "VYMwLH7ByQU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q119628658",
    "description": {
     "en": "television channel",
@@ -738,7 +738,7 @@
    "youtubeChannelId": "UCZsjqc-ue4XUXwckuIopKmg",
    "youtubeVideoId": "3dB5iBpIWBo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q11704187",
    "description": {
     "en": "regional TV station in Catalan",
@@ -966,9 +966,9 @@
     "es"
    ],
    "youtubeChannelId": "UCQ2Fej5pr1ipVeBWTX8Sc_Q",
-   "youtubeVideoId": "J_UWHho-MKQ",
+   "youtubeVideoId": "3-doiYkSdiY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1025113",
    "description": {
     "en": "radio station",
@@ -1011,9 +1011,9 @@
     "es"
    ],
    "youtubeChannelId": "UCPd-Lf5gQkAJD5XdTmT_GGA",
-   "youtubeVideoId": "aIorL-rXJQ4",
+   "youtubeVideoId": "ss41Zc14AR8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2748448",
    "description": {
     "en": "Spanish radio station",
@@ -1077,7 +1077,7 @@
     "es"
    ],
    "youtubeChannelId": "UC1IYhBFQbBWIxirTRbcfIUw",
-   "youtubeVideoId": "9NE4OsASQDI",
+   "youtubeVideoId": "TGalgrhleO0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3390195",

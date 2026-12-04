@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026120313,
+ "version": 2026120408,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
-  "us.livenow",
   "us.newsmax",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
   "us.cbsnews",
-  "us.nbcnews"
+  "us.livenow",
+  "us.nmasunivision"
  ],
  "channels": [
   {
@@ -133,7 +133,7 @@
     "en"
    ],
    "youtubeChannelId": "UC8p1vwvWtl6T73JiExfWs1g",
-   "youtubeVideoId": "Q4rw5HT71nQ",
+   "youtubeVideoId": "I2KrEqsc4Y4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q861764",
@@ -191,7 +191,7 @@
    "youtubeChannelId": "UCeY0bbntWzzVIaj2z3QigXg",
    "youtubeVideoId": "AThsrfhRVJg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2877626",
    "description": {
     "en": "news division of NBC",
@@ -239,7 +239,7 @@
     "en"
    ],
    "youtubeChannelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
-   "youtubeVideoId": "3o_duOZCHsY",
+   "youtubeVideoId": "6Wim7-fUh4w",
    "embeddable": true,
    "live": true,
    "wikidata": "Q121917610",
@@ -293,7 +293,7 @@
    "youtubeChannelId": "UCTln5ss6h6L_xNfMeujfPbg",
    "youtubeVideoId": "QJrLZZqBTWE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q16957649",
    "description": {
     "en": "United States news network",
@@ -783,7 +783,7 @@
    "youtubeChannelId": "UC8Ioh4atNDO5a0Vy2qFmauQ",
    "youtubeVideoId": "sndzpIo_sW4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1334450",
    "description": {
     "en": "television station",
@@ -1212,7 +1212,7 @@
    "youtubeChannelId": "UCMGZ8pfQHgZ6Yj0-92PMENg",
    "youtubeVideoId": "SJ1vQ41-ugw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q111426457",
    "description": {
     "en": "American conservative television channel",
@@ -1425,9 +1425,9 @@
     "en"
    ],
    "youtubeChannelId": "UCF8HUTbUwPKh2Q-KpGOCVGw",
-   "youtubeVideoId": "4TRpVcLo6g8",
+   "youtubeVideoId": "-jz1foMA400",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1693,7 +1693,7 @@
    "youtubeChannelId": "UCqMdEOPBZbGPykVOhUqWqfA",
    "youtubeVideoId": "udfis7oSnkk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3564661",
    "description": {
     "en": "NBC affiliate in Detroit",
@@ -2072,7 +2072,7 @@
    "youtubeChannelId": "UCmZJz1J64RD7Ur7tI09s-FA",
    "youtubeVideoId": "DhNwP132ltU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6339150",
    "description": {
     "en": "NBC television affiliate in El Paso, Texas, United States",
@@ -3285,7 +3285,7 @@
    "youtubeChannelId": "UCUscE8qWnagk8wu5zIbC6Gw",
    "youtubeVideoId": "6faAOsOl0iY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q17031421",
    "description": {
     "en": "religious broadcasting network that claims to be the largest African-American religious network in the world"
@@ -3678,7 +3678,7 @@
    "youtubeChannelId": "UC8Y-jrV8oR3s2Ix4viDkZtA",
    "youtubeVideoId": "db2gOpGNp9Y",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1435969",
    "description": {
     "en": "American basic cable channel launched in 1993",

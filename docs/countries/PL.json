@@ -1,15 +1,16 @@
 {
  "schema": 2,
  "code": "PL",
- "version": 2026120313,
+ "version": 2026120408,
  "defaultTiles": [
   "pl.tvpinfo",
   "pl.republika",
   "pl.wpolsce24",
   "pl.tvpworld",
+  "pl.vottak",
   "pl.radiozet",
-  "pl.sejm",
-  "pl.europeanradioforbelarus"
+  "pl.kanalzero",
+  "pl.sejm"
  ],
  "channels": [
   {
@@ -108,7 +109,7 @@
     "pl"
    ],
    "youtubeChannelId": "UCPiu4CZlknkTworskK79CPg",
-   "youtubeVideoId": "jkDQs_xNYVQ",
+   "youtubeVideoId": "gGx8duUytTE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q60978063",
@@ -156,9 +157,9 @@
     "ru"
    ],
    "youtubeChannelId": "UCSqO8lV-ric7ow5G5q9roWw",
-   "youtubeVideoId": "iLY-feQ-SCo",
+   "youtubeVideoId": "pGvmD9o6EcQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q134391702",
    "description": {
     "ru": "Польский телеканал и веб-ресурс на русском языке",
@@ -213,7 +214,7 @@
     "pl"
    ],
    "youtubeChannelId": "UCN5seY_Oy_GiJRhF06GfRlw",
-   "youtubeVideoId": "CHLJfvSU9VY",
+   "youtubeVideoId": "KoxRMyNr28A",
    "embeddable": true,
    "live": true,
    "wikidata": "Q98964",
@@ -307,9 +308,9 @@
     "pl"
    ],
    "youtubeChannelId": "UClhEl4bMD8_escGCCTmRAYg",
-   "youtubeVideoId": "lPsoE1rT55U",
+   "youtubeVideoId": "sVgqb5KW7SI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q124607345",
    "description": {
     "en": "Polish online general-interest channel",
@@ -405,7 +406,7 @@
    "youtubeChannelId": "UC1v_dekbxqgQjBQ2fg39uBg",
    "youtubeVideoId": "3n67EsC3PwA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1374265",
    "description": {
     "en": "radio station",

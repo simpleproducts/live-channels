@@ -1,13 +1,12 @@
 {
  "schema": 2,
  "code": "ID",
- "version": 2026120313,
+ "version": 2026120408,
  "defaultTiles": [
   "id.kompastv",
   "id.cnnid",
   "id.metrotv",
-  "id.inews",
-  "id.tribuntimur"
+  "id.inews"
  ],
  "channels": [
   {
@@ -222,7 +221,7 @@
    "youtubeChannelId": "UCK6c4qk3hRaa6fMIEZrhiXQ",
    "youtubeVideoId": "3FI7NuD_yC0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q12522332",
    "description": {
     "en": "daily newspaper published in South Sulawesi, Indonesia",

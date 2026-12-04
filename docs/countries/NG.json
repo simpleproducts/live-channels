@@ -1,14 +1,15 @@
 {
  "schema": 2,
  "code": "NG",
- "version": 2026120313,
+ "version": 2026120408,
  "defaultTiles": [
   "ng.channelstv",
   "ng.arisenews",
   "ng.tvcnews",
   "ng.ntalive",
+  "ng.trusttvnews",
   "ng.nta",
-  "ng.ait"
+  "ng.businessdaytelevision"
  ],
  "channels": [
   {
@@ -78,7 +79,7 @@
     "en"
    ],
    "youtubeChannelId": "UCaiRlJZKn0bMRNutRWArrrg",
-   "youtubeVideoId": "LK_M9Q3IuQo",
+   "youtubeVideoId": "3kDivyPDS3M",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -96,9 +97,9 @@
     "en"
    ],
    "youtubeChannelId": "UCTlqstA2Wrt4fimd_VWKr8g",
-   "youtubeVideoId": "WtDgw7ydSTY",
+   "youtubeVideoId": "HukqtzX4vvE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q109578701",
    "description": {
     "de": "Fernsehsender aus Nigeria"
@@ -118,7 +119,7 @@
    "youtubeChannelId": "UCBJvTeuSKEpZZV3E5EKEd4g",
    "youtubeVideoId": "8Cgl_8mMsLA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q979027",
    "description": {
     "en": "broadcast network",
@@ -140,7 +141,7 @@
     "en"
    ],
    "youtubeChannelId": "UCLLWAXn5F415g2kNAcE_T1g",
-   "youtubeVideoId": "GKyZl3OzOvQ",
+   "youtubeVideoId": "Vh0YAERGhQ4",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -158,9 +159,9 @@
     "en"
    ],
    "youtubeChannelId": "UCsVZWCV-LutMa89JgR8-KGw",
-   "youtubeVideoId": "MXeg2GaC-Vk",
+   "youtubeVideoId": "uxStqnlSfgk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q16733394",
    "description": {
     "en": "Nigerian business newspaper",

@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "AR",
- "version": 2026120313,
+ "version": 2026120408,
  "defaultTiles": [
   "ar.tn",
   "ar.c5n",
@@ -10,8 +10,8 @@
   "ar.cronica",
   "ar.canalrural",
   "ar.argentina12",
-  "ar.infobae",
-  "ar.eltribunodejujuy"
+  "ar.canal26",
+  "ar.tvpublica"
  ],
  "channels": [
   {
@@ -120,9 +120,9 @@
     "es"
    ],
    "youtubeChannelId": "UCrpMfcQNog595v5gAS-oUsQ",
-   "youtubeVideoId": "JQj4LvqZe70",
+   "youtubeVideoId": "OkGxY2lvorw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q389108",
    "description": {
     "en": "Argentine news television channel",
@@ -197,7 +197,7 @@
    "youtubeChannelId": "UCvsU0EGXN7Su7MfNqcTGNHg",
    "youtubeVideoId": "9GMh9spSqrA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5915760",
    "description": {
     "en": "Argentine newspaper",
@@ -274,7 +274,7 @@
    "youtubeChannelId": "UCMywWPYWcnMqkgIOdyeYgyA",
    "youtubeVideoId": "EdJgc1VAJOk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q135812278",
    "description": {
     "en": "Argentine daily newspaper",
@@ -320,7 +320,7 @@
    "youtubeChannelId": "UCHc3el42hXKKhjs_1vzWk9A",
    "youtubeVideoId": "n56v9c_e2v0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1143518",
    "description": {
     "en": "Argentine television network",
@@ -511,7 +511,7 @@
    "youtubeChannelId": "UCD83EL-fvAhaZ8_fKfefunw",
    "youtubeVideoId": "k6aj9vzM5tM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q141979476",
    "description": {
     "en": "Argentine stockbroker",
@@ -598,7 +598,7 @@
    "youtubeChannelId": "UCD4OTQquAFMT8DinS4U9J7A",
    "youtubeVideoId": "SW-yoKVNx3A",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -645,7 +645,7 @@
    "youtubeChannelId": "UCW1sJwBOGgPhSPXJ-6pjF6w",
    "youtubeVideoId": "gmpkYEZjL9E",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5072300",
    "description": {
     "en": "television channel from Rosario, Santa Fe province, Argentina",
@@ -828,7 +828,7 @@
    "youtubeChannelId": "UCRuY8kHZHaiqAAdjcgobsNw",
    "youtubeVideoId": "IaUrPuYqOQQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q44754",
    "description": {
     "en": "province of Argentina",
@@ -948,7 +948,7 @@
    "youtubeChannelId": "UC72ZaBKI-Bo5fjmWEYonhJw",
    "youtubeVideoId": "B6gYkVrYdwg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5637730",
    "description": {
     "en": "Argentine sports TV network",
@@ -1001,7 +1001,7 @@
    "youtubeChannelId": "UCTHaNTsP7hsVgBxARZTuajw",
    "youtubeVideoId": "2rQjlvRkO2E",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1019,7 +1019,7 @@
    "youtubeChannelId": "UC7mJ2EDXFomeDIRFu5FtEbA",
    "youtubeVideoId": "JRugRWshmag",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1055,7 +1055,7 @@
    "youtubeChannelId": "UCWSfXECGo1qK_H7SXRaUSMg",
    "youtubeVideoId": "xbt0EShgHFg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1091,7 +1091,7 @@
    "youtubeChannelId": "UCgn6r0aGRBnEQm02tE_jzbw",
    "youtubeVideoId": "eh9zQnOJoRc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q42912634",
    "description": {
     "en": "Argentine radio station",
@@ -1151,7 +1151,7 @@
    "youtubeChannelId": "UC4u0BhsSi33PS20_1JHiC5A",
    "youtubeVideoId": "7BMUXLixCmE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1323,7 +1323,7 @@
    "youtubeChannelId": "UCz9Z9Qu-eZDkDnQ6lgI1YSQ",
    "youtubeVideoId": "Q5SDtgmIc8U",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1341,7 +1341,7 @@
    "youtubeChannelId": "UCgcUYL6ODQniPuwD4N-Tlvg",
    "youtubeVideoId": "vbQ9oaM8xb4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5961729",
    "description": {
     "en": "Public AM radio station in Buenos Aires",
@@ -1365,7 +1365,7 @@
    "youtubeChannelId": "UCxDteokWBemJvLI_I0VUGdA",
    "youtubeVideoId": "LFQxX1pMVog",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1383,7 +1383,7 @@
    "youtubeChannelId": "UCC1kfsMJko54AqxtcFECt-A",
    "youtubeVideoId": "ISlo5AHa83g",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1399,7 +1399,7 @@
     "es"
    ],
    "youtubeChannelId": "UC2zO2jZCDplwm8SVsXUcxCQ",
-   "youtubeVideoId": "jcdOoNYYUkw",
+   "youtubeVideoId": "3yjzF6xpUCk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5961871",
@@ -1492,7 +1492,7 @@
    "youtubeChannelId": "UC-rI_XNppHJO-Ga4RW_CDKw",
    "youtubeVideoId": "FlNucMalGbI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1549,7 +1549,7 @@
     "es"
    ],
    "youtubeChannelId": "UCTJ0n6Hal7PpHERq4To6iHg",
-   "youtubeVideoId": "lpr1Bb9LyQs",
+   "youtubeVideoId": "JdJIkzF72Rk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q136091881",
@@ -1574,7 +1574,7 @@
    "youtubeChannelId": "UCBRWjgdwXsnWMI9-VKc4hWQ",
    "youtubeVideoId": "H7JaibKPJH8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q136328055",
    "description": {
     "en": "radio station in Argentina",
@@ -1595,7 +1595,7 @@
    "youtubeChannelId": "UCOdvb87kehTSzs1pfVExHwA",
    "youtubeVideoId": "9yZTT0kjRUI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q136099181",
    "description": {
     "en": "Argentine radio station",
@@ -1618,7 +1618,7 @@
    "youtubeChannelId": "UCjeImUhRB1SLqN-svqDRJJw",
    "youtubeVideoId": "oGzvdzMGYjU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
