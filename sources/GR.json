@@ -3,9 +3,9 @@
  "languages": ["el"],
  "defaultTiles": ["open", "enachannelgreece", "besttv", "4etv"],
  "channels": [
-  {"id": "open", "name": "OPEN", "category": "broadcast", "youtubeChannelId": "UCllCEPTcZ_GplDaFsdq_utA", "youtubeVideoId": "8YNNetfENDE", "embeddable": true, "live": true, "liveSince": "2026-12-04T08:13:34Z", "wikidata": "Q19571549"},
-  {"id": "enachannelgreece", "name": "ENA CHANNEL GREECE", "category": "regional", "youtubeChannelId": "UC_E3ROtebnZXH708dOeBgDQ", "youtubeVideoId": "bUx4jIe4p5M", "embeddable": true, "live": true, "liveSince": "2026-12-04T08:16:57Z", "wikidata": "Q22026457"},
+  {"id": "open", "name": "OPEN", "category": "broadcast", "youtubeChannelId": "UCllCEPTcZ_GplDaFsdq_utA", "youtubeVideoId": "8YNNetfENDE", "embeddable": true, "live": false, "wikidata": "Q19571549"},
+  {"id": "enachannelgreece", "name": "ENA CHANNEL GREECE", "category": "regional", "youtubeChannelId": "UC_E3ROtebnZXH708dOeBgDQ", "youtubeVideoId": "bKjfiZ-QyPQ", "embeddable": true, "live": true, "liveSince": "2026-12-04T17:34:16Z", "wikidata": "Q22026457"},
   {"id": "besttv", "name": "BEST TV", "category": "regional", "youtubeChannelId": "UCTVXGD32pMoSWnbRhHAEh6g", "live": false, "wikidata": "Q127123914"},
-  {"id": "4etv", "name": "4E TV", "category": "religious", "youtubeChannelId": "UCme3CT1jvhMFAHDhY589Eyw", "youtubeVideoId": "ZHVYVYSmS50", "embeddable": true, "live": false, "wikidata": "Q4638896"}
+  {"id": "4etv", "name": "4E TV", "category": "religious", "youtubeChannelId": "UCme3CT1jvhMFAHDhY589Eyw", "youtubeVideoId": "MkGsafsToCw", "embeddable": true, "live": true, "liveSince": "2026-12-04T17:46:51Z", "wikidata": "Q4638896"}
  ]
 }

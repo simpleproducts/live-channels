@@ -1,13 +1,11 @@
 {
  "schema": 2,
  "code": "RU",
- "version": 2026120408,
+ "version": 2026120418,
  "defaultTiles": [
   "ru.currenttime",
   "ru.euronewsru",
-  "ru.popularpolitics",
-  "ru.zhivoygvozd",
-  "ru.tvsoyuz"
+  "ru.zhivoygvozd"
  ],
  "channels": [
   {
@@ -128,7 +126,7 @@
    "youtubeChannelId": "UC7Elc-kLydl-NAV4g204pDQ",
    "youtubeVideoId": "McxkpftcoUM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q113048544",
    "description": {
     "en": "Russian-language online media",
@@ -180,7 +178,7 @@
     "ru"
    ],
    "youtubeChannelId": "UCWAIvx2yYLK_xTYD4F2mUNw",
-   "youtubeVideoId": "NrluB1P-wTI",
+   "youtubeVideoId": "to5Hs4roARA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q749928",
@@ -228,7 +226,7 @@
    "youtubeChannelId": "UCmT_7bJwaBtmKqhBpwV6hmA",
    "youtubeVideoId": "aqhU928kGOM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4430446",
    "description": {
     "ru": "Телеканал «Союз» — первый православный телеканал России.",

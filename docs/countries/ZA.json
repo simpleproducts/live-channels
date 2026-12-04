@@ -1,12 +1,11 @@
 {
  "schema": 2,
  "code": "ZA",
- "version": 2026120408,
+ "version": 2026120418,
  "defaultTiles": [
   "za.sabcnews",
   "za.cnbcafrica",
-  "za.radio702",
-  "za.parliament"
+  "za.radio702"
  ],
  "channels": [
   {
@@ -17,7 +16,7 @@
     "en"
    ],
    "youtubeChannelId": "UC8yH-uI81UUtEMDsowQyx1g",
-   "youtubeVideoId": "eTPWRxiHrEg",
+   "youtubeVideoId": "f8TuEW8Pf3Y",
    "embeddable": true,
    "live": true,
    "wikidata": "Q48767445",
@@ -137,7 +136,7 @@
    "youtubeChannelId": "UC-JR9Voq8LwxPCxKwqieRpQ",
    "youtubeVideoId": "fc5Y9__MsHQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2185780",
    "description": {
     "en": "legislative body of South Africa",

@@ -1,10 +1,12 @@
 {
  "schema": 2,
  "code": "RO",
- "version": 2026120408,
+ "version": 2026120418,
  "defaultTiles": [
   "ro.romaniatv",
-  "ro.trinitastv"
+  "ro.adevarul",
+  "ro.trinitastv",
+  "ro.cancan"
  ],
  "channels": [
   {
@@ -115,9 +117,9 @@
     "ro"
    ],
    "youtubeChannelId": "UC7mCSbw-7a7m3U1W0wxy2VA",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "5-s5XwqFdL0",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q426356",
    "description": {
     "en": "Romanian newspaper",
@@ -248,9 +250,9 @@
     "ro"
    ],
    "youtubeChannelId": "UCLvPuOCRIk8-fmUVbGY6K7w",
-   "youtubeVideoId": "wsqxg7gvTdw",
+   "youtubeVideoId": "TspWZGWATRc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q18538556",
    "description": {
     "en": "newspaper"

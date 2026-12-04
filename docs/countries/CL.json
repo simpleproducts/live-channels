@@ -1,16 +1,17 @@
 {
  "schema": 2,
  "code": "CL",
- "version": 2026120408,
+ "version": 2026120418,
  "defaultTiles": [
   "cl.24horas",
-  "cl.chvnoticias",
   "cl.t13",
   "cl.meganoticias",
+  "cl.chvnoticias",
   "cl.senado",
   "cl.cooperativa",
-  "cl.infinita",
-  "cl.tvn"
+  "cl.tvn",
+  "cl.mega",
+  "cl.canal13"
  ],
  "channels": [
   {
@@ -21,7 +22,7 @@
     "es"
    ],
    "youtubeChannelId": "UCkccyEbqhhM3uKOI6Shm-4Q",
-   "youtubeVideoId": "KG0I8rihxTw",
+   "youtubeVideoId": "7aIZ3Jrgask",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -66,7 +67,7 @@
     "es"
    ],
    "youtubeChannelId": "UCRsUoZYC1ULUspipMRnMhwg",
-   "youtubeVideoId": "le1bC1Haq8Y",
+   "youtubeVideoId": "TK8beGgtlf8",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -265,9 +266,9 @@
     "es"
    ],
    "youtubeChannelId": "UCEpId-jtRABuZyX6D2z6FZQ",
-   "youtubeVideoId": "UL9D4EelX9U",
+   "youtubeVideoId": "pqGXf9zPP08",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q597946",
    "description": {
     "en": "Chilean private television network",
@@ -319,9 +320,9 @@
     "es"
    ],
    "youtubeChannelId": "UCd4D3LfXC_9MY2zSv_3gMgw",
-   "youtubeVideoId": "EiBRfKHhq68",
+   "youtubeVideoId": "xeT4zhlG5Fc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q600805",
    "description": {
     "en": "Chilean media network",
@@ -373,9 +374,9 @@
     "es"
    ],
    "youtubeChannelId": "UCZnboDa_k5jxFCGp6jVhpUQ",
-   "youtubeVideoId": "-GOuDV8ZyBw",
+   "youtubeVideoId": "quT_eVR4i-I",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3547157",
    "description": {
     "en": "Chilean television channel, formerly known as UCV Televisión",
@@ -525,9 +526,9 @@
     "es"
    ],
    "youtubeChannelId": "UCczkrFICr0xEgDsk51zZojA",
-   "youtubeVideoId": "IcvG3Oe7q0Y",
+   "youtubeVideoId": "Hc-9jqVloSg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5653556",
    "description": {
     "en": "radio station in Chile",
@@ -606,7 +607,7 @@
     "es"
    ],
    "youtubeChannelId": "UCqRSHnlmSRcHEnr0TjmmKow",
-   "youtubeVideoId": "nwRRTEA1x98",
+   "youtubeVideoId": "7qjSfSPxQA8",
    "embeddable": true,
    "live": true,
    "wikidata": null,

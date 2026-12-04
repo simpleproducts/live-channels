@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "KR",
- "version": 2026120408,
+ "version": 2026120418,
  "defaultTiles": [
   "kr.ytn",
   "kr.yonhap",
@@ -9,9 +9,9 @@
   "kr.kbs",
   "kr.sbs",
   "kr.jtbc",
-  "kr.channela",
   "kr.tvchosun",
-  "kr.mbn"
+  "kr.mbn",
+  "kr.wowtv"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "ko"
    ],
    "youtubeChannelId": "UChlgI3UHCOnwUGzWzbJ3H5w",
-   "youtubeVideoId": "e7yOTqrGd38",
+   "youtubeVideoId": "k-Fb51FWsGs",
    "embeddable": true,
    "live": true,
    "wikidata": "Q487590",
@@ -59,7 +59,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCTHCOPwqNfZ0uiKOvFyhGwg",
-   "youtubeVideoId": "azLZPJ0Kez0",
+   "youtubeVideoId": "I1zlXjK2hYU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16162835",
@@ -127,7 +127,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCcQTRi69dsVYHN3exePtZ1A",
-   "youtubeVideoId": "4buLLOL3wRg",
+   "youtubeVideoId": "xz1UNxd8m3E",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -145,7 +145,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCkinYTS9IHqOEwR1Sze2JTw",
-   "youtubeVideoId": "6pxDUkrC_8c",
+   "youtubeVideoId": "QvvuYp9HlgQ",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -163,7 +163,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCsU-I-vHLiaMfV_ceaYz5rQ",
-   "youtubeVideoId": "eGvfwV6-BGw",
+   "youtubeVideoId": "PBEdUyclNLM",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -183,7 +183,7 @@
    "youtubeChannelId": "UCfq4V1DAuaojnr2ryvWNysw",
    "youtubeVideoId": "eWCVyhyidxs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q492438",
    "description": {
     "en": "South Korean TV channel",
@@ -226,7 +226,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCWlV3Lz_55UaX4JsMj-z__Q",
-   "youtubeVideoId": "2gH1eGWEwVA",
+   "youtubeVideoId": "XwKe1B0_Ob0",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -244,7 +244,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCG9aFJTZ-lMCHAiO1KJsirg",
-   "youtubeVideoId": "vf7k00uquRw",
+   "youtubeVideoId": "7DVVxTpCPh8",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -264,7 +264,7 @@
    "youtubeChannelId": "UCzznO4xSV8BKnUBPyswtCUw",
    "youtubeVideoId": "YZf1sbge3Ek",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -648,7 +648,7 @@
    "youtubeChannelId": "UCV5FUnJ-dcymMrHINxrH1mA",
    "youtubeVideoId": "eycoqbkTo1k",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5208189",
    "description": {
     "en": "television station in Daegu, South Korea",
@@ -777,7 +777,7 @@
    "youtubeChannelId": "UCRvrYUbatHPDc-snY-jCG0A",
    "youtubeVideoId": "kk3vGJffNGY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1576864",
    "description": {
     "en": "TV and radio station in South Korea",
@@ -1074,7 +1074,7 @@
    "youtubeChannelId": "UC_kyhuCGhgbur6g7NJ_Nrqw",
    "youtubeVideoId": "3Q1CX4OobvQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q12596397",
    "description": {
     "en": "South Korean TV station",
@@ -1122,7 +1122,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCMLJc_D3jgFcS_48G7i4V0A",
-   "youtubeVideoId": "87cklGQYrUk",
+   "youtubeVideoId": "TRtypsBmt10",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -1399,9 +1399,9 @@
     "ko"
    ],
    "youtubeChannelId": "UCZdBJIbJz0P9xyFipgOj1fA",
-   "youtubeVideoId": "oxEoNJNw--k",
+   "youtubeVideoId": "ii_mOEELxz4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

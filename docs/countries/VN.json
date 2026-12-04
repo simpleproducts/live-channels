@@ -1,12 +1,10 @@
 {
  "schema": 2,
  "code": "VN",
- "version": 2026120408,
+ "version": 2026120418,
  "defaultTiles": [
   "vn.antv",
-  "vn.tuoitre",
-  "vn.baotienphongnews",
-  "vn.htvthethao"
+  "vn.baotienphongnews"
  ],
  "channels": [
   {
@@ -17,7 +15,7 @@
     "vi"
    ],
    "youtubeChannelId": "UCIg56SgvoZF8Qg0Jx_gh6Pg",
-   "youtubeVideoId": "SKKuYveGw0M",
+   "youtubeVideoId": "gMSt7BAO5Gk",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -88,7 +86,7 @@
    "youtubeChannelId": "UC47WI-kZXFf0H_f7pvaNCEQ",
    "youtubeVideoId": "04ZZO_Vkg84",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7853413",
    "description": {
     "en": "daily newspaper in Vietnam",
@@ -377,7 +375,7 @@
    "youtubeChannelId": "UC_OBG47Y3PswSHnMWSlrgZA",
    "youtubeVideoId": "5_g3Xl5h6IE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q16480856",
    "description": {
     "en": "Vietnamese television channel",

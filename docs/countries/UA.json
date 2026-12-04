@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "UA",
- "version": 2026120408,
+ "version": 2026120418,
  "defaultTiles": [
   "ua.suspilne",
   "ua.espreso",
@@ -9,9 +9,9 @@
   "ua.united24",
   "ua.tv",
   "ua.tsn",
+  "ua.faktyictv",
   "ua.kyiv24",
-  "ua.pryamiy",
-  "ua.24kanal"
+  "ua.pryamiy"
  ],
  "channels": [
   {
@@ -45,7 +45,7 @@
     "uk"
    ],
    "youtubeChannelId": "UCXoJ8kY9zpLBEz-8saaT3ew",
-   "youtubeVideoId": "nNqpO074u-0",
+   "youtubeVideoId": "k0xKAEmFhlw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4449066",
@@ -77,9 +77,9 @@
     "uk"
    ],
    "youtubeChannelId": "UCG26bSkEjJc7SqGsxoHNnbA",
-   "youtubeVideoId": "ZLy02bBldUc",
+   "youtubeVideoId": "dB4IQgJx6EY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4041002",
    "description": {
     "en": "Ukrainian broadcast television network",
@@ -163,7 +163,7 @@
     "ru"
    ],
    "youtubeChannelId": "UCt3igz3aIXfS108KV_jZsMA",
-   "youtubeVideoId": "KlleUajjaPg",
+   "youtubeVideoId": "3OejmTzPHXU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q27638992",
@@ -253,7 +253,7 @@
    "youtubeChannelId": "UCEC4D0dTTJr_EEnEJz15hnQ",
    "youtubeVideoId": "AkQXwa-hS3M",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4030314",
    "description": {
     "en": "Ukrainian 24-hour news TV channel",
@@ -340,7 +340,7 @@
    "youtubeChannelId": "UCEduOt4TK8TtOaznB45TrhA",
    "youtubeVideoId": "vP-Ojf3vuRw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q115118046",
    "description": {
     "en": "Ukrainian information channel",
@@ -475,7 +475,7 @@
    "youtubeChannelId": "UC97O_ce8Rm7rE0hjE82joaA",
    "youtubeVideoId": "rffzwdYhRhM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4329488",
    "description": {
     "en": "leading Ukrainian online news and media platform covering politics, economy, entertainment, sports, and lifestyle.",
@@ -877,7 +877,7 @@
    "youtubeChannelId": "UCVoPOHZYyNUr1GiVnRVm2ig",
    "youtubeVideoId": "O5D66r1VXl0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q50398001",
    "description": {
     "en": "radio station in Ukraine",

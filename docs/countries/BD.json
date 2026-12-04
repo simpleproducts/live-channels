@@ -1,14 +1,14 @@
 {
  "schema": 2,
  "code": "BD",
- "version": 2026120408,
+ "version": 2026120418,
  "defaultTiles": [
   "bd.atnnews",
   "bd.jamunatv",
   "bd.channel24",
   "bd.ekhontv",
   "bd.somoytv",
-  "bd.nagoriktv"
+  "bd.bangladeshtelevision"
  ],
  "channels": [
   {
@@ -452,7 +452,7 @@
    "youtubeChannelId": "UCig6MgICx3g8p3IHZM45oEA",
    "youtubeVideoId": "elf00vaCjqM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q61361818",
    "description": {
     "en": "Bangladeshi TV channel"
@@ -472,9 +472,9 @@
     "bn"
    ],
    "youtubeChannelId": "UClzwimpLoZu9us9MwalLbtA",
-   "youtubeVideoId": "1x4X4imffxI",
+   "youtubeVideoId": "DB0R5LfnJQ8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3348663",
    "description": {
     "en": "National Television channel of Bangladesh",

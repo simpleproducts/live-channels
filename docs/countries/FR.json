@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "FR",
- "version": 2026120408,
+ "version": 2026120418,
  "defaultTiles": [
   "fr.france24",
   "fr.franceinfo",
   "fr.bfmtv",
   "fr.euronewsfr",
-  "fr.laprovence",
-  "fr.afp",
+  "fr.tv5monde",
   "fr.france24en",
   "fr.euronews",
-  "fr.france24es"
+  "fr.france24es",
+  "fr.france24ar"
  ],
  "channels": [
   {
@@ -440,9 +440,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCzKH70qfN_yuXq3s91fdwmg",
-   "youtubeVideoId": "hqwWfufTTQE",
+   "youtubeVideoId": "GKQB1Se6k18",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2138163",
    "description": {
     "en": "French-speaking television network",
@@ -497,7 +497,7 @@
    "youtubeChannelId": "UC2i-BljAg1w_MMMA1JuFm7w",
    "youtubeVideoId": "rf2sCFswuH4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1799045",
    "description": {
     "en": "French newspaper belonging to CMA CGM",
@@ -536,7 +536,7 @@
    "youtubeChannelId": "UCckz6n8QccTd6K_xdwKqa0A",
    "youtubeVideoId": "MK-df0lK0JA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q40464",
    "description": {
     "en": "international news agency headquartered in Paris",
@@ -676,9 +676,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCafjyDNKyp3_gpiFgU42Slg",
-   "youtubeVideoId": "5ONMskz4FPY",
+   "youtubeVideoId": "JXzNA_4sX1Y",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2935872",
    "description": {
     "fr": "chaîne de télévision généraliste française"
@@ -745,7 +745,7 @@
    "youtubeChannelId": "UCnflyRN1KOXDp6VM-_EZJgw",
    "youtubeVideoId": "MTicXKGiLkg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -808,9 +808,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCR5V8BTvlkyYtw6T_9swNEw",
-   "youtubeVideoId": "TBkMGGlO5qc",
+   "youtubeVideoId": "ybjGoWJezpk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3415245",
    "description": {
     "en": "French sports news publisher",
@@ -1008,7 +1008,7 @@
    "youtubeChannelId": "UCIA3flGw7EPkw9c7S-qGjbQ",
    "youtubeVideoId": "VMReCIy029g",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2209224",
    "description": {
     "en": "French radio station and cultural associative union",
@@ -1066,9 +1066,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCg0L6cPMNLv1gjsyzYqMG7g",
-   "youtubeVideoId": "QPiKzNLbQ38",
+   "youtubeVideoId": "7x4fKZo2IQk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q539409",
    "description": {
     "en": "French catholic TV channel",
