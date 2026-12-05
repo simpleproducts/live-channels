@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026120418,
+ "version": 2026120501,
  "defaultTiles": [
   "gb.bbcnews",
   "gb.gbnews",
   "gb.talktv",
-  "gb.skynews",
   "gb.reuters",
   "gb.thesun",
   "gb.bbcnewsarabic",
   "gb.alhiwartv",
-  "gb.timesradio"
+  "gb.timesradio",
+  "gb.babytvnurseryrhymescarto"
  ],
  "channels": [
   {
@@ -24,7 +24,7 @@
    "youtubeChannelId": "UCoMdktPbSTixAyNGwb-UYkQ",
    "youtubeVideoId": "sui3El2CJLU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q217228",
    "description": {
     "en": "British 24-hour television news channel",
@@ -172,7 +172,7 @@
     "en"
    ],
    "youtubeChannelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-   "youtubeVideoId": "O-HwBBhpeHw",
+   "youtubeVideoId": "XFwzwbgtO5o",
    "embeddable": true,
    "live": true,
    "wikidata": "Q130879",
@@ -502,7 +502,7 @@
     "en"
    ],
    "youtubeChannelId": "UCIzXayRP7-P0ANpq-nD-h5g",
-   "youtubeVideoId": "DFD65fQmUGM",
+   "youtubeVideoId": "t-uUMSir5dw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q208875",

@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026120418,
+ "version": 2026120501,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
   "mx.adnnoticias",
+  "mx.sinembargoalaire",
   "mx.multimedios",
   "mx.canalonce",
   "mx.distritocomedia",
-  "mx.canal14",
-  "mx.imagentv",
-  "mx.canalcongreso"
+  "mx.canalcongreso",
+  "mx.radioformula"
  ],
  "channels": [
   {
@@ -254,9 +254,9 @@
     "es"
    ],
    "youtubeChannelId": "UCt7k7y_xTkkc1Jeh7cdAjDQ",
-   "youtubeVideoId": "vwqQSI9tE98",
+   "youtubeVideoId": "HlpCJKkc2n0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q111978975",
    "description": {
     "en": "Mexican news publisher",
@@ -353,7 +353,7 @@
    "youtubeChannelId": "UCvKhnicGlLpJWfgAcmX8zXQ",
    "youtubeVideoId": "QkRXU0AGQ8Q",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q15623489",
    "description": {
     "en": "Mexican public TV network",
@@ -378,7 +378,7 @@
    "youtubeChannelId": "UCl5JKSQsl-_WSU1rz7_BCJA",
    "youtubeVideoId": "lizdrkDnRh0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q27031787",
    "description": {
     "en": "Mexican television network",
@@ -569,7 +569,7 @@
     "es"
    ],
    "youtubeChannelId": "UC0qf7R7Vq3H8JSNYfIs3uKg",
-   "youtubeVideoId": "EJiwloS_IBM",
+   "youtubeVideoId": "Udx94gZ_tBQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5746883",
@@ -616,7 +616,7 @@
     "es"
    ],
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
-   "youtubeVideoId": "RdsvM9gMT_0",
+   "youtubeVideoId": "eCIA54OaDCU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q20847624",
@@ -641,7 +641,7 @@
     "es"
    ],
    "youtubeChannelId": "UCvBOzeIHYAxyucUBGxGlYWw",
-   "youtubeVideoId": "iMi2qeowCkM",
+   "youtubeVideoId": "PmYv3b9vAbU",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -697,7 +697,7 @@
    "youtubeChannelId": "UC2Rzh4jFfYnk2VkUSDwCpyA",
    "youtubeVideoId": "CqsN9thkTDE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

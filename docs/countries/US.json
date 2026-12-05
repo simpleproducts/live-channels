@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026120418,
+ "version": 2026120501,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
@@ -10,8 +10,8 @@
   "us.foxnews",
   "us.salemnewschannel",
   "us.cbsnews",
-  "us.livenow",
-  "us.scripps"
+  "us.nbcnews",
+  "us.livenow"
  ],
  "channels": [
   {
@@ -189,9 +189,9 @@
     "en"
    ],
    "youtubeChannelId": "UCeY0bbntWzzVIaj2z3QigXg",
-   "youtubeVideoId": "AThsrfhRVJg",
+   "youtubeVideoId": "Vu99hRZoRQo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2877626",
    "description": {
     "en": "news division of NBC",
@@ -293,7 +293,7 @@
    "youtubeChannelId": "UCTln5ss6h6L_xNfMeujfPbg",
    "youtubeVideoId": "0ZxU1pP-3vU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q16957649",
    "description": {
     "en": "United States news network",
@@ -429,9 +429,9 @@
     "en"
    ],
    "youtubeChannelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-   "youtubeVideoId": "GPisnDUW1Yo",
+   "youtubeVideoId": "x0-KX0k0SCk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7118447",
    "description": {
     "en": "daily public television news program in the United States",
@@ -493,7 +493,7 @@
    "youtubeChannelId": "UC52X5wxOL_s5yw0dQk7NtgA",
    "youtubeVideoId": "1wjlJqF8XK0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q40469",
    "description": {
     "en": "American not-for-profit news agency",
@@ -659,9 +659,9 @@
     "en"
    ],
    "youtubeChannelId": "UCPWXiRWZ29zrxPFIQT7eHSA",
-   "youtubeVideoId": "04rjo-iZ_uE",
+   "youtubeVideoId": "hDoFjNKZGS0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7739683",
    "description": {
     "en": "newspaper in Washington, D.C.",
@@ -781,7 +781,7 @@
     "en"
    ],
    "youtubeChannelId": "UC8Ioh4atNDO5a0Vy2qFmauQ",
-   "youtubeVideoId": "JQF4cLmAbUo",
+   "youtubeVideoId": "5sB5VhPctZo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1334450",
@@ -1017,9 +1017,9 @@
     "en"
    ],
    "youtubeChannelId": "UC8BxSGcBKriJvoeyKOnJ6tA",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "Jes1vEhTxsI",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q255700",
    "description": {
     "en": "American newspaper",
@@ -1142,9 +1142,9 @@
     "en"
    ],
    "youtubeChannelId": "UCNbIDJNNgaRrXOD7VllIMRQ",
-   "youtubeVideoId": "XliHqfyxhrI",
+   "youtubeVideoId": "bFJky4L4A-w",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q17107494",
    "description": {
     "en": "American television news channel",
@@ -1210,7 +1210,7 @@
     "en"
    ],
    "youtubeChannelId": "UCMGZ8pfQHgZ6Yj0-92PMENg",
-   "youtubeVideoId": "ba__jYFE66o",
+   "youtubeVideoId": "IVVOWQjdvM4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q111426457",
@@ -1612,7 +1612,7 @@
    "youtubeChannelId": "UCx_SjDi4CS5ALkWCS9ffldQ",
    "youtubeVideoId": "_vYB60L591E",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3564675",
    "description": {
     "en": "PBS member television station in Boston",
@@ -1720,7 +1720,7 @@
    "youtubeChannelId": "UC8Tm7Xuz8QekHzjsDxgFNnw",
    "youtubeVideoId": "Tk2wMhZJPqg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3564700",
    "description": {
     "en": "ABC television affiliate in Milwaukee",
@@ -1844,6 +1844,40 @@
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Iowa_PBS_2020.svg?width=256",
    "website": "http://site.iptv.org/",
    "city": "Iowa"
+  },
+  {
+   "id": "us.fox5newyork",
+   "name": "FOX 5 New York",
+   "category": "regional",
+   "languages": [
+    "en"
+   ],
+   "youtubeChannelId": "UCIjSUWHWp6KohfnR5OQTXnQ",
+   "youtubeVideoId": "sEIUb8Krlc0",
+   "embeddable": true,
+   "live": true,
+   "wikidata": "Q1540364",
+   "description": {
+    "en": "Fox flagship television station in New York City",
+    "es": "estación de la cadena FOX en la Ciudad de Nueva York, Nueva York",
+    "ja": "Fox社の旗艦テレビ局（ニューヨーク市）",
+    "fr": "station de télévision à New York affiliée au réseau Fox",
+    "pt-BR": "emissora de televisão estadunidense de Nova Iorque, NY, Estados Unidos",
+    "id": "WNYW, saluran 5, adalah stasiun televisi flagship dari jaringan televisi Amerika Serikat Fox Broadcasting Company, yang berlokasi di New York City.",
+    "de": "amerikanischer Fernsehsender"
+   },
+   "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/WNYW",
+    "es": "https://es.wikipedia.org/wiki/WNYW",
+    "ja": "https://ja.wikipedia.org/wiki/WNYW",
+    "fr": "https://fr.wikipedia.org/wiki/WNYW",
+    "pt-BR": "https://pt.wikipedia.org/wiki/WNYW",
+    "id": "https://id.wikipedia.org/wiki/WNYW",
+    "de": "https://de.wikipedia.org/wiki/WNYW"
+   },
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Fts-new-york-a.svg?width=256",
+   "website": "https://www.fox5ny.com/",
+   "city": "New York City"
   },
   {
    "id": "us.kvue",
@@ -2049,7 +2083,7 @@
    "youtubeChannelId": "UCNXjJ4Igw2Ir8774eBNb4yA",
    "youtubeVideoId": "AuARCbOSTtw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6336552",
    "description": {
     "en": "CBS television affiliate in Jefferson City, Missouri, United States",
@@ -2542,9 +2576,9 @@
     "en"
    ],
    "youtubeChannelId": "UCqdOvfSmM2NKRNE0FSbATuw",
-   "youtubeVideoId": "ks6i5yyvWP8",
+   "youtubeVideoId": "-M5BR3cejw0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7956506",
    "description": {
     "en": "Fox-owned television station in Philadelphia, Pennsylvania",
@@ -2832,9 +2866,9 @@
     "en"
    ],
    "youtubeChannelId": "UCb--64Gl51jIEVE-GLDAVTg",
-   "youtubeVideoId": "E9yi0cu2_gE",
+   "youtubeVideoId": "awIWGTspA4E",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1022311",
    "description": {
     "en": "American television channel",
@@ -2886,9 +2920,9 @@
     "en"
    ],
    "youtubeChannelId": "UCYxRlFDqcWM4y7FfpiAN3KQ",
-   "youtubeVideoId": "ZpJlociXFyM",
+   "youtubeVideoId": "kHulCIchhr8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q35525",
    "description": {
     "en": "official residence and office of the President of the United States",
@@ -3267,7 +3301,7 @@
    "youtubeChannelId": "UC_MJPm4CvGV9PMV5QA8HlpQ",
    "youtubeVideoId": "jRUqrQof-yg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q125107089",
    "description": {},
    "wikipedia": {},
@@ -3329,9 +3363,9 @@
     "en"
    ],
    "youtubeChannelId": "UC57YZqlPU8c3wQWLvncjzqQ",
-   "youtubeVideoId": "BU2Jydoq9ak",
+   "youtubeVideoId": "8hT3CuMv2mQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7310975",
    "description": {
     "en": "Catholic talk radio network in the United States"
@@ -3724,7 +3758,7 @@
    "youtubeChannelId": "UCo5E9pEhK_9kWG7-5HHcyRg",
    "youtubeVideoId": "qPsWB7PaHWo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q60656247",
    "description": {
     "en": "American digital broadcast television network",

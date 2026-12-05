@@ -1,9 +1,10 @@
 {
  "schema": 2,
  "code": "CH",
- "version": 2026120418,
+ "version": 2026120501,
  "defaultTiles": [
-  "ch.kontrafunkdiestimmederve"
+  "ch.20minuten",
+  "ch.bundesrat"
  ],
  "channels": [
   {
@@ -53,7 +54,7 @@
    "youtubeChannelId": "UCyH9w3VhfZPdjH28VFeoHUA",
    "youtubeVideoId": "_YRbNSI--VE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q129530014",
    "description": {
     "de": "deutschsprachiger Internet-Radiosender mit Sitz in Steckborn in der Schweiz"

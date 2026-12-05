@@ -4,14 +4,14 @@
  "defaultTiles": ["ytn", "yonhap", "mbc", "kbs", "sbs", "jtbc", "channela", "tvchosun", "mbn"],
  "channels": [
   {"id": "ytn", "name": "YTN", "category": "news", "youtubeChannelId": "UChlgI3UHCOnwUGzWzbJ3H5w", "youtubeVideoId": "k-Fb51FWsGs", "embeddable": true, "live": true, "liveSince": "2026-12-04T13:00:27Z"},
-  {"id": "yonhap", "name": "연합뉴스TV", "category": "news", "youtubeChannelId": "UCTHCOPwqNfZ0uiKOvFyhGwg", "youtubeVideoId": "I1zlXjK2hYU", "embeddable": true, "live": true, "liveSince": "2026-12-04T13:37:57Z"},
-  {"id": "mbc", "name": "MBCNEWS", "category": "news", "youtubeChannelId": "UCF4Wxdo3inmxP-Y59wXDsFw", "youtubeVideoId": "zP0HEA-51cM", "embeddable": true, "live": true, "liveSince": "2026-12-04T07:16:56Z"},
+  {"id": "yonhap", "name": "연합뉴스TV", "category": "news", "youtubeChannelId": "UCTHCOPwqNfZ0uiKOvFyhGwg", "youtubeVideoId": "IdlS7otApog", "embeddable": true, "live": true, "liveSince": "2026-12-05T00:23:41Z"},
+  {"id": "mbc", "name": "MBCNEWS", "category": "news", "youtubeChannelId": "UCF4Wxdo3inmxP-Y59wXDsFw", "youtubeVideoId": "isgV4wvdsOc", "embeddable": true, "live": true, "liveSince": "2026-12-05T00:36:28Z"},
   {"id": "kbs", "name": "KBS News", "category": "news", "youtubeChannelId": "UCcQTRi69dsVYHN3exePtZ1A", "youtubeVideoId": "xz1UNxd8m3E", "embeddable": true, "live": true, "liveSince": "2026-12-04T15:00:52Z"},
   {"id": "sbs", "name": "SBS 뉴스", "category": "news", "youtubeChannelId": "UCkinYTS9IHqOEwR1Sze2JTw", "youtubeVideoId": "QvvuYp9HlgQ", "embeddable": true, "live": true, "liveSince": "2026-12-04T12:36:53Z"},
   {"id": "jtbc", "name": "JTBC News", "category": "news", "youtubeChannelId": "UCsU-I-vHLiaMfV_ceaYz5rQ", "youtubeVideoId": "PBEdUyclNLM", "embeddable": true, "live": true, "liveSince": "2026-12-04T11:41:50Z"},
-  {"id": "channela", "name": "채널A 뉴스", "category": "news", "youtubeChannelId": "UCfq4V1DAuaojnr2ryvWNysw", "youtubeVideoId": "eWCVyhyidxs", "embeddable": true, "live": false},
-  {"id": "tvchosun", "name": "TV CHOSUN NEWS", "category": "news", "youtubeChannelId": "UCWlV3Lz_55UaX4JsMj-z__Q", "youtubeVideoId": "XwKe1B0_Ob0", "embeddable": true, "live": true, "liveSince": "2026-12-04T12:34:34Z"},
-  {"id": "mbn", "name": "MBN News", "category": "news", "youtubeChannelId": "UCG9aFJTZ-lMCHAiO1KJsirg", "youtubeVideoId": "7DVVxTpCPh8", "embeddable": true, "live": true, "liveSince": "2026-12-04T06:40:25Z"},
+  {"id": "channela", "name": "채널A 뉴스", "category": "news", "youtubeChannelId": "UCfq4V1DAuaojnr2ryvWNysw", "youtubeVideoId": "E2DdmKPHwsU", "embeddable": true, "live": true, "liveSince": "2026-12-05T00:35:33Z"},
+  {"id": "tvchosun", "name": "TV CHOSUN NEWS", "category": "news", "youtubeChannelId": "UCWlV3Lz_55UaX4JsMj-z__Q", "youtubeVideoId": "4SB3A-eADDo", "embeddable": true, "live": true, "liveSince": "2026-12-05T00:54:40Z"},
+  {"id": "mbn", "name": "MBN News", "category": "news", "youtubeChannelId": "UCG9aFJTZ-lMCHAiO1KJsirg", "youtubeVideoId": "7DVVxTpCPh8", "embeddable": true, "live": false},
   {"id": "arirang", "name": "Arirang TV", "category": "news", "youtubeChannelId": "UCzznO4xSV8BKnUBPyswtCUw", "youtubeVideoId": "YZf1sbge3Ek", "embeddable": true, "live": false, "languages": ["en"]},
   {"id": "yonhapnews", "name": "연합뉴스 Yonhapnews", "category": "news", "youtubeChannelId": "UCj3_t5p4L4aFsvdW3uHjnnw", "live": false},
   {"id": "tv", "name": "경향TV", "category": "news", "youtubeChannelId": "UCHXvjavEtkPFJCfGlm0wTXw", "live": false, "wikidata": "Q497170"},
@@ -24,7 +24,7 @@
   {"id": "seouleconomy", "name": "Seoul Economic TV", "category": "economy", "youtubeChannelId": "UC3p-0EWA8OXko2EUDUXAy5w", "youtubeVideoId": "ciA-0rInLwQ", "embeddable": true, "live": true, "liveSince": "2026-08-10T04:02:46Z"},
   {"id": "edaily", "name": "Edaily TV", "category": "economy", "youtubeChannelId": "UC8Sv6O3Ux8ePVqorx8aOBMg", "youtubeVideoId": "5cFoz90FUMk", "embeddable": true, "live": true, "liveSince": "2024-04-30T03:57:04Z"},
   {"id": "mtn", "name": "MTN Money Today", "category": "economy", "youtubeChannelId": "UClErHbdZKUnD1NyIUeQWvuQ", "youtubeVideoId": "12VFt4XHSjE", "embeddable": true, "live": true, "liveSince": "2026-11-09T12:29:41Z"},
-  {"id": "knn", "name": "KNN News (Busan)", "category": "regional", "youtubeChannelId": "UC1ifSsWUG241rRfK0ezYCgA", "youtubeVideoId": "Vdm8THj2vPM", "embeddable": true, "live": true, "liveSince": "2026-12-04T07:29:03Z"},
+  {"id": "knn", "name": "KNN News (Busan)", "category": "regional", "youtubeChannelId": "UC1ifSsWUG241rRfK0ezYCgA", "youtubeVideoId": "Y8Dl5_rsx90", "embeddable": true, "live": true, "liveSince": "2026-12-05T00:27:55Z"},
   {"id": "tbc", "name": "TBC News (Daegu)", "category": "regional", "youtubeChannelId": "UCREjdu30qQ0Mfrbz9t-gt9A", "youtubeVideoId": "d365opKec1M", "embeddable": true, "live": true, "liveSince": "2026-12-01T11:04:11Z"},
   {"id": "gwangjumbc", "name": "Gwangju MBC News", "category": "regional", "youtubeChannelId": "UCr0LBUePUC5XnejgV4JmboA", "youtubeVideoId": "aBacoKyfaJQ", "embeddable": true, "live": false},
   {"id": "tbc2", "name": "TBC", "category": "regional", "youtubeChannelId": "UCV5FUnJ-dcymMrHINxrH1mA", "youtubeVideoId": "eycoqbkTo1k", "embeddable": true, "live": false, "wikidata": "Q5208189"},
@@ -53,6 +53,6 @@
   {"id": "bbs", "name": "BBS 불교방송", "category": "religious", "youtubeChannelId": "UC3d8VqSnGnMofo35EM_fIVQ", "live": false, "wikidata": "Q11246661"},
   {"id": "arirangtv", "name": "Arirang TV", "category": "culture", "youtubeChannelId": "UC-PHIZjV-oX8H7zD1cCN2NQ", "youtubeVideoId": "hvVlyZ5GiE8", "embeddable": true, "live": true, "liveSince": "2026-07-10T02:56:12Z", "languages": ["en"]},
   {"id": "kbsworld", "name": "KBS WORLD TV", "category": "entertainment", "youtubeChannelId": "UC5BMQOsAB8hKUyHu9KI6yig", "youtubeVideoId": "-rleEnGt__s", "embeddable": true, "live": true, "liveSince": "2026-11-12T08:54:55Z"},
-  {"id": "ytnscience", "name": "YTN Science", "category": "culture", "youtubeChannelId": "UCZdBJIbJz0P9xyFipgOj1fA", "youtubeVideoId": "ii_mOEELxz4", "embeddable": true, "live": true, "liveSince": "2026-12-04T08:43:22Z"}
+  {"id": "ytnscience", "name": "YTN Science", "category": "culture", "youtubeChannelId": "UCZdBJIbJz0P9xyFipgOj1fA", "youtubeVideoId": "kPwt4DFEG3c", "embeddable": true, "live": true, "liveSince": "2026-12-05T00:44:35Z"}
  ]
 }

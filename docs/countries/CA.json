@@ -1,11 +1,10 @@
 {
  "schema": 2,
  "code": "CA",
- "version": 2026120418,
+ "version": 2026120501,
  "defaultTiles": [
   "ca.cbcnews",
   "ca.theweathernetwork",
-  "ca.aptnnews",
   "ca.lovenature"
  ],
  "channels": [
@@ -292,7 +291,7 @@
    "youtubeChannelId": "UCA-IcIBtmwCirNr1f-n_SRA",
    "youtubeVideoId": "QyUytsFe4ns",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2819340",
    "description": {
     "en": "Canadian national news program focusing on aboriginal issues",

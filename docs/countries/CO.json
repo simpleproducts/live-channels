@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2026120418,
+ "version": 2026120501,
  "defaultTiles": [
   "co.ntn24",
   "co.noticiascaracol",
   "co.noticiasrcn",
   "co.eltiempo",
+  "co.canal1",
+  "co.rtvc",
   "co.caracoltv",
   "co.citytv",
-  "co.rcnradio",
-  "co.bluradio",
-  "co.caracolradio"
+  "co.rcnradio"
  ],
  "channels": [
   {
@@ -128,9 +128,9 @@
     "es"
    ],
    "youtubeChannelId": "UCFL53cSDsmpEinezLSleHBA",
-   "youtubeVideoId": "BSBVCW_DKC0",
+   "youtubeVideoId": "xBzQEE1zYEU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -146,9 +146,9 @@
     "es"
    ],
    "youtubeChannelId": "UCykAfJIwT4VSQDFdRrZ1DXA",
-   "youtubeVideoId": "wUlRpQ3tUho",
+   "youtubeVideoId": "zc1k8vcQTio",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -285,9 +285,9 @@
     "es"
    ],
    "youtubeChannelId": "UCwZjVanaSg019RVQea9V1kw",
-   "youtubeVideoId": "iBlX59d2cWA",
+   "youtubeVideoId": "N82wKLOak5E",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2753712",
    "description": {
     "en": "Colombian TV channel",
@@ -365,9 +365,9 @@
     "es"
    ],
    "youtubeChannelId": "UC6bwdK-GgRTE1C4Sc9Pe3kg",
-   "youtubeVideoId": "K857PGBvLUc",
+   "youtubeVideoId": "BRGIkT3UVQI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -552,7 +552,7 @@
     "es"
    ],
    "youtubeChannelId": "UCNAJlRrXYFi8jo889TbxPiw",
-   "youtubeVideoId": "rPlDlgUYits",
+   "youtubeVideoId": "QQEFHYrTQhA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4382447",
@@ -581,7 +581,7 @@
     "es"
    ],
    "youtubeChannelId": "UC6GkkHjigCzoVgvtYg8UB9g",
-   "youtubeVideoId": "YHLd4m334b8",
+   "youtubeVideoId": "UjHMN0-ckxI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2840179",
@@ -606,9 +606,9 @@
     "es"
    ],
    "youtubeChannelId": "UCb3zBdj2HbRQBR4-A4AQ91A",
-   "youtubeVideoId": "6DsoMRyYnSI",
+   "youtubeVideoId": "ssexGXbniUw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5843056",
    "description": {
     "en": "public radio network in Columbia",
@@ -667,7 +667,7 @@
     "es"
    ],
    "youtubeChannelId": "UCFQhKIlC4_KtYmZYo2ZfQCQ",
-   "youtubeVideoId": "9O_GOuXLNkw",
+   "youtubeVideoId": "tfENsQ7f1AQ",
    "embeddable": true,
    "live": true,
    "wikidata": null,

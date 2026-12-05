@@ -1,13 +1,15 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026120418,
+ "version": 2026120501,
  "defaultTiles": [
   "ph.untv",
-  "ph.abscbn",
   "ph.gma",
+  "ph.dzxlnews",
   "ph.dzrh",
-  "ph.loveradio"
+  "ph.onesports",
+  "ph.dyvlaksyonradyo819khz",
+  "ph.dzrj810amradyobandido"
  ],
  "channels": [
   {
@@ -21,7 +23,7 @@
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
    "youtubeVideoId": "g6o5Xe1LCcY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4261635",
    "description": {
     "en": "cable news TV channel of ABS-CBN Corporation",
@@ -283,9 +285,9 @@
     "en"
    ],
    "youtubeChannelId": "UC0x58b8W1OdhFcr3RJmJbmg",
-   "youtubeVideoId": "kfCFL1YSUqI",
+   "youtubeVideoId": "R4CCXIt0FEc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3551666",
    "description": {
     "en": "radio station in Mega Manila",
@@ -555,9 +557,9 @@
     "en"
    ],
    "youtubeChannelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
-   "youtubeVideoId": "qDoVsf_Prlo",
+   "youtubeVideoId": "AxL0-JcPQcM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q60769590",
    "description": {
     "en": "Philippine sports television network",
@@ -639,7 +641,7 @@
    "youtubeChannelId": "UC934DvzBQQnB5qBJpc50obg",
    "youtubeVideoId": "WnRnv7YeA_s",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6691186",
    "description": {
     "en": "Broadcast radio network in the Philippines",
@@ -661,9 +663,9 @@
     "en"
    ],
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
-   "youtubeVideoId": "46s6XbPmokc",
+   "youtubeVideoId": "mLS7lwZFn9Q",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q85755437",
    "description": {
     "en": "radio station in Palo"
@@ -684,9 +686,9 @@
     "en"
    ],
    "youtubeChannelId": "UC1f5yN0Hdibzm3JqqUswKvA",
-   "youtubeVideoId": "EPfd2__tS1U",
+   "youtubeVideoId": "wfKgdkmNqNQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3545756",
    "description": {
     "en": "radio station in the Philippines",

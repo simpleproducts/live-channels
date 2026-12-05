@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "FR",
- "version": 2026120418,
+ "version": 2026120501,
  "defaultTiles": [
   "fr.france24",
   "fr.franceinfo",
   "fr.bfmtv",
   "fr.euronewsfr",
-  "fr.tv5monde",
   "fr.france24en",
   "fr.euronews",
   "fr.france24es",
-  "fr.france24ar"
+  "fr.france24ar",
+  "fr.rfi"
  ],
  "channels": [
   {
@@ -442,7 +442,7 @@
    "youtubeChannelId": "UCzKH70qfN_yuXq3s91fdwmg",
    "youtubeVideoId": "GKQB1Se6k18",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2138163",
    "description": {
     "en": "French-speaking television network",
@@ -676,7 +676,7 @@
     "fr"
    ],
    "youtubeChannelId": "UCafjyDNKyp3_gpiFgU42Slg",
-   "youtubeVideoId": "JXzNA_4sX1Y",
+   "youtubeVideoId": "A8grcl3SnyY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2935872",
@@ -810,7 +810,7 @@
    "youtubeChannelId": "UCR5V8BTvlkyYtw6T_9swNEw",
    "youtubeVideoId": "ybjGoWJezpk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3415245",
    "description": {
     "en": "French sports news publisher",
@@ -1068,7 +1068,7 @@
    "youtubeChannelId": "UCg0L6cPMNLv1gjsyzYqMG7g",
    "youtubeVideoId": "7x4fKZo2IQk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q539409",
    "description": {
     "en": "French catholic TV channel",
