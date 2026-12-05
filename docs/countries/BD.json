@@ -1,13 +1,16 @@
 {
  "schema": 2,
  "code": "BD",
- "version": 2026120501,
+ "version": 2026120509,
  "defaultTiles": [
   "bd.atnnews",
   "bd.jamunatv",
   "bd.channel24",
   "bd.ekhontv",
-  "bd.somoytv"
+  "bd.somoytv",
+  "bd.jagonews",
+  "bd.nagoriktv",
+  "bd.tsports"
  ],
  "channels": [
   {
@@ -355,9 +358,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCWJkfdG6J2HUxOHrORuHZ2g",
-   "youtubeVideoId": "21UcBPUG_y4",
+   "youtubeVideoId": "6OqxSbv-_oE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q61362171",
    "description": {
     "en": "Bangladeshi online news portal",
@@ -449,9 +452,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCig6MgICx3g8p3IHZM45oEA",
-   "youtubeVideoId": "elf00vaCjqM",
+   "youtubeVideoId": "hxEFuUX6oHw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q61361818",
    "description": {
     "en": "Bangladeshi TV channel"
@@ -537,9 +540,9 @@
     "bn"
    ],
    "youtubeChannelId": "UC2t9imwIR7xlDfma3CmRKJQ",
-   "youtubeVideoId": "Gt8crxp7xIs",
+   "youtubeVideoId": "JGLnwfrZ1Nc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q102037696",
    "description": {
     "en": "Bangladesh's first sports channel"

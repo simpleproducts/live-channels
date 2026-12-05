@@ -1,14 +1,14 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026120501,
+ "version": 2026120509,
  "defaultTiles": [
   "gb.bbcnews",
   "gb.gbnews",
   "gb.talktv",
-  "gb.reuters",
-  "gb.thesun",
+  "gb.skynews",
   "gb.bbcnewsarabic",
+  "gb.ibctamil",
   "gb.alhiwartv",
   "gb.timesradio",
   "gb.babytvnurseryrhymescarto"
@@ -22,9 +22,9 @@
     "en"
    ],
    "youtubeChannelId": "UCoMdktPbSTixAyNGwb-UYkQ",
-   "youtubeVideoId": "sui3El2CJLU",
+   "youtubeVideoId": "gzVhgrJebb4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q217228",
    "description": {
     "en": "British 24-hour television news channel",
@@ -174,7 +174,7 @@
    "youtubeChannelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
    "youtubeVideoId": "XFwzwbgtO5o",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q130879",
    "description": {
     "en": "international news agency",
@@ -504,7 +504,7 @@
    "youtubeChannelId": "UCIzXayRP7-P0ANpq-nD-h5g",
    "youtubeVideoId": "t-uUMSir5dw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q208875",
    "description": {
     "en": "British tabloid newspaper",
@@ -574,9 +574,9 @@
     "ta"
    ],
    "youtubeChannelId": "UCZinho9wu3iAeRpUXvAMzBQ",
-   "youtubeVideoId": "afaOepdbskY",
+   "youtubeVideoId": "awXt010jChM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q12978896",
    "description": {
     "en": "London-based multimedia company",

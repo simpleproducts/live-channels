@@ -1,15 +1,15 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026120501,
+ "version": 2026120509,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
+  "us.cbsnews",
   "us.newsmax",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
-  "us.cbsnews",
   "us.nbcnews",
   "us.livenow"
  ],
@@ -189,7 +189,7 @@
     "en"
    ],
    "youtubeChannelId": "UCeY0bbntWzzVIaj2z3QigXg",
-   "youtubeVideoId": "Vu99hRZoRQo",
+   "youtubeVideoId": "E48uso20cKU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2877626",
@@ -431,7 +431,7 @@
    "youtubeChannelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
    "youtubeVideoId": "x0-KX0k0SCk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7118447",
    "description": {
     "en": "daily public television news program in the United States",
@@ -661,7 +661,7 @@
    "youtubeChannelId": "UCPWXiRWZ29zrxPFIQT7eHSA",
    "youtubeVideoId": "hDoFjNKZGS0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7739683",
    "description": {
     "en": "newspaper in Washington, D.C.",
@@ -783,7 +783,7 @@
    "youtubeChannelId": "UC8Ioh4atNDO5a0Vy2qFmauQ",
    "youtubeVideoId": "5sB5VhPctZo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1334450",
    "description": {
     "en": "television station",
@@ -1019,7 +1019,7 @@
    "youtubeChannelId": "UC8BxSGcBKriJvoeyKOnJ6tA",
    "youtubeVideoId": "Jes1vEhTxsI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q255700",
    "description": {
     "en": "American newspaper",
@@ -1144,7 +1144,7 @@
    "youtubeChannelId": "UCNbIDJNNgaRrXOD7VllIMRQ",
    "youtubeVideoId": "bFJky4L4A-w",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q17107494",
    "description": {
     "en": "American television news channel",
@@ -1212,7 +1212,7 @@
    "youtubeChannelId": "UCMGZ8pfQHgZ6Yj0-92PMENg",
    "youtubeVideoId": "IVVOWQjdvM4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q111426457",
    "description": {
     "en": "American conservative television channel",
@@ -2576,7 +2576,7 @@
     "en"
    ],
    "youtubeChannelId": "UCqdOvfSmM2NKRNE0FSbATuw",
-   "youtubeVideoId": "-M5BR3cejw0",
+   "youtubeVideoId": "gnFzVRCbq7k",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7956506",
@@ -2868,7 +2868,7 @@
    "youtubeChannelId": "UCb--64Gl51jIEVE-GLDAVTg",
    "youtubeVideoId": "awIWGTspA4E",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1022311",
    "description": {
     "en": "American television channel",
@@ -2922,7 +2922,7 @@
    "youtubeChannelId": "UCYxRlFDqcWM4y7FfpiAN3KQ",
    "youtubeVideoId": "kHulCIchhr8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q35525",
    "description": {
     "en": "official residence and office of the President of the United States",
@@ -3365,7 +3365,7 @@
    "youtubeChannelId": "UC57YZqlPU8c3wQWLvncjzqQ",
    "youtubeVideoId": "8hT3CuMv2mQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7310975",
    "description": {
     "en": "Catholic talk radio network in the United States"

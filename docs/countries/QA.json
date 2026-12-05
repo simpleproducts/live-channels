@@ -1,13 +1,12 @@
 {
  "schema": 2,
  "code": "QA",
- "version": 2026120418,
+ "version": 2026120509,
  "defaultTiles": [
   "qa.aja",
   "qa.alaraby",
   "qa.aje",
-  "qa.qatartv",
-  "qa.alkass"
+  "qa.qatartv"
  ],
  "channels": [
   {
@@ -231,7 +230,7 @@
    "youtubeChannelId": "UCS_yHXNb5w5S74KQL_TK8Yw",
    "youtubeVideoId": "38zpT0voo0Y",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4702673",
    "description": {
     "en": "Qatari sports television network",

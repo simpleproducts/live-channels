@@ -1,12 +1,14 @@
 {
  "schema": 2,
  "code": "KE",
- "version": 2026120501,
+ "version": 2026120509,
  "defaultTiles": [
   "ke.ntv",
   "ke.ktn",
   "ke.k24",
-  "ke.tv47"
+  "ke.tv47",
+  "ke.radiojambo",
+  "ke.radiocitizen"
  ],
  "channels": [
   {
@@ -204,9 +206,9 @@
     "sw"
    ],
    "youtubeChannelId": "UCOsHyjujol57SIFR0imyEKQ",
-   "youtubeVideoId": "PM36bFhRHQw",
+   "youtubeVideoId": "S1V1FX_4A1U",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -222,9 +224,9 @@
     "sw"
    ],
    "youtubeChannelId": "UCd5mKY1HUcDBySXgK1lYUvg",
-   "youtubeVideoId": "uGz83DiGtm4",
+   "youtubeVideoId": "XFoaGUWoWYo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

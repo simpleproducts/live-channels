@@ -1,13 +1,17 @@
 {
  "schema": 2,
  "code": "PL",
- "version": 2026120418,
+ "version": 2026120509,
  "defaultTiles": [
   "pl.tvpinfo",
   "pl.republika",
   "pl.wpolsce24",
   "pl.tvpworld",
-  "pl.radiozet"
+  "pl.radiozet",
+  "pl.kanalzero",
+  "pl.tvpsport",
+  "pl.tokfm",
+  "pl.polskieradio24"
  ],
  "channels": [
   {
@@ -267,9 +271,9 @@
     "pl"
    ],
    "youtubeChannelId": "UCalwFtq-BVcszKLZ5k2vbLw",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "ZkJnkjQi9Do",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q1026357",
    "description": {
     "en": "television station",
@@ -305,9 +309,9 @@
     "pl"
    ],
    "youtubeChannelId": "UClhEl4bMD8_escGCCTmRAYg",
-   "youtubeVideoId": "sVgqb5KW7SI",
+   "youtubeVideoId": "K_sKA_IyFTI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q124607345",
    "description": {
     "en": "Polish online general-interest channel",
@@ -365,9 +369,9 @@
     "pl"
    ],
    "youtubeChannelId": "UCUlZzs-r5LDqARiq1xPkQlw",
-   "youtubeVideoId": "0NzMR6MIrag",
+   "youtubeVideoId": "ytsrw7TzN6M",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -383,9 +387,9 @@
     "pl"
    ],
    "youtubeChannelId": "UCTKxkwZp-aWyNsV3vdV2EpA",
-   "youtubeVideoId": "ff2B6OwG8HE",
+   "youtubeVideoId": "D5i9_Gg0n9Y",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

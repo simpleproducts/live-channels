@@ -1,15 +1,17 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026120501,
+ "version": 2026120509,
  "defaultTiles": [
   "ph.untv",
+  "ph.abscbn",
   "ph.gma",
-  "ph.dzxlnews",
+  "ph.anc",
   "ph.dzrh",
   "ph.onesports",
   "ph.dyvlaksyonradyo819khz",
-  "ph.dzrj810amradyobandido"
+  "ph.dzrj810amradyobandido",
+  "ph.tv5philippines"
  ],
  "channels": [
   {
@@ -21,9 +23,9 @@
     "en"
    ],
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
-   "youtubeVideoId": "g6o5Xe1LCcY",
+   "youtubeVideoId": "P4l-O5yd44I",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4261635",
    "description": {
     "en": "cable news TV channel of ABS-CBN Corporation",
@@ -58,7 +60,7 @@
     "en"
    ],
    "youtubeChannelId": "UCqYw-CTd1dU2yGI71sEyqNw",
-   "youtubeVideoId": "7L519TVEoLw",
+   "youtubeVideoId": "BetlREODSxI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5513725",
@@ -86,9 +88,9 @@
     "en"
    ],
    "youtubeChannelId": "UCvi6hEzLM-Z_unKPSuuzKvg",
-   "youtubeVideoId": "oduid2RfY_0",
+   "youtubeVideoId": "6Y46act2qc0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -287,7 +289,7 @@
    "youtubeChannelId": "UC0x58b8W1OdhFcr3RJmJbmg",
    "youtubeVideoId": "R4CCXIt0FEc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3551666",
    "description": {
     "en": "radio station in Mega Manila",
@@ -394,9 +396,9 @@
     "en"
    ],
    "youtubeChannelId": "UCiFx0kZFjR29u0uJxTSq5MQ",
-   "youtubeVideoId": "9n9GBpU_-N4",
+   "youtubeVideoId": "HkzKuSA15vc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4015057",
    "description": {
     "en": "commercial television network in the Philippines",
@@ -557,7 +559,7 @@
     "en"
    ],
    "youtubeChannelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
-   "youtubeVideoId": "AxL0-JcPQcM",
+   "youtubeVideoId": "-oqh6Iu9gO4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q60769590",
@@ -663,7 +665,7 @@
     "en"
    ],
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
-   "youtubeVideoId": "mLS7lwZFn9Q",
+   "youtubeVideoId": "e9j7SF6LN9k",
    "embeddable": true,
    "live": true,
    "wikidata": "Q85755437",
@@ -686,7 +688,7 @@
     "en"
    ],
    "youtubeChannelId": "UC1f5yN0Hdibzm3JqqUswKvA",
-   "youtubeVideoId": "wfKgdkmNqNQ",
+   "youtubeVideoId": "70RObBfg_mk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3545756",
