@@ -1,9 +1,10 @@
 {
  "schema": 2,
  "code": "IT",
- "version": 2026120501,
+ "version": 2026120518,
  "defaultTiles": [
   "it.euronewsit",
+  "it.ilfatto",
   "it.camera",
   "it.senato"
  ],
@@ -122,9 +123,9 @@
     "it"
    ],
    "youtubeChannelId": "UCPfFXhCgc6cciu3aYm-9AdA",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "ZYdPMxXfRyk",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q1051087",
    "description": {
     "en": "Italian daily newspaper",

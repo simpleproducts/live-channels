@@ -1,14 +1,17 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026120509,
+ "version": 2026120518,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
   "mx.adnnoticias",
+  "mx.unotv",
   "mx.multimedios",
   "mx.canalonce",
-  "mx.distritocomedia"
+  "mx.distritocomedia",
+  "mx.gobmx",
+  "mx.canalcongreso"
  ],
  "channels": [
   {
@@ -166,9 +169,9 @@
     "es"
    ],
    "youtubeChannelId": "UC-bk3CDvTwt2TqPHykduhcQ",
-   "youtubeVideoId": "hS_zoRPQ2UQ",
+   "youtubeVideoId": "9LA22RO4vXA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q39080697",
    "description": {
     "es": "generador de contenidos en México"
@@ -540,9 +543,9 @@
     "es"
    ],
    "youtubeChannelId": "UCvzHrtf9by1-UY67SfZse8w",
-   "youtubeVideoId": "scsReXrauG0",
+   "youtubeVideoId": "VEYR8XrYHq8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5440529",
    "description": {
     "en": "national government of the United Mexican States",
@@ -566,9 +569,9 @@
     "es"
    ],
    "youtubeChannelId": "UC0qf7R7Vq3H8JSNYfIs3uKg",
-   "youtubeVideoId": "Udx94gZ_tBQ",
+   "youtubeVideoId": "2geb7EtbSHM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5746883",
    "description": {
     "en": "Mexican television channel covering congressional proceedings",

@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "ES",
- "version": 2026120509,
+ "version": 2026120518,
  "defaultTiles": [
   "es.rtve24h",
   "es.euronewses",
@@ -11,7 +11,7 @@
   "es.eitb",
   "es.rtvcanarias",
   "es.laseptima",
-  "es.ser"
+  "es.apunt"
  ],
  "channels": [
   {
@@ -573,9 +573,9 @@
     "es"
    ],
    "youtubeChannelId": "UC06jp6UgU3rzTNpuBk0OebQ",
-   "youtubeVideoId": "i7hQjfCqkSA",
+   "youtubeVideoId": "4ajMMETIAzg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q28918202",
    "description": {
     "en": "Valencian public television channel",
@@ -1011,7 +1011,7 @@
     "es"
    ],
    "youtubeChannelId": "UCPd-Lf5gQkAJD5XdTmT_GGA",
-   "youtubeVideoId": "-XSpE1OX0lc",
+   "youtubeVideoId": "VI4hm8QXt3g",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2748448",
@@ -1079,7 +1079,7 @@
    "youtubeChannelId": "UC1IYhBFQbBWIxirTRbcfIUw",
    "youtubeVideoId": "y5tzYHWLqMU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3390195",
    "description": {
     "en": "network of private radio stations",

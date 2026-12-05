@@ -1,17 +1,14 @@
 {
  "schema": 2,
  "code": "PL",
- "version": 2026120509,
+ "version": 2026120518,
  "defaultTiles": [
   "pl.tvpinfo",
   "pl.republika",
   "pl.wpolsce24",
   "pl.tvpworld",
   "pl.radiozet",
-  "pl.kanalzero",
-  "pl.tvpsport",
-  "pl.tokfm",
-  "pl.polskieradio24"
+  "pl.tvpsport"
  ],
  "channels": [
   {
@@ -311,7 +308,7 @@
    "youtubeChannelId": "UClhEl4bMD8_escGCCTmRAYg",
    "youtubeVideoId": "K_sKA_IyFTI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q124607345",
    "description": {
     "en": "Polish online general-interest channel",
@@ -371,7 +368,7 @@
    "youtubeChannelId": "UCUlZzs-r5LDqARiq1xPkQlw",
    "youtubeVideoId": "ytsrw7TzN6M",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -389,7 +386,7 @@
    "youtubeChannelId": "UCTKxkwZp-aWyNsV3vdV2EpA",
    "youtubeVideoId": "D5i9_Gg0n9Y",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
