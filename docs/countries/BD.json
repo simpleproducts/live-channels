@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "BD",
- "version": 2026120607,
+ "version": 2026120613,
  "defaultTiles": [
   "bd.atnnews",
   "bd.jamunatv",
@@ -9,9 +9,9 @@
   "bd.ekhontv",
   "bd.somoytv",
   "bd.ntvnews",
-  "bd.jagonews",
-  "bd.ekusheytelevisionetv",
-  "bd.mytvbangladesh"
+  "bd.dailyjugantor",
+  "bd.bangladeshtelevision",
+  "bd.tsports"
  ],
  "channels": [
   {
@@ -157,7 +157,7 @@
     "bn"
    ],
    "youtubeChannelId": "UCUDQdVsKssximyFwg4IxnOQ",
-   "youtubeVideoId": "Ui0yBMwCGm4",
+   "youtubeVideoId": "3UvaPAhS7Qg",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7025410",
@@ -271,9 +271,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCKbhCXpZwAmFN4UHeT8HTjA",
-   "youtubeVideoId": "Qh_IM7Wi0OY",
+   "youtubeVideoId": "dqaHxfpH-S0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6304791",
    "description": {
     "en": "Bangladeshi daily newspaper",
@@ -361,7 +361,7 @@
    "youtubeChannelId": "UCWJkfdG6J2HUxOHrORuHZ2g",
    "youtubeVideoId": "qvbLtHNQTi0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q61362171",
    "description": {
     "en": "Bangladeshi online news portal",
@@ -385,7 +385,7 @@
    "youtubeChannelId": "UCBQxpxkI2qLRAFR_6PNdwIA",
    "youtubeVideoId": "KiGj7l9LTt8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3350409",
    "description": {
     "en": "Bangladeshi TV channel",
@@ -433,7 +433,7 @@
    "youtubeChannelId": "UC9zgYOQB6zkleAQjW53DLeQ",
    "youtubeVideoId": "LxlWX7UCfIc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q192284",
    "description": {
     "en": "Bangladeshi Television channel"
@@ -475,7 +475,7 @@
     "bn"
    ],
    "youtubeChannelId": "UClzwimpLoZu9us9MwalLbtA",
-   "youtubeVideoId": "-KukqmK0JS0",
+   "youtubeVideoId": "URlW44hSyu8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3348663",
@@ -541,9 +541,9 @@
     "bn"
    ],
    "youtubeChannelId": "UC2t9imwIR7xlDfma3CmRKJQ",
-   "youtubeVideoId": "v5szlvTsOx8",
+   "youtubeVideoId": "9b2dDfUu7DQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q102037696",
    "description": {
     "en": "Bangladesh's first sports channel"

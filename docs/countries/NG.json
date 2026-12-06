@@ -1,15 +1,15 @@
 {
  "schema": 2,
  "code": "NG",
- "version": 2026120607,
+ "version": 2026120613,
  "defaultTiles": [
   "ng.channelstv",
   "ng.arisenews",
   "ng.tvcnews",
   "ng.trusttvnews",
+  "ng.ntalive",
   "ng.ait",
-  "ng.dovetelevision",
-  "ng.thelord39schosencharisma"
+  "ng.nta"
  ],
  "channels": [
   {
@@ -79,9 +79,9 @@
     "en"
    ],
    "youtubeChannelId": "UCaiRlJZKn0bMRNutRWArrrg",
-   "youtubeVideoId": "QKKHaAVXMDE",
+   "youtubeVideoId": "AoYIaP7gY7U",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -117,7 +117,7 @@
     "en"
    ],
    "youtubeChannelId": "UCBJvTeuSKEpZZV3E5EKEd4g",
-   "youtubeVideoId": "1Na7FdFEuvE",
+   "youtubeVideoId": "S2fq1DN3gqw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q979027",
@@ -141,9 +141,9 @@
     "en"
    ],
    "youtubeChannelId": "UCLLWAXn5F415g2kNAcE_T1g",
-   "youtubeVideoId": "_fioB5j3484",
+   "youtubeVideoId": "JpXgkW4GPG4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -185,7 +185,7 @@
    "youtubeChannelId": "UCbgM7xAXYYB6eX_CipYlTQw",
    "youtubeVideoId": "Eo11WvDqz3c",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q99519020",
    "description": {
     "en": "television station of The Redeemed Christian Church of God",
@@ -206,7 +206,7 @@
    "youtubeChannelId": "UCTpSz18J4PkEN6a2_HsZsSw",
    "youtubeVideoId": "GGwDmwoC23s",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q131274225",
    "description": {
     "en": "The Lord's Chosen Charismatic Revival Church, founded by Pastor Lazarus Muoka, is a Christian Ministry. The channel is based in Lagos, Nigeria.",

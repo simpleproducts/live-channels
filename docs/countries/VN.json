@@ -1,11 +1,13 @@
 {
  "schema": 2,
  "code": "VN",
- "version": 2026120607,
+ "version": 2026120613,
  "defaultTiles": [
   "vn.antv",
-  "vn.tuoitre",
+  "vn.vtcnews",
   "vn.baotienphongnews",
+  "vn.hanoitv",
+  "vn.vtv8aitruyenhinhvietnam",
   "vn.htvthethao"
  ],
  "channels": [
@@ -17,7 +19,7 @@
     "vi"
    ],
    "youtubeChannelId": "UCIg56SgvoZF8Qg0Jx_gh6Pg",
-   "youtubeVideoId": "UyI7Hc_4tWE",
+   "youtubeVideoId": "zrapk9x7QJM",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -88,7 +90,7 @@
    "youtubeChannelId": "UC47WI-kZXFf0H_f7pvaNCEQ",
    "youtubeVideoId": "guXMi2qvPeY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7853413",
    "description": {
     "en": "daily newspaper in Vietnam",
@@ -122,9 +124,9 @@
     "vi"
    ],
    "youtubeChannelId": "UC68VHcQS5x-WNFmf5cAFtgg",
-   "youtubeVideoId": "0U7hd5xWsyE",
+   "youtubeVideoId": "alEi-JQxcV0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q108492472",
    "description": {},
    "wikipedia": {},
@@ -140,7 +142,7 @@
     "vi"
    ],
    "youtubeChannelId": "UCotkNLf_Y3jfbLWuSFUCSBQ",
-   "youtubeVideoId": "39YGqxtqn-4",
+   "youtubeVideoId": "oMch2ciMQu0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7801032",
@@ -300,9 +302,9 @@
     "vi"
    ],
    "youtubeChannelId": "UC7_mgS3z22z0WhR7COJ8E2w",
-   "youtubeVideoId": "8cAwKQnMMVM",
+   "youtubeVideoId": "Vp0y_-PnO9c",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5649326",
    "description": {
     "en": "Vietnamese radio and television network",
@@ -332,9 +334,9 @@
     "vi"
    ],
    "youtubeChannelId": "UCKSzIR-Eb4gol3Zj0kAjHNw",
-   "youtubeVideoId": "QsoKUkQgqTY",
+   "youtubeVideoId": "Bc2sLzfpwR4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q24958410",
    "description": {
     "en": "Vietnamese television channel",
@@ -375,7 +377,7 @@
     "vi"
    ],
    "youtubeChannelId": "UC_OBG47Y3PswSHnMWSlrgZA",
-   "youtubeVideoId": "0zDvEK6Sbg0",
+   "youtubeVideoId": "lQaJZLY1rnI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16480856",

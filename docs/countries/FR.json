@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "FR",
- "version": 2026120607,
+ "version": 2026120613,
  "defaultTiles": [
   "fr.france24",
   "fr.franceinfo",
   "fr.bfmtv",
   "fr.euronewsfr",
+  "fr.afp",
   "fr.france24en",
   "fr.euronews",
   "fr.france24es",
-  "fr.france24ar",
-  "fr.rfi"
+  "fr.france24ar"
  ],
  "channels": [
   {
@@ -534,9 +534,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCckz6n8QccTd6K_xdwKqa0A",
-   "youtubeVideoId": "MK-df0lK0JA",
+   "youtubeVideoId": "2y8UxaPsErs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q40464",
    "description": {
     "en": "international news agency headquartered in Paris",
@@ -808,9 +808,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCR5V8BTvlkyYtw6T_9swNEw",
-   "youtubeVideoId": "yeRLdA66S1M",
+   "youtubeVideoId": "pAMWf1fhLh8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3415245",
    "description": {
     "en": "French sports news publisher",

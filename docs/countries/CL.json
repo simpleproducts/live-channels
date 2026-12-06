@@ -1,16 +1,17 @@
 {
  "schema": 2,
  "code": "CL",
- "version": 2026120607,
+ "version": 2026120613,
  "defaultTiles": [
   "cl.24horas",
   "cl.chvnoticias",
   "cl.t13",
   "cl.meganoticias",
-  "cl.tvn",
   "cl.senado",
   "cl.cooperativa",
-  "cl.chilevision"
+  "cl.tvn",
+  "cl.chilevision",
+  "cl.mega"
  ],
  "channels": [
   {
@@ -21,7 +22,7 @@
     "es"
    ],
    "youtubeChannelId": "UCkccyEbqhhM3uKOI6Shm-4Q",
-   "youtubeVideoId": "p5Ovfcvg6Tg",
+   "youtubeVideoId": "FZloo2-GAZY",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -167,7 +168,7 @@
     "es"
    ],
    "youtubeChannelId": "UCaVaCaiG6qRzDiJDuEGKOhQ",
-   "youtubeVideoId": "--a-ntbq1_4",
+   "youtubeVideoId": "LJBWrkBRx1o",
    "embeddable": true,
    "live": true,
    "wikidata": "Q597933",
@@ -265,9 +266,9 @@
     "es"
    ],
    "youtubeChannelId": "UCEpId-jtRABuZyX6D2z6FZQ",
-   "youtubeVideoId": "QGKIHMVRwi8",
+   "youtubeVideoId": "vGHRiHnnPUc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q597946",
    "description": {
     "en": "Chilean private television network",
@@ -588,9 +589,9 @@
     "es"
    ],
    "youtubeChannelId": "UCBkkqRIsRTbio4W7MwAZiEw",
-   "youtubeVideoId": "OO4d0CKb4NE",
+   "youtubeVideoId": "ebcR9Tgox8M",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

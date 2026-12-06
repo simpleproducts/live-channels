@@ -1,9 +1,10 @@
 {
  "schema": 2,
  "code": "GR",
- "version": 2026120607,
+ "version": 2026120613,
  "defaultTiles": [
-  "gr.4etv"
+  "gr.open",
+  "gr.enachannelgreece"
  ],
  "channels": [
   {
@@ -14,9 +15,9 @@
     "el"
    ],
    "youtubeChannelId": "UCllCEPTcZ_GplDaFsdq_utA",
-   "youtubeVideoId": "axhNMXw5_JA",
+   "youtubeVideoId": "erK4Egx9DiE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q19571549",
    "description": {
     "en": "Greek television channel"
@@ -36,9 +37,9 @@
     "el"
    ],
    "youtubeChannelId": "UC_E3ROtebnZXH708dOeBgDQ",
-   "youtubeVideoId": "bKjfiZ-QyPQ",
+   "youtubeVideoId": "eigIbLTIXh0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q22026457",
    "description": {
     "en": "television station in Greece"
@@ -80,7 +81,7 @@
    "youtubeChannelId": "UCme3CT1jvhMFAHDhY589Eyw",
    "youtubeVideoId": "hOM7wQ4hITM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4638896",
    "description": {
     "en": "Greek orthodox television",

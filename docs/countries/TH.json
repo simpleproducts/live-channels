@@ -1,10 +1,13 @@
 {
  "schema": 2,
  "code": "TH",
- "version": 2026120607,
+ "version": 2026120613,
  "defaultTiles": [
-  "th.topnews",
-  "th.8thaich8"
+  "th.thairath",
+  "th.ch7news",
+  "th.pptv",
+  "th.amarin",
+  "th.topnews"
  ],
  "channels": [
   {
@@ -65,9 +68,9 @@
     "th"
    ],
    "youtubeChannelId": "UCrFDdD-EE05N7gjwZho2wqw",
-   "youtubeVideoId": "9zzuP_0aey0",
+   "youtubeVideoId": "3_J_4w1lc7A",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -101,9 +104,9 @@
     "th"
    ],
    "youtubeChannelId": "UC2OtDM92rLjt4mm43ED1Q-w",
-   "youtubeVideoId": "vyDS5RTs9Jk",
+   "youtubeVideoId": "qm5k1hrAnwI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -137,9 +140,9 @@
     "th"
    ],
    "youtubeChannelId": "UC7FCQJFK1sfwD_uobB45Xng",
-   "youtubeVideoId": "AWsmHgqfmxE",
+   "youtubeVideoId": "ibT5ZUJVBTU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q16306127",
    "description": {
     "en": "Thai television station",
@@ -163,9 +166,9 @@
     "th"
    ],
    "youtubeChannelId": "UCzMoibQRslh_1bTuW0YXc6A",
-   "youtubeVideoId": "ax-QfTpa0jM",
+   "youtubeVideoId": "7PEg537CqV0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -217,7 +220,7 @@
     "th"
    ],
    "youtubeChannelId": "UCeF5sxjXSdWq80n3RA9gBpw",
-   "youtubeVideoId": "YpK7J1pEAgc",
+   "youtubeVideoId": "X-iMFtPXgfA",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -411,7 +414,7 @@
    "youtubeChannelId": "UCtBu8Wb2BUoduUXJS9Uss7Q",
    "youtubeVideoId": "RkoJJ1awP0s",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q16307715",
    "description": {
     "en": "television channel in Thailand",
