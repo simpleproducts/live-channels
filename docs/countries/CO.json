@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2026120622,
+ "version": 2026120623,
  "defaultTiles": [
   "co.ntn24",
   "co.noticiascaracol",
   "co.noticiasrcn",
   "co.eltiempo",
   "co.canal1",
+  "co.pulzo",
   "co.caracoltv",
   "co.citytv",
-  "co.rcnradio",
-  "co.bluradio"
+  "co.rcnradio"
  ],
  "channels": [
   {
@@ -208,9 +208,9 @@
     "es"
    ],
    "youtubeChannelId": "UCEOTRMgfd7uXZD6goFTQP6A",
-   "youtubeVideoId": "xMFpXJlG02Q",
+   "youtubeVideoId": "FlpDNKGEOy0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q62129644",
    "description": {
     "es": "Pulzo es un medio de comunicación, fundado en 2014 por Luis Fernando Santos, Guillermo Franco y otros integrantes de InQlab, sociedad registrada en Panamá que pertenece al grupo Santo Domingo."
@@ -385,7 +385,7 @@
    "youtubeChannelId": "UCeq_SgWZDF8h-ujzwBXI5jQ",
    "youtubeVideoId": "trl8LzkW7Ts",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6140409",
    "description": {
     "en": "Colombian television network",
@@ -499,9 +499,9 @@
     "es"
    ],
    "youtubeChannelId": "UC8xfBVSEAryXew78mZbFZFg",
-   "youtubeVideoId": "Qpx8E4Vs67k",
+   "youtubeVideoId": "2pQON6i5PGY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q8200525",
    "description": {
     "en": "radio station in Colombia",
@@ -524,7 +524,7 @@
     "es"
    ],
    "youtubeChannelId": "UCUYokk2dJxFZf7NgxTL-ROg",
-   "youtubeVideoId": "AmY2SDwYzsU",
+   "youtubeVideoId": "jUh6FMc6dh0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4672090",
@@ -552,7 +552,7 @@
     "es"
    ],
    "youtubeChannelId": "UCNAJlRrXYFi8jo889TbxPiw",
-   "youtubeVideoId": "hnp6qQ1lBu0",
+   "youtubeVideoId": "6Tepx9AEk50",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4382447",
@@ -581,9 +581,9 @@
     "es"
    ],
    "youtubeChannelId": "UC6GkkHjigCzoVgvtYg8UB9g",
-   "youtubeVideoId": "jrxWsHnfGdM",
+   "youtubeVideoId": "olicwODfW3o",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2840179",
    "description": {
     "en": "radio station",
@@ -606,9 +606,9 @@
     "es"
    ],
    "youtubeChannelId": "UCb3zBdj2HbRQBR4-A4AQ91A",
-   "youtubeVideoId": "bXt3wgiz5a8",
+   "youtubeVideoId": "hOm4oI1irAo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5843056",
    "description": {
     "en": "public radio network in Columbia",

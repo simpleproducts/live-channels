@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "KR",
- "version": 2026120622,
+ "version": 2026120623,
  "defaultTiles": [
   "kr.ytn",
   "kr.yonhap",
@@ -10,8 +10,8 @@
   "kr.sbs",
   "kr.jtbc",
   "kr.channela",
-  "kr.mbn",
-  "kr.wowtv"
+  "kr.tvchosun",
+  "kr.mbn"
  ],
  "channels": [
   {
@@ -59,7 +59,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCTHCOPwqNfZ0uiKOvFyhGwg",
-   "youtubeVideoId": "XFilRnYS6Kw",
+   "youtubeVideoId": "xUw9zkxcUn0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16162835",
@@ -163,7 +163,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCsU-I-vHLiaMfV_ceaYz5rQ",
-   "youtubeVideoId": "G8vLWMqIDXs",
+   "youtubeVideoId": "MmIgy2I0f-E",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -226,9 +226,9 @@
     "ko"
    ],
    "youtubeChannelId": "UCWlV3Lz_55UaX4JsMj-z__Q",
-   "youtubeVideoId": "4SB3A-eADDo",
+   "youtubeVideoId": "l5CNh_N9V3E",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -592,7 +592,7 @@
     "ko"
    ],
    "youtubeChannelId": "UC1ifSsWUG241rRfK0ezYCgA",
-   "youtubeVideoId": "epQnJcKfxBA",
+   "youtubeVideoId": "u6j3Cq3CnII",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -630,7 +630,7 @@
    "youtubeChannelId": "UCr0LBUePUC5XnejgV4JmboA",
    "youtubeVideoId": "OoJA3HQ1h48",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

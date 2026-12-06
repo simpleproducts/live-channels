@@ -1,11 +1,14 @@
 {
  "schema": 2,
  "code": "TH",
- "version": 2026120622,
+ "version": 2026120623,
  "defaultTiles": [
   "th.thaipbs",
   "th.thairath",
-  "th.ch7news"
+  "th.ch7news",
+  "th.tnn",
+  "th.workpoint",
+  "th.topnews"
  ],
  "channels": [
   {
@@ -120,9 +123,9 @@
     "th"
    ],
    "youtubeChannelId": "UCqUBA96OsqMgSFvTwLXY9yw",
-   "youtubeVideoId": "b2Yezb-XZPI",
+   "youtubeVideoId": "5jPVGAOAK9k",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -200,9 +203,9 @@
     "th"
    ],
    "youtubeChannelId": "UC3WyfUir0HD8sFI4AVAl6SQ",
-   "youtubeVideoId": "fFWhS0Bg-qQ",
+   "youtubeVideoId": "Q4sRp32yt50",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -218,9 +221,9 @@
     "th"
    ],
    "youtubeChannelId": "UCeF5sxjXSdWq80n3RA9gBpw",
-   "youtubeVideoId": "X-iMFtPXgfA",
+   "youtubeVideoId": "ti9qACWapX8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

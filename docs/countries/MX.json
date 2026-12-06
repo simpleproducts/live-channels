@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026120622,
+ "version": 2026120623,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
@@ -10,8 +10,7 @@
   "mx.canalonce",
   "mx.imagenradio",
   "mx.distritocomedia",
-  "mx.imagentv",
-  "mx.tvaztecadeportes"
+  "mx.canalcongreso"
  ],
  "channels": [
   {
@@ -380,7 +379,7 @@
    "youtubeChannelId": "UCl5JKSQsl-_WSU1rz7_BCJA",
    "youtubeVideoId": "3In78l-r-xs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "dailymotionId": "x96n7we",
    "dailymotionLive": true,
    "wikidata": "Q27031787",
@@ -573,9 +572,9 @@
     "es"
    ],
    "youtubeChannelId": "UC0qf7R7Vq3H8JSNYfIs3uKg",
-   "youtubeVideoId": "uYxODGvS0Cc",
+   "youtubeVideoId": "oWVr0InSmAI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5746883",
    "description": {
     "en": "Mexican television channel covering congressional proceedings",
@@ -599,7 +598,7 @@
    "youtubeChannelId": "UCe3Ev4a4Sm9L5aO9sJJ_WXw",
    "youtubeVideoId": "Kny_DbTdtY0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5715132",
    "description": {
     "en": "sports division of TV Azteca",
