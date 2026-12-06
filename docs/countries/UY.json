@@ -1,9 +1,10 @@
 {
  "schema": 2,
  "code": "UY",
- "version": 2026120518,
+ "version": 2026120600,
  "defaultTiles": [
-  "uy.carve"
+  "uy.carve",
+  "uy.universal"
  ],
  "channels": [
   {
@@ -358,9 +359,9 @@
     "es"
    ],
    "youtubeChannelId": "UCYfmi4AKY-kMDkt7BtvOKxg",
-   "youtubeVideoId": "48aE6fPcfLQ",
+   "youtubeVideoId": "4kbhK5JwgEw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

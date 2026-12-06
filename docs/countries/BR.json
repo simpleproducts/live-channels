@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "BR",
- "version": 2026120518,
+ "version": 2026120600,
  "defaultTiles": [
   "br.jovempan",
   "br.recordnews",
   "br.cnnbrasil",
   "br.sbtnews",
   "br.canalrural",
+  "br.tv247",
   "br.tvthsbtvale",
-  "br.riotvcamara",
-  "br.gaucha",
-  "br.tvguararapes"
+  "br.canalgov",
+  "br.riotvcamara"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCuiLR4p6wQ3xLEm15pEn1Xw",
-   "youtubeVideoId": "DMjzprniJMk",
+   "youtubeVideoId": "De3_o36dvZo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3056409",
@@ -52,7 +52,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCvdwhh_fDyWccR42-rReZLw",
-   "youtubeVideoId": "2WpjaU0-5ko",
+   "youtubeVideoId": "rZrTUziX7Bc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q61037218",
@@ -136,7 +136,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC376n347Ob5Lwzq2WGzF1AA",
-   "youtubeVideoId": "JQ1eH_4A4aE",
+   "youtubeVideoId": "qDaUlaPXiBE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q135520615",
@@ -159,7 +159,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCcmbSgSpK0dQhw3IBaBGo-g",
-   "youtubeVideoId": "1npEopU88BE",
+   "youtubeVideoId": "ESzVd_wnfWE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q9693797",
@@ -265,9 +265,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCRuy5PigeeBuecKnwqhM4yg",
-   "youtubeVideoId": "TCPaNt5sIFk",
+   "youtubeVideoId": "67lIUyt_4kM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q9663951",
    "description": {
     "en": "digital newspaper",
@@ -415,9 +415,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCSv9d0kQegylHWpP83jWSQg",
-   "youtubeVideoId": "fivsnsyyTLo",
+   "youtubeVideoId": "F1Y71rpauzE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1788146",
    "description": {
     "en": "public broadcaster in Brazil",
@@ -873,9 +873,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCGLsX_hLUxuqRkA-T1E0IuA",
-   "youtubeVideoId": "AIiPfp1jldk",
+   "youtubeVideoId": "FUgI15WxwQY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q10376933",
    "description": {
     "en": "television station in Rio Grande do Norte, Brazil",
@@ -971,7 +971,7 @@
    "youtubeChannelId": "UCOFMoDHG-vKXs-f5vcG7JaQ",
    "youtubeVideoId": "Rfu1ESUP85I",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10377072",
    "description": {
     "en": "television station in Pernambuco, Brazil",
@@ -995,7 +995,7 @@
    "youtubeChannelId": "UCoK3R5BtoYTmVblO_3wpGGg",
    "youtubeVideoId": "RwhNOl5nlck",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7672349",
    "description": {
     "en": "television station in Salvador, Bahia",
@@ -1369,9 +1369,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCjaWLFTNqLkq3ZY2BJ4NYRg",
-   "youtubeVideoId": "IY_RTYzr2aY",
+   "youtubeVideoId": "N_mB1gg8uGY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q120762994",
    "description": {
     "en": "Brazilian public television network",
@@ -1527,7 +1527,7 @@
    "youtubeChannelId": "UCbiGwU0-W1XCDUrt3BTVrag",
    "youtubeVideoId": "7tjtkWKAPOA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7385857",
    "description": {
     "en": "Brazilian news radio network",
@@ -1555,7 +1555,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCWijW6tW0iI5ghsAbWDFtTg",
-   "youtubeVideoId": "mX-ed5uqlKU",
+   "youtubeVideoId": "hZ-TRtAs_uM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4854200",
@@ -1610,7 +1610,7 @@
    "youtubeChannelId": "UCF453hXTROcm9CfCERYUjtQ",
    "youtubeVideoId": "uaLLcdDn8Q0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7385855",
    "description": {
     "en": "Brazilian radio network",
@@ -1850,7 +1850,7 @@
    "youtubeChannelId": "UCPpcVh9-JbPxyJq99S1p_Wg",
    "youtubeVideoId": "n0SOU9x9Itc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10376992",
    "description": {
     "pt-BR": "emissora de televisão brasileira de Aracaju, SE"

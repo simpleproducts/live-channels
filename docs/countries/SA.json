@@ -1,14 +1,15 @@
 {
  "schema": 2,
  "code": "SA",
- "version": 2026120509,
+ "version": 2026120600,
  "defaultTiles": [
   "sa.alekhbariya",
   "sa.asharq",
   "sa.asharqbusiness",
   "sa.quran",
   "sa.sunnah",
-  "sa.iqraatv"
+  "sa.iqraatv",
+  "sa.ksasports"
  ],
  "channels": [
   {
@@ -93,9 +94,9 @@
     "ar"
    ],
    "youtubeChannelId": "UCLo2xigvxv9ksxp78AyCBTw",
-   "youtubeVideoId": "KnQPh66luF4",
+   "youtubeVideoId": "Rob0cln3Tus",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

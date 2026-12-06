@@ -1,8 +1,11 @@
 {
  "schema": 2,
  "code": "GR",
- "version": 2026120518,
+ "version": 2026120600,
  "defaultTiles": [
+  "gr.open",
+  "gr.enachannelgreece",
+  "gr.besttv",
   "gr.4etv"
  ],
  "channels": [
@@ -80,7 +83,7 @@
    "youtubeChannelId": "UCme3CT1jvhMFAHDhY589Eyw",
    "youtubeVideoId": "eOxGUiTr9Es",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4638896",
    "description": {
     "en": "Greek orthodox television",

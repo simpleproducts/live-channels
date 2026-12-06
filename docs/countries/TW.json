@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "TW",
- "version": 2026120518,
+ "version": 2026120600,
  "defaultTiles": [
   "tw.chungtientelevision",
   "tw.formosatvnewsnetwork",
@@ -10,8 +10,8 @@
   "tw.inews",
   "tw.globlenewschannel",
   "tw.mnews",
-  "tw.ustv",
-  "tw.57"
+  "tw.ctitvnews",
+  "tw.ustv"
  ],
  "channels": [
   {
@@ -55,9 +55,9 @@
     "zh"
    ],
    "youtubeChannelId": "UCpu3bemTQwAU8PqM4kJdoEQ",
-   "youtubeVideoId": "DBS4LhEZYm4",
+   "youtubeVideoId": "fEoXfYstCYg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5014664",
    "description": {
     "en": "Pro-People's Republic of China online news channels in the Republic of China (Taiwan)",

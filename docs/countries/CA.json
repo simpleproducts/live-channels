@@ -1,11 +1,10 @@
 {
  "schema": 2,
  "code": "CA",
- "version": 2026120518,
+ "version": 2026120600,
  "defaultTiles": [
   "ca.cbcnews",
   "ca.theweathernetwork",
-  "ca.canadianpress",
   "ca.lovenature"
  ],
  "channels": [
@@ -228,7 +227,7 @@
    "youtubeChannelId": "UCj6EKBe990fanr4MSh45Alw",
    "youtubeVideoId": "cFaOmRtQ1IY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2410130",
    "description": {
     "en": "Canadian private news agency established in 1917",

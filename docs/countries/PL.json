@@ -1,14 +1,13 @@
 {
  "schema": 2,
  "code": "PL",
- "version": 2026120518,
+ "version": 2026120600,
  "defaultTiles": [
   "pl.tvpinfo",
   "pl.republika",
   "pl.wpolsce24",
   "pl.tvpworld",
-  "pl.radiozet",
-  "pl.tvpsport"
+  "pl.radiozet"
  ],
  "channels": [
   {
@@ -270,7 +269,7 @@
    "youtubeChannelId": "UCalwFtq-BVcszKLZ5k2vbLw",
    "youtubeVideoId": "ZkJnkjQi9Do",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1026357",
    "description": {
     "en": "television station",

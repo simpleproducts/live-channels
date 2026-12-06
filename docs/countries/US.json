@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026120518,
+ "version": 2026120600,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
-  "us.cbsnews",
+  "us.nbcnews",
   "us.newsmax",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
-  "us.nbcnews",
-  "us.livenow"
+  "us.livenow",
+  "us.ntd"
  ],
  "channels": [
   {
@@ -135,7 +135,7 @@
    "youtubeChannelId": "UC8p1vwvWtl6T73JiExfWs1g",
    "youtubeVideoId": "i-CxHWy-Plc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q861764",
    "description": {
     "en": "news division of the American television and radio service CBS",
@@ -709,7 +709,7 @@
    "youtubeChannelId": "UCP6HGa63sBC7-KHtkme-p-g",
    "youtubeVideoId": "MzJ8vIMdkOU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q39681",
    "description": {
     "en": "American national daily newspaper",
@@ -1210,7 +1210,7 @@
     "en"
    ],
    "youtubeChannelId": "UCMGZ8pfQHgZ6Yj0-92PMENg",
-   "youtubeVideoId": "oXEjR22MOtg",
+   "youtubeVideoId": "xw7WZOyS_M0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q111426457",
@@ -2576,7 +2576,7 @@
     "en"
    ],
    "youtubeChannelId": "UCqdOvfSmM2NKRNE0FSbATuw",
-   "youtubeVideoId": "lShGyj0_4nc",
+   "youtubeVideoId": "HbqmA-ND7iE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7956506",
@@ -3132,9 +3132,9 @@
     "en"
    ],
    "youtubeChannelId": "UCwY9B5_8QDGP8niZhBtTh8w",
-   "youtubeVideoId": "BUlcXumgXUg",
+   "youtubeVideoId": "ilNuIgijz4Y",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7672568",
    "description": {
     "en": "podcast network",
@@ -3365,7 +3365,7 @@
    "youtubeChannelId": "UC57YZqlPU8c3wQWLvncjzqQ",
    "youtubeVideoId": "YbfCrkdvl6I",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7310975",
    "description": {
     "en": "Catholic talk radio network in the United States"

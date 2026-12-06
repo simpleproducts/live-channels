@@ -1,11 +1,16 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026120518,
+ "version": 2026120600,
  "defaultTiles": [
   "ph.untv",
   "ph.abscbn",
-  "ph.dzrh"
+  "ph.anc",
+  "ph.dzrh",
+  "ph.onesports",
+  "ph.teleradyo",
+  "ph.dyvlaksyonradyo819khz",
+  "ph.aksyonradyoiloilo"
  ],
  "channels": [
   {
@@ -17,7 +22,7 @@
     "en"
    ],
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
-   "youtubeVideoId": "1hLsIXj1n1g",
+   "youtubeVideoId": "AW2R2Qx3vsE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4261635",
@@ -82,9 +87,9 @@
     "en"
    ],
    "youtubeChannelId": "UCvi6hEzLM-Z_unKPSuuzKvg",
-   "youtubeVideoId": "6Y46act2qc0",
+   "youtubeVideoId": "IiI7C0SOais",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -553,9 +558,9 @@
     "en"
    ],
    "youtubeChannelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
-   "youtubeVideoId": "-oqh6Iu9gO4",
+   "youtubeVideoId": "bNYfAKTsUSo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q60769590",
    "description": {
     "en": "Philippine sports television network",
@@ -597,9 +602,9 @@
     "en"
    ],
    "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
-   "youtubeVideoId": "Ue6Zkxjkdu4",
+   "youtubeVideoId": "Sl6PpKkdYFQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -659,9 +664,9 @@
     "en"
    ],
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
-   "youtubeVideoId": "e9j7SF6LN9k",
+   "youtubeVideoId": "oSNlEuEOZUs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q85755437",
    "description": {
     "en": "radio station in Palo"
@@ -706,9 +711,9 @@
     "en"
    ],
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
-   "youtubeVideoId": "M9-M4yqYDto",
+   "youtubeVideoId": "GBwTJKJf1oA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5206882",
    "description": {
     "en": "radio station in Iloilo City, Philippines",

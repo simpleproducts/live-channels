@@ -1,13 +1,11 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026120518,
+ "version": 2026120600,
  "defaultTiles": [
   "pe.latina",
-  "pe.rpp",
-  "pe.willax",
   "pe.tvperunoticias",
-  "pe.radionacional"
+  "pe.exitosa"
  ],
  "channels": [
   {
@@ -73,7 +71,7 @@
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
    "youtubeVideoId": "BahGn0RwSFc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3090686",
    "description": {
     "en": "Peruvian radio network",
@@ -121,7 +119,7 @@
    "youtubeChannelId": "UCort3mldTtMErPqprSlSfng",
    "youtubeVideoId": "3e07OJWGMrc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q24038962",
    "description": {
     "en": "Peruvian free-to-air television channel",
@@ -145,7 +143,7 @@
     "es"
    ],
    "youtubeChannelId": "UCkZCoc42IipR1ucqJmIehsA",
-   "youtubeVideoId": "swED3azvb0g",
+   "youtubeVideoId": "SPPf94WjaNU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q17630941",
@@ -463,9 +461,9 @@
     "es"
    ],
    "youtubeChannelId": "UCxgO_rak_BKZP8VNVmYqbWg",
-   "youtubeVideoId": "eInZfFG4Gvg",
+   "youtubeVideoId": "XjYfc39p8Ew",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q24035627",
    "description": {
     "en": "Peruvian radio station",
@@ -489,7 +487,7 @@
    "youtubeChannelId": "UCVW7J-lF26d3G3X8i2zmKow",
    "youtubeVideoId": "hhnQCE2FZwQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6096493",
    "description": {
     "en": "radio station",
