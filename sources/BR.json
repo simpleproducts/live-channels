@@ -21,9 +21,11 @@
   {"id": "record", "name": "RECORD", "category": "broadcast", "youtubeChannelId": "UCu_a6PAzp30Bn2mM-Ll09LA", "youtubeVideoId": "EkDovJ0bGNQ", "embeddable": true, "live": false},
   {"id": "redetv", "name": "RedeTV!", "category": "broadcast", "youtubeChannelId": "UCd7VVhgnd2eCv9JEghvR_1w", "youtubeVideoId": "WlvuorcjrTw", "embeddable": true, "live": false},
   {"id": "tvcultura", "name": "TV Cultura", "category": "broadcast", "youtubeChannelId": "UCjOJvvYe6tyEHY21OD33h8A", "youtubeVideoId": "atGmy2c0o2s", "embeddable": true, "live": false},
+  {"id": "tvgazeta", "name": "TV Gazeta", "category": "broadcast", "embeddable": true, "dailymotionId": "x9xwtpy", "dailymotionLive": true, "languages": ["pt"], "wikidata": "Q7305682"},
   {"id": "canaldoboi", "name": "Canal do Boi", "category": "broadcast", "youtubeChannelId": "UCumKvcgpO2MCQ45pi-fXf_g", "youtubeVideoId": "X1egveCuBY8", "embeddable": true, "live": false, "wikidata": "Q18242204"},
   {"id": "valoreconomico", "name": "Valor Econômico", "category": "economy", "youtubeChannelId": "UC48mLXk1ASg1EQbaS3MheWQ", "live": false, "wikidata": "Q958931"},
   {"id": "infomoney", "name": "InfoMoney", "category": "economy", "youtubeChannelId": "UCxm0tptjIc76-i26EKQ9NpA", "live": false, "wikidata": "Q121141771"},
+  {"id": "terraviva", "name": "Canal Terraviva", "category": "economy", "embeddable": true, "dailymotionId": "x8qceqq", "dailymotionLive": true, "languages": ["pt"], "wikidata": "Q7006918"},
   {"id": "tvbandminas", "name": "TV Band Minas", "category": "regional", "youtubeChannelId": "UC4HvOqEHSll8ieikr6ffvqQ", "youtubeVideoId": "lkQM9tIiaeE", "embeddable": true, "live": false, "wikidata": "Q16496650"},
   {"id": "sistemapericuma", "name": "Sistema Pericumã", "category": "regional", "youtubeChannelId": "UCQ2eZOhL9FiAnrd-oeR0ZNg", "live": false, "wikidata": "Q10377458"},
   {"id": "tvtapajoara", "name": "TV TAPAJOARA", "category": "regional", "youtubeChannelId": "UC0BRJ5CnbHAvdOx2sv9XNnA", "youtubeVideoId": "IeyXdNss0sQ", "embeddable": true, "live": false, "wikidata": "Q10358163"},
@@ -39,6 +41,7 @@
   {"id": "bandvale", "name": "Band Vale", "category": "regional", "youtubeChannelId": "UCfMTd6CM_6K0PAmhdfHv9Ag", "youtubeVideoId": "7UZLaDEgXmU", "embeddable": true, "live": false, "wikidata": "Q10376942"},
   {"id": "bandtriangulo", "name": "Band Triângulo", "category": "regional", "youtubeChannelId": "UC2v6ld0iLyzDJBlyh3HC-Bw", "youtubeVideoId": "mQ4bILdDrt4", "embeddable": true, "live": false, "wikidata": "Q10376941"},
   {"id": "tvguararapes", "name": "TV Guararapes", "category": "regional", "youtubeChannelId": "UCOFMoDHG-vKXs-f5vcG7JaQ", "youtubeVideoId": "WXFut1tcknU", "embeddable": true, "live": false, "wikidata": "Q10377072"},
+  {"id": "tvjornal", "name": "TV Jornal (Recife)", "category": "regional", "embeddable": true, "dailymotionId": "x8u8n0m", "dailymotionLive": true, "languages": ["pt"], "wikidata": "Q10377263"},
   {"id": "recordbahia", "name": "RECORD BAHIA", "category": "regional", "youtubeChannelId": "UCoK3R5BtoYTmVblO_3wpGGg", "youtubeVideoId": "RwhNOl5nlck", "embeddable": true, "live": false, "wikidata": "Q7672349"},
   {"id": "tvgazetaac", "name": "TV GAZETA AC", "category": "regional", "youtubeChannelId": "UC5R9fUkH1iru752mgABqpGw", "youtubeVideoId": "AyIjMhN2hH0", "embeddable": true, "live": false, "wikidata": "Q18275293"},
   {"id": "tvalterosasulesudoestede", "name": "TV Alterosa - Sul e Sudoeste de Minas", "category": "regional", "youtubeChannelId": "UCxuEmxHgHZMG9j0QIKrDfBw", "live": false, "wikidata": "Q110551887"},
@@ -67,6 +70,7 @@
   {"id": "bandeirantes", "name": "Rádio Bandeirantes", "category": "radio", "youtubeChannelId": "UCF453hXTROcm9CfCERYUjtQ", "youtubeVideoId": "XRUqQmGmglw", "embeddable": true, "live": true, "liveSince": "2026-12-06T16:00:27Z", "languages": ["pt"]},
   {"id": "gaucha", "name": "Rádio Gaúcha", "category": "radio", "youtubeChannelId": "UCRC3upGcj_decdPi7JXT7Bg", "youtubeVideoId": "hAEXNkLjH_s", "embeddable": true, "live": true, "liveSince": "2026-07-03T20:58:49Z", "languages": ["pt"]},
   {"id": "guaiba", "name": "Rádio Guaíba", "category": "radio", "youtubeChannelId": "UCcrwxZP-L12EFr150HTFk3w", "youtubeVideoId": "2sLnga3avHc", "embeddable": true, "live": false, "languages": ["pt"]},
+  {"id": "radiojornal", "name": "Rádio Jornal", "category": "radio", "embeddable": true, "dailymotionId": "x8tkmh4", "dailymotionLive": true, "languages": ["pt"], "wikidata": "Q10365905"},
   {"id": "radiosuper1005fm", "name": "Rádio Super 100.5 FM", "category": "radio", "youtubeChannelId": "UCIOosFcrtBhEwlVeGcYSqiQ", "youtubeVideoId": "4ctrSHP_9-g", "embeddable": true, "live": false, "wikidata": "Q10358277"},
   {"id": "jovempanentretenimento", "name": "Jovem Pan FM", "category": "radio", "youtubeChannelId": "UCsahCqRiZarflb9vXpAOVtQ", "youtubeVideoId": "VdPV-BL-8O0", "embeddable": true, "live": false, "wikidata": "Q3187172"},
   {"id": "fmodia", "name": "FM O Dia", "category": "radio", "youtubeChannelId": "UCs11lqGV02Y-gu2f6G1r4ug", "youtubeVideoId": "tLdmsbjI5oY", "embeddable": true, "live": false, "wikidata": "Q10279069"},
@@ -75,6 +79,7 @@
   {"id": "energia97fm", "name": "Energia 97 FM", "category": "radio", "youtubeChannelId": "UCIkAO7iHS6R9AtcABE9MdRQ", "youtubeVideoId": "FUQkDsWo-xc", "embeddable": true, "live": false, "wikidata": "Q10272846"},
   {"id": "boasnovasbelem", "name": "Boas Novas Belém", "category": "religious", "youtubeChannelId": "UCEmUHwR_7CXNttDPGJuujpA", "youtubeVideoId": "yZFndOzI8uU", "embeddable": true, "live": false, "wikidata": "Q10377200"},
   {"id": "cancaonovaaracaju", "name": "Canção Nova Aracaju", "category": "religious", "youtubeChannelId": "UCPpcVh9-JbPxyJq99S1p_Wg", "youtubeVideoId": "n0SOU9x9Itc", "embeddable": true, "live": false, "wikidata": "Q10376992"},
+  {"id": "redevida", "name": "REDEVIDA", "category": "religious", "embeddable": true, "dailymotionId": "xb1dec2", "dailymotionLive": true, "languages": ["pt"], "wikidata": "Q7009645"},
   {"id": "tvunesp", "name": "TV Unesp", "category": "culture", "youtubeChannelId": "UCaRwlcHcvQbrfdbTF500zLA", "live": false, "wikidata": "Q30936627"}
  ]
 }
