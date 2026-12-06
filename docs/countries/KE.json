@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "KE",
- "version": 2026120617,
+ "version": 2026120622,
  "defaultTiles": [
   "ke.ntv",
   "ke.ktn",
@@ -141,6 +141,26 @@
    "logo": null,
    "website": "https://www.kbc.co.ke/",
    "city": "Nairobi"
+  },
+  {
+   "id": "ke.switchtv",
+   "name": "Switch TV",
+   "category": "broadcast",
+   "languages": [
+    "en"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "xasiw62",
+   "dailymotionLive": true,
+   "wikidata": null,
+   "description": {},
+   "wikipedia": {},
+   "logo": null,
+   "website": null,
+   "city": null
   },
   {
    "id": "ke.inooro",

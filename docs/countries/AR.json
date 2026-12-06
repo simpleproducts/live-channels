@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "AR",
- "version": 2026120617,
+ "version": 2026120622,
  "defaultTiles": [
   "ar.tn",
   "ar.c5n",
@@ -120,7 +120,7 @@
     "es"
    ],
    "youtubeChannelId": "UCrpMfcQNog595v5gAS-oUsQ",
-   "youtubeVideoId": "VxVlyQK7rc8",
+   "youtubeVideoId": "kkvR5FXbxSY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q389108",
@@ -418,9 +418,9 @@
     "es"
    ],
    "youtubeChannelId": "UCs231K71Bnu5295_x0MB5Pg",
-   "youtubeVideoId": "R195BnQxupc",
+   "youtubeVideoId": "yN-KIgDq3ds",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1032483",
    "description": {
     "en": "Argentine public television channel",
@@ -725,6 +725,32 @@
    "city": "Rosario"
   },
   {
+   "id": "ar.misionesonline",
+   "name": "Misiones Online TV",
+   "category": "regional",
+   "languages": [
+    "es"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "x7zh5gd",
+   "dailymotionLive": true,
+   "wikidata": "Q6875675",
+   "description": {
+    "en": "newspaper in Posadas, Misiones Province, Argentina",
+    "es": "Misiones Online es un diario argentino de la ciudad de Posadas, ciudad capital de la provincia de Misiones.",
+    "nl": "krant uit Argentinië"
+   },
+   "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Misiones_Online"
+   },
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Misiones_Online.png?width=256",
+   "website": "http://www.misionesonline.net/",
+   "city": "Posadas"
+  },
+  {
    "id": "ar.canalciudad",
    "name": "Canal de la Ciudad",
    "category": "government",
@@ -946,9 +972,9 @@
     "es"
    ],
    "youtubeChannelId": "UC72ZaBKI-Bo5fjmWEYonhJw",
-   "youtubeVideoId": "B6gYkVrYdwg",
+   "youtubeVideoId": "5TBfxklEHRg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5637730",
    "description": {
     "en": "Argentine sports TV network",
@@ -973,9 +999,9 @@
     "es"
    ],
    "youtubeChannelId": "UCI5RY8G0ar-hLIaUJvx58Lw",
-   "youtubeVideoId": "6Tku3pmnHT4",
+   "youtubeVideoId": "DU3xnc8z-pM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q31147931",
    "description": {
     "en": "Argentine sports television channel",
@@ -1091,7 +1117,7 @@
    "youtubeChannelId": "UCgn6r0aGRBnEQm02tE_jzbw",
    "youtubeVideoId": "FvGnCtvpiLo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q42912634",
    "description": {
     "en": "Argentine radio station",
@@ -1131,9 +1157,9 @@
     "es"
    ],
    "youtubeChannelId": "UCgLBmUFPO8JtZ1nPIBQGMlQ",
-   "youtubeVideoId": "dXxnydYUL5Y",
+   "youtubeVideoId": "vixNainEzpk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1321,9 +1347,9 @@
     "es"
    ],
    "youtubeChannelId": "UCz9Z9Qu-eZDkDnQ6lgI1YSQ",
-   "youtubeVideoId": "ynrJ6TmQsoo",
+   "youtubeVideoId": "YJg1ON9eNho",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1363,7 +1389,7 @@
     "es"
    ],
    "youtubeChannelId": "UCxDteokWBemJvLI_I0VUGdA",
-   "youtubeVideoId": "hDqvdWITawU",
+   "youtubeVideoId": "nd2zP4GguNw",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -1549,9 +1575,9 @@
     "es"
    ],
    "youtubeChannelId": "UCTJ0n6Hal7PpHERq4To6iHg",
-   "youtubeVideoId": "ed89hx8yvcE",
+   "youtubeVideoId": "r4-Juziv7do",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q136091881",
    "description": {
     "en": "Argentine radio station",
@@ -1572,9 +1598,9 @@
     "es"
    ],
    "youtubeChannelId": "UCBRWjgdwXsnWMI9-VKc4hWQ",
-   "youtubeVideoId": "zjbIrjiIDaA",
+   "youtubeVideoId": "pJVhLOcdV88",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q136328055",
    "description": {
     "en": "radio station in Argentina",

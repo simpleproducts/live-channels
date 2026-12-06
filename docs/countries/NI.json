@@ -1,9 +1,9 @@
 {
  "schema": 2,
  "code": "NI",
- "version": 2026120617,
+ "version": 2026120622,
  "defaultTiles": [
-  "ni.canal4nicaragua"
+  "ni.vivanicaragua13"
  ],
  "channels": [
   {
@@ -88,7 +88,7 @@
    "youtubeChannelId": "UCWIsW6Kqu-swX6xH9jSQXow",
    "youtubeVideoId": "Fvzpr6FXDy4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2935898",
    "description": {
     "en": "National TV channel in Nicaragua",
@@ -112,9 +112,9 @@
     "es"
    ],
    "youtubeChannelId": "UCAWB76NUxj1OWEE_yaOfBLg",
-   "youtubeVideoId": "LVa46aiBZTM",
+   "youtubeVideoId": "-bhlSbUFgEU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2935877",
    "description": {
     "en": "television channel",
@@ -128,6 +128,32 @@
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Viva_Nicaragua_Canal_13_2017.svg?width=256",
    "website": "https://www.vivanicaragua.com.ni/",
+   "city": "Managua"
+  },
+  {
+   "id": "ni.canal6",
+   "name": "Canal 6 Nicaragua",
+   "category": "broadcast",
+   "languages": [
+    "es"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "xaka1oy",
+   "dailymotionLive": true,
+   "wikidata": "Q16851448",
+   "description": {
+    "en": "Nicaraguan television channel",
+    "es": "Canal de televisión abierta de Nicaragua"
+   },
+   "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Canal_6_(Nicaraguan_TV_channel)",
+    "es": "https://es.wikipedia.org/wiki/Canal_6_Nicarag%C3%BCense"
+   },
+   "logo": null,
+   "website": "http://canal6.com.ni/",
    "city": "Managua"
   }
  ]

@@ -1,11 +1,10 @@
 {
  "schema": 2,
  "code": "RU",
- "version": 2026120617,
+ "version": 2026120622,
  "defaultTiles": [
   "ru.currenttime",
-  "ru.euronewsru",
-  "ru.tvsoyuz"
+  "ru.euronewsru"
  ],
  "channels": [
   {
@@ -105,6 +104,8 @@
    "youtubeVideoId": "lwYzwdBiaho",
    "embeddable": true,
    "live": true,
+   "dailymotionId": "xar7xr2",
+   "dailymotionLive": true,
    "wikidata": "Q106823021",
    "description": {
     "ru": "русская версия телеканала"
@@ -226,7 +227,7 @@
    "youtubeChannelId": "UCmT_7bJwaBtmKqhBpwV6hmA",
    "youtubeVideoId": "xvbDHxKGS2k",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4430446",
    "description": {
     "ru": "Телеканал «Союз» — первый православный телеканал России.",

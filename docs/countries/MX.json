@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026120617,
+ "version": 2026120622,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
@@ -10,8 +10,8 @@
   "mx.canalonce",
   "mx.imagenradio",
   "mx.distritocomedia",
-  "mx.canalcongreso",
-  "mx.radioformula"
+  "mx.imagentv",
+  "mx.tvaztecadeportes"
  ],
  "channels": [
   {
@@ -278,6 +278,8 @@
    "youtubeVideoId": "bRkuEGNmSW0",
    "embeddable": true,
    "live": false,
+   "dailymotionId": "x90qe0k",
+   "dailymotionLive": true,
    "wikidata": "Q42911288",
    "description": {
     "en": "Mexican daily newspaper",
@@ -376,9 +378,11 @@
     "es"
    ],
    "youtubeChannelId": "UCl5JKSQsl-_WSU1rz7_BCJA",
-   "youtubeVideoId": "lizdrkDnRh0",
+   "youtubeVideoId": "3In78l-r-xs",
    "embeddable": true,
-   "live": false,
+   "live": true,
+   "dailymotionId": "x96n7we",
+   "dailymotionLive": true,
    "wikidata": "Q27031787",
    "description": {
     "en": "Mexican television network",
@@ -571,7 +575,7 @@
    "youtubeChannelId": "UC0qf7R7Vq3H8JSNYfIs3uKg",
    "youtubeVideoId": "uYxODGvS0Cc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5746883",
    "description": {
     "en": "Mexican television channel covering congressional proceedings",
@@ -593,9 +597,9 @@
     "es"
    ],
    "youtubeChannelId": "UCe3Ev4a4Sm9L5aO9sJJ_WXw",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "Kny_DbTdtY0",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q5715132",
    "description": {
     "en": "sports division of TV Azteca",
@@ -618,7 +622,7 @@
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
    "youtubeVideoId": "oUbR17womNc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q20847624",
    "description": {
     "en": "Mexican news/talk radio network",

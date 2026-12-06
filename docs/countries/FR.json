@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "FR",
- "version": 2026120617,
+ "version": 2026120622,
  "defaultTiles": [
   "fr.france24",
   "fr.franceinfo",
   "fr.bfmtv",
   "fr.euronewsfr",
-  "fr.tv5monde",
   "fr.france24en",
   "fr.euronews",
   "fr.france24es",
-  "fr.france24ar"
+  "fr.france24ar",
+  "fr.rfi"
  ],
  "channels": [
   {
@@ -193,6 +193,8 @@
    "youtubeVideoId": "pykpO5kQJ98",
    "embeddable": true,
    "live": true,
+   "dailymotionId": "xar7p26",
+   "dailymotionLive": true,
    "wikidata": "Q8478",
    "description": {
     "en": "pan-European news television channel",
@@ -249,6 +251,8 @@
    "youtubeVideoId": "NiRIbKwAejk",
    "embeddable": true,
    "live": true,
+   "dailymotionId": "xar7rqu",
+   "dailymotionLive": true,
    "wikidata": "Q8478",
    "description": {
     "en": "pan-European news television channel",
@@ -305,6 +309,8 @@
    "youtubeVideoId": "NG7ZX42nZKc",
    "embeddable": true,
    "live": true,
+   "dailymotionId": "x9rji6o",
+   "dailymotionLive": true,
    "wikidata": "Q26085276",
    "description": {
     "en": "French television news channel",
@@ -377,6 +383,50 @@
    "city": null
   },
   {
+   "id": "fr.cnews",
+   "name": "CNEWS",
+   "category": "news",
+   "languages": [
+    "fr"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "x3b68jn",
+   "dailymotionLive": true,
+   "wikidata": "Q3083542",
+   "description": {
+    "en": "French television Channel",
+    "es": "Cadena noticiosa de la televisión francesa",
+    "zh-Hans": "C新闻 是法国的一个免费新闻频道，由Canal+集团于1999年11月4日推出，提供24小时国内和全球新闻报道。其为法国收视率第二高的新闻频道，仅次于BFM TV，位居LCI和France Info之上。",
+    "fr": "chaîne de télévision d'information en continu française",
+    "pt-BR": "canal de notícias francês",
+    "zh-Hant": "法國的新聞頻道",
+    "ar": "سي نيوز هي قناة إخبارية فرنسية مجانية بدات بثها في 4 نوفمبر 1999.",
+    "nl": "CNews, voorheen I-Télévision en vervolgens I-Télé, is een Franse commerciële 24 uurs-nieuwszender en maakt samen met Canal+, C8 en CStar deel uit van de Canal+ Groep.",
+    "pl": "francuska telewizja informacyjna",
+    "id": "CNews merupakan sebuah media online di Prancis yang diluncurkan tanggal 4 November 1999.",
+    "de": "französischer Fernsehsender"
+   },
+   "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/CNews",
+    "es": "https://es.wikipedia.org/wiki/CNews",
+    "zh-Hans": "https://zh.wikipedia.org/zh-hans/C%E6%96%B0%E9%97%BB",
+    "fr": "https://fr.wikipedia.org/wiki/CNews",
+    "pt-BR": "https://pt.wikipedia.org/wiki/CNews",
+    "zh-Hant": "https://zh.wikipedia.org/zh-hant/C%E6%96%B0%E9%97%BB",
+    "ar": "https://ar.wikipedia.org/wiki/%D8%B3%D9%8A_%D9%86%D9%8A%D9%88%D8%B2",
+    "nl": "https://nl.wikipedia.org/wiki/CNews",
+    "pl": "https://pl.wikipedia.org/wiki/CNews",
+    "id": "https://id.wikipedia.org/wiki/CNews",
+    "de": "https://de.wikipedia.org/wiki/CNews"
+   },
+   "logo": null,
+   "website": "http://www.cnews.fr/",
+   "city": "Boulogne-Billancourt"
+  },
+  {
    "id": "fr.france24ar",
    "name": "France 24 Arabic",
    "category": "news",
@@ -442,7 +492,7 @@
    "youtubeChannelId": "UCzKH70qfN_yuXq3s91fdwmg",
    "youtubeVideoId": "X3oz6AryC98",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2138163",
    "description": {
     "en": "French-speaking television network",
@@ -583,6 +633,31 @@
    "city": "Paris"
   },
   {
+   "id": "fr.lemedia",
+   "name": "Le Média",
+   "category": "news",
+   "languages": [
+    "fr"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "x8dtuir",
+   "dailymotionLive": true,
+   "wikidata": "Q44281886",
+   "description": {
+    "en": "French news website",
+    "fr": "média journalistique français diffusé sur Internet et la Freebox"
+   },
+   "wikipedia": {
+    "fr": "https://fr.wikipedia.org/wiki/Le_M%C3%A9dia"
+   },
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo-lemedia-gradient.a0513464.svg?width=256",
+   "website": "https://www.lemediatv.fr",
+   "city": "11e arrondissement de Paris"
+  },
+  {
    "id": "fr.montecarlodoualiya",
    "name": "مونت كارلو الدولية / Monte Carlo Doualiya",
    "category": "broadcast",
@@ -654,6 +729,8 @@
    "youtubeVideoId": "C5NRehkS27o",
    "embeddable": true,
    "live": true,
+   "dailymotionId": "x7tn4fp",
+   "dailymotionLive": true,
    "wikidata": "Q99205506",
    "description": {
     "en": "French private television channel",
@@ -734,6 +811,173 @@
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/France_3_Bretagne_-_Logo_2018.svg?width=256",
    "website": "https://france3-regions.franceinfo.fr/bretagne/",
    "city": "Rennes"
+  },
+  {
+   "id": "fr.angerstele",
+   "name": "Angers Télé",
+   "category": "regional",
+   "languages": [
+    "fr"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "x8r7256",
+   "dailymotionLive": true,
+   "wikidata": "Q16303758",
+   "description": {
+    "fr": "chaîne de télévision locale française"
+   },
+   "wikipedia": {
+    "fr": "https://fr.wikipedia.org/wiki/Angers_T%C3%A9l%C3%A9"
+   },
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Angers_T%C3%A9l%C3%A9_2023.png?width=256",
+   "website": "http://angers-tele.fr/",
+   "city": "Angers"
+  },
+  {
+   "id": "fr.tv78",
+   "name": "TV78",
+   "category": "regional",
+   "languages": [
+    "fr"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "xbzhlg2",
+   "dailymotionLive": true,
+   "wikidata": null,
+   "description": {},
+   "wikipedia": {},
+   "logo": null,
+   "website": null,
+   "city": null
+  },
+  {
+   "id": "fr.tv7bordeaux",
+   "name": "TV7 Bordeaux",
+   "category": "regional",
+   "languages": [
+    "fr"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "xbxstke",
+   "dailymotionLive": true,
+   "wikidata": "Q3512515",
+   "description": {
+    "en": "Local TV channel in Bordeaux, France",
+    "fr": "chaîne de télévision locale, Bordeaux",
+    "de": "Fernsehkanal"
+   },
+   "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/TV7_Bordeaux",
+    "fr": "https://fr.wikipedia.org/wiki/TV7_(Bordeaux)"
+   },
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_TV7_Bordeaux_%282023%29.png?width=256",
+   "website": "http://www.tv7.com/",
+   "city": null
+  },
+  {
+   "id": "fr.lmtvsarthe",
+   "name": "LMtv Sarthe",
+   "category": "regional",
+   "languages": [
+    "fr"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "xbxssv2",
+   "dailymotionLive": true,
+   "wikidata": "Q137185948",
+   "description": {
+    "fr": "chaîne de télévision locale française"
+   },
+   "wikipedia": {},
+   "logo": null,
+   "website": null,
+   "city": null
+  },
+  {
+   "id": "fr.lyoncapitaletv",
+   "name": "Lyon Capitale TV",
+   "category": "regional",
+   "languages": [
+    "fr"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "x7z3zqa",
+   "dailymotionLive": true,
+   "wikidata": "Q3269629",
+   "description": {
+    "fr": "chaîne de télévision locale française"
+   },
+   "wikipedia": {
+    "fr": "https://fr.wikipedia.org/wiki/Lyon_Capitale_TV"
+   },
+   "logo": null,
+   "website": "https://www.lyoncapitale.fr/lyon-capitale-tv-en-direct",
+   "city": "6e arrondissement de Lyon"
+  },
+  {
+   "id": "fr.maritimatv",
+   "name": "Maritima TV",
+   "category": "regional",
+   "languages": [
+    "fr"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "x9sgd82",
+   "dailymotionLive": true,
+   "wikidata": "Q109044454",
+   "description": {
+    "fr": "Maritima Médias est une société de médias française localisée à Martigues (Bouches-du-Rhône), diffusant une radio (FM), une télévision locale et un site d'information du même nom."
+   },
+   "wikipedia": {
+    "fr": "https://fr.wikipedia.org/wiki/Maritima_M%C3%A9dias"
+   },
+   "logo": null,
+   "website": "https://www.maritima.info/",
+   "city": null
+  },
+  {
+   "id": "fr.8montblanc",
+   "name": "8 Mont-Blanc",
+   "category": "regional",
+   "languages": [
+    "fr"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "x3wqv8b",
+   "dailymotionLive": true,
+   "wikidata": "Q3512519",
+   "description": {
+    "en": "television channel",
+    "fr": "chaîne de télévision"
+   },
+   "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/8_Mont-Blanc",
+    "fr": "https://fr.wikipedia.org/wiki/8_Mont-Blanc"
+   },
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_8_Mont_Blanc_2015.svg?width=256",
+   "website": "http://8montblanc.fr/",
+   "city": "Sevrier"
   },
   {
    "id": "fr.assemblee",
@@ -888,6 +1132,8 @@
    "youtubeVideoId": "AL9R3GSsfEI",
    "embeddable": true,
    "live": true,
+   "dailymotionId": "x17qw0a",
+   "dailymotionLive": true,
    "wikidata": "Q19905",
    "description": {
     "en": "French public radio channel",
@@ -931,6 +1177,8 @@
    "youtubeVideoId": "7hfeHD4VzOM",
    "embeddable": true,
    "live": false,
+   "dailymotionId": "x8jqxru",
+   "dailymotionLive": true,
    "wikidata": "Q372375",
    "description": {
     "en": "French radio station",
@@ -1059,6 +1307,73 @@
    "city": "Paris"
   },
   {
+   "id": "fr.rtl2",
+   "name": "RTL2",
+   "category": "radio",
+   "languages": [
+    "fr"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "x2tzzpj",
+   "dailymotionLive": true,
+   "wikidata": "Q1613740",
+   "description": {
+    "en": "French radio station",
+    "fr": "radio privée française",
+    "it": "stazione radiofonica francese",
+    "ar": "أر تي إل 2 هي إذاعة خاصة تبث برامجها باللغة الفرنسية، مالكها بنسبة مئة بالمائة هي مجموعة أر تي إل.",
+    "nl": "radiozender in Parijs",
+    "id": "stasiun radio di Perancis",
+    "de": "französischer Hörfunksender"
+   },
+   "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/RTL2_(France)",
+    "fr": "https://fr.wikipedia.org/wiki/RTL2",
+    "ar": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B1_%D8%AA%D9%8A_%D8%A5%D9%84_2_(%D9%81%D8%B1%D9%86%D8%B3%D8%A7)",
+    "nl": "https://nl.wikipedia.org/wiki/RTL2_(Frankrijk)",
+    "de": "https://de.wikipedia.org/wiki/RTL_2_(Frankreich)"
+   },
+   "logo": null,
+   "website": "http://www.rtl2.fr/",
+   "city": "Paris"
+  },
+  {
+   "id": "fr.funradio",
+   "name": "Fun Radio",
+   "category": "radio",
+   "languages": [
+    "fr"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "xxtuy6",
+   "dailymotionLive": true,
+   "wikidata": "Q650913",
+   "description": {
+    "en": "French radio station",
+    "es": "estación de radio francesa",
+    "fr": "station de radio française",
+    "it": "stazione radiofonica francese",
+    "nl": "Fun Radio is een Frans commercieel radiostation, dat uitzendt vanuit Neuilly-sur-Seine en via 250 frequenties door heel Frankrijk te ontvangen is.",
+    "id": "stasiun radio di Perancis",
+    "de": "französischer Hörfunksender"
+   },
+   "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Fun_Radio_(France)",
+    "fr": "https://fr.wikipedia.org/wiki/Fun_Radio",
+    "nl": "https://nl.wikipedia.org/wiki/Fun_Radio",
+    "de": "https://de.wikipedia.org/wiki/Fun_Radio_(Frankreich)"
+   },
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Fun_Radio_%282021%29.svg?width=256",
+   "website": "http://www.funradio.fr",
+   "city": "Paris"
+  },
+  {
    "id": "fr.ktotv",
    "name": "KTO TV",
    "category": "religious",
@@ -1068,7 +1383,7 @@
    "youtubeChannelId": "UCg0L6cPMNLv1gjsyzYqMG7g",
    "youtubeVideoId": "A8IstVKWt6g",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q539409",
    "description": {
     "en": "French catholic TV channel",

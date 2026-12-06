@@ -1,14 +1,14 @@
 {
  "schema": 2,
  "code": "BR",
- "version": 2026120617,
+ "version": 2026120622,
  "defaultTiles": [
   "br.jovempan",
   "br.recordnews",
   "br.cnnbrasil",
   "br.sbtnews",
-  "br.uol",
   "br.tv247",
+  "br.folhadespaulo",
   "br.tvthsbtvale",
   "br.canalgov",
   "br.riotvcamara"
@@ -22,7 +22,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCuiLR4p6wQ3xLEm15pEn1Xw",
-   "youtubeVideoId": "De3_o36dvZo",
+   "youtubeVideoId": "WzYM-gwmfQU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3056409",
@@ -52,7 +52,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCvdwhh_fDyWccR42-rReZLw",
-   "youtubeVideoId": "jrJJpmpZ3Xw",
+   "youtubeVideoId": "K6tLJxXaw1c",
    "embeddable": true,
    "live": true,
    "wikidata": "Q61037218",
@@ -136,7 +136,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC376n347Ob5Lwzq2WGzF1AA",
-   "youtubeVideoId": "qDaUlaPXiBE",
+   "youtubeVideoId": "H-D8LWY5sD8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q135520615",
@@ -183,7 +183,7 @@
    "youtubeChannelId": "UCVFbXI6Gu8U2f9Gjtxw4A-Q",
    "youtubeVideoId": "4yqLmoOZd9U",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -265,7 +265,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCRuy5PigeeBuecKnwqhM4yg",
-   "youtubeVideoId": "OGN2fv9AC64",
+   "youtubeVideoId": "J2AjNWRSrIc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q9663951",
@@ -291,9 +291,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCmYuiV9wAR3i8p19Ygc7izg",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "YBJ47X6Wd_M",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q1435379",
    "description": {
     "en": "Brazilian daily newspaper",
@@ -552,6 +552,38 @@
    "city": "São Paulo"
   },
   {
+   "id": "br.tvgazeta",
+   "name": "TV Gazeta",
+   "category": "broadcast",
+   "languages": [
+    "pt"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "x9xwtpy",
+   "dailymotionLive": true,
+   "wikidata": "Q7305682",
+   "description": {
+    "en": "Brazilian broadcast television network",
+    "es": "TV Gazeta es una cadena de televisión abierta brasileña con sede en la ciudad de São Paulo.",
+    "fr": "TV Gazeta est un réseau de télévision brésilienne basé dans la ville de São Paulo.",
+    "pt-BR": "rede de televisão aberta brasileira",
+    "it": "rete televisiva brasiliana"
+   },
+   "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/TV_Gazeta",
+    "es": "https://es.wikipedia.org/wiki/TV_Gazeta",
+    "fr": "https://fr.wikipedia.org/wiki/TV_Gazeta",
+    "pt-BR": "https://pt.wikipedia.org/wiki/TV_Gazeta",
+    "it": "https://it.wikipedia.org/wiki/TV_Gazeta"
+   },
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/TV_Gazeta_2026.svg?width=256",
+   "website": "https://www.tvgazeta.com.br",
+   "city": "São Paulo"
+  },
+  {
    "id": "br.canaldoboi",
    "name": "Canal do Boi",
    "category": "broadcast",
@@ -626,6 +658,30 @@
    "wikipedia": {},
    "logo": null,
    "website": "https://www.infomoney.com.br",
+   "city": null
+  },
+  {
+   "id": "br.terraviva",
+   "name": "Canal Terraviva",
+   "category": "economy",
+   "languages": [
+    "pt"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "x8qceqq",
+   "dailymotionLive": true,
+   "wikidata": "Q7006918",
+   "description": {
+    "pt-BR": "Canal de Agronegócios Operado pelo Grupo Bandeirantes de Comunicação"
+   },
+   "wikipedia": {
+    "pt-BR": "https://pt.wikipedia.org/wiki/Terraviva"
+   },
+   "logo": null,
+   "website": null,
    "city": null
   },
   {
@@ -873,9 +929,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCGLsX_hLUxuqRkA-T1E0IuA",
-   "youtubeVideoId": "FUgI15WxwQY",
+   "youtubeVideoId": "U3Yq9lXBHGA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q10376933",
    "description": {
     "en": "television station in Rio Grande do Norte, Brazil",
@@ -983,6 +1039,32 @@
    },
    "logo": null,
    "website": null,
+   "city": "Recife"
+  },
+  {
+   "id": "br.tvjornal",
+   "name": "TV Jornal (Recife)",
+   "category": "regional",
+   "languages": [
+    "pt"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "x8u8n0m",
+   "dailymotionLive": true,
+   "wikidata": "Q10377263",
+   "description": {
+    "en": "television station in Recife, Pernambuco",
+    "pt-BR": "emissora de televisão brasileira do Recife, PE"
+   },
+   "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/TV_Jornal",
+    "pt-BR": "https://pt.wikipedia.org/wiki/TV_Jornal"
+   },
+   "logo": null,
+   "website": "http://tvjornal.ne10.uol.com.br/home",
    "city": "Recife"
   },
   {
@@ -1525,7 +1607,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCbiGwU0-W1XCDUrt3BTVrag",
-   "youtubeVideoId": "YdYgblm9F_Q",
+   "youtubeVideoId": "-291PQAdXYU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7385857",
@@ -1582,7 +1664,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC9T0ZAarQHL4cJGFzORVsFg",
-   "youtubeVideoId": "lPd3yuHLPsQ",
+   "youtubeVideoId": "AiKicRbDw9U",
    "embeddable": true,
    "live": true,
    "wikidata": "Q10365899",
@@ -1608,7 +1690,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCF453hXTROcm9CfCERYUjtQ",
-   "youtubeVideoId": "XRUqQmGmglw",
+   "youtubeVideoId": "cou7c_SWgIs",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7385855",
@@ -1661,6 +1743,32 @@
    "wikipedia": {},
    "logo": null,
    "website": null,
+   "city": null
+  },
+  {
+   "id": "br.radiojornal",
+   "name": "Rádio Jornal",
+   "category": "radio",
+   "languages": [
+    "pt"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "x8tkmh4",
+   "dailymotionLive": true,
+   "wikidata": "Q10365905",
+   "description": {
+    "en": "radio station in Brazil",
+    "pt-BR": "Rádio Jornal é uma emissora de rádio brasileira concessionada em Olinda, porém sediada no Recife, respectivamente cidade e capital do estado de Pernambuco.",
+    "id": "stasiun radio"
+   },
+   "wikipedia": {
+    "pt-BR": "https://pt.wikipedia.org/wiki/R%C3%A1dio_Jornal"
+   },
+   "logo": null,
+   "website": "http://radiojornal.ne10.uol.com.br",
    "city": null
   },
   {
@@ -1824,9 +1932,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCEmUHwR_7CXNttDPGJuujpA",
-   "youtubeVideoId": "yZFndOzI8uU",
+   "youtubeVideoId": "9mDAoe19ZJg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q10377200",
    "description": {
     "en": "television station in Pará, Brazil",
@@ -1861,6 +1969,34 @@
    "logo": null,
    "website": "http://blog.cancaonova.com/aracaju",
    "city": "Aracaju"
+  },
+  {
+   "id": "br.redevida",
+   "name": "REDEVIDA",
+   "category": "religious",
+   "languages": [
+    "pt"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "xb1dec2",
+   "dailymotionLive": true,
+   "wikidata": "Q7009645",
+   "description": {
+    "en": "Brazilian Catholic television network",
+    "es": "Redevida es una cadena de televisión católica brasileña con sede en São José do Rio Preto, São Paulo, que cubre el 90% del territorio brasileño a través de redes afiliadas y satélite.",
+    "pt-BR": "rede de televisão católica brasileira"
+   },
+   "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Redevida",
+    "es": "https://es.wikipedia.org/wiki/Redevida",
+    "pt-BR": "https://pt.wikipedia.org/wiki/Redevida"
+   },
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rede_Vida_logo.png?width=256",
+   "website": "http://www.redevida.com.br",
+   "city": null
   },
   {
    "id": "br.tvunesp",

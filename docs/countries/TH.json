@@ -1,9 +1,11 @@
 {
  "schema": 2,
  "code": "TH",
- "version": 2026120617,
+ "version": 2026120622,
  "defaultTiles": [
-  "th.thairath"
+  "th.thaipbs",
+  "th.thairath",
+  "th.ch7news"
  ],
  "channels": [
   {
@@ -14,9 +16,9 @@
     "th"
    ],
    "youtubeChannelId": "UC5TOFhyb_LxL2VG_Zenhpzw",
-   "youtubeVideoId": "apAIpjio-1U",
+   "youtubeVideoId": "KC8GlQYOqBY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2603792",
    "description": {
     "en": "Thai public service broadcaster",
@@ -64,7 +66,7 @@
     "th"
    ],
    "youtubeChannelId": "UCrFDdD-EE05N7gjwZho2wqw",
-   "youtubeVideoId": "-B7G2EK_elk",
+   "youtubeVideoId": "p0kwncUc_Fs",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -100,9 +102,9 @@
     "th"
    ],
    "youtubeChannelId": "UC2OtDM92rLjt4mm43ED1Q-w",
-   "youtubeVideoId": "qm5k1hrAnwI",
+   "youtubeVideoId": "fkMoQ6snV_U",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

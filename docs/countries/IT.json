@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "IT",
- "version": 2026120600,
+ "version": 2026120622,
  "defaultTiles": [
   "it.euronewsit",
   "it.camera",
@@ -19,6 +19,8 @@
    "youtubeVideoId": "pUcmpyynASM",
    "embeddable": true,
    "live": true,
+   "dailymotionId": "xar7up2",
+   "dailymotionLive": true,
    "wikidata": "Q8478",
    "description": {
     "en": "pan-European news television channel",
@@ -203,6 +205,33 @@
    "city": "Roma"
   },
   {
+   "id": "it.qn",
+   "name": "QN Quotidiano Nazionale",
+   "category": "news",
+   "languages": [
+    "it"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "x9hb018",
+   "dailymotionLive": true,
+   "wikidata": "Q3928075",
+   "description": {
+    "en": "Italian news website",
+    "it": "consorzio di tre testate giornalistiche italiane",
+    "nl": "website"
+   },
+   "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Quotidiano.net",
+    "it": "https://it.wikipedia.org/wiki/QN_Quotidiano_Nazionale"
+   },
+   "logo": null,
+   "website": "https://www.quotidiano.net",
+   "city": null
+  },
+  {
    "id": "it.rai",
    "name": "Rai",
    "category": "broadcast",
@@ -320,6 +349,106 @@
    "logo": null,
    "website": "https://www.money.it",
    "city": "Roma"
+  },
+  {
+   "id": "it.classcnbc",
+   "name": "Class CNBC",
+   "category": "economy",
+   "languages": [
+    "it"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "x91c8ww",
+   "dailymotionLive": true,
+   "wikidata": "Q3679162",
+   "description": {
+    "en": "Italian TV channel",
+    "it": "rete televisiva italiana nazionale",
+    "pl": "Class CNBC – włoski telewizyjny kanał informacyjny, wyspecjalizowany w tematyce ekonomicznej."
+   },
+   "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Class_CNBC",
+    "it": "https://it.wikipedia.org/wiki/Class_CNBC",
+    "pl": "https://pl.wikipedia.org/wiki/Class_CNBC"
+   },
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Class_CNBC_2026.svg?width=256",
+   "website": "http://www.classcnbc.it/",
+   "city": null
+  },
+  {
+   "id": "it.radioromanews",
+   "name": "Radio Roma News",
+   "category": "regional",
+   "languages": [
+    "it"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "x96kf9k",
+   "dailymotionLive": true,
+   "wikidata": null,
+   "description": {},
+   "wikipedia": {},
+   "logo": null,
+   "website": null,
+   "city": null
+  },
+  {
+   "id": "it.sardegna1",
+   "name": "Sardegna 1",
+   "category": "regional",
+   "languages": [
+    "it"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "x893du6",
+   "dailymotionLive": true,
+   "wikidata": "Q3473574",
+   "description": {
+    "en": "Sardinian TV channel",
+    "fr": "Sardegna Uno est une chaîne de télévision régionale privée italienne émettant en Sardaigne.",
+    "it": "rete televisiva italiana regionale"
+   },
+   "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Sardegna_Uno",
+    "fr": "https://fr.wikipedia.org/wiki/Sardegna_Uno",
+    "it": "https://it.wikipedia.org/wiki/Sardegna_Uno"
+   },
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Sardegna_1.png?width=256",
+   "website": "http://www.sardegna1.tv/",
+   "city": "Cagliari"
+  },
+  {
+   "id": "it.bergamotv",
+   "name": "Bergamo TV",
+   "category": "regional",
+   "languages": [
+    "it"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "xc1h882",
+   "dailymotionLive": true,
+   "wikidata": "Q3638531",
+   "description": {
+    "it": "rete televisiva italiana locale"
+   },
+   "wikipedia": {
+    "it": "https://it.wikipedia.org/wiki/Bergamo_TV"
+   },
+   "logo": null,
+   "website": null,
+   "city": null
   },
   {
    "id": "it.camera",
@@ -550,6 +679,38 @@
    "logo": null,
    "website": "https://www.romereports.com",
    "city": "Roma"
+  },
+  {
+   "id": "it.telepace",
+   "name": "Telepace",
+   "category": "religious",
+   "languages": [
+    "it"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "x9pha96",
+   "dailymotionLive": true,
+   "wikidata": "Q3502873",
+   "description": {
+    "en": "Italian TV channel",
+    "es": "canal de televisión italiano",
+    "pt-BR": "Telepace é um canal de televisão católico pertencente à Associação Amigos da Telepace, sedeado em Sant'Anna d'Alfaedo, na Itália.",
+    "it": "rete televisiva italiana locale",
+    "pl": "włoska stacja telewizyjna o charakterze katolickim",
+    "de": "italienischer Fernsehsender"
+   },
+   "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Telepace",
+    "pt-BR": "https://pt.wikipedia.org/wiki/Telepace",
+    "it": "https://it.wikipedia.org/wiki/Telepace",
+    "pl": "https://pl.wikipedia.org/wiki/Telepace"
+   },
+   "logo": null,
+   "website": "http://www.telepace.it/",
+   "city": null
   }
  ]
 }

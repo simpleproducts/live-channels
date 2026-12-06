@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "ES",
- "version": 2026120617,
+ "version": 2026120622,
  "defaultTiles": [
   "es.rtve24h",
   "es.euronewses",
   "es.libertaddigital",
+  "es.canalred",
   "es.3cat324",
   "es.canalsur",
   "es.eitb",
   "es.rtvcanarias",
-  "es.laseptima",
-  "es.apunt"
+  "es.laseptima"
  ],
  "channels": [
   {
@@ -43,6 +43,8 @@
    "youtubeVideoId": "O9mOtdZ-nSk",
    "embeddable": true,
    "live": true,
+   "dailymotionId": "xar7r9y",
+   "dailymotionLive": true,
    "wikidata": "Q8478",
    "description": {
     "en": "pan-European news television channel",
@@ -450,9 +452,9 @@
     "es"
    ],
    "youtubeChannelId": "UC3PhLH0Rj2e_-0hNvwTLxGA",
-   "youtubeVideoId": "MxKMvDZS-bQ",
+   "youtubeVideoId": "DGJC50B_sN0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q119628658",
    "description": {
     "en": "television channel",
@@ -752,6 +754,53 @@
    "city": "Tarragona"
   },
   {
+   "id": "es.rtvce",
+   "name": "RTVCE (Ceuta)",
+   "category": "regional",
+   "languages": [
+    "es"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "x9f7miq",
+   "dailymotionLive": true,
+   "wikidata": "Q3824981",
+   "description": {
+    "en": "television channel",
+    "es": "canal de televisión",
+    "nl": "canal de televisió"
+   },
+   "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_Televisi%C3%B3n_Ceuta",
+    "es": "https://es.wikipedia.org/wiki/Radio_Televisi%C3%B3n_Ceuta"
+   },
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Radio_Televisi%C3%B3n_Ceuta.svg?width=256",
+   "website": "http://www.rtvce.es/",
+   "city": "Ceuta"
+  },
+  {
+   "id": "es.rtvmelilla",
+   "name": "RTV Melilla",
+   "category": "regional",
+   "languages": [
+    "es"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "x9jhjqk",
+   "dailymotionLive": true,
+   "wikidata": null,
+   "description": {},
+   "wikipedia": {},
+   "logo": null,
+   "website": null,
+   "city": null
+  },
+  {
    "id": "es.congreso",
    "name": "Congreso de los Diputados",
    "category": "government",
@@ -916,7 +965,7 @@
     "es"
    ],
    "youtubeChannelId": "UCXISYK3xagaK5DHnhQ4X0hw",
-   "youtubeVideoId": "UvdLi-yMyd4",
+   "youtubeVideoId": "CbsmqEJ3ExA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q719880",
@@ -968,7 +1017,7 @@
    "youtubeChannelId": "UCQ2Fej5pr1ipVeBWTX8Sc_Q",
    "youtubeVideoId": "yrb0UpxPzws",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1025113",
    "description": {
     "en": "radio station",
@@ -1011,7 +1060,7 @@
     "es"
    ],
    "youtubeChannelId": "UCPd-Lf5gQkAJD5XdTmT_GGA",
-   "youtubeVideoId": "9Mwx9FDp030",
+   "youtubeVideoId": "eWdqJ4psh8I",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2748448",

@@ -1,11 +1,10 @@
 {
  "schema": 2,
  "code": "CN",
- "version": 2026120617,
+ "version": 2026120622,
  "defaultTiles": [
   "cn.cgtneurope",
-  "cn.cgtnfr",
-  "cn.cgtnafrica"
+  "cn.cgtnfr"
  ],
  "channels": [
   {
@@ -65,6 +64,8 @@
    "youtubeVideoId": "8aw1QnkbgRU",
    "embeddable": true,
    "live": true,
+   "dailymotionId": "x8p5u0u",
+   "dailymotionLive": true,
    "wikidata": "Q97238770",
    "description": {
     "en": "television news channel",
@@ -229,7 +230,7 @@
    "youtubeChannelId": "UCMeYPU1YfXjxsUa6QXWsfjg",
    "youtubeVideoId": "lW-AWqqvjjs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10872818",
    "description": {
     "en": "television channel",

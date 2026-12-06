@@ -1,10 +1,13 @@
 {
  "schema": 2,
  "code": "PY",
- "version": 2026120617,
+ "version": 2026120622,
  "defaultTiles": [
   "py.abctv",
-  "py.npy"
+  "py.npy",
+  "py.nanduti",
+  "py.monumental",
+  "py.caacupe"
  ],
  "channels": [
   {
@@ -15,7 +18,7 @@
     "es"
    ],
    "youtubeChannelId": "UCEklbFbPoMaV1ciEb-0mAxg",
-   "youtubeVideoId": "lSpas5Fb9Kk",
+   "youtubeVideoId": "88-g_a_rA3Q",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -33,7 +36,7 @@
     "es"
    ],
    "youtubeChannelId": "UCXm5UbX1eXIFmFE0lz1etiA",
-   "youtubeVideoId": "0-9qLGN5HAY",
+   "youtubeVideoId": "aIrfSdOba8I",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -167,6 +170,8 @@
    "youtubeVideoId": null,
    "embeddable": null,
    "live": false,
+   "dailymotionId": "xak2lou",
+   "dailymotionLive": true,
    "wikidata": "Q3549937",
    "description": {
     "en": "Paraguayan digital television network",
@@ -184,6 +189,26 @@
    "city": "Asunción"
   },
   {
+   "id": "py.americatv",
+   "name": "América TV Paraguay",
+   "category": "broadcast",
+   "languages": [
+    "es"
+   ],
+   "youtubeChannelId": null,
+   "youtubeVideoId": null,
+   "embeddable": true,
+   "live": true,
+   "dailymotionId": "x9lh4mu",
+   "dailymotionLive": true,
+   "wikidata": null,
+   "description": {},
+   "wikipedia": {},
+   "logo": null,
+   "website": null,
+   "city": null
+  },
+  {
    "id": "py.nanduti",
    "name": "Ñanduti 1020 AM",
    "category": "radio",
@@ -191,9 +216,9 @@
     "es"
    ],
    "youtubeChannelId": "UC3MzWfxWB6ImezkL5_DSd4A",
-   "youtubeVideoId": "MwwrNZIwsgU",
+   "youtubeVideoId": "o08r3I5Qut8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -209,9 +234,9 @@
     "es"
    ],
    "youtubeChannelId": "UCApQkTY6oHoGjZr6jfMajwQ",
-   "youtubeVideoId": "vdfLTmssPlQ",
+   "youtubeVideoId": "Ij7a-FipcME",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -227,9 +252,9 @@
     "es"
    ],
    "youtubeChannelId": "UClVqt_hyTvioJrly4ALnzTA",
-   "youtubeVideoId": "Rlr_Oi3EFK4",
+   "youtubeVideoId": "lKJYYtTfUn4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
