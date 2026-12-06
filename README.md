@@ -1,7 +1,8 @@
 # Live Channels catalog
 
 The channel catalog for the live-TV multi-screen app (iPhone, iPad, Mac, Vision Pro). The app plays
-only broadcasters' **official YouTube live streams** through YouTube's official IFrame embed.
+only broadcasters' **official live streams**: on YouTube through YouTube's official IFrame embed, and, for
+some channels, on Dailymotion through Dailymotion's player.
 
 The catalog is served from `docs/` at **https://getskywall.app/channels/**. A Vercel rewrite points
 that path to `raw.githubusercontent.com/simpleproducts/live-channels/main/docs/`, so anything
@@ -22,6 +23,7 @@ sources/walls.json         featured / event walls (curated multi-country tile se
 scripts/build.py           sources/ -> docs/ (live pinning, Wikidata enrichment, validation)
 scripts/refresh_live.py    refreshes pinned live video ids with the YouTube Data API (YT_API_KEY)
 scripts/live.py            key-less live detection (scrapes /channel/<UC>/live), used by build.py
+scripts/dailymotion.py     key-less Dailymotion live check, used by build.py and refresh_live.py
 scripts/common.py          shared helpers (stable source-file formatting)
 .github/workflows/build.yml  on push to main and every hour: refresh, build, commit docs/ if changed
 docs/                      published output (do not edit by hand), served at https://getskywall.app/channels/
@@ -64,10 +66,25 @@ docs/live.json             what is live right now and since when (a few KB), for
    - When a live video is not embeddable, the channel gets `"embeddable": false` and is **left out
      of docs/** until a later run finds an embeddable broadcast and sets it back to `true`.
    Pinned ids are written back into `sources/` (the build copies them), so they appear in git history.
+   - **Dailymotion.** A channel with a `dailymotionId` (a Dailymotion live video id) is checked on every
+     run, by `refresh_live.py` and by `build.py`'s full build (not with `--no-scrape`), through the key-less
+     legacy API: `GET https://api.dailymotion.com/video/<id>?fields=onair,mode,access_error` with
+     `Referer: https://getskywall.app/`. It is live when `mode == "live"`, `onair` is true and
+     `access_error` is null; that goes into `"dailymotionLive"`. `access_error.code` DM003 means off air;
+     DM016 (embedding refused) and DM007 (geo-blocked) count like a YouTube video that can't be embedded;
+     DM001, DM002, DM005 and an HTTP 404 mean the video is gone (the log asks for a new id). A failed request
+     keeps the previous value. Dailymotion caches answers for about 15 minutes. No quota is used.
+   - A **Dailymotion-only** channel (no `youtubeChannelId`) is skipped by every YouTube step. Its
+     `embeddable` is Dailymotion's: `false` (refused, geo-blocked or gone) leaves it out of docs/ until a
+     live check sets it back to `true`. Its published `live` is `dailymotionLive`. It is never picked for
+     defaultTiles, and it can't be a wall tile or a source `defaultTiles` entry: older apps play only YouTube.
+   - A channel with **both** ids keeps YouTube's `live`, `embeddable` and defaultTiles eligibility, exactly
+     as before; `dailymotionLive` is extra.
 2. **Enrichment.** `build.py` matches every YouTube channel id to Wikidata through property
    **P2397** (SPARQL, batched `VALUES`). A `"wikidata": "Q…"` in the source overrides the match, and
    `"wikidata": null` disables it (for example when Wikidata attaches the YouTube id to the parent
-   company). For matched items it pulls:
+   company). A Dailymotion-only channel is enriched only through an explicit `"wikidata"`. For matched
+   items it pulls:
    - labels and descriptions in the 18 app locales, with the first sentence of the Wikipedia
      summary when an article exists but Wikidata has no description
    - Wikipedia sitelinks
@@ -81,10 +98,13 @@ docs/live.json             what is live right now and since when (a few KB), for
 3. **Validation.** The build fails (exit 1) on:
    - a duplicate id
    - an unknown category
-   - a `youtubeChannelId` that doesn't match `^UC[\w-]{22}$`
+   - a `youtubeChannelId` that doesn't match `^UC[\w-]{22}$` (it may be left out only when the channel has
+     a `dailymotionId`)
+   - a `dailymotionId` that doesn't match `^x[a-z0-9]{4,10}$`, or that another channel already uses
    - a malformed `youtubeVideoId` or QID
-   - a `defaultTiles` entry that isn't a channel id
+   - a `defaultTiles` entry that isn't a channel id, or is a Dailymotion-only channel
    - a malformed wall in `sources/walls.json` (see below), or a wall tile that isn't a catalog channel id
+     or is a Dailymotion-only channel
 4. **Output.** Output is deterministic: source order, `ensure_ascii=False`, `indent=1`. A
    country's `version` (`yyyymmddHH`, UTC) only changes when its published content changes.
    `index.json.updated` only changes when a country changes.
@@ -98,6 +118,7 @@ python3 -I scripts/build.py --no-scrape     # build without touching live ids
 python3 -I scripts/build.py --offline       # no network at all (cache + previous docs)
 YT_API_KEY=... python3 -I scripts/refresh_live.py   # refresh live ids via the Data API, then:
 python3 -I scripts/build.py --no-scrape
+python3 -I scripts/dailymotion.py           # refresh only dailymotionLive in sources/
 ```
 
 Python 3.9+ standard library only.
@@ -126,10 +147,12 @@ One channel per line keeps diffs readable. The scripts rewrite the files in this
 | `id` | yes | `[A-Za-z0-9_-]+`, unique within the country; published as `<cc>.<id>` |
 | `name` | yes | display name |
 | `category` | yes | one of `news, broadcast, economy, regional, government, sports, kids, streaming, radio, music, religious, culture, entertainment, cameras, other` |
-| `youtubeChannelId` | yes | the broadcaster's **official** channel (`UC` + 22 chars) |
+| `youtubeChannelId` | yes, unless `dailymotionId` | the broadcaster's **official** channel (`UC` + 22 chars) |
 | `youtubeVideoId` | managed | current or last live video id, maintained by the scripts |
-| `embeddable` | managed | `false` hides the channel from docs/ |
-| `live`, `liveSince` | managed | live at the last check (status OK and embeddable), and since when |
+| `embeddable` | managed | `false` hides the channel from docs/ (Dailymotion's on a Dailymotion-only channel) |
+| `live`, `liveSince` | managed | live on YouTube at the last check (status OK and embeddable), and since when |
+| `dailymotionId` | no | the broadcaster's **official** Dailymotion live video id (`^x[a-z0-9]{4,10}$`), unique in the catalog |
+| `dailymotionLive` | managed | live on Dailymotion at the last check (live, on air, no access error) |
 | `languages` (channel) | no | overrides Wikidata/country languages (for example DW Español → `["es"]`) |
 | `wikidata` | no | QID override; `null` disables the P2397 match |
 
@@ -139,7 +162,8 @@ One channel per line keeps diffs readable. The scripts rewrite the files in this
 { "schema": 2, "code": "AR", "version": 2026101214, "defaultTiles": ["ar.tn", "..."],
   "channels": [ {
     "id": "ar.tn", "name": "TN", "category": "news", "languages": ["es"],
-    "youtubeChannelId": "UC...", "youtubeVideoId": "abc123def45" | null, "embeddable": true | null, "live": true,
+    "youtubeChannelId": "UC..." | null, "youtubeVideoId": "abc123def45" | null, "embeddable": true | null, "live": true,
+    "dailymotionId": "x3b68jn", "dailymotionLive": true,
     "wikidata": "Q..." | null,
     "description": { "en": "...", "es": "..." },
     "wikipedia": { "en": "https://en.wikipedia.org/wiki/...", "zh-Hans": "https://zh.wikipedia.org/zh-hans/..." },
@@ -148,6 +172,10 @@ One channel per line keeps diffs readable. The scripts rewrite the files in this
     "city": "Córdoba" | null
   } ] }
 ```
+
+`dailymotionId` and `dailymotionLive` are there only for channels that have a `dailymotionId`.
+`youtubeChannelId` is `null` on a Dailymotion-only channel, and its `live` is `dailymotionLive`. On a
+channel with both, `live` is YouTube's (older apps read only `live` and play only YouTube).
 
 The `description` and `wikipedia` maps only contain the locales that exist. Locales: en, es,
 zh-Hans, ja, fr, pt-BR, ko, it, ru, zh-Hant, ar, tr, nl, pl, sv, id, de, ms.
@@ -183,7 +211,7 @@ The app offers them next to the country lists. Source format:
 |---|---|---|
 | `id` | yes | `[a-z0-9-]+`, unique |
 | `title` | yes | one string for each of the 18 locales: en, es, zh-Hans, ja, fr, pt-BR, ko, it, ru, zh-Hant, ar, tr, nl, pl, sv, id, de, ms |
-| `tiles` | yes | 1-9 global channel ids (`<cc>.<id>`) in display order; each must exist in the catalog |
+| `tiles` | yes | 1-9 global channel ids (`<cc>.<id>`) in display order; each must exist in the catalog and have a `youtubeChannelId` |
 | `countries` | no | ISO codes where the wall is offered; omitted or `[]` means everywhere |
 | `start`, `end` | no | ISO 8601 UTC (`Z`); the app shows the wall in that window |
 | `featured` | no | `true` to highlight it; default `false` |
@@ -209,6 +237,11 @@ when non-empty). The `schema` number stays 2: `walls` is a new optional key.
    government, sports, radio and the rest. Optionally add it to `defaultTiles`.
 5. Run `python3 -I scripts/build.py`, check the channel in `docs/countries/<CC>.json`, and commit.
    If Wikidata matched the wrong item, set `"wikidata"` to the right QID or to `null`.
+
+A channel that streams on Dailymotion gets a `dailymotionId`: the id of its official, permanent live video
+(`dailymotion.com/video/x…`, live and embeddable at the check above). Without a YouTube channel, leave
+`youtubeChannelId` out, and set `"wikidata"` by hand when a clear match exists (Wikidata isn't matched any
+other way). Logos come only from Wikidata, never from the Dailymotion avatar.
 
 ## Pruning
 

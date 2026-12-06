@@ -27,6 +27,8 @@ changes nothing.
 Offline channels keep their previous id (the app falls back to live_stream?channel=).
 Live videos that are not embeddable are recorded as "embeddable": false (build.py excludes them).
 Every channel also gets "live": true/false (+ "liveSince"), which build.py uses to pick defaultTiles.
+Channels with a "dailymotionId" get "dailymotionLive" from Dailymotion's key-less API first (dailymotion.py).
+Channels without a "youtubeChannelId" (Dailymotion only) are left out of every YouTube step and of the quota.
 
 Usage:  YT_API_KEY=... [SEARCH_CAP=2] [LIVE_PLAYLIST_CAP=100] python3 -I scripts/refresh_live.py
 Exits 0 quietly when YT_API_KEY is not set (the workflow then lets build.py scrape instead).
@@ -44,6 +46,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import ROOT, read_source, source_files, write_source  # noqa: E402
+import dailymotion  # noqa: E402
 
 API = "https://www.googleapis.com/youtube/v3/"
 SEARCH_CAP = int(os.environ.get("SEARCH_CAP", "2"))
@@ -159,7 +162,7 @@ def _utc(ts):
 def event_channels(sources, walls, now):
     """youtubeChannelIds on an event wall, from EVENT_LEAD before its start until its end."""
     uc = {"%s.%s" % (s["code"].lower(), ch["id"]): ch["youtubeChannelId"]
-          for s in sources.values() for ch in s["channels"]}
+          for s in sources.values() for ch in s["channels"] if ch.get("youtubeChannelId")}
     out = set()
     for w in walls:
         start, end = _utc(w.get("start")), _utc(w.get("end"))
@@ -181,10 +184,11 @@ def main():
     now = datetime.datetime.now(datetime.timezone.utc)
     today = now.date().isoformat()
     sources = {n: read_source(n) for n in source_files()}
-    chans = [(n, ch) for n, s in sources.items() for ch in s["channels"]]
+    # Dailymotion first: it needs no quota, and it stands even when YouTube can't be checked this run
+    dirty = set(dailymotion.refresh_sources(sources))
+    chans = [(n, ch) for n, s in sources.items() for ch in s["channels"] if ch.get("youtubeChannelId")]
     walls = read_source("walls.json").get("walls", [])
     finished = load_finished(today)
-    dirty = set()
 
     keys = ("youtubeVideoId", "embeddable", "live", "liveSince")
 
@@ -210,8 +214,10 @@ def main():
     # 1. pinned ids
     info = videos_info([ch["youtubeVideoId"] for _, ch in chans if ch.get("youtubeVideoId")], key, finished, today)
     if QUOTA["failed"]:
-        # without an answer for every pin, "not live" would be a guess: keep the catalog as it is
-        print("refresh_live: YouTube API unavailable for the pinned ids; nothing changed", file=sys.stderr)
+        # without an answer for every pin, "not live" would be a guess: keep YouTube's live data as it is
+        for name in sorted(dirty):
+            write_source(sources[name])
+        print("refresh_live: YouTube API unavailable for the pinned ids; YouTube live data unchanged", file=sys.stderr)
         return 0
     todo, just_ended = [], set()
     kept = 0

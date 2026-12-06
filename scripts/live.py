@@ -1,6 +1,7 @@
 """Key-less live detection: scrape https://www.youtube.com/channel/<UC>/live and pin the live video id.
 
-Used by build.py (bootstrap / no YT_API_KEY). A channel is live now only when ALL hold:
+Used by build.py (bootstrap / no YT_API_KEY). Channels without a youtubeChannelId (Dailymotion only) are skipped.
+A channel is live now only when ALL hold:
   * the page's canonical URL is watch?v=<id>
   * ytInitialPlayerResponse.playabilityStatus.status == "OK"   (upcoming events are "LIVE_STREAM_OFFLINE")
   * videoDetails has "isLive":true
@@ -125,7 +126,7 @@ def apply(channel, res):
 
 def scrape_sources(sources, workers=8):
     """sources: {filename: source dict}. Mutates channels in place; returns (#live, #changed, changed files)."""
-    jobs = [(name, ch) for name, s in sources.items() for ch in s.get("channels", [])]
+    jobs = [(name, ch) for name, s in sources.items() for ch in s.get("channels", []) if ch.get("youtubeChannelId")]
     now = datetime.datetime.now(datetime.timezone.utc)
     with ThreadPoolExecutor(workers) as ex:
         results = list(ex.map(lambda j: check_channel(j[1]["youtubeChannelId"], j[1].get("youtubeVideoId"), now), jobs))

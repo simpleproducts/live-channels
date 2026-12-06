@@ -16,7 +16,13 @@ than 2 tiles or an end in the past are left out).
 Live pinning: unless --no-scrape/--offline, every channel's /live page is fetched; when it is live and
 embeddable its video id is written to sources/<CC>.json as "youtubeVideoId" (+ "embeddable"). Offline
 channels keep their previous id. Channels whose live video is not embeddable ("embeddable": false) are
-left out of docs/.
+left out of docs/. Channels with a "dailymotionId" get "dailymotionLive" from Dailymotion's API (dailymotion.py)
+in the same step.
+
+Dailymotion: a channel may have a "dailymotionId" (a live video id) besides, or instead of, its
+"youtubeChannelId". docs/ publishes dailymotionId and dailymotionLive. A Dailymotion-only channel's "live" is
+dailymotionLive; a channel with both keeps YouTube's "live", which is all older apps read. Dailymotion-only
+channels are never in defaultTiles and can't be wall tiles: older apps can't play them.
 
 Env:   BUILD_CACHE  directory for HTTP response cache (default: <repo>/.cache)
        CACHE_TTL_DAYS  how long cached Wikidata/Wikipedia responses stay fresh (default 7)
@@ -37,7 +43,8 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import CATEGORIES, DOCS, ROOT, UC_RE, VIDEO_RE, read_source, source_files, write_source  # noqa: E402
+from common import CATEGORIES, DM_RE, DOCS, ROOT, UC_RE, VIDEO_RE, read_source, source_files, write_source  # noqa: E402
+import dailymotion  # noqa: E402
 import live  # noqa: E402
 
 UA = "LiveChannelsCatalog/1.0 (https://github.com/simpleproducts/live-channels)"
@@ -220,9 +227,15 @@ def wikipedia_summary(host, title):
 
 
 # ---------------------------------------------------------------- validation
+def dailymotion_only(ch):
+    """A channel that streams on Dailymotion only (no YouTube id): older apps can't play it."""
+    return not ch.get("youtubeChannelId") and bool(ch.get("dailymotionId"))
+
+
 def validate(sources):
     errors = []
     seen_ids = set()
+    seen_dm = {}
     for name, src in sources.items():
         cc = src.get("code")
         if name != "%s.json" % cc or not re.match(r"^[A-Z]{2}$", cc or ""):
@@ -244,8 +257,20 @@ def validate(sources):
                 errors.append("%s: missing name" % where)
             if ch.get("category") not in CATEGORIES:
                 errors.append("%s: invalid category %r" % (where, ch.get("category")))
-            if not UC_RE.match(ch.get("youtubeChannelId") or ""):
-                errors.append("%s: youtubeChannelId must match ^UC[\\w-]{22}$" % where)
+            dm = ch.get("dailymotionId")
+            if dm is not None:
+                if not isinstance(dm, str) or not DM_RE.match(dm):
+                    errors.append("%s: dailymotionId must match ^x[a-z0-9]{4,10}$" % where)
+                elif dm in seen_dm:
+                    errors.append("%s: dailymotionId %s is already used by %s" % (where, dm, seen_dm[dm]))
+                else:
+                    seen_dm[dm] = gid
+            if ch.get("youtubeChannelId") is not None or not dm:
+                if not UC_RE.match(ch.get("youtubeChannelId") or ""):
+                    errors.append("%s: youtubeChannelId must match ^UC[\\w-]{22}$ (it may be left out only when "
+                                  "the channel has a dailymotionId)" % where)
+            if ch.get("dailymotionLive") is not None and not isinstance(ch["dailymotionLive"], bool):
+                errors.append("%s: dailymotionLive must be true/false" % where)
             if ch.get("live") is not None and not isinstance(ch["live"], bool):
                 errors.append("%s: live must be true/false" % where)
             if ch.get("embeddable") is not None and not isinstance(ch["embeddable"], bool):
@@ -258,9 +283,12 @@ def validate(sources):
             for lang in ch.get("languages", []):
                 if not re.match(r"^[a-z]{2}$", lang):
                     errors.append("%s: languages must be ISO 639-1 codes" % where)
+        dm_only = {ch.get("id") for ch in src.get("channels", []) if dailymotion_only(ch)}
         for t in src.get("defaultTiles", []):
             if t not in local:
                 errors.append("%s: defaultTiles entry %r is not a channel id" % (name, t))
+            elif t in dm_only:
+                errors.append("%s: defaultTiles entry %r is Dailymotion-only (older apps can't play it)" % (name, t))
     return errors
 
 
@@ -279,6 +307,8 @@ def validate_walls(walls, sources):
     """sources/walls.json: every tile must be a channel id (<cc>.<id>) of the catalog."""
     errors = []
     gids = {"%s.%s" % (s["code"].lower(), ch["id"]) for s in sources.values() for ch in s.get("channels", [])}
+    dm_only = {"%s.%s" % (s["code"].lower(), ch["id"]) for s in sources.values() for ch in s.get("channels", [])
+               if dailymotion_only(ch)}
     codes = {s["code"] for s in sources.values()}
     seen = set()
     allowed = {"id", "title", "tiles", "countries", "start", "end", "featured"}
@@ -302,6 +332,8 @@ def validate_walls(walls, sources):
         for t in tiles or []:
             if t not in gids:
                 errors.append("%s: tile %r is not a channel id" % (where, t))
+            elif t in dm_only:
+                errors.append("%s: tile %r is Dailymotion-only (older apps can't play it)" % (where, t))
         for cc in w.get("countries", []):
             if cc not in codes:
                 errors.append("%s: country %r has no source" % (where, cc))
@@ -350,7 +382,8 @@ def build_walls(walls, live_gids, published_gids, now):
 def pick_defaults(src, excluded, now, langs, n=9):
     """Up to 9 channels that were genuinely live (status OK, embeddable) at the last live check.
     Order: news first, then channels in the country's main language, then 24/7 streams (live for 20h+), then the hand-written "defaultTiles"
-    preference order, then source order."""
+    preference order, then source order. Dailymotion-only channels are never picked: older apps can't play them."""
+    excluded = set(excluded) | {ch["id"] for ch in src["channels"] if dailymotion_only(ch)}
     pref = {t: i for i, t in enumerate(src.get("defaultTiles", []))}
     main_lang = (src.get("languages") or ["en"])[0]
     cands = []
@@ -405,10 +438,11 @@ def main():
         return
     if not OFFLINE and "--no-scrape" not in sys.argv:
         _live, _changed, files = live.scrape_sources(sources)
+        files |= dailymotion.refresh_sources(sources)
         for name in sorted(files):
             write_source(sources[name])
 
-    all_ucs = {ch["youtubeChannelId"] for s in sources.values() for ch in s["channels"]}
+    all_ucs = {ch["youtubeChannelId"] for s in sources.values() for ch in s["channels"] if ch.get("youtubeChannelId")}
     yt2q = match_youtube_ids(all_ucs) if all_ucs else {}
     codes = [s["code"] for s in sources.values()]
     c2q = country_items(codes)
@@ -416,8 +450,9 @@ def main():
     chan_q = {}
     for s in sources.values():
         for ch in s["channels"]:
-            # an explicit "wikidata": null in the source disables matching (wrong P2397 owner on Wikidata)
-            q = ch["wikidata"] if "wikidata" in ch else yt2q.get(ch["youtubeChannelId"])
+            # an explicit "wikidata": null in the source disables matching (wrong P2397 owner on Wikidata); a
+            # Dailymotion-only channel is enriched only through an explicit QID
+            q = ch["wikidata"] if "wikidata" in ch else yt2q.get(ch.get("youtubeChannelId"))
             if q:
                 chan_q[(s["code"], ch["id"])] = q
     ents = get_entities(set(chan_q.values()), "labels|descriptions|claims|sitelinks")
@@ -517,7 +552,8 @@ def main():
                 enrich = {"languages": langs, "wikidata": q, "description": desc, "wikipedia": wiki,
                           "logo": commons_png(logos[0]) if logos else None, "website": sites[0] if sites else None,
                           "city": city}
-            elif DEGRADED and ch["id"] in prev_by_id and prev_by_id[ch["id"]]["youtubeChannelId"] == ch["youtubeChannelId"]:
+            elif DEGRADED and ch["id"] in prev_by_id and all(prev_by_id[ch["id"]].get(k) == ch.get(k) for k in (
+                    ("youtubeChannelId",) if ch.get("youtubeChannelId") else ("youtubeChannelId", "dailymotionId"))):
                 # Wikidata unreachable this run: keep what was published last time
                 p = prev_by_id[ch["id"]]
                 matched += bool(p.get("wikidata"))
@@ -529,10 +565,16 @@ def main():
             languages = ch.get("languages") or enrich.get("languages") or default_langs
             rec.update({
                 "languages": languages,
-                "youtubeChannelId": ch["youtubeChannelId"],
+                "youtubeChannelId": ch.get("youtubeChannelId"),
                 "youtubeVideoId": ch.get("youtubeVideoId"),
                 "embeddable": ch.get("embeddable"),
-                "live": ch.get("live") is True,
+                # a channel with a YouTube id keeps YouTube's status (older apps play only YouTube)
+                "live": (ch.get("dailymotionLive") if dailymotion_only(ch) else ch.get("live")) is True,
+            })
+            if ch.get("dailymotionId"):
+                rec["dailymotionId"] = ch["dailymotionId"]
+                rec["dailymotionLive"] = ch.get("dailymotionLive") is True
+            rec.update({
                 "wikidata": enrich.get("wikidata"),
                 "description": enrich.get("description") or {},
                 "wikipedia": enrich.get("wikipedia") or {},
