@@ -616,10 +616,12 @@ def main():
     prev_index = _prev_index()
     updated = prev_index.get("updated")
     prev_countries = prev_index.get("countries")
-    if any_changed or prev_countries != index_countries or prev_index.get("walls") != out_walls or not updated:
+    player = dailymotion_player()
+    if (any_changed or prev_countries != index_countries or prev_index.get("walls") != out_walls
+            or prev_index.get("dailymotionPlayer") != player or not updated):
         updated = now.strftime("%Y-%m-%dT%H:%M:%SZ")
     write_json(os.path.join(DOCS, "index.json"), {"schema": SCHEMA, "updated": updated, "countries": index_countries,
-                                                  "walls": out_walls})
+                                                  "walls": out_walls, "dailymotionPlayer": player})
     # docs/live.json: what is live right now and since when, for a page that needs only that (a few KB
     # instead of every country file). "updated" moves only when the set changes.
     live_path = os.path.join(DOCS, "live.json")
@@ -643,6 +645,20 @@ def main():
         print("  wall %s: %d tiles" % (w["id"], len(w["tiles"])))
     for cc, n, m in stats:
         print("  %s %3d channels, Wikidata %3d (%d%%)" % (cc, n, m, round(100 * m / n) if n else 0))
+
+
+def dailymotion_player():
+    """The Player id apps play Dailymotion lives through (sources/players.json "dailymotion"), when Dailymotion still
+    serves its configuration; "" turns Dailymotion off in the apps. Offline or unreachable: the previous value."""
+    pid = (read_source("players.json") if os.path.exists(os.path.join(ROOT, "sources", "players.json")) else {}).get("dailymotion", "")
+    if not pid or not re.match(r"^x[a-z0-9]{3,10}$", pid):
+        return ""
+    alive = None if OFFLINE else dailymotion.player_alive(pid)
+    if alive is None:
+        return _prev_index().get("dailymotionPlayer", pid)
+    if not alive:
+        print("Dailymotion Player %s has no configuration any more: Dailymotion off in the apps" % pid)
+    return pid if alive else ""
 
 
 _PREV_INDEX = None

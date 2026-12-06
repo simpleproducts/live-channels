@@ -29,6 +29,26 @@ NOEMBED = {"DM016", "DM007"}
 GONE = {"DM001", "DM002", "DM005"}
 
 
+PLAYER_LIB = "https://geo.dailymotion.com/libs/player/%s.js"
+
+
+def player_alive(pid):
+    """True when Dailymotion serves this Player id's configuration, False when it doesn't (an unknown id gets a
+    generic library without one), None when the request failed. Apps play Dailymotion lives through it
+    (docs/index.json "dailymotionPlayer"): Dailymotion refuses embeds without a Player id."""
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(PLAYER_LIB % pid, headers=HEADERS), timeout=20) as r:
+                return '"autostart_mode"' in r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 404):
+                return False
+        except (urllib.error.URLError, OSError, ValueError):
+            pass
+        time.sleep(2 * (attempt + 1))
+    return None
+
+
 def fetch(vid):
     """Parsed API answer, {"gone": True} on a 404, or None when the request failed."""
     for attempt in range(3):

@@ -80,6 +80,11 @@ docs/live.json             what is live right now and since when (a few KB), for
      defaultTiles, and it can't be a wall tile or a source `defaultTiles` entry: older apps play only YouTube.
    - A channel with **both** ids keeps YouTube's `live`, `embeddable` and defaultTiles eligibility, exactly
      as before; `dailymotionLive` is extra.
+   - **The Player.** Dailymotion refuses embeds without a Player id. `sources/players.json` names the one apps
+     play through (`"dailymotion"`); every build checks that Dailymotion still serves its configuration
+     (`geo.dailymotion.com/libs/player/<id>.js` holds `"autostart_mode"`) and publishes it in `docs/index.json`
+     as `"dailymotionPlayer"`, or `""` when it doesn't (apps then play no Dailymotion stream). Unreachable:
+     the previous value. Change it there to move every app to another Player without an app update.
 2. **Enrichment.** `build.py` matches every YouTube channel id to Wikidata through property
    **P2397** (SPARQL, batched `VALUES`). A `"wikidata": "Q…"` in the source overrides the match, and
    `"wikidata": null` disables it (for example when Wikidata attaches the YouTube id to the parent
