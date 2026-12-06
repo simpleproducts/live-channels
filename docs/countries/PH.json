@@ -1,15 +1,11 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026120613,
+ "version": 2026120617,
  "defaultTiles": [
   "ph.untv",
   "ph.gma",
-  "ph.dzxlnews",
-  "ph.dzrh",
-  "ph.onesports",
-  "ph.dyvlaksyonradyo819khz",
-  "ph.tv5philippines"
+  "ph.dzrh"
  ],
  "channels": [
   {
@@ -287,7 +283,7 @@
    "youtubeChannelId": "UC0x58b8W1OdhFcr3RJmJbmg",
    "youtubeVideoId": "KzqwZSunlqs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3551666",
    "description": {
     "en": "radio station in Mega Manila",
@@ -396,7 +392,7 @@
    "youtubeChannelId": "UCiFx0kZFjR29u0uJxTSq5MQ",
    "youtubeVideoId": "EJq_dhROENA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4015057",
    "description": {
     "en": "commercial television network in the Philippines",
@@ -559,7 +555,7 @@
    "youtubeChannelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
    "youtubeVideoId": "Az554Ecf09E",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q60769590",
    "description": {
     "en": "Philippine sports television network",
@@ -665,7 +661,7 @@
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
    "youtubeVideoId": "SxG0tzUMIgo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q85755437",
    "description": {
     "en": "radio station in Palo"

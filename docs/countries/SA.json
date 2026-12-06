@@ -1,13 +1,12 @@
 {
  "schema": 2,
  "code": "SA",
- "version": 2026120607,
+ "version": 2026120617,
  "defaultTiles": [
   "sa.alekhbariya",
   "sa.asharq",
   "sa.asharqbusiness",
   "sa.quran",
-  "sa.sunnah",
   "sa.iqraatv"
  ],
  "channels": [
@@ -135,7 +134,7 @@
    "youtubeChannelId": "UCROKYPep-UuODNwyipe6JMw",
    "youtubeVideoId": "10aUPlTW8wQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q16120241",
    "description": {
     "en": "A Saudi television channel broadcasting from Medina 24 hours a day",

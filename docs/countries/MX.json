@@ -1,14 +1,16 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026120613,
+ "version": 2026120617,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
   "mx.adnnoticias",
   "mx.multimedios",
   "mx.canalonce",
+  "mx.imagenradio",
   "mx.distritocomedia",
+  "mx.canalcongreso",
   "mx.radioformula"
  ],
  "channels": [
@@ -567,9 +569,9 @@
     "es"
    ],
    "youtubeChannelId": "UC0qf7R7Vq3H8JSNYfIs3uKg",
-   "youtubeVideoId": "2geb7EtbSHM",
+   "youtubeVideoId": "uYxODGvS0Cc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5746883",
    "description": {
     "en": "Mexican television channel covering congressional proceedings",
@@ -614,7 +616,7 @@
     "es"
    ],
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
-   "youtubeVideoId": "Ng6zkkc-5X8",
+   "youtubeVideoId": "oUbR17womNc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q20847624",
@@ -657,9 +659,9 @@
     "es"
    ],
    "youtubeChannelId": "UCB0BUmdBOrH9mYU2ebs1eWA",
-   "youtubeVideoId": "UtIhEJ6Dwo8",
+   "youtubeVideoId": "sktgYL88sXU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

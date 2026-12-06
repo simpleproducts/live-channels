@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "KR",
- "version": 2026120613,
+ "version": 2026120617,
  "defaultTiles": [
   "kr.ytn",
   "kr.yonhap",
@@ -10,8 +10,8 @@
   "kr.sbs",
   "kr.jtbc",
   "kr.channela",
-  "kr.tv",
-  "kr.wowtv"
+  "kr.wowtv",
+  "kr.mbn_economy"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "ko"
    ],
    "youtubeChannelId": "UChlgI3UHCOnwUGzWzbJ3H5w",
-   "youtubeVideoId": "W5XhUJwjLYs",
+   "youtubeVideoId": "tKTgv4ejKoo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q487590",
@@ -89,7 +89,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCF4Wxdo3inmxP-Y59wXDsFw",
-   "youtubeVideoId": "ibsrolS522U",
+   "youtubeVideoId": "QmOFYmLm7LI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q6495373",
@@ -332,7 +332,7 @@
    "youtubeChannelId": "UCHXvjavEtkPFJCfGlm0wTXw",
    "youtubeVideoId": "uL4saUL9ov4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q497170",
    "description": {
     "en": "South Korean newspaper",

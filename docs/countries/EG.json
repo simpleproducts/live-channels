@@ -1,13 +1,14 @@
 {
  "schema": 2,
  "code": "EG",
- "version": 2026120613,
+ "version": 2026120617,
  "defaultTiles": [
   "eg.alqahera",
   "eg.alghad",
   "eg.extranews",
   "eg.alkaherawalnas",
-  "eg.masperozaman"
+  "eg.masperozaman",
+  "eg.alahlytv"
  ],
  "channels": [
   {
@@ -224,9 +225,9 @@
     "ar"
    ],
    "youtubeChannelId": "UCmeqakSoEdmxEtTnCFSbunw",
-   "youtubeVideoId": "hGLwQYUVF3A",
+   "youtubeVideoId": "LxR0SUBMqI0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4702164",
    "description": {
     "en": "Sports television channel for Al Ahly SC Egypt",

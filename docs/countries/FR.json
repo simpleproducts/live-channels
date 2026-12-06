@@ -1,13 +1,13 @@
 {
  "schema": 2,
  "code": "FR",
- "version": 2026120613,
+ "version": 2026120617,
  "defaultTiles": [
   "fr.france24",
   "fr.franceinfo",
   "fr.bfmtv",
   "fr.euronewsfr",
-  "fr.afp",
+  "fr.tv5monde",
   "fr.france24en",
   "fr.euronews",
   "fr.france24es",
@@ -440,9 +440,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCzKH70qfN_yuXq3s91fdwmg",
-   "youtubeVideoId": "GKQB1Se6k18",
+   "youtubeVideoId": "X3oz6AryC98",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2138163",
    "description": {
     "en": "French-speaking television network",
@@ -536,7 +536,7 @@
    "youtubeChannelId": "UCckz6n8QccTd6K_xdwKqa0A",
    "youtubeVideoId": "2y8UxaPsErs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q40464",
    "description": {
     "en": "international news agency headquartered in Paris",
@@ -810,7 +810,7 @@
    "youtubeChannelId": "UCR5V8BTvlkyYtw6T_9swNEw",
    "youtubeVideoId": "pAMWf1fhLh8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3415245",
    "description": {
     "en": "French sports news publisher",
@@ -1066,9 +1066,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCg0L6cPMNLv1gjsyzYqMG7g",
-   "youtubeVideoId": "N5qfirxzL-4",
+   "youtubeVideoId": "A8IstVKWt6g",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q539409",
    "description": {
     "en": "French catholic TV channel",

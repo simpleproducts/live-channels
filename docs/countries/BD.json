@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "BD",
- "version": 2026120613,
+ "version": 2026120617,
  "defaultTiles": [
   "bd.atnnews",
   "bd.jamunatv",
@@ -9,8 +9,6 @@
   "bd.ekhontv",
   "bd.somoytv",
   "bd.ntvnews",
-  "bd.dailyjugantor",
-  "bd.bangladeshtelevision",
   "bd.tsports"
  ],
  "channels": [
@@ -273,7 +271,7 @@
    "youtubeChannelId": "UCKbhCXpZwAmFN4UHeT8HTjA",
    "youtubeVideoId": "dqaHxfpH-S0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6304791",
    "description": {
     "en": "Bangladeshi daily newspaper",
@@ -477,7 +475,7 @@
    "youtubeChannelId": "UClzwimpLoZu9us9MwalLbtA",
    "youtubeVideoId": "URlW44hSyu8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3348663",
    "description": {
     "en": "National Television channel of Bangladesh",
@@ -541,7 +539,7 @@
     "bn"
    ],
    "youtubeChannelId": "UC2t9imwIR7xlDfma3CmRKJQ",
-   "youtubeVideoId": "9b2dDfUu7DQ",
+   "youtubeVideoId": "sQCHL0FNb68",
    "embeddable": true,
    "live": true,
    "wikidata": "Q102037696",

@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026120613,
+ "version": 2026120617,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
@@ -9,9 +9,9 @@
   "us.newsmax",
   "us.foxweather",
   "us.foxnews",
+  "us.salemnewschannel",
   "us.realamerica39svoice",
-  "us.livenow",
-  "us.nmasunivision"
+  "us.livenow"
  ],
  "channels": [
   {
@@ -816,6 +816,26 @@
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/NTD_Logo_with_symbol.svg?width=256",
    "website": "https://www.ntd.com/",
    "city": "New York City"
+  },
+  {
+   "id": "us.salemnewschannel",
+   "name": "Salem News Channel",
+   "category": "news",
+   "languages": [
+    "en"
+   ],
+   "youtubeChannelId": "UCgV4zjmG_mUuCl_VwcXoRgg",
+   "youtubeVideoId": "Il0Qu5gZG_8",
+   "embeddable": true,
+   "live": true,
+   "wikidata": "Q123485538",
+   "description": {
+    "en": "American conservative streaming channel"
+   },
+   "wikipedia": {},
+   "logo": null,
+   "website": "https://salemnewschannel.com/",
+   "city": null
   },
   {
    "id": "us.martinoticias",
@@ -1644,9 +1664,9 @@
     "en"
    ],
    "youtubeChannelId": "UCIul30v9pU1JxKx6jlI7wBA",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "-2M_RBA4Rt0",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q3564624",
    "description": {
     "en": "ABC television affiliate in Birmingham, Alabama, United States",
@@ -2464,9 +2484,9 @@
     "en"
    ],
    "youtubeChannelId": "UC-BSVXejMFhhml4V_VyoGxg",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "TEtu9CxL6TA",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q6327252",
    "description": {
     "en": "NBC television affiliate in Sacramento, California, United States",
@@ -2556,9 +2576,9 @@
     "en"
    ],
    "youtubeChannelId": "UCqdOvfSmM2NKRNE0FSbATuw",
-   "youtubeVideoId": "HbqmA-ND7iE",
+   "youtubeVideoId": "wN44Sv5fvMk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7956506",
    "description": {
     "en": "Fox-owned television station in Philadelphia, Pennsylvania",
@@ -3365,9 +3385,9 @@
     "en"
    ],
    "youtubeChannelId": "UCaJBwb7XkojUOPbz_6uzPag",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "0RNHSuoYSb8",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q2899069",
    "description": {
     "en": "American news agency reporting on news related to the Catholic Church",
