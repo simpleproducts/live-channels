@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026120600,
+ "version": 2026120607,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
@@ -10,8 +10,8 @@
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
-  "us.livenow",
-  "us.ntd"
+  "us.realamerica39svoice",
+  "us.livenow"
  ],
  "channels": [
   {
@@ -783,7 +783,7 @@
    "youtubeChannelId": "UC8Ioh4atNDO5a0Vy2qFmauQ",
    "youtubeVideoId": "F4WQwboBtQ0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1334450",
    "description": {
     "en": "television station",
@@ -1210,7 +1210,7 @@
     "en"
    ],
    "youtubeChannelId": "UCMGZ8pfQHgZ6Yj0-92PMENg",
-   "youtubeVideoId": "xw7WZOyS_M0",
+   "youtubeVideoId": "uV7ACCiTz58",
    "embeddable": true,
    "live": true,
    "wikidata": "Q111426457",
@@ -2578,7 +2578,7 @@
    "youtubeChannelId": "UCqdOvfSmM2NKRNE0FSbATuw",
    "youtubeVideoId": "HbqmA-ND7iE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7956506",
    "description": {
     "en": "Fox-owned television station in Philadelphia, Pennsylvania",
@@ -3134,7 +3134,7 @@
    "youtubeChannelId": "UCwY9B5_8QDGP8niZhBtTh8w",
    "youtubeVideoId": "ilNuIgijz4Y",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7672568",
    "description": {
     "en": "podcast network",

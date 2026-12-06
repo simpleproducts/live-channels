@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "BR",
- "version": 2026120600,
+ "version": 2026120607,
  "defaultTiles": [
   "br.jovempan",
   "br.recordnews",
   "br.cnnbrasil",
   "br.sbtnews",
-  "br.canalrural",
-  "br.tv247",
   "br.tvthsbtvale",
   "br.canalgov",
-  "br.riotvcamara"
+  "br.riotvcamara",
+  "br.gaucha",
+  "br.bandnewsfm"
  ],
  "channels": [
   {
@@ -52,7 +52,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCvdwhh_fDyWccR42-rReZLw",
-   "youtubeVideoId": "rZrTUziX7Bc",
+   "youtubeVideoId": "lVd7ywDSab0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q61037218",
@@ -161,7 +161,7 @@
    "youtubeChannelId": "UCcmbSgSpK0dQhw3IBaBGo-g",
    "youtubeVideoId": "ESzVd_wnfWE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q9693797",
    "description": {
     "pt-BR": "emissora de televisão brasileira"
@@ -267,7 +267,7 @@
    "youtubeChannelId": "UCRuy5PigeeBuecKnwqhM4yg",
    "youtubeVideoId": "67lIUyt_4kM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q9663951",
    "description": {
     "en": "digital newspaper",
@@ -417,7 +417,7 @@
    "youtubeChannelId": "UCSv9d0kQegylHWpP83jWSQg",
    "youtubeVideoId": "F1Y71rpauzE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1788146",
    "description": {
     "en": "public broadcaster in Brazil",
@@ -875,7 +875,7 @@
    "youtubeChannelId": "UCGLsX_hLUxuqRkA-T1E0IuA",
    "youtubeVideoId": "FUgI15WxwQY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10376933",
    "description": {
     "en": "television station in Rio Grande do Norte, Brazil",
@@ -1555,7 +1555,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCWijW6tW0iI5ghsAbWDFtTg",
-   "youtubeVideoId": "hZ-TRtAs_uM",
+   "youtubeVideoId": "fwDoFPNC7to",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4854200",
@@ -1584,7 +1584,7 @@
    "youtubeChannelId": "UC9T0ZAarQHL4cJGFzORVsFg",
    "youtubeVideoId": "bHNL40iltsk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10365899",
    "description": {
     "en": "Brazilian radio station in Minas Gerais",

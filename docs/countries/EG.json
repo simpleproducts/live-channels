@@ -1,14 +1,12 @@
 {
  "schema": 2,
  "code": "EG",
- "version": 2026120600,
+ "version": 2026120607,
  "defaultTiles": [
-  "eg.alghad",
   "eg.alqahera",
-  "eg.extranews",
+  "eg.alghad",
   "eg.alkaherawalnas",
-  "eg.masperozaman",
-  "eg.aghapytv"
+  "eg.masperozaman"
  ],
  "channels": [
   {
@@ -45,7 +43,7 @@
    "youtubeChannelId": "UC65F33K2cXk9hGDbOQYhTOw",
    "youtubeVideoId": "xyY8JvewtY0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -251,7 +249,7 @@
    "youtubeChannelId": "UC97YtaFaO3lUTcG4dCmgr5Q",
    "youtubeVideoId": "FnCQ2664CaE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q390496",
    "description": {
     "en": "Coptic Christian TV channel",

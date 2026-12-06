@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "KR",
- "version": 2026120600,
+ "version": 2026120607,
  "defaultTiles": [
   "kr.ytn",
   "kr.yonhap",
@@ -10,8 +10,8 @@
   "kr.sbs",
   "kr.jtbc",
   "kr.channela",
-  "kr.wowtv",
-  "kr.mbn_economy"
+  "kr.mbn",
+  "kr.tv"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "ko"
    ],
    "youtubeChannelId": "UChlgI3UHCOnwUGzWzbJ3H5w",
-   "youtubeVideoId": "bHJqg30YHi8",
+   "youtubeVideoId": "W5XhUJwjLYs",
    "embeddable": true,
    "live": true,
    "wikidata": "Q487590",
@@ -59,7 +59,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCTHCOPwqNfZ0uiKOvFyhGwg",
-   "youtubeVideoId": "UL5I1LTLAGE",
+   "youtubeVideoId": "bRFj0NFBFNY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16162835",
@@ -127,7 +127,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCcQTRi69dsVYHN3exePtZ1A",
-   "youtubeVideoId": "_oF6KAGfObs",
+   "youtubeVideoId": "C0ovMsarXzI",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -145,7 +145,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCkinYTS9IHqOEwR1Sze2JTw",
-   "youtubeVideoId": "Rp5DPZ421eA",
+   "youtubeVideoId": "ZLyU3SwijFs",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -163,7 +163,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCsU-I-vHLiaMfV_ceaYz5rQ",
-   "youtubeVideoId": "zcAM0_WwqgQ",
+   "youtubeVideoId": "V2s5lXiGCUY",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -181,7 +181,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCfq4V1DAuaojnr2ryvWNysw",
-   "youtubeVideoId": "kmRJqIk5v9s",
+   "youtubeVideoId": "6Z4s7oFBoww",
    "embeddable": true,
    "live": true,
    "wikidata": "Q492438",
@@ -244,9 +244,9 @@
     "ko"
    ],
    "youtubeChannelId": "UCG9aFJTZ-lMCHAiO1KJsirg",
-   "youtubeVideoId": "cn0lEG7_3xA",
+   "youtubeVideoId": "vD5OyeZf3to",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -330,9 +330,9 @@
     "ko"
    ],
    "youtubeChannelId": "UCHXvjavEtkPFJCfGlm0wTXw",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "sQsCo6N6ypU",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q497170",
    "description": {
     "en": "South Korean newspaper",
@@ -426,7 +426,7 @@
    "youtubeChannelId": "UCz2tPcPyYNpTHHd3FdRduVA",
    "youtubeVideoId": "oAer2Fm0I7Q",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q11664010",
    "description": {
     "ja": "韓国・道路交通公団が運営するラジオ放送ネットワーク",
@@ -592,7 +592,7 @@
     "ko"
    ],
    "youtubeChannelId": "UC1ifSsWUG241rRfK0ezYCgA",
-   "youtubeVideoId": "Y8Dl5_rsx90",
+   "youtubeVideoId": "jXWBqoF0rxg",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -1072,9 +1072,9 @@
     "ko"
    ],
    "youtubeChannelId": "UC_kyhuCGhgbur6g7NJ_Nrqw",
-   "youtubeVideoId": "FMQI6heClP8",
+   "youtubeVideoId": "mOaDlnuQxMg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q12596397",
    "description": {
     "en": "South Korean TV station",
@@ -1399,7 +1399,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCZdBJIbJz0P9xyFipgOj1fA",
-   "youtubeVideoId": "Fzw2CmL2-FI",
+   "youtubeVideoId": "aiVC4-EI3TU",
    "embeddable": true,
    "live": true,
    "wikidata": null,

@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "AR",
- "version": 2026120600,
+ "version": 2026120607,
  "defaultTiles": [
   "ar.tn",
   "ar.c5n",
@@ -10,8 +10,8 @@
   "ar.cronica",
   "ar.canalrural",
   "ar.argentina12",
-  "ar.infobae",
-  "ar.derechadiariotv"
+  "ar.canal26",
+  "ar.america"
  ],
  "channels": [
   {
@@ -120,9 +120,9 @@
     "es"
    ],
    "youtubeChannelId": "UCrpMfcQNog595v5gAS-oUsQ",
-   "youtubeVideoId": "1TRpj8qKYJ4",
+   "youtubeVideoId": "pFx85lMvirA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q389108",
    "description": {
     "en": "Argentine news television channel",
@@ -197,7 +197,7 @@
    "youtubeChannelId": "UCvsU0EGXN7Su7MfNqcTGNHg",
    "youtubeVideoId": "eXK_HE4mLMA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5915760",
    "description": {
     "en": "Argentine newspaper",
@@ -295,7 +295,7 @@
    "youtubeChannelId": "UCicmqOz0mgEUY_NqgEbWy1A",
    "youtubeVideoId": "cWOO4jElRlY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q136658631",
    "description": {
     "en": "Argentine online newspaper",
@@ -645,7 +645,7 @@
    "youtubeChannelId": "UCW1sJwBOGgPhSPXJ-6pjF6w",
    "youtubeVideoId": "FYubtgByqK8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5072300",
    "description": {
     "en": "television channel from Rosario, Santa Fe province, Argentina",
@@ -1055,7 +1055,7 @@
    "youtubeChannelId": "UCWSfXECGo1qK_H7SXRaUSMg",
    "youtubeVideoId": "eZEMgB81Blw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

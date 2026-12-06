@@ -1,16 +1,15 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026120600,
+ "version": 2026120607,
  "defaultTiles": [
   "ph.untv",
   "ph.abscbn",
-  "ph.anc",
+  "ph.gma",
   "ph.dzrh",
   "ph.onesports",
   "ph.teleradyo",
-  "ph.dyvlaksyonradyo819khz",
-  "ph.aksyonradyoiloilo"
+  "ph.tv5philippines"
  ],
  "channels": [
   {
@@ -22,7 +21,7 @@
     "en"
    ],
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
-   "youtubeVideoId": "AW2R2Qx3vsE",
+   "youtubeVideoId": "qwm8PvlG2MI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4261635",
@@ -59,9 +58,9 @@
     "en"
    ],
    "youtubeChannelId": "UCqYw-CTd1dU2yGI71sEyqNw",
-   "youtubeVideoId": "BetlREODSxI",
+   "youtubeVideoId": "a7due0abGTA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5513725",
    "description": {
     "en": "news division of GMA Network Inc.",
@@ -89,7 +88,7 @@
    "youtubeChannelId": "UCvi6hEzLM-Z_unKPSuuzKvg",
    "youtubeVideoId": "IiI7C0SOais",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -395,9 +394,9 @@
     "en"
    ],
    "youtubeChannelId": "UCiFx0kZFjR29u0uJxTSq5MQ",
-   "youtubeVideoId": "HkzKuSA15vc",
+   "youtubeVideoId": "EJq_dhROENA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4015057",
    "description": {
     "en": "commercial television network in the Philippines",
@@ -558,7 +557,7 @@
     "en"
    ],
    "youtubeChannelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
-   "youtubeVideoId": "bNYfAKTsUSo",
+   "youtubeVideoId": "jRsWY8oC9Vo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q60769590",
@@ -602,7 +601,7 @@
     "en"
    ],
    "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
-   "youtubeVideoId": "Sl6PpKkdYFQ",
+   "youtubeVideoId": "e7amDc9EDd0",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -666,7 +665,7 @@
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
    "youtubeVideoId": "oSNlEuEOZUs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q85755437",
    "description": {
     "en": "radio station in Palo"
@@ -713,7 +712,7 @@
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
    "youtubeVideoId": "GBwTJKJf1oA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5206882",
    "description": {
     "en": "radio station in Iloilo City, Philippines",
