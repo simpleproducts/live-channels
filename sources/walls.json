@@ -34,6 +34,30 @@
    "featured": true
   },
   {
+   "id": "global-news-desk",
+   "title": {"en": "Global news desk", "es": "Redacción internacional", "zh-Hans": "全球新闻台", "ja": "グローバル・ニュースデスク", "fr": "Rédaction internationale", "pt-BR": "Redação internacional", "ko": "글로벌 뉴스 데스크", "it": "Redazione internazionale", "ru": "Международная редакция", "zh-Hant": "全球新聞台", "ar": "غرفة الأخبار العالمية", "tr": "Küresel haber masası", "nl": "Internationale nieuwsdesk", "pl": "Międzynarodowa redakcja", "sv": "Global nyhetsdesk", "id": "Meja berita global", "de": "Globaler Newsdesk", "ms": "Meja berita global"},
+   "tiles": ["us.bloomberg", "gb.skynews", "fr.euronews", "de.dwnews", "us.cnn", "fr.france24en", "ae.alarabiya", "qa.aje"],
+   "featured": true
+  },
+  {
+   "id": "pakistan-news",
+   "title": {"en": "Pakistan news", "es": "Noticias de Pakistán", "zh-Hans": "巴基斯坦新闻", "ja": "パキスタンのニュース", "fr": "Infos du Pakistan", "pt-BR": "Notícias do Paquistão", "ko": "파키스탄 뉴스", "it": "Notizie dal Pakistan", "ru": "Новости Пакистана", "zh-Hant": "巴基斯坦新聞", "ar": "أخبار باكستان", "tr": "Pakistan haberleri", "nl": "Nieuws uit Pakistan", "pl": "Wiadomości z Pakistanu", "sv": "Nyheter från Pakistan", "id": "Berita Pakistan", "de": "Nachrichten aus Pakistan", "ms": "Berita Pakistan"},
+   "tiles": ["pk.geonews", "pk.arynews", "pk.dunyanews", "pk.samaa", "pk.expressnews", "pk.dawnnews", "pk.ptvnews", "pk.92news", "pk.humnews"],
+   "featured": true
+  },
+  {
+   "id": "bangladesh-news",
+   "title": {"en": "Bangladesh news", "es": "Noticias de Bangladés", "zh-Hans": "孟加拉国新闻", "ja": "バングラデシュのニュース", "fr": "Infos du Bangladesh", "pt-BR": "Notícias de Bangladesh", "ko": "방글라데시 뉴스", "it": "Notizie dal Bangladesh", "ru": "Новости Бангладеш", "zh-Hant": "孟加拉新聞", "ar": "أخبار بنغلاديش", "tr": "Bangladeş haberleri", "nl": "Nieuws uit Bangladesh", "pl": "Wiadomości z Bangladeszu", "sv": "Nyheter från Bangladesh", "id": "Berita Bangladesh", "de": "Nachrichten aus Bangladesch", "ms": "Berita Bangladesh"},
+   "tiles": ["bd.somoytv", "bd.jamunatv", "bd.channel24", "bd.independenttelevision", "bd.ekhontv", "bd.atnnews"],
+   "featured": true
+  },
+  {
+   "id": "nigeria-news",
+   "title": {"en": "Nigeria news", "es": "Noticias de Nigeria", "zh-Hans": "尼日利亚新闻", "ja": "ナイジェリアのニュース", "fr": "Infos du Nigeria", "pt-BR": "Notícias da Nigéria", "ko": "나이지리아 뉴스", "it": "Notizie dalla Nigeria", "ru": "Новости Нигерии", "zh-Hant": "奈及利亞新聞", "ar": "أخبار نيجيريا", "tr": "Nijerya haberleri", "nl": "Nieuws uit Nigeria", "pl": "Wiadomości z Nigerii", "sv": "Nyheter från Nigeria", "id": "Berita Nigeria", "de": "Nachrichten aus Nigeria", "ms": "Berita Nigeria"},
+   "tiles": ["ng.channelstv", "ng.arisenews", "ng.tvcnews", "ng.ntalive", "ng.ait", "ng.trusttvnews"],
+   "featured": true
+  },
+  {
    "id": "il-election-2026",
    "title": {"en": "Israel election 2026", "es": "Elecciones en Israel 2026", "zh-Hans": "2026 以色列大选", "ja": "2026年 イスラエル総選挙", "fr": "Élections en Israël 2026", "pt-BR": "Eleições em Israel 2026", "ko": "2026 이스라엘 총선", "it": "Elezioni in Israele 2026", "ru": "Выборы в Израиле 2026", "zh-Hant": "2026 以色列大選", "ar": "الانتخابات الإسرائيلية 2026", "tr": "2026 İsrail seçimleri", "nl": "Verkiezingen in Israël 2026", "pl": "Wybory w Izraelu 2026", "sv": "Valet i Israel 2026", "id": "Pemilu Israel 2026", "de": "Wahl in Israel 2026", "ms": "Pilihan raya Israel 2026"},
    "tiles": ["il.kan11", "il.i24he", "il.c14", "il.i24en", "il.knesset", "il.i24ar", "qa.aje", "gb.skynews", "fr.france24en"],
@@ -421,6 +445,14 @@
    "tiles": ["br.cnnbrasil", "br.recordnews", "ar.tn", "cl.24horas", "us.abcnews", "us.livenow", "us.cnn", "mx.milenio", "ca.cbcnews"],
    "start": "2027-01-01T01:00:00Z",
    "end": "2027-01-01T07:00:00Z",
+   "featured": true
+  },
+  {
+   "id": "ramadan-makkah-madinah-2027",
+   "title": {"en": "Ramadan live: Makkah, Madinah", "es": "Ramadán en vivo: La Meca y Medina", "zh-Hans": "斋月直播：麦加、麦地那", "ja": "ラマダン生中継：メッカ、メディナ", "fr": "Ramadan en direct : La Mecque, Médine", "pt-BR": "Ramadã ao vivo: Meca e Medina", "ko": "라마단 생중계: 메카, 메디나", "it": "Ramadan in diretta: La Mecca, Medina", "ru": "Рамадан в прямом эфире: Мекка и Медина", "zh-Hant": "齋月直播：麥加、麥地那", "ar": "رمضان مباشر من مكة والمدينة", "tr": "Ramazan canlı: Mekke, Medine", "nl": "Ramadan live: Mekka, Medina", "pl": "Ramadan na żywo: Mekka, Medyna", "sv": "Ramadan live: Mecka, Medina", "id": "Siaran langsung Ramadan: Makkah, Madinah", "de": "Ramadan live: Mekka, Medina", "ms": "Siaran langsung Ramadan: Makkah, Madinah"},
+   "tiles": ["sa.quran", "sa.sunnah", "sa.alekhbariya", "ae.alarabiya"],
+   "start": "2027-01-23T21:00:00Z",
+   "end": "2027-03-12T21:00:00Z",
    "featured": true
   }
  ]
