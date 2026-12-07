@@ -1,10 +1,9 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026120700,
+ "version": 2026120708,
  "defaultTiles": [
-  "pe.latina",
-  "pe.tvperunoticias"
+  "pe.latina"
  ],
  "channels": [
   {
@@ -146,7 +145,7 @@
    "youtubeChannelId": "UCkZCoc42IipR1ucqJmIehsA",
    "youtubeVideoId": "V2cZmHVnGQM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q17630941",
    "description": {
     "en": "Peruvian news television channel",

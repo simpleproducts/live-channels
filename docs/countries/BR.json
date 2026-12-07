@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "BR",
- "version": 2026120700,
+ "version": 2026120708,
  "defaultTiles": [
   "br.jovempan",
   "br.recordnews",
+  "br.cnnbrasil",
   "br.sbtnews",
-  "br.tv247",
   "br.tvthsbtvale",
   "br.canalgov",
   "br.riotvcamara",
   "br.gaucha",
-  "br.bandrn"
+  "br.cbn"
  ],
  "channels": [
   {
@@ -52,9 +52,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCvdwhh_fDyWccR42-rReZLw",
-   "youtubeVideoId": "v7cYinPTDok",
+   "youtubeVideoId": "UZRaSqhbqMs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q61037218",
    "description": {
     "en": "Brazilian television channel",
@@ -136,7 +136,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC376n347Ob5Lwzq2WGzF1AA",
-   "youtubeVideoId": "oQN0ylzXonM",
+   "youtubeVideoId": "VWIZKQkuo6Q",
    "embeddable": true,
    "live": true,
    "wikidata": "Q135520615",
@@ -267,7 +267,7 @@
    "youtubeChannelId": "UCRuy5PigeeBuecKnwqhM4yg",
    "youtubeVideoId": "efpb5yGedlk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q9663951",
    "description": {
     "en": "digital newspaper",
@@ -931,7 +931,7 @@
    "youtubeChannelId": "UCGLsX_hLUxuqRkA-T1E0IuA",
    "youtubeVideoId": "U3Yq9lXBHGA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10376933",
    "description": {
     "en": "television station in Rio Grande do Norte, Brazil",
@@ -1607,9 +1607,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCbiGwU0-W1XCDUrt3BTVrag",
-   "youtubeVideoId": "-291PQAdXYU",
+   "youtubeVideoId": "scKcNFphxds",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7385857",
    "description": {
     "en": "Brazilian news radio network",
@@ -1637,7 +1637,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCWijW6tW0iI5ghsAbWDFtTg",
-   "youtubeVideoId": "t4dkxvKDRSc",
+   "youtubeVideoId": "FYAFmF01Iy0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4854200",
@@ -1666,7 +1666,7 @@
    "youtubeChannelId": "UC9T0ZAarQHL4cJGFzORVsFg",
    "youtubeVideoId": "JNOetDPk0eQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10365899",
    "description": {
     "en": "Brazilian radio station in Minas Gerais",
@@ -1690,9 +1690,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCF453hXTROcm9CfCERYUjtQ",
-   "youtubeVideoId": "cou7c_SWgIs",
+   "youtubeVideoId": "dRbDB1dvnqM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7385855",
    "description": {
     "en": "Brazilian radio network",
@@ -1737,7 +1737,7 @@
    "youtubeChannelId": "UCcrwxZP-L12EFr150HTFk3w",
    "youtubeVideoId": "m8nFHIoSKis",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1980,9 +1980,9 @@
    "youtubeChannelId": null,
    "youtubeVideoId": null,
    "embeddable": true,
-   "live": true,
+   "live": false,
    "dailymotionId": "xb1dec2",
-   "dailymotionLive": true,
+   "dailymotionLive": false,
    "wikidata": "Q7009645",
    "description": {
     "en": "Brazilian Catholic television network",

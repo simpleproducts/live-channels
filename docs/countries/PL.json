@@ -1,12 +1,13 @@
 {
  "schema": 2,
  "code": "PL",
- "version": 2026120622,
+ "version": 2026120708,
  "defaultTiles": [
   "pl.tvpinfo",
   "pl.republika",
   "pl.wpolsce24",
   "pl.tvpworld",
+  "pl.vottak",
   "pl.radiozet"
  ],
  "channels": [
@@ -212,9 +213,9 @@
     "ru"
    ],
    "youtubeChannelId": "UCSqO8lV-ric7ow5G5q9roWw",
-   "youtubeVideoId": "pGvmD9o6EcQ",
+   "youtubeVideoId": "rxMXmPCXOLA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q134391702",
    "description": {
     "ru": "Польский телеканал и веб-ресурс на русском языке",

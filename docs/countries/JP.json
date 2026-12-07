@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "JP",
- "version": 2026120700,
+ "version": 2026120708,
  "defaultTiles": [
   "jp.fnn",
   "jp.ann",
   "jp.tbs",
   "jp.ntvnews",
   "jp.weathernews",
+  "jp.kyodo",
   "jp.nhkworld",
   "jp.mbs",
-  "jp.satv",
-  "jp.ytv"
+  "jp.satv"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCGCZAYq5Xxojl_tSXcVJhiQ",
-   "youtubeVideoId": "uw2_VaTpVv4",
+   "youtubeVideoId": "X97thhiLjPE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q843772",
@@ -60,7 +60,7 @@
     "ja"
    ],
    "youtubeChannelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
-   "youtubeVideoId": "gCbe-Yd6jxk",
+   "youtubeVideoId": "JZ9kJL6m-pY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16143608",
@@ -87,7 +87,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCuTAXTexrhetbOe3zgskJBQ",
-   "youtubeVideoId": "mfp2NX8jFUE",
+   "youtubeVideoId": "MxlDEIfBWig",
    "embeddable": true,
    "live": true,
    "wikidata": "Q11504671",
@@ -222,9 +222,9 @@
     "ja"
    ],
    "youtubeChannelId": "UCwJXtk_1CKlCrh7YJDP2uPw",
-   "youtubeVideoId": "x2O7K4V2bT4",
+   "youtubeVideoId": "fzmLK4o15eo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q779730",
    "description": {
     "en": "news agency",
@@ -598,7 +598,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCgrmHAblzN-QzMMgl2oNRog",
-   "youtubeVideoId": "mFfMi-IOvWU",
+   "youtubeVideoId": "s_OAXw1j5mc",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -889,9 +889,9 @@
     "ja"
    ],
    "youtubeChannelId": "UCoslznRuvXIAriI5z51-DPg",
-   "youtubeVideoId": "h9PFrvXYB2U",
+   "youtubeVideoId": "vys_WahUzAk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q328268",
    "description": {
     "en": "Japanese commercial TV station in Kobe, Hyogo Prefecture",
@@ -966,7 +966,7 @@
    "youtubeChannelId": "UCtK2jtkcUh59o3RdfinlZ4Q",
    "youtubeVideoId": "rfaC8qsuEM4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q843448",
    "description": {
     "en": "radio station in Tokyo",
