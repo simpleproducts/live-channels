@@ -1,11 +1,10 @@
 {
  "schema": 2,
  "code": "RU",
- "version": 2026120708,
+ "version": 2026120721,
  "defaultTiles": [
   "ru.currenttime",
-  "ru.euronewsru",
-  "ru.popularpolitics"
+  "ru.euronewsru"
  ],
  "channels": [
   {
@@ -128,7 +127,7 @@
    "youtubeChannelId": "UC7Elc-kLydl-NAV4g204pDQ",
    "youtubeVideoId": "zrOqFPIiUus",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q113048544",
    "description": {
     "en": "Russian-language online media",

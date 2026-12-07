@@ -3,12 +3,12 @@
  "languages": ["vi"],
  "defaultTiles": ["antv", "qpvn", "htvnews", "hanoitv", "vov", "thanhnien", "tuoitre"],
  "channels": [
-  {"id": "antv", "name": "ANTV", "category": "news", "youtubeChannelId": "UCIg56SgvoZF8Qg0Jx_gh6Pg", "youtubeVideoId": "xUIQanF5UzU", "embeddable": true, "live": true, "liveSince": "2026-12-07T00:06:58Z", "languages": ["vi"]},
-  {"id": "qpvn", "name": "QPVN", "category": "news", "youtubeChannelId": "UCnOk3kjev4rLlkC6_jzXUfw", "youtubeVideoId": "qNlOE5ogfdE", "embeddable": true, "live": true, "liveSince": "2026-12-07T08:00:09Z", "languages": ["vi"]},
+  {"id": "antv", "name": "ANTV", "category": "news", "youtubeChannelId": "UCIg56SgvoZF8Qg0Jx_gh6Pg", "youtubeVideoId": "Gx3dQ-oSHJA", "embeddable": true, "live": true, "liveSince": "2026-12-07T08:49:10Z", "languages": ["vi"]},
+  {"id": "qpvn", "name": "QPVN", "category": "news", "youtubeChannelId": "UCnOk3kjev4rLlkC6_jzXUfw", "youtubeVideoId": "qNlOE5ogfdE", "embeddable": true, "live": false, "languages": ["vi"]},
   {"id": "thanhnien", "name": "Báo Thanh Niên", "category": "news", "youtubeChannelId": "UCIW9cGgoRuGJnky3K3tbzNg", "youtubeVideoId": "w2iib0KEeVo", "embeddable": true, "live": false, "languages": ["vi"]},
-  {"id": "tuoitre", "name": "Báo Tuổi Trẻ", "category": "news", "youtubeChannelId": "UC47WI-kZXFf0H_f7pvaNCEQ", "youtubeVideoId": "B-bzJplkX1I", "embeddable": true, "live": true, "liveSince": "2026-12-07T06:56:34Z", "languages": ["vi"]},
+  {"id": "tuoitre", "name": "Báo Tuổi Trẻ", "category": "news", "youtubeChannelId": "UC47WI-kZXFf0H_f7pvaNCEQ", "youtubeVideoId": "B-bzJplkX1I", "embeddable": true, "live": false, "languages": ["vi"]},
   {"id": "vtcnews", "name": "VTC News", "category": "news", "youtubeChannelId": "UC68VHcQS5x-WNFmf5cAFtgg", "youtubeVideoId": "alEi-JQxcV0", "embeddable": true, "live": false, "languages": ["vi"]},
-  {"id": "baotienphongnews", "name": "Báo Tiền Phong News", "category": "news", "youtubeChannelId": "UCotkNLf_Y3jfbLWuSFUCSBQ", "youtubeVideoId": "GHV0pSIMH_w", "embeddable": true, "live": true, "liveSince": "2026-12-06T23:56:20Z", "wikidata": "Q7801032"},
+  {"id": "baotienphongnews", "name": "Báo Tiền Phong News", "category": "news", "youtubeChannelId": "UCotkNLf_Y3jfbLWuSFUCSBQ", "youtubeVideoId": "lDGNRNe-HRM", "embeddable": true, "live": true, "liveSince": "2026-12-07T21:31:40Z", "wikidata": "Q7801032"},
   {"id": "vietnamnewsagencymediadi", "name": "Vietnam News Agency", "category": "news", "youtubeChannelId": "UCmBT5CqUxf3-K5_IU9tVtBg", "live": false, "wikidata": "Q10825953"},
   {"id": "vietnamthegioi", "name": "Việt Nam & Thế Giới", "category": "broadcast", "youtubeChannelId": "UCnj2uChd-yhQk6t3hTGM8tA", "live": false, "wikidata": "Q10828467"},
   {"id": "vtv10aitruyenhinhvietnam", "name": "VTV10", "category": "broadcast", "youtubeChannelId": "UCk2LTxj-wLiAnmgjnZ_a8Iw", "live": false, "wikidata": "Q10832314"},
@@ -17,7 +17,7 @@
   {"id": "hanoitv", "name": "Hanoi Radio Television", "category": "regional", "youtubeChannelId": "UC7_mgS3z22z0WhR7COJ8E2w", "youtubeVideoId": "Vp0y_-PnO9c", "embeddable": true, "live": false, "languages": ["vi"]},
   {"id": "vtv8aitruyenhinhvietnam", "name": "VTV8", "category": "regional", "youtubeChannelId": "UCKSzIR-Eb4gol3Zj0kAjHNw", "youtubeVideoId": "3MB89NbxcHU", "embeddable": true, "live": false, "wikidata": "Q24958410"},
   {"id": "baovaphatthanhtruyenhinh", "name": "Đà Nẵng TV", "category": "regional", "youtubeChannelId": "UCp7D27kB0DUbFOs3iWExtTQ", "youtubeVideoId": "Ma-ga7eyXc4", "embeddable": true, "live": false, "wikidata": "Q30921140"},
-  {"id": "htvthethao", "name": "HTV Thể Thao", "category": "sports", "youtubeChannelId": "UC_OBG47Y3PswSHnMWSlrgZA", "youtubeVideoId": "XLYtMYosIb4", "embeddable": true, "live": true, "liveSince": "2026-12-07T07:06:33Z", "wikidata": "Q16480856"},
+  {"id": "htvthethao", "name": "HTV Thể Thao", "category": "sports", "youtubeChannelId": "UC_OBG47Y3PswSHnMWSlrgZA", "youtubeVideoId": "XLYtMYosIb4", "embeddable": true, "live": false, "wikidata": "Q16480856"},
   {"id": "vtvthethao", "name": "VTV Thể Thao", "category": "sports", "youtubeChannelId": "UCrI4iNMPZ2vT_G-TqRO6yrw", "live": false, "wikidata": "Q10832301"},
   {"id": "vov", "name": "VOV", "category": "radio", "youtubeChannelId": "UCHCos7l5Nol2OZfFFkDXckg", "youtubeVideoId": "nlYF7z5aq20", "embeddable": true, "live": false, "languages": ["vi"]}
  ]

@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "SY",
- "version": 2026120708,
+ "version": 2026120721,
  "defaultTiles": [
   "sy.syriannewschannel",
   "sy.syriatv",
-  "sy.radiodamascus"
+  "sy.alsouriya"
  ],
  "channels": [
   {
@@ -70,9 +70,9 @@
     "ar"
    ],
    "youtubeChannelId": "UCUoKu7F5tdWfSLyfiiySKYg",
-   "youtubeVideoId": "_hAr1YYM1M4",
+   "youtubeVideoId": "zkCp74F2CfU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7663132",
    "description": {
     "en": "television channel",
@@ -106,7 +106,7 @@
    "youtubeChannelId": "UCuRhKxUq_3-NP1D8aKfIHLw",
    "youtubeVideoId": "epjLxF-iAys",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q20393961",
    "description": {
     "en": "radio station in Syria",

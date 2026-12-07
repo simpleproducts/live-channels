@@ -1,14 +1,17 @@
 {
  "schema": 2,
  "code": "CL",
- "version": 2026120708,
+ "version": 2026120721,
  "defaultTiles": [
-  "cl.meganoticias",
   "cl.24horas",
-  "cl.chvnoticias",
   "cl.t13",
+  "cl.meganoticias",
+  "cl.chvnoticias",
   "cl.senado",
-  "cl.cooperativa"
+  "cl.cooperativa",
+  "cl.chilevision",
+  "cl.canal13",
+  "cl.adn"
  ],
  "channels": [
   {
@@ -19,7 +22,7 @@
     "es"
    ],
    "youtubeChannelId": "UCkccyEbqhhM3uKOI6Shm-4Q",
-   "youtubeVideoId": "o080PP5jrgE",
+   "youtubeVideoId": "kIcP2vaVptc",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -64,7 +67,7 @@
     "es"
    ],
    "youtubeChannelId": "UCRsUoZYC1ULUspipMRnMhwg",
-   "youtubeVideoId": "NqRuz8-xOYQ",
+   "youtubeVideoId": "uYkIREpKUUs",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -221,9 +224,9 @@
     "es"
    ],
    "youtubeChannelId": "UC8EdTmyUaFIfZvVttJ9lgIA",
-   "youtubeVideoId": "kNpyZvUZRSc",
+   "youtubeVideoId": "HjkUrR38jWA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q600815",
    "description": {
     "en": "Chilean television channel",
@@ -317,9 +320,9 @@
     "es"
    ],
    "youtubeChannelId": "UCd4D3LfXC_9MY2zSv_3gMgw",
-   "youtubeVideoId": "mr_cHhY3V5E",
+   "youtubeVideoId": "G9xRQgSIdCQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q600805",
    "description": {
     "en": "Chilean media network",
@@ -523,9 +526,9 @@
     "es"
    ],
    "youtubeChannelId": "UCczkrFICr0xEgDsk51zZojA",
-   "youtubeVideoId": "yovfGFXA6fY",
+   "youtubeVideoId": "s36bQiy4SCg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5653556",
    "description": {
     "en": "radio station in Chile",
@@ -586,9 +589,9 @@
     "es"
    ],
    "youtubeChannelId": "UCBkkqRIsRTbio4W7MwAZiEw",
-   "youtubeVideoId": "ia6pEK_LTV0",
+   "youtubeVideoId": "rkujfSQu7QA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -622,9 +625,9 @@
     "es"
    ],
    "youtubeChannelId": "UC4ZQZFCySssx8rM21sZ5z4A",
-   "youtubeVideoId": "rv0mXbq4H0A",
+   "youtubeVideoId": "y1otQ2umjUk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -676,9 +679,9 @@
     "es"
    ],
    "youtubeChannelId": "UC49MwUzUI2dF_phYTg7mBXw",
-   "youtubeVideoId": "h57qAuE_FME",
+   "youtubeVideoId": "_iGIYTkDXFs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

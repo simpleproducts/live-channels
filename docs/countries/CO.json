@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2026120708,
+ "version": 2026120721,
  "defaultTiles": [
   "co.ntn24",
   "co.noticiascaracol",
   "co.noticiasrcn",
   "co.eltiempo",
-  "co.canal1",
   "co.caracoltv",
   "co.citytv",
   "co.rcnradio",
-  "co.bluradio"
+  "co.bluradio",
+  "co.teleantioquia"
  ],
  "channels": [
   {
@@ -130,7 +130,7 @@
    "youtubeChannelId": "UCFL53cSDsmpEinezLSleHBA",
    "youtubeVideoId": "QyN6NN8Uovc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -383,9 +383,9 @@
     "es"
    ],
    "youtubeChannelId": "UCeq_SgWZDF8h-ujzwBXI5jQ",
-   "youtubeVideoId": "trl8LzkW7Ts",
+   "youtubeVideoId": "NB-gcOItxBg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6140409",
    "description": {
     "en": "Colombian television network",
@@ -524,7 +524,7 @@
     "es"
    ],
    "youtubeChannelId": "UCUYokk2dJxFZf7NgxTL-ROg",
-   "youtubeVideoId": "RH05Kxrl_s8",
+   "youtubeVideoId": "rs_Nek4CVm8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4672090",
@@ -552,9 +552,9 @@
     "es"
    ],
    "youtubeChannelId": "UCNAJlRrXYFi8jo889TbxPiw",
-   "youtubeVideoId": "6Tepx9AEk50",
+   "youtubeVideoId": "faIX7ReXZb0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4382447",
    "description": {
     "en": "radio network in Colombia",
@@ -581,9 +581,9 @@
     "es"
    ],
    "youtubeChannelId": "UC6GkkHjigCzoVgvtYg8UB9g",
-   "youtubeVideoId": "olicwODfW3o",
+   "youtubeVideoId": "42evrNBw030",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2840179",
    "description": {
     "en": "radio station",
@@ -667,9 +667,9 @@
     "es"
    ],
    "youtubeChannelId": "UCFQhKIlC4_KtYmZYo2ZfQCQ",
-   "youtubeVideoId": "tfENsQ7f1AQ",
+   "youtubeVideoId": "6GgeG6Va_9o",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

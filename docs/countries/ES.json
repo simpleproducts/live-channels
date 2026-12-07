@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "code": "ES",
- "version": 2026120708,
+ "version": 2026120721,
  "defaultTiles": [
   "es.rtve24h",
   "es.euronewses",
   "es.libertaddigital",
-  "es.eltorotv",
+  "es.canalred",
   "es.3cat324",
   "es.canalsur",
   "es.eitb",
@@ -328,7 +328,7 @@
    "youtubeChannelId": "UC2T6NU6-JLWzAzaGdqvNyzA",
    "youtubeVideoId": "6PRkt7ruc54",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3064786",
    "description": {
     "en": "Spanish television network",
@@ -452,9 +452,9 @@
     "es"
    ],
    "youtubeChannelId": "UC3PhLH0Rj2e_-0hNvwTLxGA",
-   "youtubeVideoId": "Ux-dtf8r8r8",
+   "youtubeVideoId": "3BnZ5kmZh-E",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q119628658",
    "description": {
     "en": "television channel",
@@ -1128,7 +1128,7 @@
    "youtubeChannelId": "UC1IYhBFQbBWIxirTRbcfIUw",
    "youtubeVideoId": "O7qnSGwCC2Y",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3390195",
    "description": {
     "en": "network of private radio stations",

@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026120708,
+ "version": 2026120721,
  "defaultTiles": [
   "gb.skynews",
   "gb.bbcnews",
   "gb.gbnews",
   "gb.talktv",
-  "gb.bbcnewsarabic",
-  "gb.alhiwartv",
-  "gb.ibctamil",
-  "gb.timesradio",
-  "gb.babytvnurseryrhymescarto"
+  "gb.independent",
+  "gb.mirror",
+  "gb.thesun",
+  "gb.manchestereveningnews",
+  "gb.bbcnewsarabic"
  ],
  "channels": [
   {
@@ -428,9 +428,9 @@
     "en"
    ],
    "youtubeChannelId": "UCshwRhftzkiov5wKR7M_LsQ",
-   "youtubeVideoId": "dwrTGhW17Sg",
+   "youtubeVideoId": "WSLTv_JkpSk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q11149",
    "description": {
     "en": "British national daily newspaper",
@@ -484,9 +484,9 @@
     "en"
    ],
    "youtubeChannelId": "UC3EmxrWVl7K8xBH_UVIWY4Q",
-   "youtubeVideoId": "KAjRLRMttUo",
+   "youtubeVideoId": "lqrBw1DoVr8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -502,9 +502,9 @@
     "en"
    ],
    "youtubeChannelId": "UCIzXayRP7-P0ANpq-nD-h5g",
-   "youtubeVideoId": "t-uUMSir5dw",
+   "youtubeVideoId": "40f5kesLnSg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q208875",
    "description": {
     "en": "British tabloid newspaper",
@@ -576,7 +576,7 @@
    "youtubeChannelId": "UCZinho9wu3iAeRpUXvAMzBQ",
    "youtubeVideoId": "aTY88UyxSH0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q12978896",
    "description": {
     "en": "London-based multimedia company",
@@ -662,9 +662,9 @@
     "en"
    ],
    "youtubeChannelId": "UCPFSLlkwCqpy23jwYDwAPrg",
-   "youtubeVideoId": "E8FqWi5kVbg",
+   "youtubeVideoId": "jx2jl96Q1tA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3070672",
    "description": {
     "en": "newspaper covering the Manchester area of the United Kingdom",
@@ -839,9 +839,9 @@
     "en"
    ],
    "youtubeChannelId": "UCb1Ti1WKPauPpXkYKVHNpsw",
-   "youtubeVideoId": "44CvDjNGDMA",
+   "youtubeVideoId": "sDQh3CfUqo4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6457273",
    "description": {
     "en": "British talk radio station",

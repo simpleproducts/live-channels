@@ -1,17 +1,12 @@
 {
  "schema": 2,
  "code": "ID",
- "version": 2026120708,
+ "version": 2026120721,
  "defaultTiles": [
   "id.kompastv",
   "id.cnnid",
   "id.metrotv",
-  "id.inews",
-  "id.tvone",
-  "id.beritasatu",
-  "id.antaranews",
-  "id.tvri",
-  "id.rcti"
+  "id.inews"
  ],
  "channels": [
   {
@@ -137,7 +132,7 @@
    "youtubeChannelId": "UCER4rvDnRBPr_ncYW4UCZjg",
    "youtubeVideoId": "E8EwHEWotUk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3476210",
    "description": {
     "en": "Indonesian television news network",
@@ -198,7 +193,7 @@
    "youtubeChannelId": "UCqLsfkQSM0yfyGvONAGWd3Q",
    "youtubeVideoId": "E5soqhY_Zh0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q317541",
    "description": {
     "en": "Indonesian television network",
@@ -250,7 +245,7 @@
    "youtubeChannelId": "UCC-C46T69Ymv3WBeYMAFMRQ",
    "youtubeVideoId": "ZwVKe9jR5iY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q571116",
    "description": {
     "en": "Indonesian news agency",
@@ -320,7 +315,7 @@
    "youtubeChannelId": "UCyIMsCzDRm8_y_6wM26_PWQ",
    "youtubeVideoId": "ckOKyIoxrDQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1973495",
    "description": {
     "en": "Indonesian public television network",
@@ -370,7 +365,7 @@
    "youtubeChannelId": "UCE9-bV_MCGgLnH7v4HSApDg",
    "youtubeVideoId": "cazxVdvssuY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5257835",
    "description": {
     "en": "television network in Indonesia",

@@ -1,16 +1,16 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026120708,
+ "version": 2026120721,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
-  "us.nbcnews",
   "us.newsmax",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
   "us.realamerica39svoice",
+  "us.nbcnews",
   "us.livenow"
  ],
  "channels": [
@@ -189,7 +189,7 @@
     "en"
    ],
    "youtubeChannelId": "UCeY0bbntWzzVIaj2z3QigXg",
-   "youtubeVideoId": "E48uso20cKU",
+   "youtubeVideoId": "q9h9jrZzu7E",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2877626",
@@ -239,7 +239,7 @@
     "en"
    ],
    "youtubeChannelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
-   "youtubeVideoId": "ws7C-c2UOEo",
+   "youtubeVideoId": "OSlFERGHiWA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q121917610",
@@ -429,9 +429,9 @@
     "en"
    ],
    "youtubeChannelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-   "youtubeVideoId": "x0-KX0k0SCk",
+   "youtubeVideoId": "wqjIHa3Dh5Q",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7118447",
    "description": {
     "en": "daily public television news program in the United States",
@@ -659,9 +659,9 @@
     "en"
    ],
    "youtubeChannelId": "UCPWXiRWZ29zrxPFIQT7eHSA",
-   "youtubeVideoId": "hDoFjNKZGS0",
+   "youtubeVideoId": "i5rJLYiO9H0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7739683",
    "description": {
     "en": "newspaper in Washington, D.C.",
@@ -781,9 +781,9 @@
     "en"
    ],
    "youtubeChannelId": "UC8Ioh4atNDO5a0Vy2qFmauQ",
-   "youtubeVideoId": "Ue1UjM6UIv8",
+   "youtubeVideoId": "3HtLMhHaR8c",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1334450",
    "description": {
     "en": "television station",
@@ -1427,7 +1427,7 @@
    "youtubeChannelId": "UCF8HUTbUwPKh2Q-KpGOCVGw",
    "youtubeVideoId": "kCOWVe-l_xY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1853,9 +1853,9 @@
     "en"
    ],
    "youtubeChannelId": "UCIjSUWHWp6KohfnR5OQTXnQ",
-   "youtubeVideoId": "sEIUb8Krlc0",
+   "youtubeVideoId": "dOH9d0ZqUvI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1540364",
    "description": {
     "en": "Fox flagship television station in New York City",
@@ -2081,9 +2081,9 @@
     "en"
    ],
    "youtubeChannelId": "UCNXjJ4Igw2Ir8774eBNb4yA",
-   "youtubeVideoId": "AuARCbOSTtw",
+   "youtubeVideoId": "1SHoWlUg8j4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6336552",
    "description": {
     "en": "CBS television affiliate in Jefferson City, Missouri, United States",
@@ -2289,9 +2289,9 @@
     "en"
    ],
    "youtubeChannelId": "UCaFgN6V43Xo1pRjQ4PjlSqw",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "E3WJmC4Zttk",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q7955753",
    "description": {
     "en": "NBC affiliate in Roanoke, Virginia",
@@ -2418,7 +2418,7 @@
    "youtubeChannelId": "UCWElIIlFx2JiyI9UVrbrEcw",
    "youtubeVideoId": "MFoNcdvE28c",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7949690",
    "description": {
     "en": "Independent television station in Atlanta",
@@ -2439,9 +2439,9 @@
     "en"
    ],
    "youtubeChannelId": "UCofFquMFcHB_a0eeEwh5UmA",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "78APBHCGPKQ",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q7950009",
    "description": {
     "en": "Fox/ABC television affiliate in Macon, Georgia, United States"
@@ -2775,9 +2775,9 @@
     "en"
    ],
    "youtubeChannelId": "UCBnLE14tUHTDyDc8Xij9rAg",
-   "youtubeVideoId": "h28UiD2816U",
+   "youtubeVideoId": "VFPwGZLHQbs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q16842281",
    "description": {
     "en": "television series",
@@ -3444,7 +3444,7 @@
     "en"
    ],
    "youtubeChannelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-   "youtubeVideoId": "ROboUHfPUrU",
+   "youtubeVideoId": "zY-ep8L9KGQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q23548",
@@ -3710,9 +3710,9 @@
     "en"
    ],
    "youtubeChannelId": "UC8Y-jrV8oR3s2Ix4viDkZtA",
-   "youtubeVideoId": "db2gOpGNp9Y",
+   "youtubeVideoId": "ND6X32iwAys",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1435969",
    "description": {
     "en": "American basic cable channel launched in 1993",
