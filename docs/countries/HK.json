@@ -1,9 +1,10 @@
 {
  "schema": 2,
  "code": "HK",
- "version": 2026120617,
+ "version": 2026120700,
  "defaultTiles": [
-  "hk.phoenixtv"
+  "hk.phoenixtv",
+  "hk.01"
  ],
  "channels": [
   {
@@ -176,9 +177,9 @@
     "zh"
    ],
    "youtubeChannelId": "UCTxyBu9VWUq5LXezXwy_SGg",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "Co6WbCagm4o",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q22774484",
    "description": {
     "en": "Hong Kong online news organization",

@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026120623,
+ "version": 2026120700,
  "defaultTiles": [
   "ph.untv",
   "ph.abscbn",
   "ph.gma",
+  "ph.net25",
+  "ph.dzxlnews",
   "ph.anc",
   "ph.dzrh",
-  "ph.ptv",
-  "ph.teleradyo",
-  "ph.bombo",
-  "ph.loveradio"
+  "ph.onesports",
+  "ph.teleradyo"
  ],
  "channels": [
   {
@@ -23,7 +23,7 @@
     "en"
    ],
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
-   "youtubeVideoId": "AAQR6YpgALg",
+   "youtubeVideoId": "T70yqc4vDZg",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4261635",
@@ -174,9 +174,9 @@
     "en"
    ],
    "youtubeChannelId": "UCnYlMfpbCIg54cEyUiE42vw",
-   "youtubeVideoId": "yZYJLT-XgH4",
+   "youtubeVideoId": "I2e4dRqQm7I",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -287,9 +287,9 @@
     "en"
    ],
    "youtubeChannelId": "UC0x58b8W1OdhFcr3RJmJbmg",
-   "youtubeVideoId": "1JJPvMU_tvI",
+   "youtubeVideoId": "-hStgDpzLk0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3551666",
    "description": {
     "en": "radio station in Mega Manila",
@@ -314,7 +314,7 @@
    "youtubeChannelId": "UCJCUbMaY593_4SN1QPG7NFQ",
    "youtubeVideoId": "1a7juxE4qkk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3550660",
    "description": {
     "en": "state television network in the Philippines",
@@ -559,9 +559,9 @@
     "en"
    ],
    "youtubeChannelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
-   "youtubeVideoId": "Az554Ecf09E",
+   "youtubeVideoId": "wCjFhDTj8gQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q60769590",
    "description": {
     "en": "Philippine sports television network",
@@ -624,7 +624,7 @@
    "youtubeChannelId": "UCVVw9u0pZ3nnWxx7WyE8YkQ",
    "youtubeVideoId": "kUmcQ7-BJnI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -688,7 +688,7 @@
     "en"
    ],
    "youtubeChannelId": "UC1f5yN0Hdibzm3JqqUswKvA",
-   "youtubeVideoId": "CW5brzWzCqQ",
+   "youtubeVideoId": "5b1TapL5FPI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3545756",

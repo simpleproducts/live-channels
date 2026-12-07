@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-06T23:29:37Z",
+ "updated": "2026-12-07T00:19:48Z",
  "countries": [
   {
    "code": "AE",
@@ -59,7 +59,7 @@
     "sq"
    ],
    "channelCount": 4,
-   "version": 2026120622,
+   "version": 2026120700,
    "file": "countries/AL.json"
   },
   {
@@ -89,7 +89,7 @@
     "es"
    ],
    "channelCount": 69,
-   "version": 2026120623,
+   "version": 2026120700,
    "file": "countries/AR.json"
   },
   {
@@ -209,7 +209,7 @@
     "pt"
    ],
    "channelCount": 78,
-   "version": 2026120623,
+   "version": 2026120700,
    "file": "countries/BR.json"
   },
   {
@@ -302,7 +302,7 @@
     "es"
    ],
    "channelCount": 24,
-   "version": 2026120623,
+   "version": 2026120700,
    "file": "countries/CL.json"
   },
   {
@@ -362,7 +362,7 @@
     "es"
    ],
    "channelCount": 30,
-   "version": 2026120623,
+   "version": 2026120700,
    "file": "countries/CO.json"
   },
   {
@@ -452,7 +452,7 @@
     "es"
    ],
    "channelCount": 34,
-   "version": 2026120623,
+   "version": 2026120700,
    "file": "countries/ES.json"
   },
   {
@@ -482,7 +482,7 @@
     "fr"
    ],
    "channelCount": 40,
-   "version": 2026120622,
+   "version": 2026120700,
    "file": "countries/FR.json"
   },
   {
@@ -572,7 +572,7 @@
     "zh"
    ],
    "channelCount": 9,
-   "version": 2026120617,
+   "version": 2026120700,
    "file": "countries/HK.json"
   },
   {
@@ -663,7 +663,7 @@
     "en"
    ],
    "channelCount": 69,
-   "version": 2026120623,
+   "version": 2026120700,
    "file": "countries/IN.json"
   },
   {
@@ -723,7 +723,7 @@
     "ja"
    ],
    "channelCount": 36,
-   "version": 2026120623,
+   "version": 2026120700,
    "file": "countries/JP.json"
   },
   {
@@ -784,7 +784,7 @@
     "ko"
    ],
    "channelCount": 51,
-   "version": 2026120623,
+   "version": 2026120700,
    "file": "countries/KR.json"
   },
   {
@@ -876,7 +876,7 @@
     "es"
    ],
    "channelCount": 33,
-   "version": 2026120623,
+   "version": 2026120700,
    "file": "countries/MX.json"
   },
   {
@@ -906,7 +906,7 @@
     "ms"
    ],
    "channelCount": 10,
-   "version": 2026120617,
+   "version": 2026120700,
    "file": "countries/MY.json"
   },
   {
@@ -966,7 +966,7 @@
     "es"
    ],
    "channelCount": 5,
-   "version": 2026120622,
+   "version": 2026120700,
    "file": "countries/NI.json"
   },
   {
@@ -1026,7 +1026,7 @@
     "es"
    ],
    "channelCount": 19,
-   "version": 2026120623,
+   "version": 2026120700,
    "file": "countries/PE.json"
   },
   {
@@ -1057,7 +1057,7 @@
     "en"
    ],
    "channelCount": 26,
-   "version": 2026120623,
+   "version": 2026120700,
    "file": "countries/PH.json"
   },
   {
@@ -1177,7 +1177,7 @@
     "es"
    ],
    "channelCount": 11,
-   "version": 2026120623,
+   "version": 2026120700,
    "file": "countries/PY.json"
   },
   {
@@ -1417,7 +1417,7 @@
     "th"
    ],
    "channelCount": 20,
-   "version": 2026120623,
+   "version": 2026120700,
    "file": "countries/TH.json"
   },
   {
@@ -1477,7 +1477,7 @@
     "zh"
    ],
    "channelCount": 28,
-   "version": 2026120623,
+   "version": 2026120700,
    "file": "countries/TW.json"
   },
   {
@@ -1508,7 +1508,7 @@
     "en"
    ],
    "channelCount": 3,
-   "version": 2026120622,
+   "version": 2026120700,
    "file": "countries/TZ.json"
   },
   {
@@ -1568,7 +1568,7 @@
     "en"
    ],
    "channelCount": 120,
-   "version": 2026120623,
+   "version": 2026120700,
    "file": "countries/US.json"
   },
   {
@@ -1598,7 +1598,7 @@
     "es"
    ],
    "channelCount": 13,
-   "version": 2026120623,
+   "version": 2026120700,
    "file": "countries/UY.json"
   },
   {
@@ -1688,7 +1688,7 @@
     "vi"
    ],
    "channelCount": 17,
-   "version": 2026120623,
+   "version": 2026120700,
    "file": "countries/VN.json"
   },
   {
@@ -1854,6 +1854,137 @@
     "gb.bbcnewsarabic",
     "fr.france24ar",
     "eg.alqahera"
+   ],
+   "featured": true
+  },
+  {
+   "id": "global-news-desk",
+   "title": {
+    "en": "Global news desk",
+    "es": "Redacción internacional",
+    "zh-Hans": "全球新闻台",
+    "ja": "グローバル・ニュースデスク",
+    "fr": "Rédaction internationale",
+    "pt-BR": "Redação internacional",
+    "ko": "글로벌 뉴스 데스크",
+    "it": "Redazione internazionale",
+    "ru": "Международная редакция",
+    "zh-Hant": "全球新聞台",
+    "ar": "غرفة الأخبار العالمية",
+    "tr": "Küresel haber masası",
+    "nl": "Internationale nieuwsdesk",
+    "pl": "Międzynarodowa redakcja",
+    "sv": "Global nyhetsdesk",
+    "id": "Meja berita global",
+    "de": "Globaler Newsdesk",
+    "ms": "Meja berita global"
+   },
+   "tiles": [
+    "us.bloomberg",
+    "fr.euronews",
+    "de.dwnews",
+    "us.cnn",
+    "fr.france24en",
+    "ae.alarabiya",
+    "qa.aje"
+   ],
+   "featured": true
+  },
+  {
+   "id": "pakistan-news",
+   "title": {
+    "en": "Pakistan news",
+    "es": "Noticias de Pakistán",
+    "zh-Hans": "巴基斯坦新闻",
+    "ja": "パキスタンのニュース",
+    "fr": "Infos du Pakistan",
+    "pt-BR": "Notícias do Paquistão",
+    "ko": "파키스탄 뉴스",
+    "it": "Notizie dal Pakistan",
+    "ru": "Новости Пакистана",
+    "zh-Hant": "巴基斯坦新聞",
+    "ar": "أخبار باكستان",
+    "tr": "Pakistan haberleri",
+    "nl": "Nieuws uit Pakistan",
+    "pl": "Wiadomości z Pakistanu",
+    "sv": "Nyheter från Pakistan",
+    "id": "Berita Pakistan",
+    "de": "Nachrichten aus Pakistan",
+    "ms": "Berita Pakistan"
+   },
+   "tiles": [
+    "pk.geonews",
+    "pk.arynews",
+    "pk.dunyanews",
+    "pk.samaa",
+    "pk.expressnews",
+    "pk.dawnnews",
+    "pk.ptvnews",
+    "pk.92news",
+    "pk.humnews"
+   ],
+   "featured": true
+  },
+  {
+   "id": "bangladesh-news",
+   "title": {
+    "en": "Bangladesh news",
+    "es": "Noticias de Bangladés",
+    "zh-Hans": "孟加拉国新闻",
+    "ja": "バングラデシュのニュース",
+    "fr": "Infos du Bangladesh",
+    "pt-BR": "Notícias de Bangladesh",
+    "ko": "방글라데시 뉴스",
+    "it": "Notizie dal Bangladesh",
+    "ru": "Новости Бангладеш",
+    "zh-Hant": "孟加拉新聞",
+    "ar": "أخبار بنغلاديش",
+    "tr": "Bangladeş haberleri",
+    "nl": "Nieuws uit Bangladesh",
+    "pl": "Wiadomości z Bangladeszu",
+    "sv": "Nyheter från Bangladesh",
+    "id": "Berita Bangladesh",
+    "de": "Nachrichten aus Bangladesch",
+    "ms": "Berita Bangladesh"
+   },
+   "tiles": [
+    "bd.somoytv",
+    "bd.jamunatv",
+    "bd.channel24",
+    "bd.ekhontv",
+    "bd.atnnews"
+   ],
+   "featured": true
+  },
+  {
+   "id": "nigeria-news",
+   "title": {
+    "en": "Nigeria news",
+    "es": "Noticias de Nigeria",
+    "zh-Hans": "尼日利亚新闻",
+    "ja": "ナイジェリアのニュース",
+    "fr": "Infos du Nigeria",
+    "pt-BR": "Notícias da Nigéria",
+    "ko": "나이지리아 뉴스",
+    "it": "Notizie dalla Nigeria",
+    "ru": "Новости Нигерии",
+    "zh-Hant": "奈及利亞新聞",
+    "ar": "أخبار نيجيريا",
+    "tr": "Nijerya haberleri",
+    "nl": "Nieuws uit Nigeria",
+    "pl": "Wiadomości z Nigerii",
+    "sv": "Nyheter från Nigeria",
+    "id": "Berita Nigeria",
+    "de": "Nachrichten aus Nigeria",
+    "ms": "Berita Nigeria"
+   },
+   "tiles": [
+    "ng.channelstv",
+    "ng.arisenews",
+    "ng.tvcnews",
+    "ng.ntalive",
+    "ng.ait",
+    "ng.trusttvnews"
    ],
    "featured": true
   },
@@ -2476,6 +2607,38 @@
    ],
    "start": "2027-01-01T01:00:00Z",
    "end": "2027-01-01T07:00:00Z",
+   "featured": true
+  },
+  {
+   "id": "ramadan-makkah-madinah-2027",
+   "title": {
+    "en": "Ramadan live: Makkah, Madinah",
+    "es": "Ramadán en vivo: La Meca y Medina",
+    "zh-Hans": "斋月直播：麦加、麦地那",
+    "ja": "ラマダン生中継：メッカ、メディナ",
+    "fr": "Ramadan en direct : La Mecque, Médine",
+    "pt-BR": "Ramadã ao vivo: Meca e Medina",
+    "ko": "라마단 생중계: 메카, 메디나",
+    "it": "Ramadan in diretta: La Mecca, Medina",
+    "ru": "Рамадан в прямом эфире: Мекка и Медина",
+    "zh-Hant": "齋月直播：麥加、麥地那",
+    "ar": "رمضان مباشر من مكة والمدينة",
+    "tr": "Ramazan canlı: Mekke, Medine",
+    "nl": "Ramadan live: Mekka, Medina",
+    "pl": "Ramadan na żywo: Mekka, Medyna",
+    "sv": "Ramadan live: Mecka, Medina",
+    "id": "Siaran langsung Ramadan: Makkah, Madinah",
+    "de": "Ramadan live: Mekka, Medina",
+    "ms": "Siaran langsung Ramadan: Makkah, Madinah"
+   },
+   "tiles": [
+    "sa.quran",
+    "sa.sunnah",
+    "sa.alekhbariya",
+    "ae.alarabiya"
+   ],
+   "start": "2027-01-23T21:00:00Z",
+   "end": "2027-03-12T21:00:00Z",
    "featured": true
   }
  ],

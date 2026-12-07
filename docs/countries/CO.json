@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2026120623,
+ "version": 2026120700,
  "defaultTiles": [
   "co.ntn24",
   "co.noticiascaracol",
   "co.noticiasrcn",
   "co.eltiempo",
   "co.canal1",
-  "co.pulzo",
   "co.caracoltv",
   "co.citytv",
-  "co.rcnradio"
+  "co.rcnradio",
+  "co.canalcapital"
  ],
  "channels": [
   {
@@ -210,7 +210,7 @@
    "youtubeChannelId": "UCEOTRMgfd7uXZD6goFTQP6A",
    "youtubeVideoId": "FlpDNKGEOy0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q62129644",
    "description": {
     "es": "Pulzo es un medio de comunicación, fundado en 2014 por Luis Fernando Santos, Guillermo Franco y otros integrantes de InQlab, sociedad registrada en Panamá que pertenece al grupo Santo Domingo."
@@ -339,9 +339,9 @@
     "es"
    ],
    "youtubeChannelId": "UCeSx6aU8UGIIHxGCQPbYY_A",
-   "youtubeVideoId": "_E3ymc5hmNI",
+   "youtubeVideoId": "Lc8eKqbxqPM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5030992",
    "description": {
     "en": "Colombian channel television",
@@ -365,9 +365,9 @@
     "es"
    ],
    "youtubeChannelId": "UC6bwdK-GgRTE1C4Sc9Pe3kg",
-   "youtubeVideoId": "rtZs2jOdDPM",
+   "youtubeVideoId": "2Im_zR1HmHA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

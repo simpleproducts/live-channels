@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026120623,
+ "version": 2026120700,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
@@ -783,7 +783,7 @@
    "youtubeChannelId": "UC8Ioh4atNDO5a0Vy2qFmauQ",
    "youtubeVideoId": "Ue1UjM6UIv8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1334450",
    "description": {
     "en": "television station",
@@ -2222,9 +2222,9 @@
     "en"
    ],
    "youtubeChannelId": "UCRNf0_t4Qo5eojj8sSvd_8A",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "iRKG8WsAfRk",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q7952652",
    "description": {
     "en": "CBS/CW television affiliate in Macon, Georgia, United States"

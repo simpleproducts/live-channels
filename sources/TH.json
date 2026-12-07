@@ -3,7 +3,7 @@
  "languages": ["th"],
  "defaultTiles": ["thaipbs", "thairath", "ch7news", "ch3news", "tnn", "pptv", "amarin", "nation", "workpoint"],
  "channels": [
-  {"id": "thaipbs", "name": "Thai PBS", "category": "news", "youtubeChannelId": "UC5TOFhyb_LxL2VG_Zenhpzw", "youtubeVideoId": "KC8GlQYOqBY", "embeddable": true, "live": true, "liveSince": "2026-12-06T22:00:47Z"},
+  {"id": "thaipbs", "name": "Thai PBS", "category": "news", "youtubeChannelId": "UC5TOFhyb_LxL2VG_Zenhpzw", "youtubeVideoId": "KC8GlQYOqBY", "embeddable": true, "live": false},
   {"id": "thaipbsnews", "name": "Thai PBS News", "category": "news", "youtubeChannelId": "UCOFvLl4bKwCIZg0r4EBQLug", "youtubeVideoId": "kogDo0Jl4Mw", "embeddable": true, "live": false, "languages": ["th"]},
   {"id": "thairath", "name": "Thairath TV", "category": "news", "youtubeChannelId": "UCrFDdD-EE05N7gjwZho2wqw", "youtubeVideoId": "p0kwncUc_Fs", "embeddable": true, "live": true, "liveSince": "2026-12-06T22:30:21Z"},
   {"id": "ch3news", "name": "Khao 3 (Ch3)", "category": "news", "youtubeChannelId": "UCirZPTc9IoKM_DsA9aKbc4g", "youtubeVideoId": "eWH8p68_hu8", "embeddable": true, "live": false, "languages": ["th"]},
