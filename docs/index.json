@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-07T00:19:48Z",
+ "updated": "2026-12-07T00:22:44Z",
  "countries": [
   {
    "code": "AE",
@@ -179,7 +179,7 @@
     "bn"
    ],
    "channelCount": 23,
-   "version": 2026120622,
+   "version": 2026120700,
    "file": "countries/BD.json"
   },
   {
@@ -512,7 +512,7 @@
     "en"
    ],
    "channelCount": 27,
-   "version": 2026120613,
+   "version": 2026120700,
    "file": "countries/GB.json"
   },
   {
@@ -1749,6 +1749,7 @@
     "qa.aje",
     "de.dwnews",
     "fr.france24en",
+    "gb.skynews",
     "fr.euronews",
     "sg.cna",
     "jp.nhkworld",
@@ -1881,6 +1882,7 @@
    },
    "tiles": [
     "us.bloomberg",
+    "gb.skynews",
     "fr.euronews",
     "de.dwnews",
     "us.cnn",
@@ -1951,6 +1953,7 @@
     "bd.somoytv",
     "bd.jamunatv",
     "bd.channel24",
+    "bd.independenttelevision",
     "bd.ekhontv",
     "bd.atnnews"
    ],

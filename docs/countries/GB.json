@@ -1,8 +1,9 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026120613,
+ "version": 2026120700,
  "defaultTiles": [
+  "gb.skynews",
   "gb.bbcnews",
   "gb.gbnews",
   "gb.talktv",
@@ -10,8 +11,7 @@
   "gb.alhiwartv",
   "gb.timesradio",
   "gb.babytvnurseryrhymescarto",
-  "gb.talksport",
-  "gb.mtaonline1"
+  "gb.talksport"
  ],
  "channels": [
   {
@@ -22,9 +22,9 @@
     "en"
    ],
    "youtubeChannelId": "UCoMdktPbSTixAyNGwb-UYkQ",
-   "youtubeVideoId": "zfclEl6Ri_0",
+   "youtubeVideoId": "53SxFKpbKDE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q217228",
    "description": {
     "en": "British 24-hour television news channel",
