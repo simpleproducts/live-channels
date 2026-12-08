@@ -1,11 +1,16 @@
 {
  "schema": 2,
  "code": "CA",
- "version": 2026120600,
+ "version": 2026120820,
  "defaultTiles": [
   "ca.cbcnews",
   "ca.theweathernetwork",
-  "ca.lovenature"
+  "ca.globalnews",
+  "ca.citynews",
+  "ca.aptnnews",
+  "ca.noovo",
+  "ca.lovenature",
+  "ca.cpac"
  ],
  "channels": [
   {
@@ -95,9 +100,9 @@
     "fr"
    ],
    "youtubeChannelId": "UChLtXXpo4Ge1ReTEboVvTDg",
-   "youtubeVideoId": "qilU66zEWjc",
+   "youtubeVideoId": "i7oqLjN2lNI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5570514",
    "description": {
     "en": "Canadian news network, division of Global Television Network",
@@ -130,9 +135,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCVXKFbyJxnx2s4LcCJ_riIg",
-   "youtubeVideoId": "wahQmlQactU",
+   "youtubeVideoId": "BUHCkv1Qp4o",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -170,9 +175,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCVKAcQQCO8vv87Gk62SutAg",
-   "youtubeVideoId": "I3oh2zJ7WZw",
+   "youtubeVideoId": "i9tP2V5FHb8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -289,9 +294,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCA-IcIBtmwCirNr1f-n_SRA",
-   "youtubeVideoId": "QyUytsFe4ns",
+   "youtubeVideoId": "I8T3PY5bGyo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2819340",
    "description": {
     "en": "Canadian national news program focusing on aboriginal issues",
@@ -370,9 +375,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCFZSV_So_OaXgXVzgu58tJQ",
-   "youtubeVideoId": "NLqsW9kixdI",
+   "youtubeVideoId": "aNJJaFeOj_I",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2931869",
    "description": {
     "en": "Canadian parliamentary broadcaster",

@@ -1,11 +1,12 @@
 {
  "schema": 2,
  "code": "IT",
- "version": 2026120721,
+ "version": 2026120820,
  "defaultTiles": [
   "it.euronewsit",
   "it.camera",
-  "it.senato"
+  "it.senato",
+  "it.radiodeejay"
  ],
  "channels": [
   {
@@ -570,9 +571,9 @@
     "it"
    ],
    "youtubeChannelId": "UCuNnpwvG5E-hGKM2F-U5YRg",
-   "youtubeVideoId": "VqhFHesj_ss",
+   "youtubeVideoId": "0U712CSeRw8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1567359",
    "description": {
     "en": "radio station in Italy",

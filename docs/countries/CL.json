@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "CL",
- "version": 2026120807,
+ "version": 2026120820,
  "defaultTiles": [
   "cl.24horas",
   "cl.t13",
@@ -10,7 +10,8 @@
   "cl.senado",
   "cl.cooperativa",
   "cl.tvn",
-  "cl.chilevision"
+  "cl.chilevision",
+  "cl.canal13"
  ],
  "channels": [
   {
@@ -21,7 +22,7 @@
     "es"
    ],
    "youtubeChannelId": "UCkccyEbqhhM3uKOI6Shm-4Q",
-   "youtubeVideoId": "KgsZjxNaT2s",
+   "youtubeVideoId": "7i5f0-hu9p0",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -319,9 +320,9 @@
     "es"
    ],
    "youtubeChannelId": "UCd4D3LfXC_9MY2zSv_3gMgw",
-   "youtubeVideoId": "G9xRQgSIdCQ",
+   "youtubeVideoId": "dveSUGCw8yo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q600805",
    "description": {
     "en": "Chilean media network",
