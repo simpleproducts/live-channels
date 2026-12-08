@@ -1,14 +1,15 @@
 {
  "schema": 2,
  "code": "PL",
- "version": 2026120721,
+ "version": 2026120807,
  "defaultTiles": [
   "pl.tvpinfo",
   "pl.republika",
   "pl.wpolsce24",
   "pl.tvpworld",
   "pl.radiozet",
-  "pl.kanalzero"
+  "pl.polskieradio24",
+  "pl.radiownet"
  ],
  "channels": [
   {
@@ -366,7 +367,7 @@
    "youtubeChannelId": "UClhEl4bMD8_escGCCTmRAYg",
    "youtubeVideoId": "bMt-4GjuYt0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q124607345",
    "description": {
     "en": "Polish online general-interest channel",
@@ -442,9 +443,9 @@
     "pl"
    ],
    "youtubeChannelId": "UCTKxkwZp-aWyNsV3vdV2EpA",
-   "youtubeVideoId": "D5i9_Gg0n9Y",
+   "youtubeVideoId": "AbLQzLjDwT4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -493,9 +494,9 @@
     "pl"
    ],
    "youtubeChannelId": "UCMA-v2JV_9ZYNoY4uY4mRWA",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "1lS14kcSXkE",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q9302326",
    "description": {
     "en": "radio station in Warsaw",

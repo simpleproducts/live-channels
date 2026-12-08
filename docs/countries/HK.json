@@ -1,9 +1,11 @@
 {
  "schema": 2,
  "code": "HK",
- "version": 2026120721,
+ "version": 2026120807,
  "defaultTiles": [
-  "hk.phoenixtv"
+  "hk.phoenixtv",
+  "hk.cablenews",
+  "hk.passiontimeshk"
  ],
  "channels": [
   {
@@ -50,9 +52,9 @@
     "zh"
    ],
    "youtubeChannelId": "UC_q7e5XYJB0JDGagcF0KW0w",
-   "youtubeVideoId": "faJBLuuPCKg",
+   "youtubeVideoId": "JSbDuQSA65Q",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -95,9 +97,9 @@
     "zh"
    ],
    "youtubeChannelId": "UCoAf_IAZKhnUb0AajE5VSyA",
-   "youtubeVideoId": "JA6XEU_blt8",
+   "youtubeVideoId": "VZqT6iFfK0Y",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q15904208",
    "description": {
     "en": "Hong Kong news company",

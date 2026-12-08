@@ -1,15 +1,15 @@
 {
  "schema": 2,
  "code": "NG",
- "version": 2026120721,
+ "version": 2026120807,
  "defaultTiles": [
   "ng.channelstv",
   "ng.arisenews",
   "ng.tvcnews",
   "ng.ntalive",
-  "ng.trusttvnews",
   "ng.nta",
   "ng.ait",
+  "ng.businessdaytelevision",
   "ng.dovetelevision"
  ],
  "channels": [
@@ -100,7 +100,7 @@
    "youtubeChannelId": "UCTlqstA2Wrt4fimd_VWKr8g",
    "youtubeVideoId": "fi0NOZTVu9M",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q109578701",
    "description": {
     "de": "Fernsehsender aus Nigeria"
@@ -160,9 +160,9 @@
     "en"
    ],
    "youtubeChannelId": "UCsVZWCV-LutMa89JgR8-KGw",
-   "youtubeVideoId": "nGIRz_jfJWE",
+   "youtubeVideoId": "AZyJBjsJd3Y",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q16733394",
    "description": {
     "en": "Nigerian business newspaper",
@@ -184,7 +184,7 @@
     "en"
    ],
    "youtubeChannelId": "UCbgM7xAXYYB6eX_CipYlTQw",
-   "youtubeVideoId": "VDPwqcDpYdM",
+   "youtubeVideoId": "bK98F9XfT2k",
    "embeddable": true,
    "live": true,
    "wikidata": "Q99519020",

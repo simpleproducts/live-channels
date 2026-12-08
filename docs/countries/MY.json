@@ -1,11 +1,14 @@
 {
  "schema": 2,
  "code": "MY",
- "version": 2026120721,
+ "version": 2026120807,
  "defaultTiles": [
   "my.awani",
   "my.beritartm",
-  "my.suriamalaysia"
+  "my.buletintv3",
+  "my.sinarharian",
+  "my.suriamalaysia",
+  "my.parlimen"
  ],
  "channels": [
   {
@@ -80,9 +83,9 @@
     "ms"
    ],
    "youtubeChannelId": "UC2p8wkJVSjsMsRv0MjTikgA",
-   "youtubeVideoId": "eYEiyR9tOrw",
+   "youtubeVideoId": "qCaF_3Laj1s",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1087303",
    "description": {
     "en": "Malaysian private television station",
@@ -130,9 +133,9 @@
     "ms"
    ],
    "youtubeChannelId": "UCY4WxCgJjIJghSQifLSs3yg",
-   "youtubeVideoId": "7ZPB7u__95s",
+   "youtubeVideoId": "pppu_MwEI34",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7521805",
    "description": {
     "en": "Malay language newspaper published in Shah Alam, Selangor, Malaysia",
@@ -260,9 +263,9 @@
     "ms"
    ],
    "youtubeChannelId": "UCu2I5HXcZudP59E5Ld10K_g",
-   "youtubeVideoId": "2InoTeZQpFA",
+   "youtubeVideoId": "pnCHV1HnejI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2986392",
    "description": {
     "en": "Bicameral legislature of Malaysia",

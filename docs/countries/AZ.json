@@ -1,9 +1,10 @@
 {
  "schema": 2,
  "code": "AZ",
- "version": 2026120721,
+ "version": 2026120807,
  "defaultTiles": [
-  "az.aztv",
+  "az.tvmusavat",
+  "az.ictimaitv",
   "az.bakutv"
  ],
  "channels": [
@@ -15,9 +16,9 @@
     "az"
    ],
    "youtubeChannelId": "UCtvU8QAYnxFGCH7v9-dUOYw",
-   "youtubeVideoId": "OsQDNjHgeME",
+   "youtubeVideoId": "ZEezqNUqzAk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q12847974",
    "description": {
     "en": "newspaper in Azerbaijan"
@@ -35,9 +36,9 @@
     "az"
    ],
    "youtubeChannelId": "UCCYhaH52lUEmfUjX-_OBAHg",
-   "youtubeVideoId": "kO7UcK9PFp8",
+   "youtubeVideoId": "hY0LgYcJJ7I",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q343446",
    "description": {
     "en": "Azerbaijani public television station",
@@ -83,7 +84,7 @@
    "youtubeChannelId": "UCVf7OL0jKiO1OMHN_qaNf0w",
    "youtubeVideoId": "WE_mwWBWpXE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q616799",
    "description": {
     "en": "state-controlled national television station in Azerbaijan",
@@ -130,7 +131,7 @@
     "az"
    ],
    "youtubeChannelId": "UCINwqO8Scgq___xJAVjfn7g",
-   "youtubeVideoId": "UD52yIWB6k4",
+   "youtubeVideoId": "a4TNMKWjop4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q119252675",
