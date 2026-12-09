@@ -1,14 +1,14 @@
 {
  "schema": 2,
  "code": "NG",
- "version": 2026120905,
+ "version": 2026120921,
  "defaultTiles": [
   "ng.channelstv",
   "ng.arisenews",
   "ng.tvcnews",
   "ng.ntalive",
   "ng.nta",
-  "ng.ait"
+  "ng.dovetelevision"
  ],
  "channels": [
   {
@@ -78,7 +78,7 @@
     "en"
    ],
    "youtubeChannelId": "UCaiRlJZKn0bMRNutRWArrrg",
-   "youtubeVideoId": "AoYIaP7gY7U",
+   "youtubeVideoId": "WmBYbXFt-zo",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -118,7 +118,7 @@
    "youtubeChannelId": "UCBJvTeuSKEpZZV3E5EKEd4g",
    "youtubeVideoId": "0TGMxKNsipY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q979027",
    "description": {
     "en": "broadcast network",
@@ -140,7 +140,7 @@
     "en"
    ],
    "youtubeChannelId": "UCLLWAXn5F415g2kNAcE_T1g",
-   "youtubeVideoId": "JpXgkW4GPG4",
+   "youtubeVideoId": "cjO-ih33hzE",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -182,9 +182,9 @@
     "en"
    ],
    "youtubeChannelId": "UCbgM7xAXYYB6eX_CipYlTQw",
-   "youtubeVideoId": "7rdKkKIbE04",
+   "youtubeVideoId": "EkfBPBZRsIk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q99519020",
    "description": {
     "en": "television station of The Redeemed Christian Church of God",

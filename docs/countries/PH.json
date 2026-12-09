@@ -1,13 +1,16 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026120905,
+ "version": 2026120921,
  "defaultTiles": [
   "ph.untv",
+  "ph.dzxlnews",
   "ph.dzrh",
-  "ph.ptv",
+  "ph.teleradyo",
   "ph.loveradio",
-  "ph.aksyonradyoiloilo"
+  "ph.aksyonradyoiloilo",
+  "ph.yesfmmanila",
+  "ph.easyrockmanila"
  ],
  "channels": [
   {
@@ -283,9 +286,9 @@
     "en"
    ],
    "youtubeChannelId": "UC0x58b8W1OdhFcr3RJmJbmg",
-   "youtubeVideoId": "B59Bmcx8b7Q",
+   "youtubeVideoId": "fujjz2-vons",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3551666",
    "description": {
     "en": "radio station in Mega Manila",
@@ -310,7 +313,7 @@
    "youtubeChannelId": "UCJCUbMaY593_4SN1QPG7NFQ",
    "youtubeVideoId": "edjhod6AI-A",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3550660",
    "description": {
     "en": "state television network in the Philippines",
@@ -368,9 +371,9 @@
     "en"
    ],
    "youtubeChannelId": "UCZTlGPEnQ66TFG0m6Wa3KFQ",
-   "youtubeVideoId": "8NMWTrpf8BE",
+   "youtubeVideoId": "WlHHHN1itls",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3547823",
    "description": {
     "en": "radio station in Mega Manila",
@@ -599,9 +602,9 @@
     "en"
    ],
    "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
-   "youtubeVideoId": "f4DrMdDZznA",
+   "youtubeVideoId": "_4V7HAC7zlg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -637,7 +640,7 @@
     "en"
    ],
    "youtubeChannelId": "UC934DvzBQQnB5qBJpc50obg",
-   "youtubeVideoId": "bvnl9ZVkabA",
+   "youtubeVideoId": "Kn8FNaNxKTQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q6691186",
@@ -708,7 +711,7 @@
     "en"
    ],
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
-   "youtubeVideoId": "xRpgSOh-P-4",
+   "youtubeVideoId": "I5WFyrDT0es",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5206882",
@@ -732,9 +735,9 @@
     "en"
    ],
    "youtubeChannelId": "UCBb8SMaygsCq8Mo0cJA0b9g",
-   "youtubeVideoId": "6qM-Y8piZ5E",
+   "youtubeVideoId": "A9kELAuaSs8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q141126212",
    "description": {
     "en": "Broadcast radio network in the Philippines"

@@ -1,8 +1,9 @@
 {
  "schema": 2,
  "code": "RO",
- "version": 2026120905,
+ "version": 2026120921,
  "defaultTiles": [
+  "ro.alephnews",
   "ro.trinitastv"
  ],
  "channels": [
@@ -43,9 +44,9 @@
     "ro"
    ],
    "youtubeChannelId": "UC9OlWHkFGBz08r7OXwqx3Sg",
-   "youtubeVideoId": "I_v29WJp_HY",
+   "youtubeVideoId": "xQGWnDHISUQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q131442430",
    "description": {
     "en": "Romanian news television channel",

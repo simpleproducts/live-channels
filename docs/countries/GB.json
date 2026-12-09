@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026120905,
+ "version": 2026120921,
  "defaultTiles": [
   "gb.skynews",
   "gb.bbcnews",
   "gb.gbnews",
   "gb.talktv",
+  "gb.reuters",
   "gb.mirror",
+  "gb.manchestereveningnews",
   "gb.bbcnewsarabic",
-  "gb.alhiwartv",
-  "gb.timesradio",
-  "gb.babytvnurseryrhymescarto"
+  "gb.alhiwartv"
  ],
  "channels": [
   {
@@ -172,9 +172,9 @@
     "en"
    ],
    "youtubeChannelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-   "youtubeVideoId": "PFVuAvOBWEU",
+   "youtubeVideoId": "AG7Ubzbx_eQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q130879",
    "description": {
     "en": "international news agency",
@@ -484,7 +484,7 @@
     "en"
    ],
    "youtubeChannelId": "UC3EmxrWVl7K8xBH_UVIWY4Q",
-   "youtubeVideoId": "G7Ey_t5otis",
+   "youtubeVideoId": "yUTcHo39k7g",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -662,9 +662,9 @@
     "en"
    ],
    "youtubeChannelId": "UCPFSLlkwCqpy23jwYDwAPrg",
-   "youtubeVideoId": "PF3iVhr7yt0",
+   "youtubeVideoId": "4LZRGc3hkrg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3070672",
    "description": {
     "en": "newspaper covering the Manchester area of the United Kingdom",
@@ -839,9 +839,9 @@
     "en"
    ],
    "youtubeChannelId": "UCb1Ti1WKPauPpXkYKVHNpsw",
-   "youtubeVideoId": "7y9qIyzihl8",
+   "youtubeVideoId": "ywVzcxZzO5A",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6457273",
    "description": {
     "en": "British talk radio station",
@@ -910,9 +910,9 @@
     "en"
    ],
    "youtubeChannelId": "UCAPHc46G6sf7l7iVnSfuWLA",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "nptrqTEjfJo",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q4695180",
    "description": {
     "en": "British Shia Muslim TV channel"

@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "UA",
- "version": 2026120905,
+ "version": 2026120921,
  "defaultTiles": [
   "ua.suspilne",
   "ua.espreso",
+  "ua.5kanal",
   "ua.united24",
   "ua.tv",
-  "ua.ukrainianindependentinfo",
   "ua.tsn",
-  "ua.5kanal",
-  "ua.freedom",
-  "ua.tv2"
+  "ua.faktyictv",
+  "ua.kyiv24",
+  "ua.myukraina"
  ],
  "channels": [
   {
@@ -45,7 +45,7 @@
     "uk"
    ],
    "youtubeChannelId": "UCXoJ8kY9zpLBEz-8saaT3ew",
-   "youtubeVideoId": "3VHUvSA85JI",
+   "youtubeVideoId": "0jVRq4TYa7E",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4449066",
@@ -77,9 +77,9 @@
     "uk"
    ],
    "youtubeChannelId": "UCG26bSkEjJc7SqGsxoHNnbA",
-   "youtubeVideoId": "Akn4V1ISoZU",
+   "youtubeVideoId": "8Pgm0r4fIuk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4041002",
    "description": {
     "en": "Ukrainian broadcast television network",
@@ -145,9 +145,9 @@
     "uk"
    ],
    "youtubeChannelId": "UCT8m5Ltxs5tkhRzvHeAPrtA",
-   "youtubeVideoId": "ZqZenPbJ9RE",
+   "youtubeVideoId": "3V_UjMsPxps",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -163,7 +163,7 @@
     "ru"
    ],
    "youtubeChannelId": "UCt3igz3aIXfS108KV_jZsMA",
-   "youtubeVideoId": "ZDYa0itXeZs",
+   "youtubeVideoId": "l-9ayGrs7t4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q27638992",
@@ -338,9 +338,9 @@
     "uk"
    ],
    "youtubeChannelId": "UCEduOt4TK8TtOaznB45TrhA",
-   "youtubeVideoId": "sJCfkzHPgd8",
+   "youtubeVideoId": "p7ee4mmYLuI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q115118046",
    "description": {
     "en": "Ukrainian information channel",
@@ -450,7 +450,7 @@
     "ru"
    ],
    "youtubeChannelId": "UC1sx9fpIKKs780MrgWH41JQ",
-   "youtubeVideoId": "w_ijvP7_oNY",
+   "youtubeVideoId": "LGIzq9_Y7hk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q12096008",
@@ -501,7 +501,7 @@
     "uk"
    ],
    "youtubeChannelId": "UCKCVeAihEfJr-pGH7B73Wyg",
-   "youtubeVideoId": "xDALxDFw5yg",
+   "youtubeVideoId": "lgoFfo9f5rA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2095222",
@@ -857,9 +857,9 @@
     "uk"
    ],
    "youtubeChannelId": "UCCKMcQ8NpxeEN0h8LLe-y6Q",
-   "youtubeVideoId": "wgeMWEchgQg",
+   "youtubeVideoId": "CUf714WEzqg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q128911972",
    "description": {},
    "wikipedia": {},

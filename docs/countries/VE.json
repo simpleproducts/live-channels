@@ -1,12 +1,13 @@
 {
  "schema": 2,
  "code": "VE",
- "version": 2026120905,
+ "version": 2026120921,
  "defaultTiles": [
   "ve.vpitv",
   "ve.laiguanatv",
   "ve.telesurenglish",
-  "ve.vtv"
+  "ve.vtv",
+  "ve.unionradio"
  ],
  "channels": [
   {
@@ -17,7 +18,7 @@
     "es"
    ],
    "youtubeChannelId": "UCVFiIRuxJ2GmJLUkHmlmj4w",
-   "youtubeVideoId": "nydUfHYEt2I",
+   "youtubeVideoId": "e3EDwDlxtv8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q59345050",
@@ -155,7 +156,7 @@
     "es"
    ],
    "youtubeChannelId": "UCCc2H9_eNnU7ucq2n7Sh3Rg",
-   "youtubeVideoId": "ZQSXWzEpdSc",
+   "youtubeVideoId": "hSfJCTPmCx4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q141914802",
@@ -216,9 +217,9 @@
     "es"
    ],
    "youtubeChannelId": "UC9LrWd-4NU7NJYhBvwIgFkQ",
-   "youtubeVideoId": "IzGhoTngeVg",
+   "youtubeVideoId": "sX3kIiZHarI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5770016",
    "description": {
     "en": "Venezuela",

@@ -1,9 +1,17 @@
 {
  "schema": 2,
  "code": "VN",
- "version": 2026120905,
+ "version": 2026120921,
  "defaultTiles": [
-  "vn.vtcnews"
+  "vn.antv",
+  "vn.qpvn",
+  "vn.htvnews",
+  "vn.hanoitv",
+  "vn.vov",
+  "vn.thanhnien",
+  "vn.tuoitre",
+  "vn.vtcnews",
+  "vn.baotienphongnews"
  ],
  "channels": [
   {
@@ -121,7 +129,7 @@
    "youtubeChannelId": "UC68VHcQS5x-WNFmf5cAFtgg",
    "youtubeVideoId": "fDkD5_9y0fc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q108492472",
    "description": {},
    "wikipedia": {},
