@@ -1,17 +1,15 @@
 {
  "schema": 2,
  "code": "CL",
- "version": 2026120820,
+ "version": 2026120905,
  "defaultTiles": [
   "cl.24horas",
   "cl.t13",
   "cl.meganoticias",
-  "cl.chvnoticias",
+  "cl.tvn",
   "cl.senado",
   "cl.cooperativa",
-  "cl.tvn",
-  "cl.chilevision",
-  "cl.canal13"
+  "cl.chilevision"
  ],
  "channels": [
   {
@@ -22,7 +20,7 @@
     "es"
    ],
    "youtubeChannelId": "UCkccyEbqhhM3uKOI6Shm-4Q",
-   "youtubeVideoId": "7i5f0-hu9p0",
+   "youtubeVideoId": "PZsQR5_sH0A",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -69,7 +67,7 @@
    "youtubeChannelId": "UCRsUoZYC1ULUspipMRnMhwg",
    "youtubeVideoId": "j6RPDSqna58",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -224,7 +222,7 @@
     "es"
    ],
    "youtubeChannelId": "UC8EdTmyUaFIfZvVttJ9lgIA",
-   "youtubeVideoId": "jm8RVOU-NiA",
+   "youtubeVideoId": "4FSHaj_eOO4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q600815",
@@ -322,7 +320,7 @@
    "youtubeChannelId": "UCd4D3LfXC_9MY2zSv_3gMgw",
    "youtubeVideoId": "dveSUGCw8yo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q600805",
    "description": {
     "en": "Chilean media network",

@@ -1,16 +1,11 @@
 {
  "schema": 2,
  "code": "CA",
- "version": 2026120820,
+ "version": 2026120905,
  "defaultTiles": [
   "ca.cbcnews",
   "ca.theweathernetwork",
-  "ca.globalnews",
-  "ca.citynews",
-  "ca.aptnnews",
-  "ca.noovo",
-  "ca.lovenature",
-  "ca.cpac"
+  "ca.lovenature"
  ],
  "channels": [
   {
@@ -102,7 +97,7 @@
    "youtubeChannelId": "UChLtXXpo4Ge1ReTEboVvTDg",
    "youtubeVideoId": "i7oqLjN2lNI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5570514",
    "description": {
     "en": "Canadian news network, division of Global Television Network",
@@ -137,7 +132,7 @@
    "youtubeChannelId": "UCVXKFbyJxnx2s4LcCJ_riIg",
    "youtubeVideoId": "BUHCkv1Qp4o",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -177,7 +172,7 @@
    "youtubeChannelId": "UCVKAcQQCO8vv87Gk62SutAg",
    "youtubeVideoId": "i9tP2V5FHb8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -296,7 +291,7 @@
    "youtubeChannelId": "UCA-IcIBtmwCirNr1f-n_SRA",
    "youtubeVideoId": "I8T3PY5bGyo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2819340",
    "description": {
     "en": "Canadian national news program focusing on aboriginal issues",
@@ -377,7 +372,7 @@
    "youtubeChannelId": "UCFZSV_So_OaXgXVzgu58tJQ",
    "youtubeVideoId": "aNJJaFeOj_I",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2931869",
    "description": {
     "en": "Canadian parliamentary broadcaster",

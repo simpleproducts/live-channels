@@ -1,13 +1,12 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026120820,
+ "version": 2026120905,
  "defaultTiles": [
   "ph.untv",
-  "ph.dzxlnews",
   "ph.dzrh",
+  "ph.ptv",
   "ph.loveradio",
-  "ph.teleradyo",
   "ph.aksyonradyoiloilo"
  ],
  "channels": [
@@ -286,7 +285,7 @@
    "youtubeChannelId": "UC0x58b8W1OdhFcr3RJmJbmg",
    "youtubeVideoId": "B59Bmcx8b7Q",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3551666",
    "description": {
     "en": "radio station in Mega Manila",
@@ -309,9 +308,9 @@
     "en"
    ],
    "youtubeChannelId": "UCJCUbMaY593_4SN1QPG7NFQ",
-   "youtubeVideoId": "1a7juxE4qkk",
+   "youtubeVideoId": "edjhod6AI-A",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3550660",
    "description": {
     "en": "state television network in the Philippines",
@@ -602,7 +601,7 @@
    "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
    "youtubeVideoId": "f4DrMdDZznA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -638,7 +637,7 @@
     "en"
    ],
    "youtubeChannelId": "UC934DvzBQQnB5qBJpc50obg",
-   "youtubeVideoId": "jnPEKxxpAjM",
+   "youtubeVideoId": "bvnl9ZVkabA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q6691186",
@@ -709,7 +708,7 @@
     "en"
    ],
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
-   "youtubeVideoId": "MZPVfo3GPUQ",
+   "youtubeVideoId": "xRpgSOh-P-4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5206882",

@@ -1,11 +1,13 @@
 {
  "schema": 2,
  "code": "PY",
- "version": 2026120820,
+ "version": 2026120905,
  "defaultTiles": [
   "py.abctv",
-  "py.monumental",
-  "py.nanduti"
+  "py.telefuturo",
+  "py.npy",
+  "py.ultimahora",
+  "py.gen"
  ],
  "channels": [
   {
@@ -18,7 +20,7 @@
    "youtubeChannelId": "UCEklbFbPoMaV1ciEb-0mAxg",
    "youtubeVideoId": "qrGZ6cTKv84",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -169,7 +171,7 @@
    "embeddable": null,
    "live": false,
    "dailymotionId": "xak2lou",
-   "dailymotionLive": true,
+   "dailymotionLive": false,
    "wikidata": "Q3549937",
    "description": {
     "en": "Paraguayan digital television network",
@@ -216,7 +218,7 @@
    "youtubeChannelId": "UC3MzWfxWB6ImezkL5_DSd4A",
    "youtubeVideoId": "KohBFTS8aNc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -234,7 +236,7 @@
    "youtubeChannelId": "UCApQkTY6oHoGjZr6jfMajwQ",
    "youtubeVideoId": "Ij7a-FipcME",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

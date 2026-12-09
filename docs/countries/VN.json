@@ -1,10 +1,9 @@
 {
  "schema": 2,
  "code": "VN",
- "version": 2026120820,
+ "version": 2026120905,
  "defaultTiles": [
-  "vn.antv",
-  "vn.baotienphongnews"
+  "vn.vtcnews"
  ],
  "channels": [
   {
@@ -17,7 +16,7 @@
    "youtubeChannelId": "UCIg56SgvoZF8Qg0Jx_gh6Pg",
    "youtubeVideoId": "vF8ZWnX7amk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -120,9 +119,9 @@
     "vi"
    ],
    "youtubeChannelId": "UC68VHcQS5x-WNFmf5cAFtgg",
-   "youtubeVideoId": "alEi-JQxcV0",
+   "youtubeVideoId": "fDkD5_9y0fc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q108492472",
    "description": {},
    "wikipedia": {},
@@ -140,7 +139,7 @@
    "youtubeChannelId": "UCotkNLf_Y3jfbLWuSFUCSBQ",
    "youtubeVideoId": "OyDf9KRLZKc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7801032",
    "description": {
     "en": "newspaper",

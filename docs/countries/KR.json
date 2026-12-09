@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "KR",
- "version": 2026120820,
+ "version": 2026120905,
  "defaultTiles": [
   "kr.ytn",
-  "kr.yonhap",
-  "kr.mbc",
   "kr.kbs",
   "kr.sbs",
   "kr.jtbc",
   "kr.channela",
   "kr.tvchosun",
-  "kr.mbn"
+  "kr.mbn",
+  "kr.wowtv",
+  "kr.mbn_economy"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "ko"
    ],
    "youtubeChannelId": "UChlgI3UHCOnwUGzWzbJ3H5w",
-   "youtubeVideoId": "JF-FcQ3OGMY",
+   "youtubeVideoId": "dJaI5djbrhk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q487590",
@@ -61,7 +61,7 @@
    "youtubeChannelId": "UCTHCOPwqNfZ0uiKOvFyhGwg",
    "youtubeVideoId": "WI95m37eXIE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q16162835",
    "description": {
     "en": "South Korean television network",
@@ -91,7 +91,7 @@
    "youtubeChannelId": "UCF4Wxdo3inmxP-Y59wXDsFw",
    "youtubeVideoId": "SlmsxWcACMA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6495373",
    "description": {
     "en": "South Korean TV series or program",
@@ -145,7 +145,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCkinYTS9IHqOEwR1Sze2JTw",
-   "youtubeVideoId": "wRgdWwFm_bc",
+   "youtubeVideoId": "KVKhVTE9JfA",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -163,7 +163,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCsU-I-vHLiaMfV_ceaYz5rQ",
-   "youtubeVideoId": "H18yhvAJhlg",
+   "youtubeVideoId": "JIMNGjjN_rU",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -181,7 +181,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCfq4V1DAuaojnr2ryvWNysw",
-   "youtubeVideoId": "9VyIxWn1Iw8",
+   "youtubeVideoId": "oF1bVtn7U5k",
    "embeddable": true,
    "live": true,
    "wikidata": "Q492438",
@@ -226,7 +226,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCWlV3Lz_55UaX4JsMj-z__Q",
-   "youtubeVideoId": "nIn4YveuMew",
+   "youtubeVideoId": "Xd5Lr4n85HU",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -244,7 +244,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCG9aFJTZ-lMCHAiO1KJsirg",
-   "youtubeVideoId": "Iy6ODJp1uHQ",
+   "youtubeVideoId": "5FFdP85OsOQ",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -592,7 +592,7 @@
     "ko"
    ],
    "youtubeChannelId": "UC1ifSsWUG241rRfK0ezYCgA",
-   "youtubeVideoId": "cfCLGkSv5uo",
+   "youtubeVideoId": "DIXfFnwvZiw",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -1122,7 +1122,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCMLJc_D3jgFcS_48G7i4V0A",
-   "youtubeVideoId": "XHFDkNJZ4-k",
+   "youtubeVideoId": "94T5KuWxphs",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -1399,7 +1399,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCZdBJIbJz0P9xyFipgOj1fA",
-   "youtubeVideoId": "tu1E4oER4kU",
+   "youtubeVideoId": "LSVhzLrMfis",
    "embeddable": true,
    "live": true,
    "wikidata": null,
