@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026120921,
+ "version": 2026121009,
  "defaultTiles": [
   "gb.skynews",
   "gb.bbcnews",
   "gb.gbnews",
   "gb.talktv",
   "gb.reuters",
-  "gb.mirror",
-  "gb.manchestereveningnews",
-  "gb.bbcnewsarabic",
-  "gb.alhiwartv"
+  "gb.guardian",
+  "gb.independent",
+  "gb.thesun",
+  "gb.manchestereveningnews"
  ],
  "channels": [
   {
@@ -172,7 +172,7 @@
     "en"
    ],
    "youtubeChannelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-   "youtubeVideoId": "AG7Ubzbx_eQ",
+   "youtubeVideoId": "0N_BFshMjyU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q130879",
@@ -354,9 +354,9 @@
     "en"
    ],
    "youtubeChannelId": "UCIRYBXDze5krPDzAEOxFGVA",
-   "youtubeVideoId": "s5LIe7f1mNM",
+   "youtubeVideoId": "wvfgg8AEhFE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5614018",
    "description": {
     "en": "British news website",
@@ -428,9 +428,9 @@
     "en"
    ],
    "youtubeChannelId": "UCshwRhftzkiov5wKR7M_LsQ",
-   "youtubeVideoId": "WSLTv_JkpSk",
+   "youtubeVideoId": "4PPqOFUOiF8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q11149",
    "description": {
     "en": "British national daily newspaper",
@@ -486,7 +486,7 @@
    "youtubeChannelId": "UC3EmxrWVl7K8xBH_UVIWY4Q",
    "youtubeVideoId": "yUTcHo39k7g",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -502,9 +502,9 @@
     "en"
    ],
    "youtubeChannelId": "UCIzXayRP7-P0ANpq-nD-h5g",
-   "youtubeVideoId": "40f5kesLnSg",
+   "youtubeVideoId": "K5tGPUGyPcs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q208875",
    "description": {
     "en": "British tabloid newspaper",
@@ -662,7 +662,7 @@
     "en"
    ],
    "youtubeChannelId": "UCPFSLlkwCqpy23jwYDwAPrg",
-   "youtubeVideoId": "4LZRGc3hkrg",
+   "youtubeVideoId": "NGVvera0rMY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3070672",
@@ -841,7 +841,7 @@
    "youtubeChannelId": "UCb1Ti1WKPauPpXkYKVHNpsw",
    "youtubeVideoId": "ywVzcxZzO5A",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6457273",
    "description": {
     "en": "British talk radio station",
@@ -912,7 +912,7 @@
    "youtubeChannelId": "UCAPHc46G6sf7l7iVnSfuWLA",
    "youtubeVideoId": "nptrqTEjfJo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4695180",
    "description": {
     "en": "British Shia Muslim TV channel"

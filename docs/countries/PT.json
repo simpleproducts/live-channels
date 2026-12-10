@@ -1,11 +1,9 @@
 {
  "schema": 2,
  "code": "PT",
- "version": 2026120921,
+ "version": 2026121009,
  "defaultTiles": [
-  "pt.euronewspt",
-  "pt.canalparlamento",
-  "pt.renascenca"
+  "pt.euronewspt"
  ],
  "channels": [
   {
@@ -227,7 +225,7 @@
    "youtubeChannelId": "UCmlT0qh6pKr5b8gQ6LUO35A",
    "youtubeVideoId": "WqPIwpbPTtw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -283,7 +281,7 @@
    "youtubeChannelId": "UCrF8Ok_NkhCqrDnxcjN5ehw",
    "youtubeVideoId": "vggiBAkvbLw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1509626",
    "description": {
     "en": "Radio station",

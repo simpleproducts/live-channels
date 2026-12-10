@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026120921,
+ "version": 2026121009,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
-  "us.newsmax",
+  "us.livenow",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
   "us.realamerica39svoice",
   "us.nbcnews",
-  "us.livenow"
+  "us.pbsnewshour"
  ],
  "channels": [
   {
@@ -189,7 +189,7 @@
     "en"
    ],
    "youtubeChannelId": "UCeY0bbntWzzVIaj2z3QigXg",
-   "youtubeVideoId": "RP4vFAkGZTU",
+   "youtubeVideoId": "EKjfBysIgXk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2877626",
@@ -263,7 +263,7 @@
    "youtubeChannelId": "UCx6h-dWzJ5NpAlja1YsApdg",
    "youtubeVideoId": "YecuAH1RcFA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q18353130",
    "description": {
     "en": "American news channel",
@@ -429,7 +429,7 @@
     "en"
    ],
    "youtubeChannelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-   "youtubeVideoId": "INVKgv-43go",
+   "youtubeVideoId": "9wtDgMVt0AQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7118447",
@@ -491,7 +491,7 @@
     "en"
    ],
    "youtubeChannelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-   "youtubeVideoId": "9CCsMN2K1Xk",
+   "youtubeVideoId": "6CDDg8Zk7Xk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q40469",
@@ -661,7 +661,7 @@
    "youtubeChannelId": "UCPWXiRWZ29zrxPFIQT7eHSA",
    "youtubeVideoId": "jWzGP2CoACI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7739683",
    "description": {
     "en": "newspaper in Washington, D.C.",
@@ -709,7 +709,7 @@
    "youtubeChannelId": "UCP6HGa63sBC7-KHtkme-p-g",
    "youtubeVideoId": "0MA9m63gwPE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q39681",
    "description": {
     "en": "American national daily newspaper",
@@ -783,7 +783,7 @@
    "youtubeChannelId": "UC8Ioh4atNDO5a0Vy2qFmauQ",
    "youtubeVideoId": "NhSP_iYfj0I",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1334450",
    "description": {
     "en": "television station",
@@ -881,7 +881,7 @@
    "youtubeChannelId": "UCSHyZxDokOBevPI5rXymIaw",
    "youtubeVideoId": "EsnKze_cV3Q",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q228389",
    "description": {
     "en": "United States international broadcaster",
@@ -1062,7 +1062,7 @@
    "youtubeChannelId": "UCHqkXbgqrDrDVInBMSoGQgQ",
    "youtubeVideoId": "OFY3zN5ymSo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q19876693",
    "description": {
     "en": "news website published by the Heritage Foundation",
@@ -1325,7 +1325,7 @@
    "youtubeChannelId": "UCCXoCcu9Rp7NPbTzIvogpZg",
    "youtubeVideoId": "-IgqJHZ0CJw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3735740",
    "description": {
     "en": "American business channel",
@@ -1425,9 +1425,9 @@
     "en"
    ],
    "youtubeChannelId": "UCF8HUTbUwPKh2Q-KpGOCVGw",
-   "youtubeVideoId": "_VecG8SIJzM",
+   "youtubeVideoId": "GPEdwDFdu9w",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1720,7 +1720,7 @@
    "youtubeChannelId": "UC8Tm7Xuz8QekHzjsDxgFNnw",
    "youtubeVideoId": "4N0S61dxCjQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3564700",
    "description": {
     "en": "ABC television affiliate in Milwaukee",
@@ -1853,7 +1853,7 @@
     "en"
    ],
    "youtubeChannelId": "UCIjSUWHWp6KohfnR5OQTXnQ",
-   "youtubeVideoId": "SVt4t2WMuJk",
+   "youtubeVideoId": "VGnFLdQW39A",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1540364",
@@ -3134,7 +3134,7 @@
    "youtubeChannelId": "UCwY9B5_8QDGP8niZhBtTh8w",
    "youtubeVideoId": "OPARzMX4gyk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7672568",
    "description": {
     "en": "podcast network",
@@ -3365,7 +3365,7 @@
    "youtubeChannelId": "UC57YZqlPU8c3wQWLvncjzqQ",
    "youtubeVideoId": "7QpiI8l16U4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7310975",
    "description": {
     "en": "Catholic talk radio network in the United States"
@@ -3758,7 +3758,7 @@
    "youtubeChannelId": "UCo5E9pEhK_9kWG7-5HHcyRg",
    "youtubeVideoId": "TVWkqcGuaMU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q60656247",
    "description": {
     "en": "American digital broadcast television network",

@@ -1,14 +1,14 @@
 {
  "schema": 2,
  "code": "PL",
- "version": 2026120921,
+ "version": 2026121009,
  "defaultTiles": [
   "pl.tvpinfo",
   "pl.republika",
   "pl.wpolsce24",
   "pl.tvpworld",
-  "pl.radiozet",
-  "pl.kanalzero"
+  "pl.vottak",
+  "pl.radiozet"
  ],
  "channels": [
   {
@@ -213,9 +213,9 @@
     "ru"
    ],
    "youtubeChannelId": "UCSqO8lV-ric7ow5G5q9roWw",
-   "youtubeVideoId": "rxMXmPCXOLA",
+   "youtubeVideoId": "zgKqLxeuAjI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q134391702",
    "description": {
     "ru": "Польский телеканал и веб-ресурс на русском языке",
@@ -366,7 +366,7 @@
    "youtubeChannelId": "UClhEl4bMD8_escGCCTmRAYg",
    "youtubeVideoId": "W1UAq2yk-6k",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q124607345",
    "description": {
     "en": "Polish online general-interest channel",

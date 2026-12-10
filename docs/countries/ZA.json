@@ -1,10 +1,15 @@
 {
  "schema": 2,
  "code": "ZA",
- "version": 2026120820,
+ "version": 2026121009,
  "defaultTiles": [
+  "za.sabcnews",
+  "za.enca",
+  "za.news24",
   "za.cnbcafrica",
-  "za.radio702"
+  "za.radio702",
+  "za.parliament",
+  "za.safm"
  ],
  "channels": [
   {
@@ -15,9 +20,9 @@
     "en"
    ],
    "youtubeChannelId": "UC8yH-uI81UUtEMDsowQyx1g",
-   "youtubeVideoId": "mUhDETQ0coE",
+   "youtubeVideoId": "9RWumpqRHi8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q48767445",
    "description": {
     "en": "news channel owned by the South African Broadcasting Corporation",
@@ -39,9 +44,9 @@
     "en"
    ],
    "youtubeChannelId": "UCI3RT5PGmdi1KVp9FG_CneA",
-   "youtubeVideoId": "HXmTpMzh1co",
+   "youtubeVideoId": "9rlx7xxcwxY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5323690",
    "description": {
     "en": "24-hour television news broadcaster owned by e.tv",
@@ -80,9 +85,9 @@
     "en"
    ],
    "youtubeChannelId": "UC_vRepQuzI527GtEP1pGYZw",
-   "youtubeVideoId": "aXaB9_v7M9k",
+   "youtubeVideoId": "ppY1uRkgLrI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2909223",
    "description": {
     "en": "English-language South African online news publication",
@@ -133,9 +138,9 @@
     "en"
    ],
    "youtubeChannelId": "UC-JR9Voq8LwxPCxKwqieRpQ",
-   "youtubeVideoId": "fc5Y9__MsHQ",
+   "youtubeVideoId": "Pj-L2MFC40E",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2185780",
    "description": {
     "en": "legislative body of South Africa",
@@ -245,9 +250,9 @@
     "en"
    ],
    "youtubeChannelId": "UCJ9H3sWhZuHphs2ucIFTh8w",
-   "youtubeVideoId": "6RG1RkmKzGM",
+   "youtubeVideoId": "nadAOjQQNtM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

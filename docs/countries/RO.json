@@ -1,9 +1,10 @@
 {
  "schema": 2,
  "code": "RO",
- "version": 2026120921,
+ "version": 2026121009,
  "defaultTiles": [
-  "ro.alephnews",
+  "ro.romaniatv",
+  "ro.dcnewsro",
   "ro.trinitastv"
  ],
  "channels": [
@@ -15,9 +16,9 @@
     "ro"
    ],
    "youtubeChannelId": "UC5Bb0itu0pB46xykW32ck0g",
-   "youtubeVideoId": "IWYYLKdn9kk",
+   "youtubeVideoId": "vF-ox5kqhUY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7363432",
    "description": {
     "en": "Romanian news television channel",
@@ -46,7 +47,7 @@
    "youtubeChannelId": "UC9OlWHkFGBz08r7OXwqx3Sg",
    "youtubeVideoId": "xQGWnDHISUQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q131442430",
    "description": {
     "en": "Romanian news television channel",
@@ -149,9 +150,9 @@
     "ro"
    ],
    "youtubeChannelId": "UCM0GcCS1HPUhVxRVOvxg2ag",
-   "youtubeVideoId": "IP-6mGlkggA",
+   "youtubeVideoId": "iFwd74Tv1ac",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q18539605",
    "description": {
     "en": "Romanian online newspaper"

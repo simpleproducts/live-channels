@@ -1,11 +1,13 @@
 {
  "schema": 2,
  "code": "MY",
- "version": 2026120820,
+ "version": 2026121009,
  "defaultTiles": [
   "my.awani",
   "my.beritartm",
-  "my.suriamalaysia"
+  "my.suriamalaysia",
+  "my.parlimen",
+  "my.aifm"
  ],
  "channels": [
   {
@@ -260,9 +262,9 @@
     "ms"
    ],
    "youtubeChannelId": "UCu2I5HXcZudP59E5Ld10K_g",
-   "youtubeVideoId": "pnCHV1HnejI",
+   "youtubeVideoId": "CcKkfau0ZwU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2986392",
    "description": {
     "en": "Bicameral legislature of Malaysia",
@@ -310,9 +312,9 @@
     "zh"
    ],
    "youtubeChannelId": "UCywk3jQt1NzS4iSdyCYa45g",
-   "youtubeVideoId": "PFV0oqXcGLU",
+   "youtubeVideoId": "h5kicM6b4fs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1705610",
    "description": {
     "en": "Malaysian radio station",

@@ -1,13 +1,11 @@
 {
  "schema": 2,
  "code": "CA",
- "version": 2026120921,
+ "version": 2026121009,
  "defaultTiles": [
   "ca.cbcnews",
   "ca.theweathernetwork",
-  "ca.aptnnews",
-  "ca.lovenature",
-  "ca.cpac"
+  "ca.lovenature"
  ],
  "channels": [
   {
@@ -293,7 +291,7 @@
    "youtubeChannelId": "UCA-IcIBtmwCirNr1f-n_SRA",
    "youtubeVideoId": "3HB1dI2KKA4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2819340",
    "description": {
     "en": "Canadian national news program focusing on aboriginal issues",
@@ -374,7 +372,7 @@
    "youtubeChannelId": "UCFZSV_So_OaXgXVzgu58tJQ",
    "youtubeVideoId": "HzVx_7DaJaM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2931869",
    "description": {
     "en": "Canadian parliamentary broadcaster",
