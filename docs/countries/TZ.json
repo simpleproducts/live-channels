@@ -1,9 +1,10 @@
 {
  "schema": 2,
  "code": "TZ",
- "version": 2026121009,
+ "version": 2026121103,
  "defaultTiles": [
-  "tz.ariseandshinetanzania"
+  "tz.itvtanzania",
+  "tz.hopechanneltanzania"
  ],
  "channels": [
   {
@@ -15,9 +16,9 @@
     "en"
    ],
    "youtubeChannelId": "UCRmReUqNqc-GSZeD48QKjhQ",
-   "youtubeVideoId": "N2jF6APBKD8",
+   "youtubeVideoId": "O-5UvL_sTL0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q124391607",
    "description": {
     "en": "Tanzanian commercial TV network",
@@ -39,9 +40,9 @@
     "en"
    ],
    "youtubeChannelId": "UCd-Q13Ld2cuutzCcQk7OD8w",
-   "youtubeVideoId": "Ef7qYNgZOMM",
+   "youtubeVideoId": "Eh0uRZ_1_Iw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q115209378",
    "description": {},
    "wikipedia": {},
@@ -60,7 +61,7 @@
    "youtubeChannelId": "UC7WineEJjDvj7K1bbYNXYww",
    "youtubeVideoId": "qW3I7zpiu1Q",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q125343715",
    "description": {
     "de": "tansanianischer Fernsehsender"

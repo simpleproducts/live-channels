@@ -1,10 +1,11 @@
 {
  "schema": 2,
  "code": "CN",
- "version": 2026121009,
+ "version": 2026121103,
  "defaultTiles": [
   "cn.cgtneurope",
-  "cn.cgtnfr"
+  "cn.cgtnfr",
+  "cn.cctvvna"
  ],
  "channels": [
   {
@@ -65,7 +66,7 @@
    "embeddable": true,
    "live": true,
    "dailymotionId": "x8p5u0u",
-   "dailymotionLive": false,
+   "dailymotionLive": true,
    "wikidata": "Q97238770",
    "description": {
     "en": "television news channel",
@@ -260,9 +261,9 @@
     "en"
    ],
    "youtubeChannelId": "UCmv5DbNpxH8X2eQxJBqEjKQ",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "p_F4Xr229DY",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q39048616",
    "description": {
     "en": "video news agency specializing in video on demand based in Beijing belonging to the state-owned China Central Television televised news network",

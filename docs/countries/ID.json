@@ -1,16 +1,17 @@
 {
  "schema": 2,
  "code": "ID",
- "version": 2026121009,
+ "version": 2026121103,
  "defaultTiles": [
   "id.kompastv",
   "id.cnnid",
   "id.metrotv",
   "id.inews",
+  "id.tvone",
   "id.beritasatu",
+  "id.tribuntimur",
   "id.antaranews",
-  "id.kompastvjambi",
-  "id.tvri"
+  "id.cnbcid"
  ],
  "channels": [
   {
@@ -134,9 +135,9 @@
     "id"
    ],
    "youtubeChannelId": "UCER4rvDnRBPr_ncYW4UCZjg",
-   "youtubeVideoId": "2zrDepBi6A8",
+   "youtubeVideoId": "dzolfwJqS-E",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3476210",
    "description": {
     "en": "Indonesian television news network",
@@ -195,7 +196,7 @@
     "id"
    ],
    "youtubeChannelId": "UCqLsfkQSM0yfyGvONAGWd3Q",
-   "youtubeVideoId": "b725PEc2seQ",
+   "youtubeVideoId": "cGagPunXydo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q317541",
@@ -223,9 +224,9 @@
     "id"
    ],
    "youtubeChannelId": "UCK6c4qk3hRaa6fMIEZrhiXQ",
-   "youtubeVideoId": "3FI7NuD_yC0",
+   "youtubeVideoId": "P6-bD6dJD4U",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q12522332",
    "description": {
     "en": "daily newspaper published in South Sulawesi, Indonesia",
@@ -247,7 +248,7 @@
     "id"
    ],
    "youtubeChannelId": "UCC-C46T69Ymv3WBeYMAFMRQ",
-   "youtubeVideoId": "E464pPTaZU8",
+   "youtubeVideoId": "1kR3zFEzdlc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q571116",
@@ -288,9 +289,9 @@
     "id"
    ],
    "youtubeChannelId": "UCGN9JsnkvK05v2lnTI_-uGA",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "pjixlv7TSgI",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q25469731",
    "description": {
     "en": "Indonesian television news network",
@@ -317,7 +318,7 @@
     "id"
    ],
    "youtubeChannelId": "UCyIMsCzDRm8_y_6wM26_PWQ",
-   "youtubeVideoId": "m6Sxs9OgjVg",
+   "youtubeVideoId": "1ZQCd7BVyKw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1973495",
@@ -367,9 +368,9 @@
     "id"
    ],
    "youtubeChannelId": "UCE9-bV_MCGgLnH7v4HSApDg",
-   "youtubeVideoId": "cazxVdvssuY",
+   "youtubeVideoId": "gaRmCheB4a8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5257835",
    "description": {
     "en": "television network in Indonesia",
@@ -441,7 +442,7 @@
     "id"
    ],
    "youtubeChannelId": "UCKaq83ZVkCk5g2Kqdr4aLeA",
-   "youtubeVideoId": "3j4ov-CoF3E",
+   "youtubeVideoId": "02huP_bGUkQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q115114658",

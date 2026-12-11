@@ -1,13 +1,13 @@
 {
  "schema": 2,
  "code": "KE",
- "version": 2026121009,
+ "version": 2026121103,
  "defaultTiles": [
   "ke.ntv",
   "ke.ktn",
-  "ke.k24",
   "ke.tv47",
-  "ke.kbc"
+  "ke.k24",
+  "ke.radiocitizen"
  ],
  "channels": [
   {
@@ -76,7 +76,7 @@
     "sw"
    ],
    "youtubeChannelId": "UCt3SE-Mvs3WwP7UW-PiFdqQ",
-   "youtubeVideoId": "uQMZvd00U4Y",
+   "youtubeVideoId": "EEaLEQkPYAk",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -116,7 +116,7 @@
    "youtubeChannelId": "UCypNjM5hP1qcUqQZe57jNfg",
    "youtubeVideoId": "v9VECSrXx6k",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6392548",
    "description": {
     "en": "state-run media organisation of Kenya",
@@ -243,9 +243,9 @@
     "sw"
    ],
    "youtubeChannelId": "UCd5mKY1HUcDBySXgK1lYUvg",
-   "youtubeVideoId": "NhJpP9keMck",
+   "youtubeVideoId": "Tq705aIx9xs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

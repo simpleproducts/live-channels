@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "ES",
- "version": 2026121009,
+ "version": 2026121103,
  "defaultTiles": [
   "es.rtve24h",
   "es.euronewses",
   "es.libertaddigital",
   "es.elpais",
-  "es.eldebate",
-  "es.canalred",
   "es.3cat324",
   "es.canalsur",
-  "es.eitb"
+  "es.eitb",
+  "es.rtvcanarias",
+  "es.laseptima"
  ],
  "channels": [
   {
@@ -99,7 +99,7 @@
     "en"
    ],
    "youtubeChannelId": "UCnsvJeZO4RigQ898WdDNoBw",
-   "youtubeVideoId": "tTGt1uycFj4",
+   "youtubeVideoId": "aWtEK8gf3es",
    "embeddable": true,
    "live": true,
    "wikidata": "Q50009",
@@ -429,7 +429,7 @@
    "youtubeChannelId": "UC8FOhz3iXhF1iqqzAFfBjmA",
    "youtubeVideoId": "PoAISIbO-JQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q114050859",
    "description": {
     "en": "Spanish online newspaper since 2021",
@@ -454,7 +454,7 @@
    "youtubeChannelId": "UC3PhLH0Rj2e_-0hNvwTLxGA",
    "youtubeVideoId": "v4D8kcNdUmQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q119628658",
    "description": {
     "en": "television channel",
@@ -1015,7 +1015,7 @@
     "es"
    ],
    "youtubeChannelId": "UCQ2Fej5pr1ipVeBWTX8Sc_Q",
-   "youtubeVideoId": "UCPG1GtRqRs",
+   "youtubeVideoId": "roq15cHdpEY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1025113",
@@ -1062,7 +1062,7 @@
    "youtubeChannelId": "UCPd-Lf5gQkAJD5XdTmT_GGA",
    "youtubeVideoId": "0DTRdN9bdUw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2748448",
    "description": {
     "en": "Spanish radio station",
@@ -1128,7 +1128,7 @@
    "youtubeChannelId": "UC1IYhBFQbBWIxirTRbcfIUw",
    "youtubeVideoId": "1CRtv3NFsYg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3390195",
    "description": {
     "en": "network of private radio stations",

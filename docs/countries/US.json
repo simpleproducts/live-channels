@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026121009,
+ "version": 2026121103,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
-  "us.livenow",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
   "us.realamerica39svoice",
   "us.nbcnews",
-  "us.pbsnewshour"
+  "us.livenow",
+  "us.nmasunivision"
  ],
  "channels": [
   {
@@ -189,7 +189,7 @@
     "en"
    ],
    "youtubeChannelId": "UCeY0bbntWzzVIaj2z3QigXg",
-   "youtubeVideoId": "EKjfBysIgXk",
+   "youtubeVideoId": "unq2Ru7QiPw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2877626",
@@ -239,7 +239,7 @@
     "en"
    ],
    "youtubeChannelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
-   "youtubeVideoId": "uheLkPRtJRg",
+   "youtubeVideoId": "8CvIes-mqlI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q121917610",
@@ -431,7 +431,7 @@
    "youtubeChannelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
    "youtubeVideoId": "9wtDgMVt0AQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7118447",
    "description": {
     "en": "daily public television news program in the United States",
@@ -493,7 +493,7 @@
    "youtubeChannelId": "UC52X5wxOL_s5yw0dQk7NtgA",
    "youtubeVideoId": "6CDDg8Zk7Xk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q40469",
    "description": {
     "en": "American not-for-profit news agency",
@@ -1427,7 +1427,7 @@
    "youtubeChannelId": "UCF8HUTbUwPKh2Q-KpGOCVGw",
    "youtubeVideoId": "GPEdwDFdu9w",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -2058,9 +2058,9 @@
     "en"
    ],
    "youtubeChannelId": "UCKQECjul8nw1KW_JzfBTP1A",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "hn9zydLVF4c",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q6335827",
    "description": {
     "en": "NBC television affiliate in Houston, Texas",

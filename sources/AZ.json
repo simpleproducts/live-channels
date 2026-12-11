@@ -3,9 +3,9 @@
  "languages": ["az"],
  "defaultTiles": ["tvmusavat"],
  "channels": [
-  {"id": "tvmusavat", "name": "Tv Musavat", "category": "news", "youtubeChannelId": "UCtvU8QAYnxFGCH7v9-dUOYw", "youtubeVideoId": "xSVNCi6_PTc", "embeddable": true, "live": true, "liveSince": "2026-12-10T09:09:28Z", "wikidata": "Q12847974"},
-  {"id": "ictimaitv", "name": "İCTİMAİ TV", "category": "broadcast", "youtubeChannelId": "UCCYhaH52lUEmfUjX-_OBAHg", "youtubeVideoId": "QecYAjK6PAY", "embeddable": true, "live": true, "liveSince": "2026-12-10T07:01:12Z", "wikidata": "Q343446"},
-  {"id": "aztv", "name": "AZTV", "category": "broadcast", "youtubeChannelId": "UCVf7OL0jKiO1OMHN_qaNf0w", "youtubeVideoId": "EsvQVM1qVoQ", "embeddable": true, "live": true, "liveSince": "2026-12-10T09:00:20Z", "wikidata": "Q616799"},
-  {"id": "bakutv", "name": "Baku TV", "category": "broadcast", "youtubeChannelId": "UCINwqO8Scgq___xJAVjfn7g", "youtubeVideoId": "pPvTLmoI1h4", "embeddable": true, "live": true, "liveSince": "2026-12-10T08:57:51Z", "wikidata": "Q119252675"}
+  {"id": "tvmusavat", "name": "Tv Musavat", "category": "news", "youtubeChannelId": "UCtvU8QAYnxFGCH7v9-dUOYw", "youtubeVideoId": "xSVNCi6_PTc", "embeddable": true, "live": false, "wikidata": "Q12847974"},
+  {"id": "ictimaitv", "name": "İCTİMAİ TV", "category": "broadcast", "youtubeChannelId": "UCCYhaH52lUEmfUjX-_OBAHg", "youtubeVideoId": "QecYAjK6PAY", "embeddable": true, "live": false, "wikidata": "Q343446"},
+  {"id": "aztv", "name": "AZTV", "category": "broadcast", "youtubeChannelId": "UCVf7OL0jKiO1OMHN_qaNf0w", "youtubeVideoId": "BvczKZk7Vr4", "embeddable": true, "live": true, "liveSince": "2026-12-11T02:01:16Z", "wikidata": "Q616799"},
+  {"id": "bakutv", "name": "Baku TV", "category": "broadcast", "youtubeChannelId": "UCINwqO8Scgq___xJAVjfn7g", "youtubeVideoId": "8JY-fIdbJRs", "embeddable": true, "live": true, "liveSince": "2026-12-11T02:36:47Z", "wikidata": "Q119252675"}
  ]
 }

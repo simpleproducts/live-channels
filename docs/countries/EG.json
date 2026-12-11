@@ -1,15 +1,13 @@
 {
  "schema": 2,
  "code": "EG",
- "version": 2026121009,
+ "version": 2026121103,
  "defaultTiles": [
   "eg.alqahera",
-  "eg.extranews",
   "eg.alghad",
-  "eg.elwatannews",
   "eg.alkaherawalnas",
   "eg.masperozaman",
-  "eg.sadaelbalad"
+  "eg.ctvegypt"
  ],
  "channels": [
   {
@@ -46,7 +44,7 @@
    "youtubeChannelId": "UC65F33K2cXk9hGDbOQYhTOw",
    "youtubeVideoId": "u4zXadbeQbI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -87,7 +85,7 @@
    "youtubeChannelId": "UChCCLbpmrhgCI1rS3-1GLjQ",
    "youtubeVideoId": "-Vf-2Yjs_Ig",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q12205286",
    "description": {
     "en": "Egyptian Newspaper",
@@ -111,7 +109,7 @@
    "youtubeChannelId": "UCJWuV-EkLmRrGZ4afwUBenw",
    "youtubeVideoId": "n4lC-xjnWiw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q63121712",
    "description": {
     "en": "Egyptian news website and satellite television channel",
@@ -276,9 +274,9 @@
     "ar"
    ],
    "youtubeChannelId": "UCYohbAToXhhGvZONgZ1xAGw",
-   "youtubeVideoId": "dhDJmjPTJ6k",
+   "youtubeVideoId": "lZZqYuRNfVw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q847733",
    "description": {
     "en": "Egyptian TV channel",
