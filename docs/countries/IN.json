@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "IN",
- "version": 2026121103,
+ "version": 2026121120,
  "defaultTiles": [
   "in.ddnews",
-  "in.indiatv",
   "in.aajtak",
   "in.ndtvindia",
   "in.abpnews",
   "in.zeenews",
   "in.news18india",
   "in.tv9bharatvarsh",
-  "in.republicworld"
+  "in.republicworld",
+  "in.firstpost"
  ],
  "channels": [
   {
@@ -25,7 +25,7 @@
    "youtubeChannelId": "UCttspZesZIDEwwpVIgoZtWQ",
    "youtubeVideoId": "BsCz4hxlPmo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6019415",
    "description": {
     "en": "News in English: Latest News, Breaking News, Live Updates - IndiaTV News",
@@ -53,7 +53,7 @@
     "hi"
    ],
    "youtubeChannelId": "UCt4t-jeY85JegMlZ-E5UWtA",
-   "youtubeVideoId": "r0DscyWU3t0",
+   "youtubeVideoId": "KdE_ekRl3Fw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3396358",
@@ -79,7 +79,7 @@
     "en"
    ],
    "youtubeChannelId": "UC9CYT9gSNLevX5ey2_6CK0Q",
-   "youtubeVideoId": "jKKG-Cjen-Y",
+   "youtubeVideoId": "fXPw4frSTtY",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -97,7 +97,7 @@
     "en"
    ],
    "youtubeChannelId": "UCZFMm1mMw0F81Z37aaEzTUA",
-   "youtubeVideoId": "CVFA6ubsxvA",
+   "youtubeVideoId": "qx4UQ89njdM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2985356",
@@ -168,7 +168,7 @@
     "en"
    ],
    "youtubeChannelId": "UC6RJ7-PaXg6TIH2BzZfTV7w",
-   "youtubeVideoId": "Ss8kY1vK2Ic",
+   "youtubeVideoId": "3EqocIwqoYw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7806547",
@@ -196,7 +196,7 @@
     "hi"
    ],
    "youtubeChannelId": "UCRWFSbif-RFENbBrSiez1DA",
-   "youtubeVideoId": "HKK6SzKqCck",
+   "youtubeVideoId": "8GsLU_18NO0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3630156",
@@ -229,7 +229,7 @@
     "hi"
    ],
    "youtubeChannelId": "UCIvaYmXn910QMdemBG3v1pQ",
-   "youtubeVideoId": "xt-aSWmUhD8",
+   "youtubeVideoId": "8rFublV7OLE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5287969",
@@ -261,7 +261,7 @@
     "en"
    ],
    "youtubeChannelId": "UC_gUM8rL-Lrg6O3adPW9K1g",
-   "youtubeVideoId": "2Ja2s12nrJ4",
+   "youtubeVideoId": "ULP1ScJy59A",
    "embeddable": true,
    "live": true,
    "wikidata": "Q23058781",
@@ -300,7 +300,7 @@
     "en"
    ],
    "youtubeChannelId": "UCYPvAwZP8pZhSMW8qs7cVCw",
-   "youtubeVideoId": "wXbUKBzw4oo",
+   "youtubeVideoId": "UYi4Z-VGrbU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5689808",
@@ -353,7 +353,7 @@
     "en"
    ],
    "youtubeChannelId": "UCPP3etACgdUWvizcES1dJ8Q",
-   "youtubeVideoId": "wwGT8bIawhA",
+   "youtubeVideoId": "0DB_zTNbHzU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q19891764",
@@ -378,7 +378,7 @@
     "en"
    ],
    "youtubeChannelId": "UCef1-8eOpJgud7szVPlZQAQ",
-   "youtubeVideoId": "XVIeUaqHTbk",
+   "youtubeVideoId": "nN5BT-lps5I",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1023924",
@@ -420,7 +420,7 @@
     "hi"
    ],
    "youtubeChannelId": "UCOutOIcn_oho8pyVN3Ng-Pg",
-   "youtubeVideoId": "UthwYyr0Y2U",
+   "youtubeVideoId": "xPPR4BHHvT4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q65042846",
@@ -444,7 +444,7 @@
     "en"
    ],
    "youtubeChannelId": "UCw8Fc5R0Q5yyS3KrDCPM3xg",
-   "youtubeVideoId": "hvRlKplJyKE",
+   "youtubeVideoId": "tPi1iHp9_-I",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -462,7 +462,7 @@
     "en"
    ],
    "youtubeChannelId": "UCWCEYVwSqr7Epo6sSCfUgiw",
-   "youtubeVideoId": "XSce919Ogz4",
+   "youtubeVideoId": "H2V9vaMWJ-Y",
    "embeddable": true,
    "live": true,
    "wikidata": "Q20647988",
@@ -519,7 +519,7 @@
     "en"
    ],
    "youtubeChannelId": "UCtFQDgA8J8_iiwc5-KoAQlg",
-   "youtubeVideoId": "2CIxkZlJlS0",
+   "youtubeVideoId": "0lXQOZt0s04",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2613165",
@@ -607,7 +607,7 @@
    "youtubeChannelId": "UCQLEbraENUGWh6p1Rv664rQ",
    "youtubeVideoId": "B1KHj7sT26M",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q24905913",
    "description": {
     "en": "Indian Punjabi-language TV news channel"
@@ -627,7 +627,7 @@
     "gu"
    ],
    "youtubeChannelId": "UCeJWZgSMlzqYEDytDnvzHnw",
-   "youtubeVideoId": "5pWppLpXk9g",
+   "youtubeVideoId": "ZiD183cMS3U",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2721416",
@@ -759,7 +759,7 @@
    "youtubeChannelId": "UC-AY02VQo-F_trSeTKUu_QQ",
    "youtubeVideoId": "v1bfBRLf_Ig",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7402792",
    "description": {
     "en": "Indian daily newspaper",
@@ -860,7 +860,7 @@
     "en"
    ],
    "youtubeChannelId": "UCm7lHFkt2yB_WzL67aruVBQ",
-   "youtubeVideoId": "zChurTjZtHE",
+   "youtubeVideoId": "8BAdWvg1_Jc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q41595",
@@ -932,7 +932,7 @@
     "bn"
    ],
    "youtubeChannelId": "UCajVjEHDoVn_AHsunUZz_EQ",
-   "youtubeVideoId": "CjCvlOHkiMU",
+   "youtubeVideoId": "wLENs4adWYA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q105740328",
@@ -1086,7 +1086,7 @@
     "ml"
    ],
    "youtubeChannelId": "UC-mMi78WJST4N5o8_i1FoXw",
-   "youtubeVideoId": "HZ2VXlFiQsA",
+   "youtubeVideoId": "aSUnJUP7M9s",
    "embeddable": true,
    "live": true,
    "wikidata": "Q55394447",
@@ -1129,7 +1129,7 @@
    "youtubeChannelId": "UCNVkxRPqsBNejO6B9thG9Xw",
    "youtubeVideoId": "wQngQXAcwGI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q20950321",
    "description": {
     "en": "Indian News Channel",
@@ -1179,7 +1179,7 @@
     "ta"
    ],
    "youtubeChannelId": "UCmyKnNRH0wH-r8I-ceP-dsg",
-   "youtubeVideoId": "0PKrfVzkr_c",
+   "youtubeVideoId": "Z1hQvKJQ0Wc",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -1199,7 +1199,7 @@
    "youtubeChannelId": "UC-JFyL0zDFOsPMpuWu39rPA",
    "youtubeVideoId": "Hf3H7G7stCg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7710631",
    "description": {
     "en": "Indian Tamil-language television news channel",
@@ -1223,7 +1223,7 @@
    "youtubeChannelId": "UCYlh4lH762HvHt6mmiecyWQ",
    "youtubeVideoId": "vAglHODDixs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7638419",
    "description": {
     "en": "24-hour Tamil news channel",
@@ -1272,7 +1272,7 @@
    "youtubeChannelId": "UCtbo6_eDG7zEtaOtcSltJkA",
    "youtubeVideoId": "pp_VCnkdm7w",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1290,7 +1290,7 @@
    "youtubeChannelId": "UC2ziCMHFPWkFHjocUMXT__Q",
    "youtubeVideoId": "0mY9DVjweEQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1326,7 +1326,7 @@
    "youtubeChannelId": "UCPXTXMecYqnRKNdqdVOGSFg",
    "youtubeVideoId": "zQER1wNyo9E",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7672131",
    "description": {
     "en": "Indian satellite television news network",
@@ -1352,7 +1352,7 @@
    "youtubeChannelId": "UCumtYpCY26F6Jr3satUgMvA",
    "youtubeVideoId": "9lv1M1Ny5o8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1368,7 +1368,7 @@
     "te"
    ],
    "youtubeChannelId": "UC_2irx_BQR7RsBKmUV9fePQ",
-   "youtubeVideoId": "XcGX26vpZ14",
+   "youtubeVideoId": "BW0IfztkrOw",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -1386,7 +1386,7 @@
     "te"
    ],
    "youtubeChannelId": "UCAR3h_9fLV82N2FH4cE4RKw",
-   "youtubeVideoId": "meSzt751ktk",
+   "youtubeVideoId": "K_9TmNZcui4",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -1404,7 +1404,7 @@
     "te"
    ],
    "youtubeChannelId": "UCZ9m4KOh8Ei60428xeGYDCQ",
-   "youtubeVideoId": "vXmCDUuGFk8",
+   "youtubeVideoId": "4-0aJcbY5R8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7403093",
@@ -1428,7 +1428,7 @@
    "youtubeChannelId": "UCDCMjD1XIAsCZsYHNMGVcog",
    "youtubeVideoId": "N_KXR7dIKxM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7906400",
    "description": {
     "en": "Telugu language news television channel in the Indian State of Telangana"
@@ -1448,7 +1448,7 @@
     "te"
    ],
    "youtubeChannelId": "UCfymZbh17_3T_UhgjkQ9fRQ",
-   "youtubeVideoId": "X-a2ai-OuqY",
+   "youtubeVideoId": "YL444Nver-w",
    "embeddable": true,
    "live": true,
    "wikidata": "Q12989721",
@@ -1470,7 +1470,7 @@
     "te"
    ],
    "youtubeChannelId": "UCJi8M0hRKjz8SLPvJKEVTOg",
-   "youtubeVideoId": "C7d98KPUZl4",
+   "youtubeVideoId": "Ir2uWea5eMw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q115817277",
@@ -1494,7 +1494,7 @@
     "te"
    ],
    "youtubeChannelId": "UC6ickpgDIsltU_-8CbZaksQ",
-   "youtubeVideoId": "5r4tc3rpwC0",
+   "youtubeVideoId": "O1FDBb-srv4",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -1560,7 +1560,7 @@
     "en"
    ],
    "youtubeChannelId": "UCI_mwTKUhicNzFrhm33MzBQ",
-   "youtubeVideoId": "3C5Zz2kSTc8",
+   "youtubeVideoId": "QBs36RXdZwg",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5324510",
@@ -1582,7 +1582,7 @@
     "en"
    ],
    "youtubeChannelId": "UC3uJIdRFTGgLWrUziaHbzrg",
-   "youtubeVideoId": "7e1TBtQJ2Y0",
+   "youtubeVideoId": "tuWGpGA9jP8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q6953329",
@@ -1604,7 +1604,7 @@
     "hi"
    ],
    "youtubeChannelId": "UCQIycDaLsBpMKjOCeaKUYVg",
-   "youtubeVideoId": "_HiUz3Gi4Q0",
+   "youtubeVideoId": "Ivn8t6pstcU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5013075",
@@ -1636,7 +1636,7 @@
     "hi"
    ],
    "youtubeChannelId": "UCkXopQ3ubd-rnXnStZqCl2w",
-   "youtubeVideoId": "w4HIeaMcgCg",
+   "youtubeVideoId": "A3p4csugn_A",
    "embeddable": true,
    "live": true,
    "wikidata": "Q8068393",
@@ -1658,9 +1658,9 @@
     "en"
    ],
    "youtubeChannelId": "UCJFOER35ggIWwsXh2ZDnqyg",
-   "youtubeVideoId": "v4Mk7ZhQFwc",
+   "youtubeVideoId": "-vbzmZYMKgk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1954757",
    "description": {
     "en": "Indian financial newspaper",

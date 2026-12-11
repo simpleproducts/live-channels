@@ -3,10 +3,10 @@
  "languages": ["ro"],
  "defaultTiles": ["romaniatv", "alephnews", "primanews", "gandul", "adevarul", "dcnewsro"],
  "channels": [
-  {"id": "romaniatv", "name": "Romania TV", "category": "news", "youtubeChannelId": "UC5Bb0itu0pB46xykW32ck0g", "youtubeVideoId": "vF-ox5kqhUY", "embeddable": true, "live": true, "liveSince": "2026-12-10T07:20:41Z", "wikidata": "Q7363432"},
+  {"id": "romaniatv", "name": "Romania TV", "category": "news", "youtubeChannelId": "UC5Bb0itu0pB46xykW32ck0g", "youtubeVideoId": "vF-ox5kqhUY", "embeddable": true, "live": false, "wikidata": "Q7363432"},
   {"id": "alephnews", "name": "Aleph News", "category": "news", "youtubeChannelId": "UC9OlWHkFGBz08r7OXwqx3Sg", "youtubeVideoId": "xQGWnDHISUQ", "embeddable": true, "live": false, "wikidata": "Q131442430"},
   {"id": "primanews", "name": "Prima News", "category": "news", "youtubeChannelId": "UCKjvqO6SaQdjGaqcnT7zDew", "live": false, "wikidata": "Q118949488"},
-  {"id": "gandul", "name": "Gândul", "category": "news", "youtubeChannelId": "UCQDHc1PDTAxM-8ca9ssR0bQ", "youtubeVideoId": "gs-kzO_1Mc4", "embeddable": true, "live": false, "wikidata": "Q954232"},
+  {"id": "gandul", "name": "Gândul", "category": "news", "youtubeChannelId": "UCQDHc1PDTAxM-8ca9ssR0bQ", "youtubeVideoId": "MrfYmMEdy70", "embeddable": true, "live": true, "liveSince": "2026-12-11T18:30:08Z", "wikidata": "Q954232"},
   {"id": "adevarul", "name": "Adevărul", "category": "news", "youtubeChannelId": "UC7mCSbw-7a7m3U1W0wxy2VA", "youtubeVideoId": "5-s5XwqFdL0", "embeddable": true, "live": false, "wikidata": "Q426356"},
   {"id": "dcnewsro", "name": "DCNEWS RO", "category": "news", "youtubeChannelId": "UCM0GcCS1HPUhVxRVOvxg2ag", "youtubeVideoId": "iFwd74Tv1ac", "embeddable": true, "live": false, "wikidata": "Q18539605"},
   {"id": "antena1", "name": "Antena 1", "category": "broadcast", "youtubeChannelId": "UCbyawH6yI56MxZid7m2yLiA", "live": false, "wikidata": "Q658376"},

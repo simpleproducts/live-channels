@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "JP",
- "version": 2026121103,
+ "version": 2026121120,
  "defaultTiles": [
   "jp.fnn",
   "jp.ann",
   "jp.tbs",
   "jp.ntvnews",
   "jp.weathernews",
-  "jp.kyodo",
-  "jp.abemanews",
   "jp.nhkworld",
-  "jp.mbs"
+  "jp.mbs",
+  "jp.satv",
+  "jp.ytv"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCGCZAYq5Xxojl_tSXcVJhiQ",
-   "youtubeVideoId": "P6k4tOfe6wU",
+   "youtubeVideoId": "tGteeKhDDvY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q843772",
@@ -60,7 +60,7 @@
     "ja"
    ],
    "youtubeChannelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
-   "youtubeVideoId": "XWUuYIuagL0",
+   "youtubeVideoId": "tAqPa6IXJJo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16143608",
@@ -87,7 +87,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCuTAXTexrhetbOe3zgskJBQ",
-   "youtubeVideoId": "jCXmvq7rNiY",
+   "youtubeVideoId": "n3g0rE7fonE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q11504671",
@@ -189,7 +189,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCNsidkYpIAQ4QaufptQBPHQ",
-   "youtubeVideoId": "vVz0uf69Ahk",
+   "youtubeVideoId": "fyff6IkCyRA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q492412",
@@ -224,7 +224,7 @@
    "youtubeChannelId": "UCwJXtk_1CKlCrh7YJDP2uPw",
    "youtubeVideoId": "Xp0BKyiCIJQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q779730",
    "description": {
     "en": "news agency",
@@ -276,7 +276,7 @@
    "youtubeChannelId": "UCk5a240pQsTVT9CWPnTyIJw",
    "youtubeVideoId": "9i8gSD9fHnk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q28688104",
    "description": {
     "zh-Hans": "AbemaNews股份有限公司 是Cyber Agent和朝日電視台共同出資設立的網路新聞頻道，以及新聞節目的製作企業。ABEMA新闻频道 在2016年4月11日正式開播。",
@@ -451,7 +451,7 @@
    "youtubeChannelId": "UCSWOnDD1KIriGmyQ7SgNA4A",
    "youtubeVideoId": "uIgRcz0nUAQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q11222889",
    "description": {
     "ja": "北海道テレビ放送（HTB）で放送されているニュース番組",
@@ -634,7 +634,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCOZv-6MiXqJdLpmYtR431Ow",
-   "youtubeVideoId": "udtldZrkSSY",
+   "youtubeVideoId": "Fc70w2PSU5I",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -718,9 +718,9 @@
     "ja"
    ],
    "youtubeChannelId": "UCzeRR8rMI8IkjqGx_MFlUjQ",
-   "youtubeVideoId": "pp2WnQH0bu4",
+   "youtubeVideoId": "rQ9_S2dYC9k",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q843432",
    "description": {
     "en": "company",
@@ -754,7 +754,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCF5te9Y8oBT7oVJNyQkhWWQ",
-   "youtubeVideoId": "NuN-Wb5BFLE",
+   "youtubeVideoId": "0ig542SsPrE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q843469",
@@ -999,9 +999,9 @@
     "ja"
    ],
    "youtubeChannelId": "UCKIaAZrcBJvCTCoBv2K6VLg",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "1H5ZlNevho0",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q843755",
    "description": {
     "en": "Japanese radio station",

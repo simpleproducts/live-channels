@@ -1,14 +1,16 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026121103,
+ "version": 2026121120,
  "defaultTiles": [
   "pe.latina",
-  "pe.pbo",
+  "pe.larepublica",
   "pe.rpp",
   "pe.willax",
-  "pe.panamericana",
-  "pe.exitosa"
+  "pe.tvperunoticias",
+  "pe.congreso",
+  "pe.exitosa",
+  "pe.radionacional"
  ],
  "channels": [
   {
@@ -21,7 +23,7 @@
    "youtubeChannelId": "UCgR0st4ZLABi-LQcWNu3wnQ",
    "youtubeVideoId": "ShKjmP4cT-E",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -37,9 +39,9 @@
     "es"
    ],
    "youtubeChannelId": "UC-B7Xv56uNRDkj0vC3QW8Cg",
-   "youtubeVideoId": "N0ne3AZiEnM",
+   "youtubeVideoId": "CwGr9ozH1Yc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1330217",
    "description": {
     "en": "Peruvian newspaper",
@@ -72,7 +74,7 @@
     "es"
    ],
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
-   "youtubeVideoId": "OW7OlA42VYw",
+   "youtubeVideoId": "qb0j5GTF0To",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3090686",
@@ -120,7 +122,7 @@
     "es"
    ],
    "youtubeChannelId": "UCort3mldTtMErPqprSlSfng",
-   "youtubeVideoId": "ZT2sHhuZM2Q",
+   "youtubeVideoId": "J8hC_DXRmSA",
    "embeddable": true,
    "live": true,
    "dailymotionId": "xa63dow",
@@ -148,9 +150,9 @@
     "es"
    ],
    "youtubeChannelId": "UCkZCoc42IipR1ucqJmIehsA",
-   "youtubeVideoId": "02fGLhLj7L4",
+   "youtubeVideoId": "uwwJjQ2FtW4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q17630941",
    "description": {
     "en": "Peruvian news television channel",
@@ -331,7 +333,7 @@
    "youtubeChannelId": "UCOyD-kV3zB8Cm4LI4qtd9tA",
    "youtubeVideoId": "MKcX4U5BhmM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "dailymotionId": "xa50i1c",
    "dailymotionLive": true,
    "wikidata": "Q586523",
@@ -426,9 +428,9 @@
     "es"
    ],
    "youtubeChannelId": "UC9HLcODpEZuBRLSKXZx5igw",
-   "youtubeVideoId": "rM8j845yOKY",
+   "youtubeVideoId": "m2l4R9Y3WaI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1357543",
    "description": {
     "en": "unicameral body that has assumed legislative power in Peru from 1995 to 2026",
@@ -468,7 +470,7 @@
     "es"
    ],
    "youtubeChannelId": "UCxgO_rak_BKZP8VNVmYqbWg",
-   "youtubeVideoId": "8I3iM22HBX0",
+   "youtubeVideoId": "oyPvzgLTH0Y",
    "embeddable": true,
    "live": true,
    "wikidata": "Q24035627",
@@ -492,9 +494,9 @@
     "es"
    ],
    "youtubeChannelId": "UCVW7J-lF26d3G3X8i2zmKow",
-   "youtubeVideoId": "0hGuawL4vmE",
+   "youtubeVideoId": "sBLRFPLA-YY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6096493",
    "description": {
     "en": "radio station",

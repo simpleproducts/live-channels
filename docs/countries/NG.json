@@ -1,15 +1,16 @@
 {
  "schema": 2,
  "code": "NG",
- "version": 2026121103,
+ "version": 2026121120,
  "defaultTiles": [
   "ng.channelstv",
   "ng.arisenews",
   "ng.tvcnews",
-  "ng.trusttvnews",
   "ng.ntalive",
-  "ng.nta",
-  "ng.ait"
+  "ng.trusttvnews",
+  "ng.ait",
+  "ng.businessdaytelevision",
+  "ng.dovetelevision"
  ],
  "channels": [
   {
@@ -97,7 +98,7 @@
     "en"
    ],
    "youtubeChannelId": "UCTlqstA2Wrt4fimd_VWKr8g",
-   "youtubeVideoId": "ZHlWP6aIvc8",
+   "youtubeVideoId": "Q3rfxG_BY4Q",
    "embeddable": true,
    "live": true,
    "wikidata": "Q109578701",
@@ -117,7 +118,7 @@
     "en"
    ],
    "youtubeChannelId": "UCBJvTeuSKEpZZV3E5EKEd4g",
-   "youtubeVideoId": "X_GfIPptfJQ",
+   "youtubeVideoId": "K_McrMTHa84",
    "embeddable": true,
    "live": true,
    "wikidata": "Q979027",
@@ -143,7 +144,7 @@
    "youtubeChannelId": "UCLLWAXn5F415g2kNAcE_T1g",
    "youtubeVideoId": "s9HfgK9upjQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -159,9 +160,9 @@
     "en"
    ],
    "youtubeChannelId": "UCsVZWCV-LutMa89JgR8-KGw",
-   "youtubeVideoId": "6TpCx95ieTU",
+   "youtubeVideoId": "Ot4exlDE7js",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q16733394",
    "description": {
     "en": "Nigerian business newspaper",
@@ -183,9 +184,9 @@
     "en"
    ],
    "youtubeChannelId": "UCbgM7xAXYYB6eX_CipYlTQw",
-   "youtubeVideoId": "D9L6H8afVHM",
+   "youtubeVideoId": "VY_h3VJf7VQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q99519020",
    "description": {
     "en": "television station of The Redeemed Christian Church of God",

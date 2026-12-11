@@ -1,17 +1,13 @@
 {
  "schema": 2,
  "code": "ID",
- "version": 2026121103,
+ "version": 2026121120,
  "defaultTiles": [
   "id.kompastv",
   "id.cnnid",
   "id.metrotv",
   "id.inews",
-  "id.tvone",
-  "id.beritasatu",
-  "id.tribuntimur",
-  "id.antaranews",
-  "id.cnbcid"
+  "id.tvone"
  ],
  "channels": [
   {
@@ -198,7 +194,7 @@
    "youtubeChannelId": "UCqLsfkQSM0yfyGvONAGWd3Q",
    "youtubeVideoId": "cGagPunXydo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q317541",
    "description": {
     "en": "Indonesian television network",
@@ -226,7 +222,7 @@
    "youtubeChannelId": "UCK6c4qk3hRaa6fMIEZrhiXQ",
    "youtubeVideoId": "P6-bD6dJD4U",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q12522332",
    "description": {
     "en": "daily newspaper published in South Sulawesi, Indonesia",
@@ -250,7 +246,7 @@
    "youtubeChannelId": "UCC-C46T69Ymv3WBeYMAFMRQ",
    "youtubeVideoId": "1kR3zFEzdlc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q571116",
    "description": {
     "en": "Indonesian news agency",
@@ -291,7 +287,7 @@
    "youtubeChannelId": "UCGN9JsnkvK05v2lnTI_-uGA",
    "youtubeVideoId": "pjixlv7TSgI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q25469731",
    "description": {
     "en": "Indonesian television news network",
@@ -320,7 +316,7 @@
    "youtubeChannelId": "UCyIMsCzDRm8_y_6wM26_PWQ",
    "youtubeVideoId": "1ZQCd7BVyKw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1973495",
    "description": {
     "en": "Indonesian public television network",
@@ -370,7 +366,7 @@
    "youtubeChannelId": "UCE9-bV_MCGgLnH7v4HSApDg",
    "youtubeVideoId": "gaRmCheB4a8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5257835",
    "description": {
     "en": "television network in Indonesia",
@@ -444,7 +440,7 @@
    "youtubeChannelId": "UCKaq83ZVkCk5g2Kqdr4aLeA",
    "youtubeVideoId": "02huP_bGUkQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q115114658",
    "description": {
     "en": "Indonesian television station",

@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "DE",
- "version": 2026121103,
+ "version": 2026121120,
  "defaultTiles": [
   "de.euronewsde",
   "de.welt",
@@ -9,8 +9,7 @@
   "de.dwespanol",
   "de.dw",
   "de.tvberlin",
-  "de.sat1",
-  "de.bundestag"
+  "de.sat1"
  ],
  "channels": [
   {
@@ -21,7 +20,7 @@
     "de"
    ],
    "youtubeChannelId": "UCZMsvbAhhRblVGXmEXW8TSA",
-   "youtubeVideoId": "X9_7lDveoXI",
+   "youtubeVideoId": "mEWLP4vXJiU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1959672",
@@ -506,7 +505,7 @@
    "youtubeChannelId": "UCbh5D3EdIHP4YQA5X-eK1ug",
    "youtubeVideoId": "T4oZhvioQ5U",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q154797",
    "description": {
     "en": "legislature of Germany; parliament",

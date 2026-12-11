@@ -1,17 +1,12 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026121103,
+ "version": 2026121120,
  "defaultTiles": [
   "ph.untv",
-  "ph.gma",
-  "ph.dzxlnews",
   "ph.dzrh",
-  "ph.house",
-  "ph.onesports",
   "ph.teleradyo",
-  "ph.loveradio",
-  "ph.dyvlaksyonradyo819khz"
+  "ph.aksyonradyoiloilo"
  ],
  "channels": [
   {
@@ -62,7 +57,7 @@
    "youtubeChannelId": "UCqYw-CTd1dU2yGI71sEyqNw",
    "youtubeVideoId": "MHhT2zLRX04",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5513725",
    "description": {
     "en": "news division of GMA Network Inc.",
@@ -289,7 +284,7 @@
    "youtubeChannelId": "UC0x58b8W1OdhFcr3RJmJbmg",
    "youtubeVideoId": "roj0sZPHjdU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3551666",
    "description": {
     "en": "radio station in Mega Manila",
@@ -374,7 +369,7 @@
    "youtubeChannelId": "UCZTlGPEnQ66TFG0m6Wa3KFQ",
    "youtubeVideoId": "jJ-oXh0mB9s",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3547823",
    "description": {
     "en": "radio station in Mega Manila",
@@ -506,7 +501,7 @@
    "youtubeChannelId": "UCtGmCfZ4O1zrl9c8BEhGvRg",
    "youtubeVideoId": "0LdmrUhfZ8M",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q678545",
    "description": {
     "en": "lower house of the Congress of the Philippines",
@@ -561,7 +556,7 @@
    "youtubeChannelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
    "youtubeVideoId": "7dV9UAZpfzo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q60769590",
    "description": {
     "en": "Philippine sports television network",
@@ -603,7 +598,7 @@
     "en"
    ],
    "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
-   "youtubeVideoId": "Yy5KqbIpJN0",
+   "youtubeVideoId": "7ahdMW8X3xo",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -643,7 +638,7 @@
    "youtubeChannelId": "UC934DvzBQQnB5qBJpc50obg",
    "youtubeVideoId": "6zNk5gaeuBc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6691186",
    "description": {
     "en": "Broadcast radio network in the Philippines",
@@ -667,7 +662,7 @@
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
    "youtubeVideoId": "0UdL1JDZQIQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q85755437",
    "description": {
     "en": "radio station in Palo"
@@ -690,7 +685,7 @@
    "youtubeChannelId": "UC1f5yN0Hdibzm3JqqUswKvA",
    "youtubeVideoId": "CWcUC1KbeG0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3545756",
    "description": {
     "en": "radio station in the Philippines",
@@ -712,9 +707,9 @@
     "en"
    ],
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
-   "youtubeVideoId": "BPkYCIQP0a0",
+   "youtubeVideoId": "Gx78yNljsDQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5206882",
    "description": {
     "en": "radio station in Iloilo City, Philippines",
@@ -738,7 +733,7 @@
    "youtubeChannelId": "UCBb8SMaygsCq8Mo0cJA0b9g",
    "youtubeVideoId": "s25e1A9DDNo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q141126212",
    "description": {
     "en": "Broadcast radio network in the Philippines"
