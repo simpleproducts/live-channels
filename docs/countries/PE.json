@@ -1,15 +1,11 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026121120,
+ "version": 2026121211,
  "defaultTiles": [
   "pe.latina",
-  "pe.larepublica",
+  "pe.pbo",
   "pe.rpp",
-  "pe.willax",
-  "pe.tvperunoticias",
-  "pe.congreso",
-  "pe.exitosa",
   "pe.radionacional"
  ],
  "channels": [
@@ -21,9 +17,9 @@
     "es"
    ],
    "youtubeChannelId": "UCgR0st4ZLABi-LQcWNu3wnQ",
-   "youtubeVideoId": "ShKjmP4cT-E",
+   "youtubeVideoId": "XFDCWks0bpU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -41,7 +37,7 @@
    "youtubeChannelId": "UC-B7Xv56uNRDkj0vC3QW8Cg",
    "youtubeVideoId": "CwGr9ozH1Yc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1330217",
    "description": {
     "en": "Peruvian newspaper",
@@ -74,7 +70,7 @@
     "es"
    ],
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
-   "youtubeVideoId": "qb0j5GTF0To",
+   "youtubeVideoId": "U0kFo3sFwcs",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3090686",
@@ -124,7 +120,7 @@
    "youtubeChannelId": "UCort3mldTtMErPqprSlSfng",
    "youtubeVideoId": "J8hC_DXRmSA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "dailymotionId": "xa63dow",
    "dailymotionLive": true,
    "wikidata": "Q24038962",
@@ -152,7 +148,7 @@
    "youtubeChannelId": "UCkZCoc42IipR1ucqJmIehsA",
    "youtubeVideoId": "uwwJjQ2FtW4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q17630941",
    "description": {
     "en": "Peruvian news television channel",
@@ -430,7 +426,7 @@
    "youtubeChannelId": "UC9HLcODpEZuBRLSKXZx5igw",
    "youtubeVideoId": "m2l4R9Y3WaI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1357543",
    "description": {
     "en": "unicameral body that has assumed legislative power in Peru from 1995 to 2026",
@@ -472,7 +468,7 @@
    "youtubeChannelId": "UCxgO_rak_BKZP8VNVmYqbWg",
    "youtubeVideoId": "oyPvzgLTH0Y",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q24035627",
    "description": {
     "en": "Peruvian radio station",
@@ -494,7 +490,7 @@
     "es"
    ],
    "youtubeChannelId": "UCVW7J-lF26d3G3X8i2zmKow",
-   "youtubeVideoId": "sBLRFPLA-YY",
+   "youtubeVideoId": "JJi9mydS8mI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q6096493",

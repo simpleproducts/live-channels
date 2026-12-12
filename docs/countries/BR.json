@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "BR",
- "version": 2026121120,
+ "version": 2026121211,
  "defaultTiles": [
   "br.jovempan",
   "br.recordnews",
   "br.cnnbrasil",
-  "br.bandjornalismo",
   "br.sbtnews",
-  "br.canalrural",
-  "br.uol",
-  "br.metropoles",
-  "br.tv247"
+  "br.tv247",
+  "br.tvthsbtvale",
+  "br.canalgov",
+  "br.riotvcamara",
+  "br.gaucha"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCuiLR4p6wQ3xLEm15pEn1Xw",
-   "youtubeVideoId": "fovj14BGZGU",
+   "youtubeVideoId": "KPQ_q-S1zIc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3056409",
@@ -52,7 +52,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCvdwhh_fDyWccR42-rReZLw",
-   "youtubeVideoId": "lK4t4_kmiY8",
+   "youtubeVideoId": "sVlPvrXuDaQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q61037218",
@@ -118,7 +118,7 @@
    "youtubeChannelId": "UCoa-D_VfMkFrCYodrOC9-mA",
    "youtubeVideoId": "AIyj1rSd5b8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q137910166",
    "description": {
     "en": "Official Band Journalism channel with exclusive live streams, full news programs, expert commentary, special reports, and on-demand content from Band TV."
@@ -136,7 +136,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC376n347Ob5Lwzq2WGzF1AA",
-   "youtubeVideoId": "RaMzLnLBeiU",
+   "youtubeVideoId": "sG-6cYi37G8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q135520615",
@@ -161,7 +161,7 @@
    "youtubeChannelId": "UCcmbSgSpK0dQhw3IBaBGo-g",
    "youtubeVideoId": "rULyLrSe1ts",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q9693797",
    "description": {
     "pt-BR": "emissora de televisão brasileira"
@@ -183,7 +183,7 @@
    "youtubeChannelId": "UCVFbXI6Gu8U2f9Gjtxw4A-Q",
    "youtubeVideoId": "KC3-B4jQxCY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -201,7 +201,7 @@
    "youtubeChannelId": "UC9mdw2mmn49ZuqGOpSri7Fw",
    "youtubeVideoId": "5s-wGLWrGNI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q56350071",
    "description": {
     "en": "Brazilian news portal",
@@ -265,7 +265,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCRuy5PigeeBuecKnwqhM4yg",
-   "youtubeVideoId": "FxYrvqS-2xc",
+   "youtubeVideoId": "67_bCATpkqk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q9663951",
@@ -494,7 +494,7 @@
    "youtubeChannelId": "UCd7VVhgnd2eCv9JEghvR_1w",
    "youtubeVideoId": "YOPuyjDTJbE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1090363",
    "description": {
     "en": "Brazilian broadcast television network",
@@ -593,7 +593,7 @@
    "youtubeChannelId": "UCumKvcgpO2MCQ45pi-fXf_g",
    "youtubeVideoId": "1rbI1c2p26g",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q18242204",
    "description": {
     "en": "Television network",
@@ -694,7 +694,7 @@
    "youtubeChannelId": "UC4HvOqEHSll8ieikr6ffvqQ",
    "youtubeVideoId": "odQS6OuB00Y",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q16496650",
    "description": {
     "en": "television station in Minas Gerais, Brazil",
@@ -811,7 +811,7 @@
    "youtubeChannelId": "UC7nLWNgxf_v0dVzU8RnQYiA",
    "youtubeVideoId": "yxND80bFtTs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10376926",
    "description": {
     "en": "television station in Brasília, Brazil",
@@ -835,7 +835,7 @@
    "youtubeChannelId": "UCgIkaEvC4jBudVhxoZx9pGA",
    "youtubeVideoId": "xZZdIpeNgyY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10376925",
    "description": {
     "en": "television station in São Paulo, Brazil",
@@ -859,7 +859,7 @@
    "youtubeChannelId": "UCi0ftpk_k9UhC2oNrnxatNA",
    "youtubeVideoId": "gM0vXpmLlLw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10376930",
    "description": {
     "en": "television station in Manaus, Brazil",
@@ -883,7 +883,7 @@
    "youtubeChannelId": "UCsO2cCvQPPDl7MC_nsfnnwg",
    "youtubeVideoId": "r_pDsZ_1vAQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10376928",
    "description": {
     "en": "television station in Curitiba, Brazil",
@@ -907,7 +907,7 @@
    "youtubeChannelId": "UC8PdrO-xSiQm7L_PJpDqbrA",
    "youtubeVideoId": "3ZM6nfmshAA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10376934",
    "description": {
     "en": "television station in Rio Grande do Sul, Brazil",
@@ -931,7 +931,7 @@
    "youtubeChannelId": "UCGLsX_hLUxuqRkA-T1E0IuA",
    "youtubeVideoId": "N1uFFkVWZVE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10376933",
    "description": {
     "en": "television station in Rio Grande do Norte, Brazil",
@@ -953,7 +953,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCzQxHUiLa5prpJoyOxS0GSA",
-   "youtubeVideoId": "1shdIutDOLg",
+   "youtubeVideoId": "cblU3LfjdgQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q10376936",
@@ -979,7 +979,7 @@
    "youtubeChannelId": "UCfMTd6CM_6K0PAmhdfHv9Ag",
    "youtubeVideoId": "hVTM89rDgZE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10376942",
    "description": {
     "en": "television station in São Paulo, Brazil",
@@ -1194,7 +1194,7 @@
    "youtubeChannelId": "UC9GobOkoAvmuw3pXSjwQnIg",
    "youtubeVideoId": "hhsq-4WYNvY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10356621",
    "description": {
     "pt-BR": "emissora de televisão brasileira de Cornélio Procópio, PR"
@@ -1304,7 +1304,7 @@
    "youtubeChannelId": "UCMSrXa-KdG0C8QyujHjJVEg",
    "youtubeVideoId": "1eh8ueoGP5A",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q97172493",
    "description": {
     "en": "television station in Ceará, Brazil",
@@ -1479,7 +1479,7 @@
    "youtubeChannelId": "UCLgti7NuK0RuW9wty-fxPjQ",
    "youtubeVideoId": "gGprKOnwudA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7672422",
    "description": {
     "en": "Brazilian television network",
@@ -1506,7 +1506,7 @@
    "youtubeChannelId": "UC-ZkSRh-7UEuwXJQ9UMCFJA",
    "youtubeVideoId": "saJF5CSWgPk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6137650",
    "description": {
     "en": "Brazilian legislative television network",
@@ -1607,7 +1607,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCbiGwU0-W1XCDUrt3BTVrag",
-   "youtubeVideoId": "UoS-HJ8zVQ4",
+   "youtubeVideoId": "OC7SdjzUvbw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7385857",
@@ -1637,7 +1637,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCWijW6tW0iI5ghsAbWDFtTg",
-   "youtubeVideoId": "9S1GKoWlKxM",
+   "youtubeVideoId": "pLZoNK5wwjs",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4854200",
@@ -1664,7 +1664,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC9T0ZAarQHL4cJGFzORVsFg",
-   "youtubeVideoId": "lWrqkkgGTpo",
+   "youtubeVideoId": "i9pS3o7yXPM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q10365899",
@@ -1690,7 +1690,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCF453hXTROcm9CfCERYUjtQ",
-   "youtubeVideoId": "GlHyejtFVp4",
+   "youtubeVideoId": "YVbIDMgSW1k",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7385855",
@@ -1859,7 +1859,7 @@
    "youtubeChannelId": "UC1utYBZoJk4zUN3KsTbAIKQ",
    "youtubeVideoId": "DKYCBEurmW8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10365620",
    "description": {
     "en": "Brazilian radio station in São Paulo city",
@@ -1885,7 +1885,7 @@
    "youtubeChannelId": "UCx5Fpaof_T0-4qpztpbjlWg",
    "youtubeVideoId": "t4dH4p7Z3xk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q113018493",
    "description": {
     "en": "radio station in Piauí, Brazil",
@@ -1908,7 +1908,7 @@
    "youtubeChannelId": "UCIkAO7iHS6R9AtcABE9MdRQ",
    "youtubeVideoId": "kMsoEPtZ6bk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10272846",
    "description": {
     "en": "radio station in São Paulo, Brazil",

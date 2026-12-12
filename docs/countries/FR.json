@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "FR",
- "version": 2026121120,
+ "version": 2026121211,
  "defaultTiles": [
   "fr.france24",
   "fr.franceinfo",
   "fr.bfmtv",
   "fr.euronewsfr",
-  "fr.tv5monde",
   "fr.france24en",
   "fr.euronews",
   "fr.france24es",
-  "fr.france24ar"
+  "fr.france24ar",
+  "fr.rfi"
  ],
  "channels": [
   {
@@ -492,7 +492,7 @@
    "youtubeChannelId": "UCzKH70qfN_yuXq3s91fdwmg",
    "youtubeVideoId": "c_wycutgZlc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2138163",
    "description": {
     "en": "French-speaking television network",
@@ -1249,7 +1249,7 @@
    "youtubeChannelId": "UCCXCqCR3s-McFHDGnl4ta_A",
    "youtubeVideoId": "0oqLqUe3LWw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1961361",
    "description": {
     "en": "French radio station",
@@ -1420,7 +1420,7 @@
     "fr"
    ],
    "youtubeChannelId": "UCg0L6cPMNLv1gjsyzYqMG7g",
-   "youtubeVideoId": "NFRV8hgKJ-M",
+   "youtubeVideoId": "dCtqqoD-0R4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q539409",

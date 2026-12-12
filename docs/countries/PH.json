@@ -1,12 +1,17 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026121120,
+ "version": 2026121211,
  "defaultTiles": [
   "ph.untv",
+  "ph.abscbn",
+  "ph.oneph",
+  "ph.rappler",
+  "ph.onenewsph",
+  "ph.anc",
+  "ph.inquirer",
   "ph.dzrh",
-  "ph.teleradyo",
-  "ph.aksyonradyoiloilo"
+  "ph.ptv"
  ],
  "channels": [
   {
@@ -18,9 +23,9 @@
     "en"
    ],
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
-   "youtubeVideoId": "_rtt3ib57P4",
+   "youtubeVideoId": "LFWWVsQONVw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4261635",
    "description": {
     "en": "cable news TV channel of ABS-CBN Corporation",
@@ -83,9 +88,9 @@
     "en"
    ],
    "youtubeChannelId": "UCvi6hEzLM-Z_unKPSuuzKvg",
-   "youtubeVideoId": "Anb6mrbzAPI",
+   "youtubeVideoId": "rdJGGbgqhf0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -102,9 +107,9 @@
     "en"
    ],
    "youtubeChannelId": "UCi-D5IxBR2HahDyfJfqy7jA",
-   "youtubeVideoId": "pPYOmv3_pno",
+   "youtubeVideoId": "Wu1vx31vfiw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q65074302",
    "description": {
     "en": "Philippine television channel",
@@ -188,9 +193,9 @@
     "en"
    ],
    "youtubeChannelId": "UCdnZdQxYXnbN4uWJg96oGxw",
-   "youtubeVideoId": "eeAlZ4YsCBo",
+   "youtubeVideoId": "MHHVXnhtimY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q14903716",
    "description": {
     "en": "news website company in the Philippines",
@@ -236,9 +241,9 @@
     "en"
    ],
    "youtubeChannelId": "UCvRAX-ujvZ0eTMLGG2vki9w",
-   "youtubeVideoId": "RH3wXt5ky40",
+   "youtubeVideoId": "d3ExBzY5msE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q97657682",
    "description": {
     "en": "News website from the Philippines"
@@ -257,9 +262,9 @@
     "en"
    ],
    "youtubeChannelId": "UCzEAC4xGrhpShopTYgBhGJA",
-   "youtubeVideoId": "HcyEmDdx4SQ",
+   "youtubeVideoId": "fcVHl8hSHhI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q55627576",
    "description": {
     "en": "news channel in the Philippines",
@@ -307,9 +312,9 @@
     "en"
    ],
    "youtubeChannelId": "UCJCUbMaY593_4SN1QPG7NFQ",
-   "youtubeVideoId": "edjhod6AI-A",
+   "youtubeVideoId": "ZeJvqAayGJM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3550660",
    "description": {
     "en": "state television network in the Philippines",
@@ -446,9 +451,9 @@
     "en"
    ],
    "youtubeChannelId": "UCPJWi44tskVVMNyKzYrPoGg",
-   "youtubeVideoId": "J-8Eyf5XKNQ",
+   "youtubeVideoId": "JT40KoNZ4uU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1418426",
    "description": {
     "en": "upper house of the Congress of the Philippines",
@@ -499,9 +504,9 @@
     "en"
    ],
    "youtubeChannelId": "UCtGmCfZ4O1zrl9c8BEhGvRg",
-   "youtubeVideoId": "0LdmrUhfZ8M",
+   "youtubeVideoId": "493vb5cAB5U",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q678545",
    "description": {
     "en": "lower house of the Congress of the Philippines",
@@ -554,9 +559,9 @@
     "en"
    ],
    "youtubeChannelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
-   "youtubeVideoId": "7dV9UAZpfzo",
+   "youtubeVideoId": "eWgowk0s-ko",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q60769590",
    "description": {
     "en": "Philippine sports television network",
@@ -598,7 +603,7 @@
     "en"
    ],
    "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
-   "youtubeVideoId": "7ahdMW8X3xo",
+   "youtubeVideoId": "VPlIizTkjUg",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -683,9 +688,9 @@
     "en"
    ],
    "youtubeChannelId": "UC1f5yN0Hdibzm3JqqUswKvA",
-   "youtubeVideoId": "CWcUC1KbeG0",
+   "youtubeVideoId": "iaRUrnDSsac",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3545756",
    "description": {
     "en": "radio station in the Philippines",
@@ -707,7 +712,7 @@
     "en"
    ],
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
-   "youtubeVideoId": "Gx78yNljsDQ",
+   "youtubeVideoId": "ZwAKpII65qI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5206882",

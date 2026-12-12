@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026121120,
+ "version": 2026121211,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
@@ -11,7 +11,7 @@
   "us.realamerica39svoice",
   "us.nbcnews",
   "us.livenow",
-  "us.usatoday"
+  "us.nmasunivision"
  ],
  "channels": [
   {
@@ -189,7 +189,7 @@
     "en"
    ],
    "youtubeChannelId": "UCeY0bbntWzzVIaj2z3QigXg",
-   "youtubeVideoId": "j5pD7l8uHC8",
+   "youtubeVideoId": "_JtO0FyJJE8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2877626",
@@ -709,7 +709,7 @@
    "youtubeChannelId": "UCP6HGa63sBC7-KHtkme-p-g",
    "youtubeVideoId": "StCFOOJitEU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q39681",
    "description": {
     "en": "American national daily newspaper",
@@ -783,7 +783,7 @@
    "youtubeChannelId": "UC8Ioh4atNDO5a0Vy2qFmauQ",
    "youtubeVideoId": "_UpmGHhAT_U",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1334450",
    "description": {
     "en": "television station",
@@ -881,7 +881,7 @@
    "youtubeChannelId": "UCSHyZxDokOBevPI5rXymIaw",
    "youtubeVideoId": "SY-yaOOYal0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q228389",
    "description": {
     "en": "United States international broadcaster",
@@ -1720,7 +1720,7 @@
    "youtubeChannelId": "UC8Tm7Xuz8QekHzjsDxgFNnw",
    "youtubeVideoId": "6BCECseFo1o",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3564700",
    "description": {
     "en": "ABC television affiliate in Milwaukee",
@@ -2083,7 +2083,7 @@
    "youtubeChannelId": "UCNXjJ4Igw2Ir8774eBNb4yA",
    "youtubeVideoId": "wCPkb20STF4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6336552",
    "description": {
     "en": "CBS television affiliate in Jefferson City, Missouri, United States",
@@ -2246,7 +2246,7 @@
    "youtubeChannelId": "UCHyFuvaP40uvL0RE48NbsMw",
    "youtubeVideoId": "kIj61o4jK38",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7954042",
    "description": {
     "en": "NBC television affiliate in Omaha, Nebraska, United States",
@@ -2509,7 +2509,7 @@
    "youtubeChannelId": "UCIC6B4ULFCqa8bXKVc1sjYA",
    "youtubeVideoId": "34Xtbq_pBZo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7955942",
    "description": {
     "en": "NBC television affiliate in Syracuse, New York, United States"
@@ -3365,7 +3365,7 @@
    "youtubeChannelId": "UC57YZqlPU8c3wQWLvncjzqQ",
    "youtubeVideoId": "Uq2BD4vEoOI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7310975",
    "description": {
     "en": "Catholic talk radio network in the United States"
@@ -3385,9 +3385,9 @@
     "en"
    ],
    "youtubeChannelId": "UCaJBwb7XkojUOPbz_6uzPag",
-   "youtubeVideoId": "0RNHSuoYSb8",
+   "youtubeVideoId": "TBpbAjeB9AY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2899069",
    "description": {
     "en": "American news agency reporting on news related to the Catholic Church",

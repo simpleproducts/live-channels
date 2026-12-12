@@ -1,16 +1,16 @@
 {
  "schema": 2,
  "code": "NG",
- "version": 2026121120,
+ "version": 2026121211,
  "defaultTiles": [
   "ng.channelstv",
   "ng.arisenews",
   "ng.tvcnews",
-  "ng.ntalive",
   "ng.trusttvnews",
   "ng.ait",
-  "ng.businessdaytelevision",
-  "ng.dovetelevision"
+  "ng.nta",
+  "ng.dovetelevision",
+  "ng.christmercyland"
  ],
  "channels": [
   {
@@ -82,7 +82,7 @@
    "youtubeChannelId": "UCaiRlJZKn0bMRNutRWArrrg",
    "youtubeVideoId": "Yihm1SXNqFs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -98,7 +98,7 @@
     "en"
    ],
    "youtubeChannelId": "UCTlqstA2Wrt4fimd_VWKr8g",
-   "youtubeVideoId": "Q3rfxG_BY4Q",
+   "youtubeVideoId": "X0mLdmeztGY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q109578701",
@@ -142,9 +142,9 @@
     "en"
    ],
    "youtubeChannelId": "UCLLWAXn5F415g2kNAcE_T1g",
-   "youtubeVideoId": "s9HfgK9upjQ",
+   "youtubeVideoId": "ConJ_oX_h-A",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -162,7 +162,7 @@
    "youtubeChannelId": "UCsVZWCV-LutMa89JgR8-KGw",
    "youtubeVideoId": "Ot4exlDE7js",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q16733394",
    "description": {
     "en": "Nigerian business newspaper",
@@ -184,7 +184,7 @@
     "en"
    ],
    "youtubeChannelId": "UCbgM7xAXYYB6eX_CipYlTQw",
-   "youtubeVideoId": "VY_h3VJf7VQ",
+   "youtubeVideoId": "J7HG7QzoEd4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q99519020",
@@ -226,9 +226,9 @@
     "en"
    ],
    "youtubeChannelId": "UCwdHnoBwdoccyGV1bpetYWg",
-   "youtubeVideoId": "xQSE8FmKCAE",
+   "youtubeVideoId": "eq2Y2FUBOvk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q131375717",
    "description": {
     "en": "Christ Mercyland Deliverance Ministries – Arena of Solutions"
