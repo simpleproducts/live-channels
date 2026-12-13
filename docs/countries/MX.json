@@ -1,14 +1,17 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026121211,
+ "version": 2026121302,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
   "mx.adnnoticias",
   "mx.multimedios",
   "mx.canalonce",
-  "mx.distritocomedia"
+  "mx.distritocomedia",
+  "mx.imagentv",
+  "mx.canalcongreso",
+  "mx.radioformula"
  ],
  "channels": [
   {
@@ -375,11 +378,11 @@
     "es"
    ],
    "youtubeChannelId": "UCl5JKSQsl-_WSU1rz7_BCJA",
-   "youtubeVideoId": "iBKFM3TVXY0",
+   "youtubeVideoId": "MKD6Void5yM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "dailymotionId": "x96n7we",
-   "dailymotionLive": false,
+   "dailymotionLive": true,
    "wikidata": "Q27031787",
    "description": {
     "en": "Mexican television network",
@@ -570,9 +573,9 @@
     "es"
    ],
    "youtubeChannelId": "UC0qf7R7Vq3H8JSNYfIs3uKg",
-   "youtubeVideoId": "XIftho_n5UU",
+   "youtubeVideoId": "b6z49pF3x9Y",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5746883",
    "description": {
     "en": "Mexican television channel covering congressional proceedings",
@@ -617,9 +620,9 @@
     "es"
    ],
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
-   "youtubeVideoId": "ocpoYtERodo",
+   "youtubeVideoId": "hWMCRzktM7U",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q20847624",
    "description": {
     "en": "Mexican news/talk radio network",
@@ -660,9 +663,9 @@
     "es"
    ],
    "youtubeChannelId": "UCB0BUmdBOrH9mYU2ebs1eWA",
-   "youtubeVideoId": "RDmFj4PQkaI",
+   "youtubeVideoId": "WD3Y2IO-6vw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

@@ -1,16 +1,13 @@
 {
  "schema": 2,
  "code": "BD",
- "version": 2026121211,
+ "version": 2026121302,
  "defaultTiles": [
+  "bd.atnnews",
   "bd.independenttelevision",
   "bd.jamunatv",
   "bd.ekhontv",
-  "bd.somoytv",
-  "bd.atnnews",
-  "bd.rtvnews",
-  "bd.ntvnews",
-  "bd.jagonews"
+  "bd.somoytv"
  ],
  "channels": [
   {
@@ -136,7 +133,7 @@
    "youtubeChannelId": "UC2P5Fd5g41Gtdqf0Uzh8Qaw",
    "youtubeVideoId": "QnQCvd8s3uQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7277893",
    "description": {
     "en": "television channel from Bangladesh"
@@ -158,7 +155,7 @@
    "youtubeChannelId": "UCUDQdVsKssximyFwg4IxnOQ",
    "youtubeVideoId": "6Eriszkr0vk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7025410",
    "description": {
     "en": "Bangladeshi television channel",
@@ -360,7 +357,7 @@
    "youtubeChannelId": "UCWJkfdG6J2HUxOHrORuHZ2g",
    "youtubeVideoId": "RRriEGiDfLI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q61362171",
    "description": {
     "en": "Bangladeshi online news portal",

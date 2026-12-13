@@ -1,12 +1,11 @@
 {
  "schema": 2,
  "code": "VN",
- "version": 2026121211,
+ "version": 2026121302,
  "defaultTiles": [
   "vn.antv",
   "vn.baotienphongnews",
-  "vn.vietnamthegioi",
-  "vn.vtv8aitruyenhinhvietnam"
+  "vn.htvnews"
  ],
  "channels": [
   {
@@ -17,7 +16,7 @@
     "vi"
    ],
    "youtubeChannelId": "UCIg56SgvoZF8Qg0Jx_gh6Pg",
-   "youtubeVideoId": "ASYKgzlH0rc",
+   "youtubeVideoId": "1tkwIJUGepM",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -140,7 +139,7 @@
     "vi"
    ],
    "youtubeChannelId": "UCotkNLf_Y3jfbLWuSFUCSBQ",
-   "youtubeVideoId": "jppqM-YfIJE",
+   "youtubeVideoId": "h3KXt30TL5M",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7801032",
@@ -203,7 +202,7 @@
    "youtubeChannelId": "UCnj2uChd-yhQk6t3hTGM8tA",
    "youtubeVideoId": "59Q3nIgOn-o",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10828467",
    "description": {
     "en": "Vietnamese television network",
@@ -282,9 +281,9 @@
     "vi"
    ],
    "youtubeChannelId": "UCZYKmEA2iQOSbyKc6xj5Vfw",
-   "youtubeVideoId": "bwhbAVju824",
+   "youtubeVideoId": "pMUdWjxunlQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -334,7 +333,7 @@
    "youtubeChannelId": "UCKSzIR-Eb4gol3Zj0kAjHNw",
    "youtubeVideoId": "exphAxeW_Vc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q24958410",
    "description": {
     "en": "Vietnamese television channel",

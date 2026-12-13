@@ -1,10 +1,9 @@
 {
  "schema": 2,
  "code": "HK",
- "version": 2026121211,
+ "version": 2026121302,
  "defaultTiles": [
-  "hk.phoenixtv",
-  "hk.rthk"
+  "hk.phoenixtv"
  ],
  "channels": [
   {
@@ -235,7 +234,7 @@
    "youtubeChannelId": "UC6of7UYhctnYmqABjUqzuxw",
    "youtubeVideoId": "jYaDKYnlmx4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1153480",
    "description": {
     "en": "Hong Kong public broadcaster",

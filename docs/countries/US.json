@@ -1,16 +1,16 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026121211,
+ "version": 2026121302,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
+  "us.nbcnews",
+  "us.livenow",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
   "us.realamerica39svoice",
-  "us.nbcnews",
-  "us.livenow",
   "us.nmasunivision"
  ],
  "channels": [
@@ -1691,9 +1691,9 @@
     "en"
    ],
    "youtubeChannelId": "UCqMdEOPBZbGPykVOhUqWqfA",
-   "youtubeVideoId": "udfis7oSnkk",
+   "youtubeVideoId": "5pmcyy5yu5Y",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3564661",
    "description": {
     "en": "NBC affiliate in Detroit",
@@ -2173,9 +2173,9 @@
     "en"
    ],
    "youtubeChannelId": "UCu0Gn50PSjozOgwgPVTBB4A",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "o6AyAlLmTNk",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q7952401",
    "description": {
     "en": "ABC television affiliate in Asheville, North Carolina, United States",
@@ -3387,7 +3387,7 @@
    "youtubeChannelId": "UCaJBwb7XkojUOPbz_6uzPag",
    "youtubeVideoId": "TBpbAjeB9AY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2899069",
    "description": {
     "en": "American news agency reporting on news related to the Catholic Church",

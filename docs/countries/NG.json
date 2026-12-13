@@ -1,16 +1,15 @@
 {
  "schema": 2,
  "code": "NG",
- "version": 2026121211,
+ "version": 2026121302,
  "defaultTiles": [
   "ng.channelstv",
   "ng.arisenews",
   "ng.tvcnews",
+  "ng.ntalive",
   "ng.trusttvnews",
-  "ng.ait",
   "ng.nta",
-  "ng.dovetelevision",
-  "ng.christmercyland"
+  "ng.ait"
  ],
  "channels": [
   {
@@ -80,9 +79,9 @@
     "en"
    ],
    "youtubeChannelId": "UCaiRlJZKn0bMRNutRWArrrg",
-   "youtubeVideoId": "Yihm1SXNqFs",
+   "youtubeVideoId": "Xr4Now7dcLA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -118,7 +117,7 @@
     "en"
    ],
    "youtubeChannelId": "UCBJvTeuSKEpZZV3E5EKEd4g",
-   "youtubeVideoId": "K_McrMTHa84",
+   "youtubeVideoId": "ha_SSf3eSxc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q979027",
@@ -186,7 +185,7 @@
    "youtubeChannelId": "UCbgM7xAXYYB6eX_CipYlTQw",
    "youtubeVideoId": "J7HG7QzoEd4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q99519020",
    "description": {
     "en": "television station of The Redeemed Christian Church of God",
@@ -228,7 +227,7 @@
    "youtubeChannelId": "UCwdHnoBwdoccyGV1bpetYWg",
    "youtubeVideoId": "eq2Y2FUBOvk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q131375717",
    "description": {
     "en": "Christ Mercyland Deliverance Ministries – Arena of Solutions"
