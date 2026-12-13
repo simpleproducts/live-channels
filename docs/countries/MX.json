@@ -1,16 +1,16 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026121302,
+ "version": 2026121317,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
   "mx.adnnoticias",
   "mx.multimedios",
   "mx.canalonce",
+  "mx.imagenradio",
   "mx.distritocomedia",
-  "mx.imagentv",
-  "mx.canalcongreso",
+  "mx.lasestrellas",
   "mx.radioformula"
  ],
  "channels": [
@@ -380,7 +380,7 @@
    "youtubeChannelId": "UCl5JKSQsl-_WSU1rz7_BCJA",
    "youtubeVideoId": "MKD6Void5yM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "dailymotionId": "x96n7we",
    "dailymotionLive": true,
    "wikidata": "Q27031787",
@@ -432,9 +432,9 @@
     "es"
    ],
    "youtubeChannelId": "UCZGYvP6WnVWGM5F0QEAyoyg",
-   "youtubeVideoId": "_8Kz3Hz9Z9c",
+   "youtubeVideoId": "Y8zrccnQsNg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q80478",
    "description": {
     "en": "Mexican television channel",
@@ -575,7 +575,7 @@
    "youtubeChannelId": "UC0qf7R7Vq3H8JSNYfIs3uKg",
    "youtubeVideoId": "b6z49pF3x9Y",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5746883",
    "description": {
     "en": "Mexican television channel covering congressional proceedings",
@@ -620,7 +620,7 @@
     "es"
    ],
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
-   "youtubeVideoId": "hWMCRzktM7U",
+   "youtubeVideoId": "52LMv-0GJm8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q20847624",

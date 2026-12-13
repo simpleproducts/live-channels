@@ -3,13 +3,13 @@
  "languages": ["th"],
  "defaultTiles": ["thaipbs", "thairath", "ch7news", "ch3news", "tnn", "pptv", "amarin", "nation", "workpoint"],
  "channels": [
-  {"id": "thaipbs", "name": "Thai PBS", "category": "news", "youtubeChannelId": "UC5TOFhyb_LxL2VG_Zenhpzw", "youtubeVideoId": "kv_JEU9Sxtk", "embeddable": true, "live": true, "liveSince": "2026-12-13T01:30:42Z"},
+  {"id": "thaipbs", "name": "Thai PBS", "category": "news", "youtubeChannelId": "UC5TOFhyb_LxL2VG_Zenhpzw", "youtubeVideoId": "kv_JEU9Sxtk", "embeddable": true, "live": false},
   {"id": "thaipbsnews", "name": "Thai PBS News", "category": "news", "youtubeChannelId": "UCOFvLl4bKwCIZg0r4EBQLug", "youtubeVideoId": "5AfS2PDVZvw", "embeddable": true, "live": false, "languages": ["th"]},
-  {"id": "thairath", "name": "Thairath TV", "category": "news", "youtubeChannelId": "UCrFDdD-EE05N7gjwZho2wqw", "youtubeVideoId": "i74jtPdlu1U", "embeddable": true, "live": true, "liveSince": "2026-12-13T02:00:07Z"},
+  {"id": "thairath", "name": "Thairath TV", "category": "news", "youtubeChannelId": "UCrFDdD-EE05N7gjwZho2wqw", "youtubeVideoId": "jwIH1OsRc0g", "embeddable": true, "live": true, "liveSince": "2026-12-13T16:00:10Z"},
   {"id": "ch3news", "name": "Khao 3 (Ch3)", "category": "news", "youtubeChannelId": "UCirZPTc9IoKM_DsA9aKbc4g", "youtubeVideoId": "oVm2D6j9bK0", "embeddable": true, "live": false, "languages": ["th"]},
   {"id": "ch7news", "name": "Ch7HD News", "category": "news", "youtubeChannelId": "UC2OtDM92rLjt4mm43ED1Q-w", "youtubeVideoId": "o0uq0tuBTT8", "embeddable": true, "live": false},
   {"id": "tnn", "name": "TNN16", "category": "news", "youtubeChannelId": "UCqUBA96OsqMgSFvTwLXY9yw", "youtubeVideoId": "MEgg076hwA4", "embeddable": true, "live": false},
-  {"id": "pptv", "name": "PPTV HD 36", "category": "news", "youtubeChannelId": "UC7FCQJFK1sfwD_uobB45Xng", "youtubeVideoId": "HDuf9LjTMno", "embeddable": true, "live": true, "liveSince": "2026-12-13T02:40:46Z"},
+  {"id": "pptv", "name": "PPTV HD 36", "category": "news", "youtubeChannelId": "UC7FCQJFK1sfwD_uobB45Xng", "youtubeVideoId": "HDuf9LjTMno", "embeddable": true, "live": false},
   {"id": "amarin", "name": "Amarin TV", "category": "news", "youtubeChannelId": "UCzMoibQRslh_1bTuW0YXc6A", "youtubeVideoId": "QUmqUHccUKs", "embeddable": true, "live": false},
   {"id": "nation", "name": "Nation TV", "category": "news", "youtubeChannelId": "UCIoFfVIOrRRbI-WVdDhTTwg", "youtubeVideoId": "K5DtWyK4f6Y", "embeddable": true, "live": false},
   {"id": "workpoint", "name": "Workpoint News", "category": "news", "youtubeChannelId": "UC3WyfUir0HD8sFI4AVAl6SQ", "youtubeVideoId": "W5o9u-DupUk", "embeddable": true, "live": false, "languages": ["th"]},
@@ -20,7 +20,7 @@
   {"id": "prachatai", "name": "Prachatai", "category": "news", "youtubeChannelId": "UCCKjgCudsO_Q52HJrmeb1wQ", "youtubeVideoId": "upGYHGkF8Bk", "embeddable": true, "live": false, "wikidata": "Q6579863"},
   {"id": "9mcot", "name": "9MCOT", "category": "broadcast", "youtubeChannelId": "UC59st8OON3dV50gHefqUlsg", "youtubeVideoId": "JaHDfM60hIQ", "embeddable": true, "live": false, "wikidata": "Q1087488"},
   {"id": "ch3thailand", "name": "Ch3Thailand", "category": "broadcast", "youtubeChannelId": "UC48h7Dst_hX82HxOf3xJw_w", "live": false, "wikidata": "Q1571768"},
-  {"id": "8thaich8", "name": "ช่อง8 : Thai Ch8", "category": "broadcast", "youtubeChannelId": "UCtBu8Wb2BUoduUXJS9Uss7Q", "youtubeVideoId": "3bYx7cSHZow", "embeddable": true, "live": true, "liveSince": "2026-12-13T01:52:34Z", "wikidata": "Q16307715"},
+  {"id": "8thaich8", "name": "ช่อง8 : Thai Ch8", "category": "broadcast", "youtubeChannelId": "UCtBu8Wb2BUoduUXJS9Uss7Q", "youtubeVideoId": "3bYx7cSHZow", "embeddable": true, "live": false, "wikidata": "Q16307715"},
   {"id": "gmm25thailand", "name": "GMM25Thailand", "category": "broadcast", "youtubeChannelId": "UCTP5z0kFg6-nPcZ79gTC67Q", "youtubeVideoId": "h43NnnwfvP4", "embeddable": true, "live": false, "wikidata": "Q20574161"},
   {"id": "tpchannel", "name": "TP Channel (Parliament)", "category": "government", "youtubeChannelId": "UC6O1yfOqU2BCkpegGMish7A", "youtubeVideoId": "hRCcnpWnQ5w", "embeddable": true, "live": false, "languages": ["th"]}
  ]

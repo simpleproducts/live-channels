@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "QA",
- "version": 2026121211,
+ "version": 2026121317,
  "defaultTiles": [
   "qa.aja",
+  "qa.alaraby",
   "qa.aje",
-  "qa.qatartv",
   "qa.alkass"
  ],
  "channels": [
@@ -152,9 +152,9 @@
     "ar"
    ],
    "youtubeChannelId": "UC65i3Fyq91uiUkIS0i5GLNQ",
-   "youtubeVideoId": "sLaLDNLS96Q",
+   "youtubeVideoId": "IJTmpPyyIQY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q25453791",
    "description": {
     "en": "Pan Arab general television channel headquartered in Qatar",
@@ -182,7 +182,7 @@
    "youtubeChannelId": "UC2EJXBsWR_5BTCy6R4kIO3A",
    "youtubeVideoId": "d020NL_oFAY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q18643752",
    "description": {
     "en": "television channel of Qatar",

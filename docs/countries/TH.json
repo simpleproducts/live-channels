@@ -1,12 +1,9 @@
 {
  "schema": 2,
  "code": "TH",
- "version": 2026121302,
+ "version": 2026121317,
  "defaultTiles": [
-  "th.thaipbs",
-  "th.thairath",
-  "th.pptv",
-  "th.8thaich8"
+  "th.thairath"
  ],
  "channels": [
   {
@@ -19,7 +16,7 @@
    "youtubeChannelId": "UC5TOFhyb_LxL2VG_Zenhpzw",
    "youtubeVideoId": "kv_JEU9Sxtk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2603792",
    "description": {
     "en": "Thai public service broadcaster",
@@ -67,7 +64,7 @@
     "th"
    ],
    "youtubeChannelId": "UCrFDdD-EE05N7gjwZho2wqw",
-   "youtubeVideoId": "i74jtPdlu1U",
+   "youtubeVideoId": "jwIH1OsRc0g",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -141,7 +138,7 @@
    "youtubeChannelId": "UC7FCQJFK1sfwD_uobB45Xng",
    "youtubeVideoId": "HDuf9LjTMno",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q16306127",
    "description": {
     "en": "Thai television station",
@@ -413,7 +410,7 @@
    "youtubeChannelId": "UCtBu8Wb2BUoduUXJS9Uss7Q",
    "youtubeVideoId": "3bYx7cSHZow",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q16307715",
    "description": {
     "en": "television channel in Thailand",

@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "AR",
- "version": 2026121302,
+ "version": 2026121317,
  "defaultTiles": [
   "ar.tn",
   "ar.c5n",
@@ -10,7 +10,7 @@
   "ar.cronica",
   "ar.canalrural",
   "ar.argentina12",
-  "ar.tvpublica",
+  "ar.canal26",
   "ar.america"
  ],
  "channels": [
@@ -120,9 +120,9 @@
     "es"
    ],
    "youtubeChannelId": "UCrpMfcQNog595v5gAS-oUsQ",
-   "youtubeVideoId": "mqmSzCjkg8k",
+   "youtubeVideoId": "Iqe8f7l27pY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q389108",
    "description": {
     "en": "Argentine news television channel",
@@ -420,7 +420,7 @@
    "youtubeChannelId": "UCs231K71Bnu5295_x0MB5Pg",
    "youtubeVideoId": "AeKp5wFkjNc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1032483",
    "description": {
     "en": "Argentine public television channel",
@@ -886,7 +886,7 @@
     "it": "https://it.wikipedia.org/wiki/Provincia_di_Buenos_Aires",
     "ru": "https://ru.wikipedia.org/wiki/%D0%91%D1%83%D1%8D%D0%BD%D0%BE%D1%81-%D0%90%D0%B9%D1%80%D0%B5%D1%81_(%D0%BF%D1%80%D0%BE%D0%B2%D0%B8%D0%BD%D1%86%D0%B8%D1%8F)",
     "zh-Hant": "https://zh.wikipedia.org/zh-hant/%E5%B8%83%E5%AE%9C%E8%AF%BA%E6%96%AF%E8%89%BE%E5%88%A9%E6%96%AF%E7%9C%81",
-    "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%8A%D9%86%D8%B3_%D8%A2%D9%8A%D8%B1%D8%B3_(%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9)",
+    "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%A8%D9%88%D9%8A%D9%86%D8%B3_%D8%A2%D9%8A%D8%B1%D8%B3",
     "tr": "https://tr.wikipedia.org/wiki/Buenos_Aires_(eyalet)",
     "nl": "https://nl.wikipedia.org/wiki/Buenos_Aires_(provincie)",
     "pl": "https://pl.wikipedia.org/wiki/Buenos_Aires_(prowincja)",
@@ -1081,7 +1081,7 @@
    "youtubeChannelId": "UCWSfXECGo1qK_H7SXRaUSMg",
    "youtubeVideoId": "lbBmbZbXoiw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1115,9 +1115,9 @@
     "es"
    ],
    "youtubeChannelId": "UCgn6r0aGRBnEQm02tE_jzbw",
-   "youtubeVideoId": "3ItcFwsrEKI",
+   "youtubeVideoId": "WcnOGZxoCcM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q42912634",
    "description": {
     "en": "Argentine radio station",
@@ -1159,7 +1159,7 @@
    "youtubeChannelId": "UCgLBmUFPO8JtZ1nPIBQGMlQ",
    "youtubeVideoId": "2PUACzpakYs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1577,7 +1577,7 @@
    "youtubeChannelId": "UCTJ0n6Hal7PpHERq4To6iHg",
    "youtubeVideoId": "6ih3AWCQIKI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q136091881",
    "description": {
     "en": "Argentine radio station",

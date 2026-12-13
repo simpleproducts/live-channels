@@ -1,12 +1,14 @@
 {
  "schema": 2,
  "code": "EG",
- "version": 2026121302,
+ "version": 2026121317,
  "defaultTiles": [
   "eg.alghad",
   "eg.alqahera",
+  "eg.extranews",
   "eg.alkaherawalnas",
-  "eg.masperozaman"
+  "eg.masperozaman",
+  "eg.alnahar"
  ],
  "channels": [
   {
@@ -41,9 +43,9 @@
     "ar"
    ],
    "youtubeChannelId": "UC65F33K2cXk9hGDbOQYhTOw",
-   "youtubeVideoId": "kK0qdlLtO6A",
+   "youtubeVideoId": "YGHKWmQSOZU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -130,9 +132,9 @@
     "ar"
    ],
    "youtubeChannelId": "UCtpL6HyBK-z16GbJguHf3JQ",
-   "youtubeVideoId": "Vn_ueDTI3H4",
+   "youtubeVideoId": "IjA1lP4VaDU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3547019",
    "description": {
     "en": "Egyptian television channel",

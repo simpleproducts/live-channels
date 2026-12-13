@@ -1,14 +1,12 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026121302,
+ "version": 2026121317,
  "defaultTiles": [
   "ph.untv",
   "ph.abscbn",
-  "ph.dzxlnews",
-  "ph.anc",
-  "ph.dzrh",
-  "ph.teleradyo"
+  "ph.news5",
+  "ph.dzrh"
  ],
  "channels": [
   {
@@ -20,7 +18,7 @@
     "en"
    ],
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
-   "youtubeVideoId": "zjLc68lRW2o",
+   "youtubeVideoId": "df7EYSioDJw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4261635",
@@ -87,7 +85,7 @@
    "youtubeChannelId": "UCvi6hEzLM-Z_unKPSuuzKvg",
    "youtubeVideoId": "OuLoMCpk-lA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -129,9 +127,9 @@
     "en"
    ],
    "youtubeChannelId": "UCN7ChsGhcFqyhGVKoG1uaQg",
-   "youtubeVideoId": "512LmJrOsEE",
+   "youtubeVideoId": "dNsVlkW1DxY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -286,7 +284,7 @@
    "youtubeChannelId": "UC0x58b8W1OdhFcr3RJmJbmg",
    "youtubeVideoId": "wvWEekF3IAY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3551666",
    "description": {
     "en": "radio station in Mega Manila",
@@ -602,7 +600,7 @@
    "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
    "youtubeVideoId": "jfj3lRJA3m8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

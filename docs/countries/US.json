@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026121302,
+ "version": 2026121317,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
@@ -11,7 +11,7 @@
   "us.foxnews",
   "us.salemnewschannel",
   "us.realamerica39svoice",
-  "us.nmasunivision"
+  "us.usatoday"
  ],
  "channels": [
   {
@@ -635,7 +635,7 @@
     "fr": "https://fr.wikipedia.org/wiki/MS_NOW",
     "pt-BR": "https://pt.wikipedia.org/wiki/MS_NOW",
     "ko": "https://ko.wikipedia.org/wiki/MS_NOW",
-    "it": "https://it.wikipedia.org/wiki/MSNBC",
+    "it": "https://it.wikipedia.org/wiki/MS_NOW",
     "ru": "https://ru.wikipedia.org/wiki/MS_NOW",
     "zh-Hant": "https://zh.wikipedia.org/zh-hant/MS_NOW",
     "ar": "https://ar.wikipedia.org/wiki/%D8%A5%D9%85_%D8%A5%D8%B3_%D9%86%D8%A7%D9%88",
@@ -707,9 +707,9 @@
     "en"
    ],
    "youtubeChannelId": "UCP6HGa63sBC7-KHtkme-p-g",
-   "youtubeVideoId": "StCFOOJitEU",
+   "youtubeVideoId": "ZPh6zsZ11ZM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q39681",
    "description": {
     "en": "American national daily newspaper",
@@ -2175,7 +2175,7 @@
    "youtubeChannelId": "UCu0Gn50PSjozOgwgPVTBB4A",
    "youtubeVideoId": "o6AyAlLmTNk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7952401",
    "description": {
     "en": "ABC television affiliate in Asheville, North Carolina, United States",
@@ -2775,9 +2775,9 @@
     "en"
    ],
    "youtubeChannelId": "UCBnLE14tUHTDyDc8Xij9rAg",
-   "youtubeVideoId": "VFPwGZLHQbs",
+   "youtubeVideoId": "aIju5QRlK8U",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q16842281",
    "description": {
     "en": "television series",
@@ -3068,7 +3068,7 @@
     "de": "https://de.wikipedia.org/wiki/PBS_Kids"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/PBS_Kids_logo_%282022%29.svg?width=256",
-   "website": "https://pbskids.org/",
+   "website": "https://pbskids.org",
    "city": "Crystal City"
   },
   {
@@ -3715,7 +3715,7 @@
    "live": true,
    "wikidata": "Q1435969",
    "description": {
-    "en": "American basic cable channel launched in 1993",
+    "en": "American basic cable television network",
     "es": "canal de televisión estadounidense",
     "zh-Hans": "美国美食頻道 是美国有線电视頻道，主要播放飲食節目。目前美国美食頻道总部位于纽约，但是在洛杉矶、芝加哥和旧金山等共计7个城市均有办事处。",
     "ja": "フード・ネットワーク は食をテーマとした専門テレビ局。スカイダンスとネクスター・メディア・グループが共同で出資している。",
