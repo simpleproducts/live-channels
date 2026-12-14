@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026121317,
+ "version": 2026121407,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
@@ -11,7 +11,7 @@
   "us.foxnews",
   "us.salemnewschannel",
   "us.realamerica39svoice",
-  "us.usatoday"
+  "us.nmasunivision"
  ],
  "channels": [
   {
@@ -709,7 +709,7 @@
    "youtubeChannelId": "UCP6HGa63sBC7-KHtkme-p-g",
    "youtubeVideoId": "ZPh6zsZ11ZM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q39681",
    "description": {
     "en": "American national daily newspaper",
@@ -2777,7 +2777,7 @@
    "youtubeChannelId": "UCBnLE14tUHTDyDc8Xij9rAg",
    "youtubeVideoId": "aIju5QRlK8U",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q16842281",
    "description": {
     "en": "television series",

@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "UA",
- "version": 2026121317,
+ "version": 2026121407,
  "defaultTiles": [
   "ua.suspilne",
   "ua.espreso",
   "ua.5kanal",
   "ua.united24",
-  "ua.tv",
   "ua.tsn",
-  "ua.faktyictv",
-  "ua.tv2",
-  "ua.freedom"
+  "ua.tv",
+  "ua.ukrainianindependentinfo",
+  "ua.freedom",
+  "ua.tv2"
  ],
  "channels": [
   {
@@ -45,7 +45,7 @@
     "uk"
    ],
    "youtubeChannelId": "UCXoJ8kY9zpLBEz-8saaT3ew",
-   "youtubeVideoId": "7uI0SDFi-nE",
+   "youtubeVideoId": "8P-UE_MtL1E",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4449066",
@@ -79,7 +79,7 @@
    "youtubeChannelId": "UCG26bSkEjJc7SqGsxoHNnbA",
    "youtubeVideoId": "cVPISlBiM-c",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4041002",
    "description": {
     "en": "Ukrainian broadcast television network",
@@ -163,7 +163,7 @@
     "ru"
    ],
    "youtubeChannelId": "UCt3igz3aIXfS108KV_jZsMA",
-   "youtubeVideoId": "nae_AKDxwHk",
+   "youtubeVideoId": "44BSqifOZ2M",
    "embeddable": true,
    "live": true,
    "wikidata": "Q27638992",
@@ -318,7 +318,7 @@
     "uk"
    ],
    "youtubeChannelId": "UC0lnIB2qcArjFJPtq79WGZA",
-   "youtubeVideoId": "vpSMFQyQKj0",
+   "youtubeVideoId": "BVA8Y5nbr-g",
    "embeddable": true,
    "live": true,
    "wikidata": "Q107710688",
@@ -450,7 +450,7 @@
     "ru"
    ],
    "youtubeChannelId": "UC1sx9fpIKKs780MrgWH41JQ",
-   "youtubeVideoId": "3e-t6VGHAWk",
+   "youtubeVideoId": "faiYBmIqgR4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q12096008",
@@ -501,9 +501,9 @@
     "uk"
    ],
    "youtubeChannelId": "UCKCVeAihEfJr-pGH7B73Wyg",
-   "youtubeVideoId": "lgoFfo9f5rA",
+   "youtubeVideoId": "d0imkKwfCmo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2095222",
    "description": {
     "en": "Ukrainian news agency",
@@ -791,7 +791,7 @@
     "uk"
    ],
    "youtubeChannelId": "UCwALNfmBX8f2XKt2xe4PMBA",
-   "youtubeVideoId": "vdshHsWn_zg",
+   "youtubeVideoId": "ZgAYLM6I1kI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q65155990",

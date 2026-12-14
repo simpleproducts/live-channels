@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "CL",
- "version": 2026121317,
+ "version": 2026121407,
  "defaultTiles": [
   "cl.24horas",
   "cl.chvnoticias",
@@ -9,9 +9,7 @@
   "cl.meganoticias",
   "cl.chilevision",
   "cl.senado",
-  "cl.cooperativa",
-  "cl.tvn",
-  "cl.agricultura"
+  "cl.cooperativa"
  ],
  "channels": [
   {
@@ -22,7 +20,7 @@
     "es"
    ],
    "youtubeChannelId": "UCkccyEbqhhM3uKOI6Shm-4Q",
-   "youtubeVideoId": "rpAqmeYBIEM",
+   "youtubeVideoId": "AzUnBHDg9-4",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -170,7 +168,7 @@
    "youtubeChannelId": "UCaVaCaiG6qRzDiJDuEGKOhQ",
    "youtubeVideoId": "dCMlmBpNPjU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q597933",
    "description": {
     "en": "Chilean public service broadcaster",
@@ -591,7 +589,7 @@
    "youtubeChannelId": "UCBkkqRIsRTbio4W7MwAZiEw",
    "youtubeVideoId": "CsXJG_taO3Y",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

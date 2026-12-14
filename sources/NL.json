@@ -3,7 +3,7 @@
  "languages": ["nl"],
  "defaultTiles": ["nhnieuws", "rtvoost", "rtvnoord", "omroepzeeland", "nporadio1", "nossport"],
  "channels": [
-  {"id": "nhnieuws", "name": "NH Nieuws", "category": "regional", "youtubeChannelId": "UCSpctzQgGRJV84At2dV73qg", "youtubeVideoId": "BiaOYFe67d4", "embeddable": true, "live": true, "liveSince": "2026-12-13T16:36:23Z", "languages": ["nl"]},
+  {"id": "nhnieuws", "name": "NH Nieuws", "category": "regional", "youtubeChannelId": "UCSpctzQgGRJV84At2dV73qg", "youtubeVideoId": "BiaOYFe67d4", "embeddable": true, "live": false, "languages": ["nl"]},
   {"id": "rtvoost", "name": "RTV Oost", "category": "regional", "youtubeChannelId": "UCM3TveAh-hbBBRj0FBGhUdg", "live": false, "languages": ["nl"]},
   {"id": "rtvnoord", "name": "RTV Noord", "category": "regional", "youtubeChannelId": "UC-8skX7WFHAjxvBl7p1DdAA", "live": false, "languages": ["nl"]},
   {"id": "omroepzeeland", "name": "Omroep Zeeland", "category": "regional", "youtubeChannelId": "UCcN4ENZcg3rB2iBexNRuz2A", "live": false, "languages": ["nl"]},

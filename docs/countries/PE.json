@@ -1,10 +1,9 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026121317,
+ "version": 2026121407,
  "defaultTiles": [
-  "pe.latina",
-  "pe.rpp"
+  "pe.latina"
  ],
  "channels": [
   {
@@ -70,7 +69,7 @@
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
    "youtubeVideoId": "coHDLBLqU0U",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3090686",
    "description": {
     "en": "Peruvian radio network",

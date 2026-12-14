@@ -1,17 +1,15 @@
 {
  "schema": 2,
  "code": "BR",
- "version": 2026121317,
+ "version": 2026121407,
  "defaultTiles": [
   "br.jovempan",
   "br.recordnews",
   "br.cnnbrasil",
-  "br.sbtnews",
-  "br.canalrural",
-  "br.tv247",
-  "br.terrabrasil",
   "br.tvthsbtvale",
-  "br.canalgov"
+  "br.canalgov",
+  "br.riotvcamara",
+  "br.gaucha"
  ],
  "channels": [
   {
@@ -22,7 +20,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCuiLR4p6wQ3xLEm15pEn1Xw",
-   "youtubeVideoId": "-ZgvslbHA1A",
+   "youtubeVideoId": "4j0vuEBFNWg",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3056409",
@@ -52,7 +50,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCvdwhh_fDyWccR42-rReZLw",
-   "youtubeVideoId": "xKmbUguPZoo",
+   "youtubeVideoId": "7if_fzPvlIY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q61037218",
@@ -138,7 +136,7 @@
    "youtubeChannelId": "UC376n347Ob5Lwzq2WGzF1AA",
    "youtubeVideoId": "2Ky9AdnW3qo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q135520615",
    "description": {
     "en": "Brazilian television station",
@@ -161,7 +159,7 @@
    "youtubeChannelId": "UCcmbSgSpK0dQhw3IBaBGo-g",
    "youtubeVideoId": "IqKxzcXwMNw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q9693797",
    "description": {
     "pt-BR": "emissora de televisão brasileira"
@@ -267,7 +265,7 @@
    "youtubeChannelId": "UCRuy5PigeeBuecKnwqhM4yg",
    "youtubeVideoId": "Xp7cWZSTJNE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q9663951",
    "description": {
     "en": "digital newspaper",
@@ -340,7 +338,7 @@
    "youtubeChannelId": "UCWeXgaH6wwyTRAkA3n6sRxg",
    "youtubeVideoId": "isTfb8avQQc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1135120",
    "description": {
     "en": "web portal and internet company, subsidiary of Telefônica Brasil",
@@ -528,7 +526,7 @@
    "youtubeChannelId": "UCjOJvvYe6tyEHY21OD33h8A",
    "youtubeVideoId": "OqZQNBzoQ7w",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3069919",
    "description": {
     "en": "Brazilian public television network",
@@ -1609,7 +1607,7 @@
    "youtubeChannelId": "UCbiGwU0-W1XCDUrt3BTVrag",
    "youtubeVideoId": "EyYbYM3d_qM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7385857",
    "description": {
     "en": "Brazilian news radio network",
@@ -1666,7 +1664,7 @@
    "youtubeChannelId": "UC9T0ZAarQHL4cJGFzORVsFg",
    "youtubeVideoId": "cttZboTGpG4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10365899",
    "description": {
     "en": "Brazilian radio station in Minas Gerais",
@@ -1692,7 +1690,7 @@
    "youtubeChannelId": "UCF453hXTROcm9CfCERYUjtQ",
    "youtubeVideoId": "jILJw2E076o",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7385855",
    "description": {
     "en": "Brazilian radio network",

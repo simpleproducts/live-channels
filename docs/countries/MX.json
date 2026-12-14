@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026121317,
+ "version": 2026121407,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
@@ -9,9 +9,7 @@
   "mx.multimedios",
   "mx.canalonce",
   "mx.imagenradio",
-  "mx.distritocomedia",
-  "mx.lasestrellas",
-  "mx.radioformula"
+  "mx.distritocomedia"
  ],
  "channels": [
   {
@@ -434,7 +432,7 @@
    "youtubeChannelId": "UCZGYvP6WnVWGM5F0QEAyoyg",
    "youtubeVideoId": "Y8zrccnQsNg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q80478",
    "description": {
     "en": "Mexican television channel",
@@ -622,7 +620,7 @@
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
    "youtubeVideoId": "52LMv-0GJm8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q20847624",
    "description": {
     "en": "Mexican news/talk radio network",

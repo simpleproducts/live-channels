@@ -1,9 +1,14 @@
 {
  "schema": 2,
  "code": "NL",
- "version": 2026121317,
+ "version": 2026121407,
  "defaultTiles": [
-  "nl.nhnieuws"
+  "nl.nhnieuws",
+  "nl.rtvoost",
+  "nl.rtvnoord",
+  "nl.omroepzeeland",
+  "nl.nporadio1",
+  "nl.nossport"
  ],
  "channels": [
   {
@@ -16,7 +21,7 @@
    "youtubeChannelId": "UCSpctzQgGRJV84At2dV73qg",
    "youtubeVideoId": "BiaOYFe67d4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2799755",
    "description": {
     "en": "Dutch broadcasting company",
