@@ -1,14 +1,13 @@
 {
  "schema": 2,
  "code": "PL",
- "version": 2026121407,
+ "version": 2026121505,
  "defaultTiles": [
   "pl.tvpinfo",
   "pl.republika",
   "pl.wpolsce24",
   "pl.tvpworld",
-  "pl.radiozet",
-  "pl.radiownet"
+  "pl.radiozet"
  ],
  "channels": [
   {
@@ -408,7 +407,7 @@
     "pl"
    ],
    "youtubeChannelId": "UCvHFbkohgX29NhaUtmkzLmg",
-   "youtubeVideoId": "31S9fpPOm4o",
+   "youtubeVideoId": "EYw_Ydje1YU",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -497,7 +496,7 @@
    "youtubeChannelId": "UCMA-v2JV_9ZYNoY4uY4mRWA",
    "youtubeVideoId": "-5EF0AO8YRQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q9302326",
    "description": {
     "en": "radio station in Warsaw",

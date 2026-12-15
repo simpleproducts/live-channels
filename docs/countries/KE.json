@@ -1,12 +1,11 @@
 {
  "schema": 2,
  "code": "KE",
- "version": 2026121407,
+ "version": 2026121505,
  "defaultTiles": [
   "ke.ntv",
   "ke.ktn",
-  "ke.k24",
-  "ke.radiocitizen"
+  "ke.k24"
  ],
  "channels": [
   {
@@ -151,9 +150,9 @@
    "youtubeChannelId": null,
    "youtubeVideoId": null,
    "embeddable": true,
-   "live": true,
+   "live": false,
    "dailymotionId": "xasiw62",
-   "dailymotionLive": true,
+   "dailymotionLive": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -244,7 +243,7 @@
    "youtubeChannelId": "UCd5mKY1HUcDBySXgK1lYUvg",
    "youtubeVideoId": "UVFNogTKQeY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

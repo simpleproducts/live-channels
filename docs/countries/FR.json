@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "FR",
- "version": 2026121407,
+ "version": 2026121505,
  "defaultTiles": [
   "fr.france24",
   "fr.franceinfo",
@@ -11,7 +11,7 @@
   "fr.euronews",
   "fr.france24es",
   "fr.france24ar",
-  "fr.rfi"
+  "fr.bsmart"
  ],
  "channels": [
   {
@@ -667,7 +667,7 @@
    "youtubeChannelId": "UCzyAonkXMAIi8bp7_05PV-Q",
    "youtubeVideoId": "zP95pzO99zw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3322519",
    "description": {
     "en": "French international public radio station mostly in Arabic",
@@ -915,9 +915,9 @@
    "youtubeChannelId": null,
    "youtubeVideoId": null,
    "embeddable": true,
-   "live": true,
+   "live": false,
    "dailymotionId": "x7z3zqa",
-   "dailymotionLive": true,
+   "dailymotionLive": false,
    "wikidata": "Q3269629",
    "description": {
     "fr": "chaîne de télévision locale française"
@@ -1079,7 +1079,7 @@
    "youtubeChannelId": "UCm4fSpMpPIZ9z6KHoezLUAg",
    "youtubeVideoId": "OAoLGxrlBPY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q19912",
    "description": {
     "en": "French international radio broadcaster",
