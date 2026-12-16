@@ -1,14 +1,15 @@
 {
  "schema": 2,
  "code": "UY",
- "version": 2026121612,
+ "version": 2026121621,
  "defaultTiles": [
+  "uy.elobservadoruy",
   "uy.ladiaria",
+  "uy.tnu",
   "uy.carve",
   "uy.delsol",
   "uy.sarandi",
-  "uy.tvciudad",
-  "uy.universal"
+  "uy.tvciudad"
  ],
  "channels": [
   {
@@ -19,9 +20,9 @@
     "es"
    ],
    "youtubeChannelId": "UCLvbVJDsVX4-qoyladIiVaQ",
-   "youtubeVideoId": "_X_ypMcwwR4",
+   "youtubeVideoId": "8kXM_n1WcNI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q892935",
    "description": {
     "en": "Uruguayan newspaper",
@@ -101,9 +102,9 @@
     "es"
    ],
    "youtubeChannelId": "UCMHQqhtbpxfcnPPYpryapHA",
-   "youtubeVideoId": "ZHy_olCDIWo",
+   "youtubeVideoId": "e-mmEQxI0Hs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1775667",
    "description": {
     "en": "national public television network of Uruguay",
@@ -149,7 +150,7 @@
     "en": "free-to-air Uruguayan TV channel based in Montevideo, launched in 1956",
     "es": "Canal de televisión abierta uruguayo",
     "fr": "chaîne de télévision uruguayenne",
-    "pt-BR": "A Saeta TV Canal 10 é uma rede de televisão aberta do Uruguai fundada por Raúl Fontaina e Enrique De Feo, em 1956.",
+    "pt-BR": "A SAETA TV Canal 10 é uma rede de televisão aberta do Uruguai fundada por Raúl Fontaina e Enrique De Feo, em 1956.",
     "it": "rete televisiva uruguaiana",
     "de": "uruguayischer Fernsehsender"
    },
@@ -228,7 +229,7 @@
     "es"
    ],
    "youtubeChannelId": "UCcEFFCUo9fD5DK1FcclyKUA",
-   "youtubeVideoId": "LFf7xQLA2gk",
+   "youtubeVideoId": "YtSlZwlzWK4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q17630938",
@@ -302,7 +303,7 @@
     "es"
    ],
    "youtubeChannelId": "UC8Ax1knAw4A1Gbwfg4chaKQ",
-   "youtubeVideoId": "BFHhVgMoub0",
+   "youtubeVideoId": "Lbf0JnZOcrk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16953379",
@@ -327,7 +328,7 @@
     "es"
    ],
    "youtubeChannelId": "UCwxfiP2WBmLEblsrGgwWNMA",
-   "youtubeVideoId": "hKKXs06-qko",
+   "youtubeVideoId": "0ForQ_ygqm0",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -365,7 +366,7 @@
    "youtubeChannelId": "UCYfmi4AKY-kMDkt7BtvOKxg",
    "youtubeVideoId": "AyMApyJjdCs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

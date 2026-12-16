@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026121612,
+ "version": 2026121621,
  "defaultTiles": [
   "gb.skynews",
   "gb.bbcnews",
   "gb.gbnews",
   "gb.talktv",
-  "gb.reuters",
-  "gb.telegraph",
-  "gb.guardian",
-  "gb.itvnews",
-  "gb.independent"
+  "gb.mirror",
+  "gb.bbcnewsarabic",
+  "gb.alhiwartv",
+  "gb.timesradio",
+  "gb.babytvnurseryrhymescarto"
  ],
  "channels": [
   {
@@ -174,7 +174,7 @@
    "youtubeChannelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
    "youtubeVideoId": "Bgme866Kzq4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q130879",
    "description": {
     "en": "international news agency",
@@ -300,7 +300,7 @@
    "youtubeChannelId": "UCPgLNge0xqQHWM5B5EFH9Cg",
    "youtubeVideoId": "-xkWhK_8u9Q",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q192621",
    "description": {
     "en": "British daily broadsheet newspaper",
@@ -356,7 +356,7 @@
    "youtubeChannelId": "UCIRYBXDze5krPDzAEOxFGVA",
    "youtubeVideoId": "cqRapqMOXsI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5614018",
    "description": {
     "en": "British news website",
@@ -392,7 +392,7 @@
    "youtubeChannelId": "UCFQgi22Ht00CpaOQLtvZx2A",
    "youtubeVideoId": "zEYGKrDMaMY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4189762",
    "description": {
     "en": "British broadcaster ITV's branded news programming",
@@ -430,7 +430,7 @@
    "youtubeChannelId": "UCshwRhftzkiov5wKR7M_LsQ",
    "youtubeVideoId": "ZF1V7nMWhPY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q11149",
    "description": {
     "en": "British national daily newspaper",
@@ -504,7 +504,7 @@
    "youtubeChannelId": "UCIzXayRP7-P0ANpq-nD-h5g",
    "youtubeVideoId": "CB9NVmvsNZA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q208875",
    "description": {
     "en": "British tabloid newspaper",
@@ -558,7 +558,7 @@
    "youtubeChannelId": "UCz8omIXCPabFEgblrC_VIfA",
    "youtubeVideoId": "qZVx59K37ws",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -576,7 +576,7 @@
    "youtubeChannelId": "UCZinho9wu3iAeRpUXvAMzBQ",
    "youtubeVideoId": "HD8NPitnpFk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q12978896",
    "description": {
     "en": "London-based multimedia company",
@@ -664,7 +664,7 @@
    "youtubeChannelId": "UCPFSLlkwCqpy23jwYDwAPrg",
    "youtubeVideoId": "4I7_7mFqG1E",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3070672",
    "description": {
     "en": "newspaper covering the Manchester area of the United Kingdom",
@@ -697,7 +697,7 @@
     "ar"
    ],
    "youtubeChannelId": "UC_fNP2ettM5ius4BZ6G7MOg",
-   "youtubeVideoId": "xg93pMnlplQ",
+   "youtubeVideoId": "pki-o6KmDhA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4704044",
@@ -723,7 +723,7 @@
    "youtubeChannelId": "UCMasyWuE1P2AaEKw_FkGq9g",
    "youtubeVideoId": "zjYGHFqrGOg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q11010",
    "description": {
     "en": "supreme legislative body of the United Kingdom",
@@ -839,7 +839,7 @@
     "en"
    ],
    "youtubeChannelId": "UCb1Ti1WKPauPpXkYKVHNpsw",
-   "youtubeVideoId": "f7EYGSsNzMc",
+   "youtubeVideoId": "Gbkb9x-B0Tk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q6457273",

@@ -1,9 +1,10 @@
 {
  "schema": 2,
  "code": "AL",
- "version": 2026121612,
+ "version": 2026121621,
  "defaultTiles": [
-  "al.teve1"
+  "al.teve1",
+  "al.syritv"
  ],
  "channels": [
   {
@@ -16,7 +17,7 @@
    "youtubeChannelId": "UCm7xhcX-x1Yi3E0WYy4RiZQ",
    "youtubeVideoId": "2H1syyoJnes",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q112195066",
    "description": {},
    "wikipedia": {},

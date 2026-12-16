@@ -1,10 +1,8 @@
 {
  "schema": 2,
  "code": "VN",
- "version": 2026121612,
+ "version": 2026121621,
  "defaultTiles": [
-  "vn.antv",
-  "vn.vtcnews",
   "vn.baotienphongnews"
  ],
  "channels": [
@@ -18,7 +16,7 @@
    "youtubeChannelId": "UCIg56SgvoZF8Qg0Jx_gh6Pg",
    "youtubeVideoId": "ekrkhztJ8Js",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -123,7 +121,7 @@
    "youtubeChannelId": "UC68VHcQS5x-WNFmf5cAFtgg",
    "youtubeVideoId": "URdZ0sWab9A",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q108492472",
    "description": {},
    "wikipedia": {},

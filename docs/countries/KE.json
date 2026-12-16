@@ -1,12 +1,11 @@
 {
  "schema": 2,
  "code": "KE",
- "version": 2026121612,
+ "version": 2026121621,
  "defaultTiles": [
   "ke.ntv",
   "ke.ktn",
   "ke.k24",
-  "ke.parliament",
   "ke.radiocitizen"
  ],
  "channels": [
@@ -209,7 +208,7 @@
    "youtubeChannelId": "UCXuseB7juWB7DIgTJcwtHFQ",
    "youtubeVideoId": "Z4gDMxDNOeQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

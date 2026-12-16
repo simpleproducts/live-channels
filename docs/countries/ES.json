@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "ES",
- "version": 2026121612,
+ "version": 2026121621,
  "defaultTiles": [
   "es.rtve24h",
   "es.euronewses",
   "es.libertaddigital",
-  "es.elpais",
   "es.eltorotv",
-  "es.eldebate",
   "es.3cat324",
   "es.canalsur",
-  "es.eitb"
+  "es.eitb",
+  "es.rtvcanarias",
+  "es.laseptima"
  ],
  "channels": [
   {
@@ -101,7 +101,7 @@
    "youtubeChannelId": "UCnsvJeZO4RigQ898WdDNoBw",
    "youtubeVideoId": "WcmJO6-cSBA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q50009",
    "description": {
     "en": "Spanish newspaper",
@@ -326,7 +326,7 @@
     "es"
    ],
    "youtubeChannelId": "UC2T6NU6-JLWzAzaGdqvNyzA",
-   "youtubeVideoId": "wplvv8eKoVI",
+   "youtubeVideoId": "K634WxOJPHg",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3064786",
@@ -429,7 +429,7 @@
    "youtubeChannelId": "UC8FOhz3iXhF1iqqzAFfBjmA",
    "youtubeVideoId": "G7ffmUeTVAk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q114050859",
    "description": {
     "en": "Spanish online newspaper since 2021",
@@ -575,9 +575,9 @@
     "es"
    ],
    "youtubeChannelId": "UC06jp6UgU3rzTNpuBk0OebQ",
-   "youtubeVideoId": "2veDOu7VrAM",
+   "youtubeVideoId": "FJ_UMBiFBlQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q28918202",
    "description": {
     "en": "Valencian public television channel",
@@ -1015,9 +1015,9 @@
     "es"
    ],
    "youtubeChannelId": "UCQ2Fej5pr1ipVeBWTX8Sc_Q",
-   "youtubeVideoId": "Eh9Q8_jUBnE",
+   "youtubeVideoId": "aeiZhppdzEk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1025113",
    "description": {
     "en": "radio station",
@@ -1060,9 +1060,9 @@
     "es"
    ],
    "youtubeChannelId": "UCPd-Lf5gQkAJD5XdTmT_GGA",
-   "youtubeVideoId": "GIro1tSc7UM",
+   "youtubeVideoId": "te_ssJ2IBiI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2748448",
    "description": {
     "en": "Spanish radio station",
@@ -1126,7 +1126,7 @@
     "es"
    ],
    "youtubeChannelId": "UC1IYhBFQbBWIxirTRbcfIUw",
-   "youtubeVideoId": "yqAGpwR9S3M",
+   "youtubeVideoId": "O45gKnpGtC4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3390195",

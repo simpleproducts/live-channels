@@ -1,10 +1,9 @@
 {
  "schema": 2,
  "code": "PT",
- "version": 2026121612,
+ "version": 2026121621,
  "defaultTiles": [
-  "pt.euronewspt",
-  "pt.canalparlamento"
+  "pt.euronewspt"
  ],
  "channels": [
   {
@@ -226,7 +225,7 @@
    "youtubeChannelId": "UCmlT0qh6pKr5b8gQ6LUO35A",
    "youtubeVideoId": "XRbRX-q245M",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

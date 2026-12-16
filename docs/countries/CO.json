@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2026121612,
+ "version": 2026121621,
  "defaultTiles": [
   "co.ntn24",
   "co.noticiascaracol",
   "co.noticiasrcn",
   "co.eltiempo",
-  "co.canal1",
   "co.caracoltv",
   "co.citytv",
   "co.rcnradio",
-  "co.teleantioquianoticias"
+  "co.bluradio",
+  "co.canaltro"
  ],
  "channels": [
   {
@@ -82,7 +82,7 @@
     "es"
    ],
    "youtubeChannelId": "UCe5-b0fCK3eQCpwS6MT0aNw",
-   "youtubeVideoId": "--WwVdJuIac",
+   "youtubeVideoId": "MVZp9ptxvCQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1324658",
@@ -130,7 +130,7 @@
    "youtubeChannelId": "UCFL53cSDsmpEinezLSleHBA",
    "youtubeVideoId": "ZkilCTABQGI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -367,7 +367,7 @@
    "youtubeChannelId": "UC6bwdK-GgRTE1C4Sc9Pe3kg",
    "youtubeVideoId": "CYM_S97rYVU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -451,9 +451,9 @@
     "es"
    ],
    "youtubeChannelId": "UC34ir-riqZUiCOy90X5AFjg",
-   "youtubeVideoId": "fx4vagxLKDM",
+   "youtubeVideoId": "a9N_-L1wwmE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7697153",
    "description": {
     "en": "television channel",
@@ -552,9 +552,9 @@
     "es"
    ],
    "youtubeChannelId": "UCNAJlRrXYFi8jo889TbxPiw",
-   "youtubeVideoId": "4jzHTZuheF0",
+   "youtubeVideoId": "z3pbTMwVmRQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4382447",
    "description": {
     "en": "radio network in Colombia",
@@ -581,7 +581,7 @@
     "es"
    ],
    "youtubeChannelId": "UC6GkkHjigCzoVgvtYg8UB9g",
-   "youtubeVideoId": "mfNN5abGwQU",
+   "youtubeVideoId": "VP-lXbG6Nv0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2840179",
@@ -649,7 +649,7 @@
     "es"
    ],
    "youtubeChannelId": "UCAq08FPNKlO0KQWJxugd2Ag",
-   "youtubeVideoId": "QCKrVWJjZ8A",
+   "youtubeVideoId": "hPdyGvgI-i8",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -667,7 +667,7 @@
     "es"
    ],
    "youtubeChannelId": "UCFQhKIlC4_KtYmZYo2ZfQCQ",
-   "youtubeVideoId": "jhExFMZmnCU",
+   "youtubeVideoId": "3PEh1TNxSjg",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -687,7 +687,7 @@
    "youtubeChannelId": "UClAlbNsawVywJF99roh7qvA",
    "youtubeVideoId": "bx05urs7EtY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -705,7 +705,7 @@
    "youtubeChannelId": "UCQvBn9c3suKF626FtUljQ-A",
    "youtubeVideoId": "iAmSjIYP6LM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

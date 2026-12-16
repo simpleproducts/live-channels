@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "TR",
- "version": 2026121612,
+ "version": 2026121621,
  "defaultTiles": [
   "tr.cnnturk",
   "tr.trthaber",
   "tr.haberturk",
   "tr.ntv",
   "tr.sozcu",
+  "tr.ahaber",
   "tr.tgrthaber",
   "tr.haberglobal",
-  "tr.tv100",
-  "tr.24tv"
+  "tr.tv100"
  ],
  "channels": [
   {
@@ -404,7 +404,7 @@
    "youtubeChannelId": "UC6T0L26KS1NHMPbTwI1L4Eg",
    "youtubeVideoId": "MEkpW3_TiH8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6098857",
    "description": {
     "en": "Turkish news network",
@@ -560,7 +560,7 @@
    "youtubeChannelId": "UCun2Dl8daN--PBivgQJZn_w",
    "youtubeVideoId": "8nzvT9XIqjc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q21525554",
    "description": {
     "en": "Turkish news website",
@@ -751,9 +751,9 @@
     "ar"
    ],
    "youtubeChannelId": "UCxx-W7y5qIoFKHp7W-Efhcw",
-   "youtubeVideoId": "udm2MyEKuVI",
+   "youtubeVideoId": "J0BRfB_WL_I",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q20402644",
    "description": {
     "en": "television channel",
@@ -847,7 +847,7 @@
    "youtubeChannelId": "UCFoe1tg8MuHjRzmqXtV816A",
    "youtubeVideoId": "LQx78cAMx9Y",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1723591",
    "description": {
     "en": "Turkish television channel",
