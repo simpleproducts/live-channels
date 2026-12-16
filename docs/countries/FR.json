@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "FR",
- "version": 2026121505,
+ "version": 2026121601,
  "defaultTiles": [
   "fr.france24",
   "fr.franceinfo",
@@ -915,9 +915,9 @@
    "youtubeChannelId": null,
    "youtubeVideoId": null,
    "embeddable": true,
-   "live": false,
+   "live": true,
    "dailymotionId": "x7z3zqa",
-   "dailymotionLive": false,
+   "dailymotionLive": true,
    "wikidata": "Q3269629",
    "description": {
     "fr": "chaîne de télévision locale française"

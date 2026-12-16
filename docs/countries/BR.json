@@ -1,15 +1,17 @@
 {
  "schema": 2,
  "code": "BR",
- "version": 2026121505,
+ "version": 2026121601,
  "defaultTiles": [
-  "br.jovempan",
   "br.recordnews",
+  "br.jovempan",
   "br.cnnbrasil",
+  "br.sbtnews",
+  "br.canalrural",
+  "br.metropoles",
+  "br.tv247",
   "br.tvthsbtvale",
-  "br.canalgov",
-  "br.gaucha",
-  "br.riotvcamara"
+  "br.canalgov"
  ],
  "channels": [
   {
@@ -50,7 +52,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCvdwhh_fDyWccR42-rReZLw",
-   "youtubeVideoId": "2Cx1-Ciz20A",
+   "youtubeVideoId": "6CKujlaTUZw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q61037218",
@@ -134,9 +136,9 @@
     "pt"
    ],
    "youtubeChannelId": "UC376n347Ob5Lwzq2WGzF1AA",
-   "youtubeVideoId": "2Ky9AdnW3qo",
+   "youtubeVideoId": "mSad6rGTuoE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q135520615",
    "description": {
     "en": "Brazilian television station",
@@ -157,9 +159,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCcmbSgSpK0dQhw3IBaBGo-g",
-   "youtubeVideoId": "IqKxzcXwMNw",
+   "youtubeVideoId": "VqvNETF6FZg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q9693797",
    "description": {
     "pt-BR": "emissora de televisão brasileira"
@@ -197,9 +199,9 @@
     "pt"
    ],
    "youtubeChannelId": "UC9mdw2mmn49ZuqGOpSri7Fw",
-   "youtubeVideoId": "5s-wGLWrGNI",
+   "youtubeVideoId": "LICCpc3Uf14",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q56350071",
    "description": {
     "en": "Brazilian news portal",
@@ -263,9 +265,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCRuy5PigeeBuecKnwqhM4yg",
-   "youtubeVideoId": "Xp7cWZSTJNE",
+   "youtubeVideoId": "f60hcRNuWrc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q9663951",
    "description": {
     "en": "digital newspaper",
@@ -1548,7 +1550,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCmkgkpuRbUGzwLSpnV2nevQ",
-   "youtubeVideoId": "gZVgVpIQio4",
+   "youtubeVideoId": "Uog8uqh95BM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q131721910",
@@ -1605,9 +1607,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCbiGwU0-W1XCDUrt3BTVrag",
-   "youtubeVideoId": "EyYbYM3d_qM",
+   "youtubeVideoId": "zpoCLPLeX7Y",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7385857",
    "description": {
     "en": "Brazilian news radio network",
@@ -1688,9 +1690,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCF453hXTROcm9CfCERYUjtQ",
-   "youtubeVideoId": "jILJw2E076o",
+   "youtubeVideoId": "_gi8nP800ss",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7385855",
    "description": {
     "en": "Brazilian radio network",
