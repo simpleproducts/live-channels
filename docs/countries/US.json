@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026121601,
+ "version": 2026121612,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
+  "us.livenow",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
   "us.realamerica39svoice",
   "us.cbsnews",
-  "us.nbcnews",
-  "us.livenow"
+  "us.nbcnews"
  ],
  "channels": [
   {
@@ -133,7 +133,7 @@
     "en"
    ],
    "youtubeChannelId": "UC8p1vwvWtl6T73JiExfWs1g",
-   "youtubeVideoId": "Zy8um6RRITs",
+   "youtubeVideoId": "5VnRL7d_SHM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q861764",
@@ -189,7 +189,7 @@
     "en"
    ],
    "youtubeChannelId": "UCeY0bbntWzzVIaj2z3QigXg",
-   "youtubeVideoId": "WIADwJfzc90",
+   "youtubeVideoId": "YW-ZH8IGBt8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2877626",
@@ -291,9 +291,9 @@
     "en"
    ],
    "youtubeChannelId": "UCTln5ss6h6L_xNfMeujfPbg",
-   "youtubeVideoId": "nyjF5xlOIzg",
+   "youtubeVideoId": "-mpBeYE1dNw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q16957649",
    "description": {
     "en": "United States news network",
@@ -491,9 +491,9 @@
     "en"
    ],
    "youtubeChannelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-   "youtubeVideoId": "6CDDg8Zk7Xk",
+   "youtubeVideoId": "7sT_nM-7n1c",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q40469",
    "description": {
     "en": "American not-for-profit news agency",
@@ -781,9 +781,9 @@
     "en"
    ],
    "youtubeChannelId": "UC8Ioh4atNDO5a0Vy2qFmauQ",
-   "youtubeVideoId": "_UpmGHhAT_U",
+   "youtubeVideoId": "imnw8Zxzx7Y",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1334450",
    "description": {
     "en": "television station",
@@ -1093,7 +1093,7 @@
    "youtubeChannelId": "UC588htN7jqso3D80OnGGrAw",
    "youtubeVideoId": "NsS_Kky5FDs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q103844322",
    "description": {
     "en": "American news website",
@@ -1427,7 +1427,7 @@
    "youtubeChannelId": "UCF8HUTbUwPKh2Q-KpGOCVGw",
    "youtubeVideoId": "bFItXwgOT5A",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1991,7 +1991,7 @@
    "youtubeChannelId": "UCP9Zo2a0-bS9oPd_8tl92rQ",
    "youtubeVideoId": "4QP21C-JZs0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6335464",
    "description": {
     "en": "PBS member station in San Diego",
@@ -2060,7 +2060,7 @@
    "youtubeChannelId": "UCKQECjul8nw1KW_JzfBTP1A",
    "youtubeVideoId": "t5Iije72yt0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6335827",
    "description": {
     "en": "NBC television affiliate in Houston, Texas",
@@ -2104,9 +2104,9 @@
     "en"
    ],
    "youtubeChannelId": "UCmZJz1J64RD7Ur7tI09s-FA",
-   "youtubeVideoId": "DhNwP132ltU",
+   "youtubeVideoId": "A8FXoK4NySw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6339150",
    "description": {
     "en": "NBC television affiliate in El Paso, Texas, United States",
@@ -2777,7 +2777,7 @@
    "youtubeChannelId": "UCBnLE14tUHTDyDc8Xij9rAg",
    "youtubeVideoId": "iMreY-_Ged4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q16842281",
    "description": {
     "en": "television series",
@@ -3365,7 +3365,7 @@
    "youtubeChannelId": "UC57YZqlPU8c3wQWLvncjzqQ",
    "youtubeVideoId": "T9K9EbvCcvg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7310975",
    "description": {
     "en": "Catholic talk radio network in the United States"
@@ -3444,7 +3444,7 @@
     "en"
    ],
    "youtubeChannelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-   "youtubeVideoId": "zY-ep8L9KGQ",
+   "youtubeVideoId": "1NnJYU17ulc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q23548",

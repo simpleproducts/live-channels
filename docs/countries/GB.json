@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026121601,
+ "version": 2026121612,
  "defaultTiles": [
   "gb.skynews",
   "gb.bbcnews",
   "gb.gbnews",
   "gb.talktv",
-  "gb.independent",
-  "gb.bbcnewsarabic",
-  "gb.alhiwartv",
-  "gb.timesradio",
-  "gb.babytvnurseryrhymescarto"
+  "gb.reuters",
+  "gb.telegraph",
+  "gb.guardian",
+  "gb.itvnews",
+  "gb.independent"
  ],
  "channels": [
   {
@@ -172,9 +172,9 @@
     "en"
    ],
    "youtubeChannelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-   "youtubeVideoId": "PbojP2b92wU",
+   "youtubeVideoId": "Bgme866Kzq4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q130879",
    "description": {
     "en": "international news agency",
@@ -298,9 +298,9 @@
     "en"
    ],
    "youtubeChannelId": "UCPgLNge0xqQHWM5B5EFH9Cg",
-   "youtubeVideoId": "oRO0N-8kczw",
+   "youtubeVideoId": "-xkWhK_8u9Q",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q192621",
    "description": {
     "en": "British daily broadsheet newspaper",
@@ -354,9 +354,9 @@
     "en"
    ],
    "youtubeChannelId": "UCIRYBXDze5krPDzAEOxFGVA",
-   "youtubeVideoId": "wvfgg8AEhFE",
+   "youtubeVideoId": "cqRapqMOXsI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5614018",
    "description": {
     "en": "British news website",
@@ -390,9 +390,9 @@
     "en"
    ],
    "youtubeChannelId": "UCFQgi22Ht00CpaOQLtvZx2A",
-   "youtubeVideoId": "-rXFGhRkweo",
+   "youtubeVideoId": "zEYGKrDMaMY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4189762",
    "description": {
     "en": "British broadcaster ITV's branded news programming",
@@ -428,7 +428,7 @@
     "en"
    ],
    "youtubeChannelId": "UCshwRhftzkiov5wKR7M_LsQ",
-   "youtubeVideoId": "90Xv5LsPHn8",
+   "youtubeVideoId": "ZF1V7nMWhPY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q11149",
@@ -484,9 +484,9 @@
     "en"
    ],
    "youtubeChannelId": "UC3EmxrWVl7K8xBH_UVIWY4Q",
-   "youtubeVideoId": "yUTcHo39k7g",
+   "youtubeVideoId": "8xgTcLlZPHU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -502,9 +502,9 @@
     "en"
    ],
    "youtubeChannelId": "UCIzXayRP7-P0ANpq-nD-h5g",
-   "youtubeVideoId": "K5tGPUGyPcs",
+   "youtubeVideoId": "CB9NVmvsNZA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q208875",
    "description": {
     "en": "British tabloid newspaper",
@@ -556,9 +556,9 @@
     "en"
    ],
    "youtubeChannelId": "UCz8omIXCPabFEgblrC_VIfA",
-   "youtubeVideoId": "ds8NrN1r3kw",
+   "youtubeVideoId": "qZVx59K37ws",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -574,9 +574,9 @@
     "ta"
    ],
    "youtubeChannelId": "UCZinho9wu3iAeRpUXvAMzBQ",
-   "youtubeVideoId": "amhaePaRLq8",
+   "youtubeVideoId": "HD8NPitnpFk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q12978896",
    "description": {
     "en": "London-based multimedia company",
@@ -662,9 +662,9 @@
     "en"
    ],
    "youtubeChannelId": "UCPFSLlkwCqpy23jwYDwAPrg",
-   "youtubeVideoId": "NGVvera0rMY",
+   "youtubeVideoId": "4I7_7mFqG1E",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3070672",
    "description": {
     "en": "newspaper covering the Manchester area of the United Kingdom",
@@ -721,9 +721,9 @@
     "en"
    ],
    "youtubeChannelId": "UCMasyWuE1P2AaEKw_FkGq9g",
-   "youtubeVideoId": "C3t17qU2Um4",
+   "youtubeVideoId": "zjYGHFqrGOg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q11010",
    "description": {
     "en": "supreme legislative body of the United Kingdom",
@@ -839,9 +839,9 @@
     "en"
    ],
    "youtubeChannelId": "UCb1Ti1WKPauPpXkYKVHNpsw",
-   "youtubeVideoId": "ywVzcxZzO5A",
+   "youtubeVideoId": "f7EYGSsNzMc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6457273",
    "description": {
     "en": "British talk radio station",

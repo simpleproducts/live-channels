@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2026121601,
+ "version": 2026121612,
  "defaultTiles": [
   "co.ntn24",
   "co.noticiascaracol",
   "co.noticiasrcn",
   "co.eltiempo",
   "co.canal1",
-  "co.noticiasuno",
-  "co.pulzo",
   "co.caracoltv",
-  "co.citytv"
+  "co.citytv",
+  "co.rcnradio",
+  "co.teleantioquianoticias"
  ],
  "channels": [
   {
@@ -82,7 +82,7 @@
     "es"
    ],
    "youtubeChannelId": "UCe5-b0fCK3eQCpwS6MT0aNw",
-   "youtubeVideoId": "HWfQe-VPXqQ",
+   "youtubeVideoId": "--WwVdJuIac",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1324658",
@@ -128,7 +128,7 @@
     "es"
    ],
    "youtubeChannelId": "UCFL53cSDsmpEinezLSleHBA",
-   "youtubeVideoId": "c6ImdS2doLw",
+   "youtubeVideoId": "ZkilCTABQGI",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -184,7 +184,7 @@
    "youtubeChannelId": "UC3NUgxBBl05tthfGBS6kPkA",
    "youtubeVideoId": "TiOP2wM3JYg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7063021",
    "description": {
     "en": "television series",
@@ -210,7 +210,7 @@
    "youtubeChannelId": "UCEOTRMgfd7uXZD6goFTQP6A",
    "youtubeVideoId": "vLR_edbQ87w",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q62129644",
    "description": {
     "es": "Pulzo es un medio de comunicación, fundado en 2014 por Luis Fernando Santos, Guillermo Franco y otros integrantes de InQlab, sociedad registrada en Panamá que pertenece al grupo Santo Domingo."
@@ -341,7 +341,7 @@
    "youtubeChannelId": "UCeSx6aU8UGIIHxGCQPbYY_A",
    "youtubeVideoId": "gR2nYbkQ2nU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5030992",
    "description": {
     "en": "Colombian channel television",
@@ -365,9 +365,9 @@
     "es"
    ],
    "youtubeChannelId": "UC6bwdK-GgRTE1C4Sc9Pe3kg",
-   "youtubeVideoId": "2Im_zR1HmHA",
+   "youtubeVideoId": "CYM_S97rYVU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -385,7 +385,7 @@
    "youtubeChannelId": "UCeq_SgWZDF8h-ujzwBXI5jQ",
    "youtubeVideoId": "1ULpgY1vfGE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6140409",
    "description": {
     "en": "Colombian television network",
@@ -435,7 +435,7 @@
    "youtubeChannelId": "UC_AZE6OOfsr7CxzPfkjnM9A",
    "youtubeVideoId": "V--YSw6XHSw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -477,7 +477,7 @@
    "youtubeChannelId": "UCoIrkYZ161GtRP9yl_F-YRA",
    "youtubeVideoId": "ZEt7mkOrNjc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6140430",
    "description": {
     "en": "Colombian public television channel",
@@ -501,7 +501,7 @@
    "youtubeChannelId": "UC8xfBVSEAryXew78mZbFZFg",
    "youtubeVideoId": "nO1thflWaFg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q8200525",
    "description": {
     "en": "radio station in Colombia",
@@ -524,7 +524,7 @@
     "es"
    ],
    "youtubeChannelId": "UCUYokk2dJxFZf7NgxTL-ROg",
-   "youtubeVideoId": "uaCFKZn0hyo",
+   "youtubeVideoId": "9F_jk3OFelc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4672090",
@@ -554,7 +554,7 @@
    "youtubeChannelId": "UCNAJlRrXYFi8jo889TbxPiw",
    "youtubeVideoId": "4jzHTZuheF0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4382447",
    "description": {
     "en": "radio network in Colombia",
@@ -581,7 +581,7 @@
     "es"
    ],
    "youtubeChannelId": "UC6GkkHjigCzoVgvtYg8UB9g",
-   "youtubeVideoId": "jnNNS0XCORA",
+   "youtubeVideoId": "mfNN5abGwQU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2840179",
@@ -649,9 +649,9 @@
     "es"
    ],
    "youtubeChannelId": "UCAq08FPNKlO0KQWJxugd2Ag",
-   "youtubeVideoId": "XpKgwChnU_E",
+   "youtubeVideoId": "QCKrVWJjZ8A",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -667,9 +667,9 @@
     "es"
    ],
    "youtubeChannelId": "UCFQhKIlC4_KtYmZYo2ZfQCQ",
-   "youtubeVideoId": "6GgeG6Va_9o",
+   "youtubeVideoId": "jhExFMZmnCU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -685,9 +685,9 @@
     "es"
    ],
    "youtubeChannelId": "UClAlbNsawVywJF99roh7qvA",
-   "youtubeVideoId": "Jo3cGqCL9KI",
+   "youtubeVideoId": "bx05urs7EtY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -703,9 +703,9 @@
     "es"
    ],
    "youtubeChannelId": "UCQvBn9c3suKF626FtUljQ-A",
-   "youtubeVideoId": "iTsHZ9O2MmQ",
+   "youtubeVideoId": "iAmSjIYP6LM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -723,7 +723,7 @@
    "youtubeChannelId": "UCiVHAfsq_UPsw8cm0sylDRw",
    "youtubeVideoId": "rpxv8J5GbE0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5964328",
    "description": {
     "en": "Colombian radio station",

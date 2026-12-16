@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "VN",
- "version": 2026121601,
+ "version": 2026121612,
  "defaultTiles": [
   "vn.antv",
-  "vn.baotienphongnews",
-  "vn.htvnews"
+  "vn.vtcnews",
+  "vn.baotienphongnews"
  ],
  "channels": [
   {
@@ -16,7 +16,7 @@
     "vi"
    ],
    "youtubeChannelId": "UCIg56SgvoZF8Qg0Jx_gh6Pg",
-   "youtubeVideoId": "n-zDykv943E",
+   "youtubeVideoId": "ekrkhztJ8Js",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -121,9 +121,9 @@
     "vi"
    ],
    "youtubeChannelId": "UC68VHcQS5x-WNFmf5cAFtgg",
-   "youtubeVideoId": "fDkD5_9y0fc",
+   "youtubeVideoId": "URdZ0sWab9A",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q108492472",
    "description": {},
    "wikipedia": {},
@@ -139,7 +139,7 @@
     "vi"
    ],
    "youtubeChannelId": "UCotkNLf_Y3jfbLWuSFUCSBQ",
-   "youtubeVideoId": "Twy0TrAVh-E",
+   "youtubeVideoId": "YU2sx3KejZM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7801032",
@@ -283,7 +283,7 @@
    "youtubeChannelId": "UCZYKmEA2iQOSbyKc6xj5Vfw",
    "youtubeVideoId": "24gW3eRUlMM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

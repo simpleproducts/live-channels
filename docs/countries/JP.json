@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "JP",
- "version": 2026121601,
+ "version": 2026121612,
  "defaultTiles": [
-  "jp.ann",
   "jp.fnn",
+  "jp.ann",
   "jp.tbs",
   "jp.ntvnews",
   "jp.weathernews",
-  "jp.kyodo",
   "jp.nhkworld",
   "jp.mbs",
-  "jp.satv"
+  "jp.satv",
+  "jp.ytv"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCGCZAYq5Xxojl_tSXcVJhiQ",
-   "youtubeVideoId": "Cc20AfZA6G8",
+   "youtubeVideoId": "ompAEs3liOQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q843772",
@@ -60,7 +60,7 @@
     "ja"
    ],
    "youtubeChannelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
-   "youtubeVideoId": "HwS2XNvYOYI",
+   "youtubeVideoId": "I0h1jkrwGgE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16143608",
@@ -87,7 +87,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCuTAXTexrhetbOe3zgskJBQ",
-   "youtubeVideoId": "rHVflFRDmUU",
+   "youtubeVideoId": "XAg8NSJuEVc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q11504671",
@@ -189,7 +189,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCNsidkYpIAQ4QaufptQBPHQ",
-   "youtubeVideoId": "PFXrXOpgpsA",
+   "youtubeVideoId": "OQWF1wSjVFU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q492412",
@@ -224,7 +224,7 @@
    "youtubeChannelId": "UCwJXtk_1CKlCrh7YJDP2uPw",
    "youtubeVideoId": "w9XSHLC6ZkM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q779730",
    "description": {
     "en": "news agency",
@@ -723,7 +723,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCzeRR8rMI8IkjqGx_MFlUjQ",
-   "youtubeVideoId": "M5BKgVBaIjg",
+   "youtubeVideoId": "Jppl8aSqgE0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q843432",
@@ -759,7 +759,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCF5te9Y8oBT7oVJNyQkhWWQ",
-   "youtubeVideoId": "uoL6iI_kdEo",
+   "youtubeVideoId": "9ORiO-O2MZs",
    "embeddable": true,
    "live": true,
    "wikidata": "Q843469",
@@ -971,7 +971,7 @@
    "youtubeChannelId": "UCtK2jtkcUh59o3RdfinlZ4Q",
    "youtubeVideoId": "Gh0x-9zR0Yw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q843448",
    "description": {
     "en": "radio station in Tokyo",

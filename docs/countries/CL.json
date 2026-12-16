@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "CL",
- "version": 2026121601,
+ "version": 2026121612,
  "defaultTiles": [
   "cl.24horas",
-  "cl.chvnoticias",
   "cl.t13",
   "cl.meganoticias",
-  "cl.cnnchile",
-  "cl.chilevision",
+  "cl.chvnoticias",
+  "cl.biobio",
   "cl.senado",
   "cl.cooperativa",
-  "cl.tvn"
+  "cl.tvn",
+  "cl.chilevision"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "es"
    ],
    "youtubeChannelId": "UCkccyEbqhhM3uKOI6Shm-4Q",
-   "youtubeVideoId": "6UeMJ7IDREw",
+   "youtubeVideoId": "sM5NHtZhzmY",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -67,7 +67,7 @@
     "es"
    ],
    "youtubeChannelId": "UCRsUoZYC1ULUspipMRnMhwg",
-   "youtubeVideoId": "pU-rTah9CeU",
+   "youtubeVideoId": "Z74d4V0OlQg",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -105,7 +105,7 @@
    "youtubeChannelId": "UCpOAcjJNAp0Y0fhznRrXIJQ",
    "youtubeVideoId": "NIyHjuLuoYE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2931771",
    "description": {
     "en": "Chilean television news channel",
@@ -137,9 +137,9 @@
     "es"
    ],
    "youtubeChannelId": "UCuvM3c8rmdApmk-g22shZ7w",
-   "youtubeVideoId": "1Fd6bzXsgxQ",
+   "youtubeVideoId": "sadKk45q7as",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6096198",
    "description": {
     "en": "Chilean radio station",
@@ -168,7 +168,7 @@
     "es"
    ],
    "youtubeChannelId": "UCaVaCaiG6qRzDiJDuEGKOhQ",
-   "youtubeVideoId": "AwWw4ssV9FA",
+   "youtubeVideoId": "o600ZskwYGg",
    "embeddable": true,
    "live": true,
    "wikidata": "Q597933",
@@ -224,7 +224,7 @@
     "es"
    ],
    "youtubeChannelId": "UC8EdTmyUaFIfZvVttJ9lgIA",
-   "youtubeVideoId": "WAcBsLSy5SY",
+   "youtubeVideoId": "ZWOObee4s-w",
    "embeddable": true,
    "live": true,
    "wikidata": "Q600815",
@@ -266,7 +266,7 @@
     "es"
    ],
    "youtubeChannelId": "UCEpId-jtRABuZyX6D2z6FZQ",
-   "youtubeVideoId": "guJ2OwuOtg4",
+   "youtubeVideoId": "eu9CwaMIw0A",
    "embeddable": true,
    "live": true,
    "wikidata": "Q597946",
@@ -320,7 +320,7 @@
     "es"
    ],
    "youtubeChannelId": "UCd4D3LfXC_9MY2zSv_3gMgw",
-   "youtubeVideoId": "GbVsKikogeg",
+   "youtubeVideoId": "fR6CA-sFyq0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q600805",
@@ -526,9 +526,9 @@
     "es"
    ],
    "youtubeChannelId": "UCczkrFICr0xEgDsk51zZojA",
-   "youtubeVideoId": "s36bQiy4SCg",
+   "youtubeVideoId": "UOSWokBmZ7s",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5653556",
    "description": {
     "en": "radio station in Chile",
@@ -553,9 +553,9 @@
     "es"
    ],
    "youtubeChannelId": "UCQcmb3lvx7hZCoOXvcCvgBg",
-   "youtubeVideoId": "WHwO4RvdkGQ",
+   "youtubeVideoId": "QMS_dBObIDA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -589,7 +589,7 @@
     "es"
    ],
    "youtubeChannelId": "UCBkkqRIsRTbio4W7MwAZiEw",
-   "youtubeVideoId": "PSmiqjD9oeA",
+   "youtubeVideoId": "FDx1xrpi1ng",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -607,9 +607,9 @@
     "es"
    ],
    "youtubeChannelId": "UCqRSHnlmSRcHEnr0TjmmKow",
-   "youtubeVideoId": "4hZX_Uu1lbM",
+   "youtubeVideoId": "i7Ww8o1XrcM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -643,9 +643,9 @@
     "es"
    ],
    "youtubeChannelId": "UCoWsL-wFoohh78hRo_eZARA",
-   "youtubeVideoId": "QlzhotZEfeo",
+   "youtubeVideoId": "UIOwgpNXO4Y",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -697,9 +697,9 @@
     "es"
    ],
    "youtubeChannelId": "UC2XAmdUgYy23fkg5nC6Spag",
-   "youtubeVideoId": "HI5inP1M4lI",
+   "youtubeVideoId": "D0f87g_9nBs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q17462578",
    "description": {
     "en": "radio station in Chile",
