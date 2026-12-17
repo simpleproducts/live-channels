@@ -1,10 +1,17 @@
 {
  "schema": 2,
  "code": "TH",
- "version": 2026121621,
+ "version": 2026121702,
  "defaultTiles": [
+  "th.thaipbs",
+  "th.thairath",
   "th.ch7news",
-  "th.tnn"
+  "th.ch3news",
+  "th.tnn",
+  "th.pptv",
+  "th.nation",
+  "th.workpoint",
+  "th.thaipbsnews"
  ],
  "channels": [
   {
@@ -15,9 +22,9 @@
     "th"
    ],
    "youtubeChannelId": "UC5TOFhyb_LxL2VG_Zenhpzw",
-   "youtubeVideoId": "W-gFliJYqIo",
+   "youtubeVideoId": "l26UCXLVJdI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2603792",
    "description": {
     "en": "Thai public service broadcaster",
@@ -47,9 +54,9 @@
     "th"
    ],
    "youtubeChannelId": "UCOFvLl4bKwCIZg0r4EBQLug",
-   "youtubeVideoId": "jJ0y5bjEFKU",
+   "youtubeVideoId": "A1YgS8S0DxE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -65,9 +72,9 @@
     "th"
    ],
    "youtubeChannelId": "UCrFDdD-EE05N7gjwZho2wqw",
-   "youtubeVideoId": "aFmKV7pjpBE",
+   "youtubeVideoId": "9_rFX1hjzKY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -83,9 +90,9 @@
     "th"
    ],
    "youtubeChannelId": "UCirZPTc9IoKM_DsA9aKbc4g",
-   "youtubeVideoId": "4F3lUpBAq3w",
+   "youtubeVideoId": "lMOd4X-m0Bo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -101,7 +108,7 @@
     "th"
    ],
    "youtubeChannelId": "UC2OtDM92rLjt4mm43ED1Q-w",
-   "youtubeVideoId": "gHSndZOT0so",
+   "youtubeVideoId": "wOopTVXC8sI",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -119,7 +126,7 @@
     "th"
    ],
    "youtubeChannelId": "UCqUBA96OsqMgSFvTwLXY9yw",
-   "youtubeVideoId": "hPZXd_5-bn0",
+   "youtubeVideoId": "WFDWtoU3iH8",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -137,9 +144,9 @@
     "th"
    ],
    "youtubeChannelId": "UC7FCQJFK1sfwD_uobB45Xng",
-   "youtubeVideoId": "e-KBfuZssOU",
+   "youtubeVideoId": "QbsXgxIes8E",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q16306127",
    "description": {
     "en": "Thai television station",
@@ -181,9 +188,9 @@
     "th"
    ],
    "youtubeChannelId": "UCIoFfVIOrRRbI-WVdDhTTwg",
-   "youtubeVideoId": "NGxrEA9XSxM",
+   "youtubeVideoId": "2yrFLts5L6Y",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -199,9 +206,9 @@
     "th"
    ],
    "youtubeChannelId": "UC3WyfUir0HD8sFI4AVAl6SQ",
-   "youtubeVideoId": "QU39fu1hwlI",
+   "youtubeVideoId": "aO89-Y6MZXg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -235,9 +242,9 @@
     "th"
    ],
    "youtubeChannelId": "UC3SaG2jCoWuI50eC41OJ53Q",
-   "youtubeVideoId": "ngZ6eH67E9U",
+   "youtubeVideoId": "1dqIJxNL4N8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -253,9 +260,9 @@
     "th"
    ],
    "youtubeChannelId": "UCk1v3FzlMu3r34LYgoHpH2w",
-   "youtubeVideoId": "SqcBQEhwstc",
+   "youtubeVideoId": "q0xrBnoahe4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -271,9 +278,9 @@
     "th"
    ],
    "youtubeChannelId": "UCQ2ABjf4gcrF0-zfDLQhWFQ",
-   "youtubeVideoId": "LdDhm_9T3rA",
+   "youtubeVideoId": "Uuw_Gu63uSM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -312,9 +319,9 @@
     "th"
    ],
    "youtubeChannelId": "UC59st8OON3dV50gHefqUlsg",
-   "youtubeVideoId": "2E89D54sWaw",
+   "youtubeVideoId": "RmkVUZUuwWc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1087488",
    "description": {
     "en": "Thai free-to-air television network",
@@ -409,9 +416,9 @@
     "th"
    ],
    "youtubeChannelId": "UCtBu8Wb2BUoduUXJS9Uss7Q",
-   "youtubeVideoId": "6ugMp4fal8c",
+   "youtubeVideoId": "BE0jKaWr1q0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q16307715",
    "description": {
     "en": "television channel in Thailand",
@@ -481,9 +488,9 @@
     "th"
    ],
    "youtubeChannelId": "UC6O1yfOqU2BCkpegGMish7A",
-   "youtubeVideoId": "Nr042gW4zxM",
+   "youtubeVideoId": "y_sAGZ8apIY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

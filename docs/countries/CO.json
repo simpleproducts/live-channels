@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2026121621,
+ "version": 2026121702,
  "defaultTiles": [
   "co.ntn24",
   "co.noticiascaracol",
   "co.noticiasrcn",
   "co.eltiempo",
+  "co.canal1",
+  "co.noticiasuno",
+  "co.pulzo",
   "co.caracoltv",
-  "co.citytv",
-  "co.rcnradio",
-  "co.bluradio",
-  "co.canaltro"
+  "co.citytv"
  ],
  "channels": [
   {
@@ -128,9 +128,9 @@
     "es"
    ],
    "youtubeChannelId": "UCFL53cSDsmpEinezLSleHBA",
-   "youtubeVideoId": "ZkilCTABQGI",
+   "youtubeVideoId": "O4kkfu87p3A",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -182,9 +182,9 @@
     "es"
    ],
    "youtubeChannelId": "UC3NUgxBBl05tthfGBS6kPkA",
-   "youtubeVideoId": "TiOP2wM3JYg",
+   "youtubeVideoId": "8Hg8T6KgGcg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7063021",
    "description": {
     "en": "television series",
@@ -208,9 +208,9 @@
     "es"
    ],
    "youtubeChannelId": "UCEOTRMgfd7uXZD6goFTQP6A",
-   "youtubeVideoId": "vLR_edbQ87w",
+   "youtubeVideoId": "Kc7mvbb70Ws",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q62129644",
    "description": {
     "es": "Pulzo es un medio de comunicación, fundado en 2014 por Luis Fernando Santos, Guillermo Franco y otros integrantes de InQlab, sociedad registrada en Panamá que pertenece al grupo Santo Domingo."
@@ -499,9 +499,9 @@
     "es"
    ],
    "youtubeChannelId": "UC8xfBVSEAryXew78mZbFZFg",
-   "youtubeVideoId": "nO1thflWaFg",
+   "youtubeVideoId": "GEETDddvRDw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q8200525",
    "description": {
     "en": "radio station in Colombia",
@@ -552,7 +552,7 @@
     "es"
    ],
    "youtubeChannelId": "UCNAJlRrXYFi8jo889TbxPiw",
-   "youtubeVideoId": "z3pbTMwVmRQ",
+   "youtubeVideoId": "nhbIhv0Ef5Q",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4382447",
@@ -581,7 +581,7 @@
     "es"
    ],
    "youtubeChannelId": "UC6GkkHjigCzoVgvtYg8UB9g",
-   "youtubeVideoId": "VP-lXbG6Nv0",
+   "youtubeVideoId": "msy7TXNO1Qw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2840179",
@@ -606,9 +606,9 @@
     "es"
    ],
    "youtubeChannelId": "UCb3zBdj2HbRQBR4-A4AQ91A",
-   "youtubeVideoId": "hOm4oI1irAo",
+   "youtubeVideoId": "dnhUrB8x9II",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5843056",
    "description": {
     "en": "public radio network in Columbia",
@@ -651,7 +651,7 @@
    "youtubeChannelId": "UCAq08FPNKlO0KQWJxugd2Ag",
    "youtubeVideoId": "hPdyGvgI-i8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -669,7 +669,7 @@
    "youtubeChannelId": "UCFQhKIlC4_KtYmZYo2ZfQCQ",
    "youtubeVideoId": "3PEh1TNxSjg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

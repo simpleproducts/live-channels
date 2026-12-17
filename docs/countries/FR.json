@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "FR",
- "version": 2026121621,
+ "version": 2026121702,
  "defaultTiles": [
   "fr.france24",
   "fr.franceinfo",
@@ -11,7 +11,7 @@
   "fr.euronews",
   "fr.france24es",
   "fr.france24ar",
-  "fr.franceinter"
+  "fr.rfi"
  ],
  "channels": [
   {
@@ -753,9 +753,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCafjyDNKyp3_gpiFgU42Slg",
-   "youtubeVideoId": "moQGkUg51yw",
+   "youtubeVideoId": "0SRAGU26wJw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2935872",
    "description": {
     "fr": "chaîne de télévision généraliste française"
@@ -1077,7 +1077,7 @@
     "fr"
    ],
    "youtubeChannelId": "UCm4fSpMpPIZ9z6KHoezLUAg",
-   "youtubeVideoId": "f7-UpAyk8rk",
+   "youtubeVideoId": "54CUZ52r88o",
    "embeddable": true,
    "live": true,
    "wikidata": "Q19912",
@@ -1249,7 +1249,7 @@
    "youtubeChannelId": "UCCXCqCR3s-McFHDGnl4ta_A",
    "youtubeVideoId": "d7Vs3NcsBps",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1961361",
    "description": {
     "en": "French radio station",

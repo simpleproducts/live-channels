@@ -1,15 +1,16 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026121621,
+ "version": 2026121702,
  "defaultTiles": [
   "pe.latina",
   "pe.pbo",
   "pe.rpp",
   "pe.willax",
-  "pe.tvperunoticias",
   "pe.atv",
-  "pe.congreso"
+  "pe.panamericana",
+  "pe.exitosa",
+  "pe.radionacional"
  ],
  "channels": [
   {
@@ -20,7 +21,7 @@
     "es"
    ],
    "youtubeChannelId": "UCgR0st4ZLABi-LQcWNu3wnQ",
-   "youtubeVideoId": "RJO72zpmPWc",
+   "youtubeVideoId": "1zNvIhmdiVg",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -73,7 +74,7 @@
     "es"
    ],
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
-   "youtubeVideoId": "h8dg8rjwWOY",
+   "youtubeVideoId": "pxinjW7mTjs",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3090686",
@@ -121,7 +122,7 @@
     "es"
    ],
    "youtubeChannelId": "UCort3mldTtMErPqprSlSfng",
-   "youtubeVideoId": "GxbTw-so73w",
+   "youtubeVideoId": "3Gf33snbcV0",
    "embeddable": true,
    "live": true,
    "dailymotionId": "xa63dow",
@@ -151,7 +152,7 @@
    "youtubeChannelId": "UCkZCoc42IipR1ucqJmIehsA",
    "youtubeVideoId": "Opx0OSZkGpw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q17630941",
    "description": {
     "en": "Peruvian news television channel",
@@ -173,7 +174,7 @@
     "es"
    ],
    "youtubeChannelId": "UCYG5uXS3xdsoaXIxum1pAEw",
-   "youtubeVideoId": "VFrueS8kpwM",
+   "youtubeVideoId": "oEvqakWFUls",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -330,9 +331,9 @@
     "es"
    ],
    "youtubeChannelId": "UCOyD-kV3zB8Cm4LI4qtd9tA",
-   "youtubeVideoId": "-jocC_8x2nE",
+   "youtubeVideoId": "i0vbFMl0NR4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "dailymotionId": "xa50i1c",
    "dailymotionLive": true,
    "wikidata": "Q586523",
@@ -429,7 +430,7 @@
    "youtubeChannelId": "UC9HLcODpEZuBRLSKXZx5igw",
    "youtubeVideoId": "o9BXzUJLRhE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1357543",
    "description": {
     "en": "unicameral body that has assumed legislative power in Peru from 1995 to 2026",
@@ -469,9 +470,9 @@
     "es"
    ],
    "youtubeChannelId": "UCxgO_rak_BKZP8VNVmYqbWg",
-   "youtubeVideoId": "rxGLt_ji0e0",
+   "youtubeVideoId": "4kLPFAO2lhI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q24035627",
    "description": {
     "en": "Peruvian radio station",
@@ -493,9 +494,9 @@
     "es"
    ],
    "youtubeChannelId": "UCVW7J-lF26d3G3X8i2zmKow",
-   "youtubeVideoId": "SZxQC8I3yUw",
+   "youtubeVideoId": "xjW7y3YQp4Q",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6096493",
    "description": {
     "en": "radio station",
