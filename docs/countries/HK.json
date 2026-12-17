@@ -1,10 +1,9 @@
 {
  "schema": 2,
  "code": "HK",
- "version": 2026121716,
+ "version": 2026121721,
  "defaultTiles": [
-  "hk.phoenixtv",
-  "hk.southchinamorningpost"
+  "hk.phoenixtv"
  ],
  "channels": [
   {
@@ -123,7 +122,7 @@
    "youtubeChannelId": "UC4SUWizzKc1tptprBkWjX2Q",
    "youtubeVideoId": "SPoUclBR9nw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1198574",
    "description": {
     "en": "Hong Kong newspaper",

@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026121716,
+ "version": 2026121721,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
+  "us.newsmax",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
   "us.realamerica39svoice",
   "us.cbsnews",
-  "us.nbcnews",
-  "us.livenow"
+  "us.nbcnews"
  ],
  "channels": [
   {
@@ -261,7 +261,7 @@
     "en"
    ],
    "youtubeChannelId": "UCx6h-dWzJ5NpAlja1YsApdg",
-   "youtubeVideoId": "ku-PfcA_DuU",
+   "youtubeVideoId": "nHHZxkhB8gA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q18353130",
@@ -473,7 +473,7 @@
     "en"
    ],
    "youtubeChannelId": "UCCjG8NtOig0USdrT5D1FpxQ",
-   "youtubeVideoId": "VK8xgZzrqBA",
+   "youtubeVideoId": "HTlp8Q_ZLfA",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -493,7 +493,7 @@
    "youtubeChannelId": "UC52X5wxOL_s5yw0dQk7NtgA",
    "youtubeVideoId": "BlWCplL7YTQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q40469",
    "description": {
     "en": "American not-for-profit news agency",
@@ -605,7 +605,7 @@
    "youtubeChannelId": "UCaXkIU1QidjPwiAYu6GcHjg",
    "youtubeVideoId": "yZDue6BvxgM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q13973",
    "description": {
     "en": "American television news channel",
@@ -661,7 +661,7 @@
    "youtubeChannelId": "UCPWXiRWZ29zrxPFIQT7eHSA",
    "youtubeVideoId": "KSarX6ihfFE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7739683",
    "description": {
     "en": "newspaper in Washington, D.C.",
@@ -709,7 +709,7 @@
    "youtubeChannelId": "UCP6HGa63sBC7-KHtkme-p-g",
    "youtubeVideoId": "VA5WYmZqfEw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q39681",
    "description": {
     "en": "American national daily newspaper",
@@ -763,7 +763,7 @@
     "en"
    ],
    "youtubeChannelId": "UCg40OxZ1GYh3u3jBntB6DLg",
-   "youtubeVideoId": "MATR64I2doc",
+   "youtubeVideoId": "XnIylGpLI-Q",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -781,7 +781,7 @@
     "en"
    ],
    "youtubeChannelId": "UC8Ioh4atNDO5a0Vy2qFmauQ",
-   "youtubeVideoId": "DOJtPVeIZGc",
+   "youtubeVideoId": "_tAH6CWwTXI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1334450",
@@ -845,9 +845,9 @@
     "es"
    ],
    "youtubeChannelId": "UCT6G68lD2FQvHwIJ5FEZgcg",
-   "youtubeVideoId": "ycGzvNMgZCY",
+   "youtubeVideoId": "BKnC1ATlYgM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1621355",
    "description": {
     "en": "international broadcaster based in Miami, Florida, financed by the federal government of the United States through the U.S. Agency for Global Media",
@@ -965,7 +965,7 @@
    "youtubeChannelId": "UCrvhNP_lWuPIP6QZzJmM-bw",
    "youtubeVideoId": "h5xqmARQqd4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q211374",
    "description": {
     "en": "daily tabloid newspaper (1801-)",
@@ -1019,7 +1019,7 @@
    "youtubeChannelId": "UC8BxSGcBKriJvoeyKOnJ6tA",
    "youtubeVideoId": "nq7SZsVDx34",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q255700",
    "description": {
     "en": "American newspaper",
@@ -1144,7 +1144,7 @@
    "youtubeChannelId": "UCNbIDJNNgaRrXOD7VllIMRQ",
    "youtubeVideoId": "80L1cv1JJcc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q17107494",
    "description": {
     "en": "American television news channel",
@@ -1307,7 +1307,7 @@
    "youtubeChannelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
    "youtubeVideoId": "8rfPOTqJ6A4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1325,7 +1325,7 @@
    "youtubeChannelId": "UCCXoCcu9Rp7NPbTzIvogpZg",
    "youtubeVideoId": "pyxTDH_S260",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3735740",
    "description": {
     "en": "American business channel",
@@ -1612,7 +1612,7 @@
    "youtubeChannelId": "UCx_SjDi4CS5ALkWCS9ffldQ",
    "youtubeVideoId": "uv5A1QuWwic",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3564675",
    "description": {
     "en": "PBS member television station in Boston",
@@ -1718,9 +1718,9 @@
     "en"
    ],
    "youtubeChannelId": "UC8Tm7Xuz8QekHzjsDxgFNnw",
-   "youtubeVideoId": "6BCECseFo1o",
+   "youtubeVideoId": "fMX1X1Gy1w8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3564700",
    "description": {
     "en": "ABC television affiliate in Milwaukee",
@@ -2175,7 +2175,7 @@
    "youtubeChannelId": "UCu0Gn50PSjozOgwgPVTBB4A",
    "youtubeVideoId": "b6hWKrzdvr4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7952401",
    "description": {
     "en": "ABC television affiliate in Asheville, North Carolina, United States",
@@ -2289,9 +2289,9 @@
     "en"
    ],
    "youtubeChannelId": "UCaFgN6V43Xo1pRjQ4PjlSqw",
-   "youtubeVideoId": "wH_RvZ8q-rU",
+   "youtubeVideoId": "DVAFzOcUefA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7955753",
    "description": {
     "en": "NBC affiliate in Roanoke, Virginia",
@@ -2509,7 +2509,7 @@
    "youtubeChannelId": "UCIC6B4ULFCqa8bXKVc1sjYA",
    "youtubeVideoId": "9WOyzVlxblg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7955942",
    "description": {
     "en": "NBC television affiliate in Syracuse, New York, United States"
@@ -2601,7 +2601,7 @@
    "youtubeChannelId": "UC0ZsHHC_frpcqneDpMiteCQ",
    "youtubeVideoId": "oRQIK_5vqPA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7957644",
    "description": {
     "en": "NBC television affiliate in Winston-Salem, North Carolina, United States"
@@ -3228,9 +3228,9 @@
     "en"
    ],
    "youtubeChannelId": "UC1_JSuk0BSA_FWzSvMsezGg",
-   "youtubeVideoId": "UDCCKvHIdDg",
+   "youtubeVideoId": "Wy5G56t2Pno",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q826862",
    "description": {
     "en": "television station",
@@ -3363,9 +3363,9 @@
     "en"
    ],
    "youtubeChannelId": "UC57YZqlPU8c3wQWLvncjzqQ",
-   "youtubeVideoId": "T9K9EbvCcvg",
+   "youtubeVideoId": "yVRT5UBPYbI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7310975",
    "description": {
     "en": "Catholic talk radio network in the United States"

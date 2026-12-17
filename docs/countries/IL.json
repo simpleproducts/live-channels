@@ -1,14 +1,13 @@
 {
  "schema": 2,
  "code": "IL",
- "version": 2026121716,
+ "version": 2026121721,
  "defaultTiles": [
-  "il.i24he",
   "il.c14",
+  "il.i24he",
+  "il.israelhayom",
   "il.i24fr",
-  "il.i24en",
-  "il.i24ar",
-  "il.9"
+  "il.hidabroot"
  ],
  "channels": [
   {
@@ -21,7 +20,7 @@
    "youtubeChannelId": "UCvHDpsWKADrDia0c99X37vg",
    "youtubeVideoId": "CoMu1qfxIXY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q13612085",
    "description": {
     "en": "International television news channel",
@@ -105,7 +104,7 @@
    "youtubeChannelId": "UC4LYR3v6kOIgEjrVARODP3w",
    "youtubeVideoId": "ZS_eXJuVlF8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q13612085",
    "description": {
     "en": "International television news channel",
@@ -199,7 +198,7 @@
    "youtubeChannelId": "UCixtbfonx_QIjS1DB96zcFg",
    "youtubeVideoId": "2Co5JPA6NWA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2910200",
    "description": {
     "en": "Russian-speaking Israeli television channel",
@@ -226,9 +225,9 @@
     "he"
    ],
    "youtubeChannelId": "UCYNmQ9W-0CYoW8a4thzxB0g",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "wkHYZUlVYsE",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q1632726",
    "description": {
     "en": "Israeli daily newspaper",
@@ -363,9 +362,9 @@
     "he"
    ],
    "youtubeChannelId": "UCzqiIOm_TUH0lG3pwlbMkyA",
-   "youtubeVideoId": "lC2tV6mNcho",
+   "youtubeVideoId": "GM_WGJSLwgc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6691090",
    "description": {
     "en": "Jewish organization"

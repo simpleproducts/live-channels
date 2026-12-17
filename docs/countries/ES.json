@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "ES",
- "version": 2026121716,
+ "version": 2026121721,
  "defaultTiles": [
   "es.rtve24h",
   "es.euronewses",
   "es.libertaddigital",
-  "es.elpais",
+  "es.eltorotv",
+  "es.canalred",
   "es.3cat324",
   "es.canalsur",
   "es.eitb",
-  "es.rtvcanarias",
-  "es.laseptima"
+  "es.rtvcanarias"
  ],
  "channels": [
   {
@@ -101,7 +101,7 @@
    "youtubeChannelId": "UCnsvJeZO4RigQ898WdDNoBw",
    "youtubeVideoId": "bNEweSmhF_I",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q50009",
    "description": {
     "en": "Spanish newspaper",
@@ -326,9 +326,9 @@
     "es"
    ],
    "youtubeChannelId": "UC2T6NU6-JLWzAzaGdqvNyzA",
-   "youtubeVideoId": "UaOteZEWAqE",
+   "youtubeVideoId": "fhq0wMlKnEA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3064786",
    "description": {
     "en": "Spanish television network",
@@ -452,9 +452,9 @@
     "es"
    ],
    "youtubeChannelId": "UC3PhLH0Rj2e_-0hNvwTLxGA",
-   "youtubeVideoId": "aZkY_0d5EGQ",
+   "youtubeVideoId": "aCluqg2BuZs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q119628658",
    "description": {
     "en": "television channel",
@@ -480,7 +480,7 @@
    "youtubeChannelId": "UCX_GBaJP8CtYdI8-lH2VrJA",
    "youtubeVideoId": "QkHtSzd0Wdo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q21834504",
    "description": {
     "en": "Private Spanish Entertainment Television Network",
@@ -575,7 +575,7 @@
     "es"
    ],
    "youtubeChannelId": "UC06jp6UgU3rzTNpuBk0OebQ",
-   "youtubeVideoId": "hjMiiJfEa8A",
+   "youtubeVideoId": "BBxf2dcyMy0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q28918202",
@@ -965,9 +965,9 @@
     "es"
    ],
    "youtubeChannelId": "UCXISYK3xagaK5DHnhQ4X0hw",
-   "youtubeVideoId": "CFBQ7cbOjjo",
+   "youtubeVideoId": "Hyr9dzHVt20",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q719880",
    "description": {
     "en": "Spanish sports newspaper",
@@ -1015,7 +1015,7 @@
     "es"
    ],
    "youtubeChannelId": "UCQ2Fej5pr1ipVeBWTX8Sc_Q",
-   "youtubeVideoId": "WlMLlW4KIVw",
+   "youtubeVideoId": "XB5g-63sIfk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1025113",
@@ -1060,9 +1060,9 @@
     "es"
    ],
    "youtubeChannelId": "UCPd-Lf5gQkAJD5XdTmT_GGA",
-   "youtubeVideoId": "t1YLKxe6ld8",
+   "youtubeVideoId": "qmFl2haUg4Y",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2748448",
    "description": {
     "en": "Spanish radio station",
@@ -1126,9 +1126,9 @@
     "es"
    ],
    "youtubeChannelId": "UC1IYhBFQbBWIxirTRbcfIUw",
-   "youtubeVideoId": "CsTs-Ux3Fhc",
+   "youtubeVideoId": "EG_tJK0NPsY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3390195",
    "description": {
     "en": "network of private radio stations",

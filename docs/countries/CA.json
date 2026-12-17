@@ -1,12 +1,10 @@
 {
  "schema": 2,
  "code": "CA",
- "version": 2026121716,
+ "version": 2026121721,
  "defaultTiles": [
   "ca.theweathernetwork",
-  "ca.cbcnews",
-  "ca.lovenature",
-  "ca.cpac"
+  "ca.lovenature"
  ],
  "channels": [
   {
@@ -20,7 +18,7 @@
    "youtubeChannelId": "UCuFFtHWoLl5fauMMD5Ww2jA",
    "youtubeVideoId": "MM1bJ_LEAMg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2931014",
    "description": {
     "en": "news division of the Canadian broadcast network CBC",
@@ -373,7 +371,7 @@
    "youtubeChannelId": "UCFZSV_So_OaXgXVzgu58tJQ",
    "youtubeVideoId": "Q_jCmQBTQzo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2931869",
    "description": {
     "en": "Canadian parliamentary broadcaster",

@@ -1,17 +1,13 @@
 {
  "schema": 2,
  "code": "BD",
- "version": 2026121716,
+ "version": 2026121721,
  "defaultTiles": [
-  "bd.atnnews",
   "bd.independenttelevision",
   "bd.jamunatv",
   "bd.ekhontv",
   "bd.ntvnews",
-  "bd.somoytv",
-  "bd.prothomalo",
-  "bd.tsports",
-  "bd.944jagofm"
+  "bd.somoytv"
  ],
  "channels": [
   {
@@ -50,7 +46,7 @@
    "youtubeChannelId": "UC9Rgo0CrNyd7OWliLekqqGA",
    "youtubeVideoId": "mDMiipDq_4U",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4654772",
    "description": {
     "en": "Bangladeshi television channel",
@@ -327,7 +323,7 @@
    "youtubeChannelId": "UCeG7m5-AJ4I0H4EIleIty4Q",
    "youtubeVideoId": "ycmSAVBGjzw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2156338",
    "description": {
     "en": "Bangladeshi daily newspaper",
@@ -543,7 +539,7 @@
    "youtubeChannelId": "UC2t9imwIR7xlDfma3CmRKJQ",
    "youtubeVideoId": "4dxRNBHU788",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q102037696",
    "description": {
     "en": "Bangladesh's first sports channel"
@@ -565,7 +561,7 @@
    "youtubeChannelId": "UCUyT1ZfnUldi1GK2uN27Qew",
    "youtubeVideoId": "PWnsAZl3yyw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q63153130",
    "description": {
     "en": "radio station in Dhaka"

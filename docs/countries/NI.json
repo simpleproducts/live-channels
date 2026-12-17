@@ -1,9 +1,10 @@
 {
  "schema": 2,
  "code": "NI",
- "version": 2026121716,
+ "version": 2026121721,
  "defaultTiles": [
-  "ni.vivanicaragua13"
+  "ni.confidencialnicaragua",
+  "ni.laprensanicaragua"
  ],
  "channels": [
   {
@@ -114,7 +115,7 @@
    "youtubeChannelId": "UCAWB76NUxj1OWEE_yaOfBLg",
    "youtubeVideoId": "7u1NjXMTNhg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2935877",
    "description": {
     "en": "television channel",
