@@ -281,8 +281,9 @@ def validate(sources):
             if ch.get("wikidata") is not None and not re.match(r"^Q\d+$", ch["wikidata"]):
                 errors.append("%s: wikidata must look like Q123" % where)
             for lang in ch.get("languages", []):
-                if not re.match(r"^[a-z]{2}$", lang):
-                    errors.append("%s: languages must be ISO 639-1 codes" % where)
+                # ISO 639-1, or ISO 639-3 for a language with no two-letter code (Luo: "luo")
+                if not re.match(r"^[a-z]{2,3}$", lang):
+                    errors.append("%s: languages must be ISO 639-1 (or 639-3) codes" % where)
         dm_only = {ch.get("id") for ch in src.get("channels", []) if dailymotion_only(ch)}
         for t in src.get("defaultTiles", []):
             if t not in local:

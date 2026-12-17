@@ -147,7 +147,7 @@ One channel per line keeps diffs readable. The scripts rewrite the files in this
 | field | required | notes |
 |---|---|---|
 | `code` | yes | ISO 3166-1 alpha-2, uppercase, same as the file name |
-| `languages` | no | country default languages (ISO 639-1); default `["en"]` |
+| `languages` | no | country default languages (ISO 639-1, or 639-3 when a language has none, e.g. `luo`); default `["en"]` |
 | `defaultTiles` | no | preference order for the published defaultTiles (only live channels are used) |
 | `id` | yes | `[A-Za-z0-9_-]+`, unique within the country; published as `<cc>.<id>` |
 | `name` | yes | display name |
