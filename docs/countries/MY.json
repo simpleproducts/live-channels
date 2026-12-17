@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "code": "MY",
- "version": 2026121709,
+ "version": 2026121712,
  "defaultTiles": [
   "my.awani",
   "my.beritartm",
-  "my.suriamalaysia",
-  "my.aifm"
+  "my.buletintv3",
+  "my.suriamalaysia"
  ],
  "channels": [
   {
@@ -81,9 +81,9 @@
     "ms"
    ],
    "youtubeChannelId": "UC2p8wkJVSjsMsRv0MjTikgA",
-   "youtubeVideoId": "Cr_RJ_Ke808",
+   "youtubeVideoId": "XP1mkiHA1pw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1087303",
    "description": {
     "en": "Malaysian private television station",
@@ -313,7 +313,7 @@
    "youtubeChannelId": "UCywk3jQt1NzS4iSdyCYa45g",
    "youtubeVideoId": "t--lfRL8v_Y",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1705610",
    "description": {
     "en": "Malaysian radio station",

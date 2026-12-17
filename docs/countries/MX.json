@@ -1,16 +1,17 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026121709,
+ "version": 2026121712,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
   "mx.adnnoticias",
+  "mx.nmas",
+  "mx.imagennoticias",
   "mx.multimedios",
   "mx.canalonce",
-  "mx.wradio",
   "mx.distritocomedia",
-  "mx.imagenradio"
+  "mx.imagentv"
  ],
  "channels": [
   {
@@ -39,9 +40,9 @@
     "es"
    ],
    "youtubeChannelId": "UCUsm-fannqOY02PNN67C0KA",
-   "youtubeVideoId": "0vP12gDoqlo",
+   "youtubeVideoId": "LW74srRyJzA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -57,9 +58,9 @@
     "es"
    ],
    "youtubeChannelId": "UCcHtke0raf8vNYLM1Hbq3Jw",
-   "youtubeVideoId": "UvDQ56euFeU",
+   "youtubeVideoId": "bBWwCK4MIhg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -377,9 +378,9 @@
     "es"
    ],
    "youtubeChannelId": "UCl5JKSQsl-_WSU1rz7_BCJA",
-   "youtubeVideoId": "pBkUvcfK2KU",
+   "youtubeVideoId": "0HbcRxZhl1o",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "dailymotionId": "x96n7we",
    "dailymotionLive": false,
    "wikidata": "Q27031787",
@@ -619,9 +620,9 @@
     "es"
    ],
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
-   "youtubeVideoId": "Ojn5MMtrBLs",
+   "youtubeVideoId": "WWKGWGzGnJE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q20847624",
    "description": {
     "en": "Mexican news/talk radio network",
@@ -646,7 +647,7 @@
    "youtubeChannelId": "UCvBOzeIHYAxyucUBGxGlYWw",
    "youtubeVideoId": "w_XxPkv5iX8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -698,9 +699,9 @@
     "es"
    ],
    "youtubeChannelId": "UC2Rzh4jFfYnk2VkUSDwCpyA",
-   "youtubeVideoId": "iZ12pJsmwnU",
+   "youtubeVideoId": "f-z8axOcJ0M",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

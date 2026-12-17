@@ -1,12 +1,14 @@
 {
  "schema": 2,
  "code": "BD",
- "version": 2026121709,
+ "version": 2026121712,
  "defaultTiles": [
   "bd.atnnews",
   "bd.independenttelevision",
   "bd.jamunatv",
   "bd.ekhontv",
+  "bd.banglavisionnews",
+  "bd.somoytv",
   "bd.tsports"
  ],
  "channels": [
@@ -18,9 +20,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCA4y9g_GRdNrZLH_u5LLSdw",
-   "youtubeVideoId": "G94fXsv7vZI",
+   "youtubeVideoId": "1dPKtTllmuk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3346898",
    "description": {
     "en": "Bangladeshi TV channel",
@@ -243,9 +245,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCxHoBXkY88Tb8z1Ssj6CWsQ",
-   "youtubeVideoId": "c4C7SsB_15g",
+   "youtubeVideoId": "Gd66yq0Qy8Q",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q26327",
    "description": {
     "en": "Bangladeshi television channel",
@@ -537,7 +539,7 @@
     "bn"
    ],
    "youtubeChannelId": "UC2t9imwIR7xlDfma3CmRKJQ",
-   "youtubeVideoId": "95duvI-WzSg",
+   "youtubeVideoId": "CgkbmgVlrWU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q102037696",

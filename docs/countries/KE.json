@@ -1,12 +1,11 @@
 {
  "schema": 2,
  "code": "KE",
- "version": 2026121709,
+ "version": 2026121712,
  "defaultTiles": [
   "ke.ntv",
   "ke.ktn",
   "ke.k24",
-  "ke.kbc",
   "ke.radiocitizen"
  ],
  "channels": [
@@ -116,7 +115,7 @@
    "youtubeChannelId": "UCypNjM5hP1qcUqQZe57jNfg",
    "youtubeVideoId": "yr3Kloi9vQw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6392548",
    "description": {
     "en": "state-run media organisation of Kenya",
@@ -185,8 +184,7 @@
    "name": "Ramogi TV",
    "category": "regional",
    "languages": [
-    "en",
-    "sw"
+    "luo"
    ],
    "youtubeChannelId": "UCE0YXdRyT9WC96KZfn7C9mQ",
    "youtubeVideoId": "EB7wZrj03qA",

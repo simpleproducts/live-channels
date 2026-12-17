@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "HK",
- "version": 2026121709,
+ "version": 2026121712,
  "defaultTiles": [
   "hk.phoenixtv",
-  "hk.passiontimeshk"
+  "hk.nownews"
  ],
  "channels": [
   {
@@ -69,9 +69,9 @@
     "zh"
    ],
    "youtubeChannelId": "UCg8EwsqYmiw7G267xxPyXsg",
-   "youtubeVideoId": "tkhKcRqNnhY",
+   "youtubeVideoId": "s8PxgmK_C_c",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q10883984",
    "description": {
     "en": "news website based in Taiwan",
@@ -98,7 +98,7 @@
    "youtubeChannelId": "UCoAf_IAZKhnUb0AajE5VSyA",
    "youtubeVideoId": "cP7lvgU-oLA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q15904208",
    "description": {
     "en": "Hong Kong news company",

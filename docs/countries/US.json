@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026121709,
+ "version": 2026121712,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
-  "us.livenow",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
   "us.realamerica39svoice",
   "us.cbsnews",
-  "us.nbcnews"
+  "us.nbcnews",
+  "us.livenow"
  ],
  "channels": [
   {
@@ -133,7 +133,7 @@
     "en"
    ],
    "youtubeChannelId": "UC8p1vwvWtl6T73JiExfWs1g",
-   "youtubeVideoId": "1KzQwKAYbU8",
+   "youtubeVideoId": "45sC9z0v4jE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q861764",
@@ -189,7 +189,7 @@
     "en"
    ],
    "youtubeChannelId": "UCeY0bbntWzzVIaj2z3QigXg",
-   "youtubeVideoId": "Mfm4BU605KA",
+   "youtubeVideoId": "xjkCRAqEJ0Y",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2877626",
@@ -239,7 +239,7 @@
     "en"
    ],
    "youtubeChannelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
-   "youtubeVideoId": "erhqQ_V8v60",
+   "youtubeVideoId": "f4e2wuqiOU8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q121917610",
@@ -291,9 +291,9 @@
     "en"
    ],
    "youtubeChannelId": "UCTln5ss6h6L_xNfMeujfPbg",
-   "youtubeVideoId": "-mpBeYE1dNw",
+   "youtubeVideoId": "WXdTcs1Rjlc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q16957649",
    "description": {
     "en": "United States news network",
@@ -781,9 +781,9 @@
     "en"
    ],
    "youtubeChannelId": "UC8Ioh4atNDO5a0Vy2qFmauQ",
-   "youtubeVideoId": "RYxNJSX5NGc",
+   "youtubeVideoId": "tL8C8kN11o4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1334450",
    "description": {
     "en": "television station",
@@ -1427,7 +1427,7 @@
    "youtubeChannelId": "UCF8HUTbUwPKh2Q-KpGOCVGw",
    "youtubeVideoId": "_P_44E8vfeA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

@@ -1,13 +1,17 @@
 {
  "schema": 2,
  "code": "TH",
- "version": 2026121709,
+ "version": 2026121712,
  "defaultTiles": [
+  "th.thaipbs",
   "th.thairath",
-  "th.ch7news",
-  "th.ch3news",
+  "th.tnn",
   "th.pptv",
-  "th.workpoint"
+  "th.amarin",
+  "th.nation",
+  "th.topnews",
+  "th.8thaich8",
+  "th.gmm25thailand"
  ],
  "channels": [
   {
@@ -18,9 +22,9 @@
     "th"
    ],
    "youtubeChannelId": "UC5TOFhyb_LxL2VG_Zenhpzw",
-   "youtubeVideoId": "l26UCXLVJdI",
+   "youtubeVideoId": "bolKUc27Wx4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2603792",
    "description": {
     "en": "Thai public service broadcaster",
@@ -68,7 +72,7 @@
     "th"
    ],
    "youtubeChannelId": "UCrFDdD-EE05N7gjwZho2wqw",
-   "youtubeVideoId": "wLd2kQwfO8o",
+   "youtubeVideoId": "6tyPPS80ra4",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -88,7 +92,7 @@
    "youtubeChannelId": "UCirZPTc9IoKM_DsA9aKbc4g",
    "youtubeVideoId": "yTN4cQHSMEI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -106,7 +110,7 @@
    "youtubeChannelId": "UC2OtDM92rLjt4mm43ED1Q-w",
    "youtubeVideoId": "9r9CTawrRKk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -122,9 +126,9 @@
     "th"
    ],
    "youtubeChannelId": "UCqUBA96OsqMgSFvTwLXY9yw",
-   "youtubeVideoId": "WFDWtoU3iH8",
+   "youtubeVideoId": "J1aAAnpOUrM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -140,7 +144,7 @@
     "th"
    ],
    "youtubeChannelId": "UC7FCQJFK1sfwD_uobB45Xng",
-   "youtubeVideoId": "OyNQ5FPE8IE",
+   "youtubeVideoId": "_tuuVlCiQRc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16306127",
@@ -166,9 +170,9 @@
     "th"
    ],
    "youtubeChannelId": "UCzMoibQRslh_1bTuW0YXc6A",
-   "youtubeVideoId": "BV7dNvD9cNQ",
+   "youtubeVideoId": "oa6iNU_HN4k",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -184,9 +188,9 @@
     "th"
    ],
    "youtubeChannelId": "UCIoFfVIOrRRbI-WVdDhTTwg",
-   "youtubeVideoId": "2yrFLts5L6Y",
+   "youtubeVideoId": "pDXMSXZK5Rs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -204,7 +208,7 @@
    "youtubeChannelId": "UC3WyfUir0HD8sFI4AVAl6SQ",
    "youtubeVideoId": "jiVkRaN2fwI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -220,9 +224,9 @@
     "th"
    ],
    "youtubeChannelId": "UCeF5sxjXSdWq80n3RA9gBpw",
-   "youtubeVideoId": "--UCq4NO6k4",
+   "youtubeVideoId": "SpEIQa69MCQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -412,9 +416,9 @@
     "th"
    ],
    "youtubeChannelId": "UCtBu8Wb2BUoduUXJS9Uss7Q",
-   "youtubeVideoId": "BE0jKaWr1q0",
+   "youtubeVideoId": "UJC03crofk4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q16307715",
    "description": {
     "en": "television channel in Thailand",
@@ -439,9 +443,9 @@
     "th"
    ],
    "youtubeChannelId": "UCTP5z0kFg6-nPcZ79gTC67Q",
-   "youtubeVideoId": "h43NnnwfvP4",
+   "youtubeVideoId": "gZb9speRUmA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q20574161",
    "description": {
     "en": "Thai Television Channel managed by GMM Channel Co., Ltd.",

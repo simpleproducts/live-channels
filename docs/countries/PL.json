@@ -1,15 +1,15 @@
 {
  "schema": 2,
  "code": "PL",
- "version": 2026121709,
+ "version": 2026121712,
  "defaultTiles": [
   "pl.tvpinfo",
   "pl.republika",
   "pl.wpolsce24",
   "pl.tvpworld",
-  "pl.vottak",
   "pl.radiozet",
-  "pl.sejm"
+  "pl.sejm",
+  "pl.europeanradioforbelarus"
  ],
  "channels": [
   {
@@ -216,7 +216,7 @@
    "youtubeChannelId": "UCSqO8lV-ric7ow5G5q9roWw",
    "youtubeVideoId": "WNacK4P1mpI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q134391702",
    "description": {
     "en": "Polish international news outlet",
@@ -463,9 +463,9 @@
     "be"
    ],
    "youtubeChannelId": "UC1v_dekbxqgQjBQ2fg39uBg",
-   "youtubeVideoId": "COXg7REyNXw",
+   "youtubeVideoId": "l-qtsiYmEKQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1374265",
    "description": {
     "en": "radio station",
