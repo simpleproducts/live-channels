@@ -1,10 +1,12 @@
 {
  "schema": 2,
  "code": "RU",
- "version": 2026121621,
+ "version": 2026121716,
  "defaultTiles": [
   "ru.currenttime",
-  "ru.euronewsru"
+  "ru.euronewsru",
+  "ru.popularpolitics",
+  "ru.zhivoygvozd"
  ],
  "channels": [
   {
@@ -125,9 +127,9 @@
     "ru"
    ],
    "youtubeChannelId": "UC7Elc-kLydl-NAV4g204pDQ",
-   "youtubeVideoId": "QdAqFtjOrnU",
+   "youtubeVideoId": "ajLh4Q4Tm7U",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q113048544",
    "description": {
     "en": "Russian-language online media",
@@ -179,9 +181,9 @@
     "ru"
    ],
    "youtubeChannelId": "UCWAIvx2yYLK_xTYD4F2mUNw",
-   "youtubeVideoId": "PkEp7tI646A",
+   "youtubeVideoId": "S1HMkQQhFR4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q749928",
    "description": {
     "en": "Russian radio station",

@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "HK",
- "version": 2026121712,
+ "version": 2026121716,
  "defaultTiles": [
   "hk.phoenixtv",
-  "hk.nownews"
+  "hk.southchinamorningpost"
  ],
  "channels": [
   {
@@ -71,7 +71,7 @@
    "youtubeChannelId": "UCg8EwsqYmiw7G267xxPyXsg",
    "youtubeVideoId": "s8PxgmK_C_c",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10883984",
    "description": {
     "en": "news website based in Taiwan",
@@ -121,9 +121,9 @@
     "en"
    ],
    "youtubeChannelId": "UC4SUWizzKc1tptprBkWjX2Q",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "SPoUclBR9nw",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q1198574",
    "description": {
     "en": "Hong Kong newspaper",

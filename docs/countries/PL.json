@@ -1,15 +1,16 @@
 {
  "schema": 2,
  "code": "PL",
- "version": 2026121712,
+ "version": 2026121716,
  "defaultTiles": [
   "pl.tvpinfo",
   "pl.republika",
   "pl.wpolsce24",
   "pl.tvpworld",
   "pl.radiozet",
+  "pl.kanalzero",
   "pl.sejm",
-  "pl.europeanradioforbelarus"
+  "pl.polskieradio24"
  ],
  "channels": [
   {
@@ -367,9 +368,9 @@
     "pl"
    ],
    "youtubeChannelId": "UClhEl4bMD8_escGCCTmRAYg",
-   "youtubeVideoId": "aCHTB1h3C-E",
+   "youtubeVideoId": "KILny5w7aAc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q124607345",
    "description": {
     "en": "Polish online general-interest channel",
@@ -445,9 +446,9 @@
     "pl"
    ],
    "youtubeChannelId": "UCTKxkwZp-aWyNsV3vdV2EpA",
-   "youtubeVideoId": "AbLQzLjDwT4",
+   "youtubeVideoId": "Y0fmlRosN7A",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -465,7 +466,7 @@
    "youtubeChannelId": "UC1v_dekbxqgQjBQ2fg39uBg",
    "youtubeVideoId": "l-qtsiYmEKQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1374265",
    "description": {
     "en": "radio station",

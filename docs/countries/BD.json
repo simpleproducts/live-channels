@@ -1,15 +1,17 @@
 {
  "schema": 2,
  "code": "BD",
- "version": 2026121712,
+ "version": 2026121716,
  "defaultTiles": [
   "bd.atnnews",
   "bd.independenttelevision",
   "bd.jamunatv",
   "bd.ekhontv",
-  "bd.banglavisionnews",
+  "bd.ntvnews",
   "bd.somoytv",
-  "bd.tsports"
+  "bd.prothomalo",
+  "bd.tsports",
+  "bd.944jagofm"
  ],
  "channels": [
   {
@@ -22,7 +24,7 @@
    "youtubeChannelId": "UCA4y9g_GRdNrZLH_u5LLSdw",
    "youtubeVideoId": "1dPKtTllmuk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3346898",
    "description": {
     "en": "Bangladeshi TV channel",
@@ -155,9 +157,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCUDQdVsKssximyFwg4IxnOQ",
-   "youtubeVideoId": "76PEe86XZUQ",
+   "youtubeVideoId": "xRGwIiC_AA4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7025410",
    "description": {
     "en": "Bangladeshi television channel",
@@ -323,9 +325,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCeG7m5-AJ4I0H4EIleIty4Q",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "ycmSAVBGjzw",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q2156338",
    "description": {
     "en": "Bangladeshi daily newspaper",
@@ -539,7 +541,7 @@
     "bn"
    ],
    "youtubeChannelId": "UC2t9imwIR7xlDfma3CmRKJQ",
-   "youtubeVideoId": "CgkbmgVlrWU",
+   "youtubeVideoId": "4dxRNBHU788",
    "embeddable": true,
    "live": true,
    "wikidata": "Q102037696",
@@ -561,9 +563,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCUyT1ZfnUldi1GK2uN27Qew",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "PWnsAZl3yyw",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q63153130",
    "description": {
     "en": "radio station in Dhaka"

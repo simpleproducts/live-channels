@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026121712,
+ "version": 2026121716,
  "defaultTiles": [
   "gb.skynews",
   "gb.bbcnews",
   "gb.gbnews",
   "gb.talktv",
   "gb.reuters",
-  "gb.telegraph",
   "gb.guardian",
-  "gb.itvnews",
-  "gb.independent"
+  "gb.independent",
+  "gb.mirror",
+  "gb.thesun"
  ],
  "channels": [
   {
@@ -172,7 +172,7 @@
     "en"
    ],
    "youtubeChannelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-   "youtubeVideoId": "eyHtTBxwitk",
+   "youtubeVideoId": "wTKWJzBgF1k",
    "embeddable": true,
    "live": true,
    "wikidata": "Q130879",
@@ -300,7 +300,7 @@
    "youtubeChannelId": "UCPgLNge0xqQHWM5B5EFH9Cg",
    "youtubeVideoId": "Zkq9zNjKdVs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q192621",
    "description": {
     "en": "British daily broadsheet newspaper",
@@ -354,7 +354,7 @@
     "en"
    ],
    "youtubeChannelId": "UCIRYBXDze5krPDzAEOxFGVA",
-   "youtubeVideoId": "xaeaiMPUwDY",
+   "youtubeVideoId": "tKzb2zeAFoU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5614018",
@@ -392,7 +392,7 @@
    "youtubeChannelId": "UCFQgi22Ht00CpaOQLtvZx2A",
    "youtubeVideoId": "9S692ovtjeg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4189762",
    "description": {
     "en": "British broadcaster ITV's branded news programming",
@@ -428,7 +428,7 @@
     "en"
    ],
    "youtubeChannelId": "UCshwRhftzkiov5wKR7M_LsQ",
-   "youtubeVideoId": "lUjAxYD4tDk",
+   "youtubeVideoId": "qdSkV2BQ3uo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q11149",
@@ -502,7 +502,7 @@
     "en"
    ],
    "youtubeChannelId": "UCIzXayRP7-P0ANpq-nD-h5g",
-   "youtubeVideoId": "TpCjnr_hP2s",
+   "youtubeVideoId": "BSpDjXGAnfc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q208875",
@@ -558,7 +558,7 @@
    "youtubeChannelId": "UCz8omIXCPabFEgblrC_VIfA",
    "youtubeVideoId": "kQvKbHD8neQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -576,7 +576,7 @@
    "youtubeChannelId": "UCZinho9wu3iAeRpUXvAMzBQ",
    "youtubeVideoId": "qT0KA614Tf8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q12978896",
    "description": {
     "en": "London-based multimedia company",
@@ -839,7 +839,7 @@
     "en"
    ],
    "youtubeChannelId": "UCb1Ti1WKPauPpXkYKVHNpsw",
-   "youtubeVideoId": "EE0d-Fr3OAg",
+   "youtubeVideoId": "0_ofujkp1V4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q6457273",

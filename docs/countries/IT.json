@@ -1,9 +1,10 @@
 {
  "schema": 2,
  "code": "IT",
- "version": 2026121712,
+ "version": 2026121716,
  "defaultTiles": [
   "it.euronewsit",
+  "it.adnkronos",
   "it.camera",
   "it.senato"
  ],
@@ -183,9 +184,9 @@
     "it"
    ],
    "youtubeChannelId": "UCXXWh7wQAmi751M1X_ggQkA",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "PQxXauKrZjM",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q359875",
    "description": {
     "en": "Italian news agency",
