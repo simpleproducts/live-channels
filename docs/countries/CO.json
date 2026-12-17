@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2026121702,
+ "version": 2026121709,
  "defaultTiles": [
   "co.ntn24",
   "co.noticiascaracol",
   "co.noticiasrcn",
   "co.eltiempo",
   "co.canal1",
-  "co.noticiasuno",
-  "co.pulzo",
   "co.caracoltv",
-  "co.citytv"
+  "co.citytv",
+  "co.rcnradio",
+  "co.bluradio"
  ],
  "channels": [
   {
@@ -128,7 +128,7 @@
     "es"
    ],
    "youtubeChannelId": "UCFL53cSDsmpEinezLSleHBA",
-   "youtubeVideoId": "O4kkfu87p3A",
+   "youtubeVideoId": "mH49V4ADGy0",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -184,7 +184,7 @@
    "youtubeChannelId": "UC3NUgxBBl05tthfGBS6kPkA",
    "youtubeVideoId": "8Hg8T6KgGcg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7063021",
    "description": {
     "en": "television series",
@@ -210,7 +210,7 @@
    "youtubeChannelId": "UCEOTRMgfd7uXZD6goFTQP6A",
    "youtubeVideoId": "Kc7mvbb70Ws",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q62129644",
    "description": {
     "es": "Pulzo es un medio de comunicación, fundado en 2014 por Luis Fernando Santos, Guillermo Franco y otros integrantes de InQlab, sociedad registrada en Panamá que pertenece al grupo Santo Domingo."
@@ -292,8 +292,7 @@
    "description": {
     "en": "Colombian TV channel",
     "es": "canal de televisión público de Colombia.",
-    "fr": "Señal Colombia est une chaîne de télévision colombienne créée le 9 février 1970 qui appartient à Radio Televisión Nacional de Colombia (RTVC).",
-    "pt-BR": "Señal Colombia é um canal de televisão aberta de difusão pública da Colômbia, que oferece conteúdo educativo, cultural e desportivo."
+    "fr": "Señal Colombia est une chaîne de télévision colombienne créée le 9 février 1970 qui appartient à Radio Televisión Nacional de Colombia (RTVC)."
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Se%C3%B1al_Colombia",
@@ -453,7 +452,7 @@
    "youtubeChannelId": "UC34ir-riqZUiCOy90X5AFjg",
    "youtubeVideoId": "a9N_-L1wwmE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7697153",
    "description": {
     "en": "television channel",
@@ -501,7 +500,7 @@
    "youtubeChannelId": "UC8xfBVSEAryXew78mZbFZFg",
    "youtubeVideoId": "GEETDddvRDw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q8200525",
    "description": {
     "en": "radio station in Colombia",
@@ -524,7 +523,7 @@
     "es"
    ],
    "youtubeChannelId": "UCUYokk2dJxFZf7NgxTL-ROg",
-   "youtubeVideoId": "9F_jk3OFelc",
+   "youtubeVideoId": "CQuVGBO7Tgs",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4672090",
@@ -554,7 +553,7 @@
    "youtubeChannelId": "UCNAJlRrXYFi8jo889TbxPiw",
    "youtubeVideoId": "nhbIhv0Ef5Q",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4382447",
    "description": {
     "en": "radio network in Colombia",
@@ -583,7 +582,7 @@
    "youtubeChannelId": "UC6GkkHjigCzoVgvtYg8UB9g",
    "youtubeVideoId": "msy7TXNO1Qw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2840179",
    "description": {
     "en": "radio station",
@@ -608,7 +607,7 @@
    "youtubeChannelId": "UCb3zBdj2HbRQBR4-A4AQ91A",
    "youtubeVideoId": "dnhUrB8x9II",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5843056",
    "description": {
     "en": "public radio network in Columbia",

@@ -1,11 +1,12 @@
 {
  "schema": 2,
  "code": "KE",
- "version": 2026121621,
+ "version": 2026121709,
  "defaultTiles": [
   "ke.ntv",
   "ke.ktn",
   "ke.k24",
+  "ke.kbc",
   "ke.radiocitizen"
  ],
  "channels": [
@@ -113,9 +114,9 @@
     "sw"
    ],
    "youtubeChannelId": "UCypNjM5hP1qcUqQZe57jNfg",
-   "youtubeVideoId": "v9VECSrXx6k",
+   "youtubeVideoId": "yr3Kloi9vQw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6392548",
    "description": {
     "en": "state-run media organisation of Kenya",

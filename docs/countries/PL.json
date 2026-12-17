@@ -1,13 +1,15 @@
 {
  "schema": 2,
  "code": "PL",
- "version": 2026121702,
+ "version": 2026121709,
  "defaultTiles": [
   "pl.tvpinfo",
   "pl.republika",
   "pl.wpolsce24",
   "pl.tvpworld",
-  "pl.radiozet"
+  "pl.vottak",
+  "pl.radiozet",
+  "pl.sejm"
  ],
  "channels": [
   {
@@ -212,9 +214,9 @@
     "ru"
    ],
    "youtubeChannelId": "UCSqO8lV-ric7ow5G5q9roWw",
-   "youtubeVideoId": "zgKqLxeuAjI",
+   "youtubeVideoId": "WNacK4P1mpI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q134391702",
    "description": {
     "en": "Polish international news outlet",
@@ -271,9 +273,9 @@
     "pl"
    ],
    "youtubeChannelId": "UCN5seY_Oy_GiJRhF06GfRlw",
-   "youtubeVideoId": "KoxRMyNr28A",
+   "youtubeVideoId": "YIcO5X4wo6w",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q98964",
    "description": {
     "en": "lower house of Polish parliament",

@@ -1,16 +1,9 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026121702,
+ "version": 2026121709,
  "defaultTiles": [
-  "pe.latina",
-  "pe.pbo",
-  "pe.rpp",
-  "pe.willax",
-  "pe.atv",
-  "pe.panamericana",
-  "pe.exitosa",
-  "pe.radionacional"
+  "pe.latina"
  ],
  "channels": [
   {
@@ -23,7 +16,7 @@
    "youtubeChannelId": "UCgR0st4ZLABi-LQcWNu3wnQ",
    "youtubeVideoId": "1zNvIhmdiVg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -76,7 +69,7 @@
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
    "youtubeVideoId": "pxinjW7mTjs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3090686",
    "description": {
     "en": "Peruvian radio network",
@@ -124,7 +117,7 @@
    "youtubeChannelId": "UCort3mldTtMErPqprSlSfng",
    "youtubeVideoId": "3Gf33snbcV0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "dailymotionId": "xa63dow",
    "dailymotionLive": true,
    "wikidata": "Q24038962",
@@ -176,7 +169,7 @@
    "youtubeChannelId": "UCYG5uXS3xdsoaXIxum1pAEw",
    "youtubeVideoId": "oEvqakWFUls",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -333,7 +326,7 @@
    "youtubeChannelId": "UCOyD-kV3zB8Cm4LI4qtd9tA",
    "youtubeVideoId": "i0vbFMl0NR4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "dailymotionId": "xa50i1c",
    "dailymotionLive": true,
    "wikidata": "Q586523",
@@ -472,7 +465,7 @@
    "youtubeChannelId": "UCxgO_rak_BKZP8VNVmYqbWg",
    "youtubeVideoId": "4kLPFAO2lhI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q24035627",
    "description": {
     "en": "Peruvian radio station",
@@ -496,7 +489,7 @@
    "youtubeChannelId": "UCVW7J-lF26d3G3X8i2zmKow",
    "youtubeVideoId": "xjW7y3YQp4Q",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6096493",
    "description": {
     "en": "radio station",

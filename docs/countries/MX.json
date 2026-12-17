@@ -1,17 +1,16 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026121702,
+ "version": 2026121709,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
   "mx.adnnoticias",
-  "mx.nmas",
-  "mx.heraldo",
-  "mx.reporteindigo",
-  "mx.sinembargoalaire",
   "mx.multimedios",
-  "mx.canalonce"
+  "mx.canalonce",
+  "mx.wradio",
+  "mx.distritocomedia",
+  "mx.imagenradio"
  ],
  "channels": [
   {
@@ -42,7 +41,7 @@
    "youtubeChannelId": "UCUsm-fannqOY02PNN67C0KA",
    "youtubeVideoId": "0vP12gDoqlo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -141,7 +140,7 @@
    "youtubeChannelId": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
    "youtubeVideoId": "0z8BvH61VTg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q65047709",
    "description": {
     "en": "Mexican daily newspaper",
@@ -235,7 +234,7 @@
    "youtubeChannelId": "UCCCjc1piE1mIrhcE3ejENeA",
    "youtubeVideoId": "JvPRLTwqMUo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q86493820",
    "description": {
     "en": "Mexican news website",
@@ -256,7 +255,7 @@
    "youtubeChannelId": "UCt7k7y_xTkkc1Jeh7cdAjDQ",
    "youtubeVideoId": "Pg00SYCcqj0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q111978975",
    "description": {
     "en": "Mexican news publisher",
@@ -382,7 +381,7 @@
    "embeddable": true,
    "live": false,
    "dailymotionId": "x96n7we",
-   "dailymotionLive": true,
+   "dailymotionLive": false,
    "wikidata": "Q27031787",
    "description": {
     "en": "Mexican television network",
@@ -416,7 +415,7 @@
    "youtubeChannelId": "UCNVrBkfp4_TG9x4h5kvLeAQ",
    "youtubeVideoId": "foBs2evZwNk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -622,7 +621,7 @@
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
    "youtubeVideoId": "Ojn5MMtrBLs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q20847624",
    "description": {
     "en": "Mexican news/talk radio network",
@@ -645,7 +644,7 @@
     "es"
    ],
    "youtubeChannelId": "UCvBOzeIHYAxyucUBGxGlYWw",
-   "youtubeVideoId": "9Feames_h0M",
+   "youtubeVideoId": "w_XxPkv5iX8",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -719,7 +718,7 @@
    "youtubeChannelId": "UCwFaHK7ir817prgY5Y-qemw",
    "youtubeVideoId": "Zw6QDQWhsy8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q42908534",
    "description": {
     "en": "Mexican public TV network",

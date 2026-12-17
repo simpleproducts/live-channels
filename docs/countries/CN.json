@@ -1,11 +1,10 @@
 {
  "schema": 2,
  "code": "CN",
- "version": 2026121702,
+ "version": 2026121709,
  "defaultTiles": [
   "cn.cgtneurope",
-  "cn.cgtnfr",
-  "cn.cgtn"
+  "cn.cgtnfr"
  ],
  "channels": [
   {
@@ -18,7 +17,7 @@
    "youtubeChannelId": "UCgrNz-aDmcr2uuto8_DL2jg",
    "youtubeVideoId": "tc_3rTY-ruo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q28089296",
    "description": {
     "en": "Chinese international state-media organization",
