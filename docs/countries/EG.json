@@ -1,13 +1,13 @@
 {
  "schema": 2,
  "code": "EG",
- "version": 2026121813,
+ "version": 2026121818,
  "defaultTiles": [
   "eg.alghad",
   "eg.extranews",
+  "eg.elwatannews",
   "eg.alkaherawalnas",
-  "eg.masperozaman",
-  "eg.koraplus"
+  "eg.masperozaman"
  ],
  "channels": [
   {
@@ -83,9 +83,9 @@
     "ar"
    ],
    "youtubeChannelId": "UChCCLbpmrhgCI1rS3-1GLjQ",
-   "youtubeVideoId": "-Vf-2Yjs_Ig",
+   "youtubeVideoId": "FM-GgHnbVhM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q12205286",
    "description": {
     "en": "Egyptian Newspaper",
@@ -203,7 +203,7 @@
    "youtubeChannelId": "UCoTREVo1yJwXXDY0TbTA4EQ",
    "youtubeVideoId": "3xG8XqDZ8IM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q132058274",
    "description": {
     "en": "Electronic sports newspaper and Digital TV platform",

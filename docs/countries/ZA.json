@@ -1,12 +1,11 @@
 {
  "schema": 2,
  "code": "ZA",
- "version": 2026121813,
+ "version": 2026121818,
  "defaultTiles": [
   "za.newzroom",
   "za.cnbcafrica",
-  "za.radio702",
-  "za.safm"
+  "za.radio702"
  ],
  "channels": [
   {
@@ -249,7 +248,7 @@
    "youtubeChannelId": "UCJ9H3sWhZuHphs2ucIFTh8w",
    "youtubeVideoId": "QYT8sWZbELA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

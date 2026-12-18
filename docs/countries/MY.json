@@ -1,13 +1,11 @@
 {
  "schema": 2,
  "code": "MY",
- "version": 2026121813,
+ "version": 2026121818,
  "defaultTiles": [
   "my.awani",
   "my.beritartm",
-  "my.kinitv",
-  "my.suriamalaysia",
-  "my.aifm"
+  "my.suriamalaysia"
  ],
  "channels": [
   {
@@ -168,7 +166,7 @@
    "youtubeChannelId": "UC9ULnkwvyofZ_sWrzRpyvrg",
    "youtubeVideoId": "wahLuSJq_NA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4918709",
    "description": {
     "en": "online news portal published in English, Malay, Chinese and Tamil",
@@ -314,7 +312,7 @@
    "youtubeChannelId": "UCywk3jQt1NzS4iSdyCYa45g",
    "youtubeVideoId": "nVRsxZthuCo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1705610",
    "description": {
     "en": "Malaysian radio station",

@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "ES",
- "version": 2026121813,
+ "version": 2026121818,
  "defaultTiles": [
   "es.rtve24h",
   "es.euronewses",
   "es.libertaddigital",
-  "es.elpais",
-  "es.eldebate",
-  "es.canalred",
+  "es.eltorotv",
   "es.3cat324",
   "es.canalsur",
-  "es.eitb"
+  "es.eitb",
+  "es.rtvcanarias",
+  "es.laseptima"
  ],
  "channels": [
   {
@@ -101,7 +101,7 @@
    "youtubeChannelId": "UCnsvJeZO4RigQ898WdDNoBw",
    "youtubeVideoId": "fl0etLI6xsM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q50009",
    "description": {
     "en": "Spanish newspaper",
@@ -326,9 +326,9 @@
     "es"
    ],
    "youtubeChannelId": "UC2T6NU6-JLWzAzaGdqvNyzA",
-   "youtubeVideoId": "fhq0wMlKnEA",
+   "youtubeVideoId": "ckEzK54Yjeg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3064786",
    "description": {
     "en": "Spanish television network",
@@ -429,7 +429,7 @@
    "youtubeChannelId": "UC8FOhz3iXhF1iqqzAFfBjmA",
    "youtubeVideoId": "34yoMHyDei0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q114050859",
    "description": {
     "en": "Spanish online newspaper since 2021",
@@ -454,7 +454,7 @@
    "youtubeChannelId": "UC3PhLH0Rj2e_-0hNvwTLxGA",
    "youtubeVideoId": "JYykZd_nFcg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q119628658",
    "description": {
     "en": "television channel",
@@ -740,7 +740,7 @@
    "youtubeChannelId": "UCZsjqc-ue4XUXwckuIopKmg",
    "youtubeVideoId": "xkudOVfOjn0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q11704187",
    "description": {
     "en": "regional TV station in Catalan",
@@ -1060,9 +1060,9 @@
     "es"
    ],
    "youtubeChannelId": "UCPd-Lf5gQkAJD5XdTmT_GGA",
-   "youtubeVideoId": "qmFl2haUg4Y",
+   "youtubeVideoId": "hN1dj21arR8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2748448",
    "description": {
     "en": "Spanish radio station",
@@ -1128,7 +1128,7 @@
    "youtubeChannelId": "UC1IYhBFQbBWIxirTRbcfIUw",
    "youtubeVideoId": "Lim_ewTt6rs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3390195",
    "description": {
     "en": "network of private radio stations",

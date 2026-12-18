@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026121813,
+ "version": 2026121818,
  "defaultTiles": [
   "gb.skynews",
   "gb.bbcnews",
@@ -10,8 +10,8 @@
   "gb.reuters",
   "gb.itvnews",
   "gb.mirror",
-  "gb.thesun",
-  "gb.express"
+  "gb.bbcnewsarabic",
+  "gb.alhiwartv"
  ],
  "channels": [
   {
@@ -172,7 +172,7 @@
     "en"
    ],
    "youtubeChannelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-   "youtubeVideoId": "15BQ0xi0ic8",
+   "youtubeVideoId": "CChsouWNcSA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q130879",
@@ -390,7 +390,7 @@
     "en"
    ],
    "youtubeChannelId": "UCFQgi22Ht00CpaOQLtvZx2A",
-   "youtubeVideoId": "OgBJm68VWiw",
+   "youtubeVideoId": "J5WMDqorVFQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4189762",
@@ -504,7 +504,7 @@
    "youtubeChannelId": "UCIzXayRP7-P0ANpq-nD-h5g",
    "youtubeVideoId": "rXSNSZZwteA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q208875",
    "description": {
     "en": "British tabloid newspaper",
@@ -558,7 +558,7 @@
    "youtubeChannelId": "UCz8omIXCPabFEgblrC_VIfA",
    "youtubeVideoId": "UybXxFRSQpg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -576,7 +576,7 @@
    "youtubeChannelId": "UCZinho9wu3iAeRpUXvAMzBQ",
    "youtubeVideoId": "8_CsCHLTR-U",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q12978896",
    "description": {
     "en": "London-based multimedia company",
@@ -664,7 +664,7 @@
    "youtubeChannelId": "UCPFSLlkwCqpy23jwYDwAPrg",
    "youtubeVideoId": "nXVdGiQdgEY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3070672",
    "description": {
     "en": "newspaper covering the Manchester area of the United Kingdom",
