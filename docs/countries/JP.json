@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "JP",
- "version": 2026121806,
+ "version": 2026121813,
  "defaultTiles": [
   "jp.fnn",
+  "jp.weathernews",
   "jp.ann",
   "jp.tbs",
-  "jp.weathernews",
+  "jp.ntvnews",
   "jp.nhkworld",
   "jp.mbs",
   "jp.satv",
-  "jp.ytv",
-  "jp.ktv"
+  "jp.ytv"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCGCZAYq5Xxojl_tSXcVJhiQ",
-   "youtubeVideoId": "hEM46ZMD9tY",
+   "youtubeVideoId": "eWve4OappJE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q843772",
@@ -60,7 +60,7 @@
     "ja"
    ],
    "youtubeChannelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
-   "youtubeVideoId": "L97K-IS08mY",
+   "youtubeVideoId": "a1SG-kNyxNk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16143608",
@@ -87,9 +87,9 @@
     "ja"
    ],
    "youtubeChannelId": "UCuTAXTexrhetbOe3zgskJBQ",
-   "youtubeVideoId": "as0abJBkMlg",
+   "youtubeVideoId": "rlEK3HVCyHg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q11504671",
    "description": {
     "en": "Japanese television news network",
@@ -449,9 +449,9 @@
     "ja"
    ],
    "youtubeChannelId": "UCSWOnDD1KIriGmyQ7SgNA4A",
-   "youtubeVideoId": "uIgRcz0nUAQ",
+   "youtubeVideoId": "KKe1X-WhGoE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q11222889",
    "description": {
     "ja": "北海道テレビ放送（HTB）で放送されているニュース番組",
@@ -621,7 +621,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCCTpf5c_9HDo_OSu3aX8uFQ",
-   "youtubeVideoId": "eNvQilTr1nU",
+   "youtubeVideoId": "rl7zzt1i-j4",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -723,9 +723,9 @@
     "ja"
    ],
    "youtubeChannelId": "UCzeRR8rMI8IkjqGx_MFlUjQ",
-   "youtubeVideoId": "3ryGPZtZ_lk",
+   "youtubeVideoId": "Dc2Y-VJGkq0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q843432",
    "description": {
     "en": "company",
@@ -759,7 +759,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCF5te9Y8oBT7oVJNyQkhWWQ",
-   "youtubeVideoId": "e1m-h2UaduE",
+   "youtubeVideoId": "TdMzAeHMNzI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q843469",

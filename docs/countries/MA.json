@@ -1,9 +1,10 @@
 {
  "schema": 2,
  "code": "MA",
- "version": 2026121800,
+ "version": 2026121813,
  "defaultTiles": [
-  "ma.m24tv"
+  "ma.m24tv",
+  "ma.radiochadafm"
  ],
  "channels": [
   {
@@ -63,9 +64,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCr_1Tio_MlHkWeEABoyg-QA",
-   "youtubeVideoId": "tkqnUMjruR8",
+   "youtubeVideoId": "u1EXVug3IVQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2947458",
    "description": {
     "en": "radio station in Morocco",

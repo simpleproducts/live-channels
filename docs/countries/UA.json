@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "UA",
- "version": 2026121806,
+ "version": 2026121813,
  "defaultTiles": [
+  "ua.suspilne",
   "ua.espreso",
   "ua.5kanal",
   "ua.united24",
   "ua.tv",
-  "ua.suspilne",
   "ua.tsn",
   "ua.faktyictv",
-  "ua.freedom",
-  "ua.11"
+  "ua.kyiv24",
+  "ua.obozua"
  ],
  "channels": [
   {
@@ -145,9 +145,9 @@
     "uk"
    ],
    "youtubeChannelId": "UCT8m5Ltxs5tkhRzvHeAPrtA",
-   "youtubeVideoId": "30QHx6uPrH8",
+   "youtubeVideoId": "FfMD7vw4Ndw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -163,7 +163,7 @@
     "ru"
    ],
    "youtubeChannelId": "UCt3igz3aIXfS108KV_jZsMA",
-   "youtubeVideoId": "9w6BFasmxyg",
+   "youtubeVideoId": "WwLHUMcNr5A",
    "embeddable": true,
    "live": true,
    "wikidata": "Q27638992",
@@ -450,9 +450,9 @@
     "ru"
    ],
    "youtubeChannelId": "UC1sx9fpIKKs780MrgWH41JQ",
-   "youtubeVideoId": "2jhZDME_XZI",
+   "youtubeVideoId": "8HhvT9eY7vM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q12096008",
    "description": {
     "en": "Ukrainian online newspaper",
@@ -473,9 +473,9 @@
     "en"
    ],
    "youtubeChannelId": "UC97O_ce8Rm7rE0hjE82joaA",
-   "youtubeVideoId": "lCkiDAyLA-c",
+   "youtubeVideoId": "k6T9YuyIm8s",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4329488",
    "description": {
     "en": "leading Ukrainian online news and media platform covering politics, economy, entertainment, sports, and lifestyle.",
@@ -693,7 +693,7 @@
    "youtubeChannelId": "UChJ5W743nHEUCcM1xCFf-5g",
    "youtubeVideoId": "Zx0Qn2LpJUM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q115736277",
    "description": {
     "en": "Ukrainan TV-channel",
@@ -875,9 +875,9 @@
     "uk"
    ],
    "youtubeChannelId": "UCVoPOHZYyNUr1GiVnRVm2ig",
-   "youtubeVideoId": "3Aj22DjD2-c",
+   "youtubeVideoId": "1puI5L8Fgrw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q50398001",
    "description": {
     "en": "radio station in Ukraine",

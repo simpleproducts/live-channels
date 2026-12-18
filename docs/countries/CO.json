@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2026121806,
+ "version": 2026121813,
  "defaultTiles": [
   "co.ntn24",
   "co.noticiascaracol",
@@ -9,7 +9,9 @@
   "co.eltiempo",
   "co.caracoltv",
   "co.rcnradio",
-  "co.bluradio"
+  "co.citytv",
+  "co.bluradio",
+  "co.telecaribe"
  ],
  "channels": [
   {
@@ -310,9 +312,9 @@
     "es"
    ],
    "youtubeChannelId": "UCv5Oy_TJFvGKXjeNzzJE_PQ",
-   "youtubeVideoId": "R-bwcmeD8yI",
+   "youtubeVideoId": "4goyIJW3Yb0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4144940",
    "description": {
     "en": "Television station in Bogotá, Colombia",
@@ -406,9 +408,9 @@
     "es"
    ],
    "youtubeChannelId": "UCZudXgtqD1e5L8g92MPZKCw",
-   "youtubeVideoId": "crghTdBvGRk",
+   "youtubeVideoId": "ahfMxFuqlNI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5547733",
    "description": {
     "en": "free-to-air Colombian regional TV channel",
@@ -472,9 +474,9 @@
     "es"
    ],
    "youtubeChannelId": "UCoIrkYZ161GtRP9yl_F-YRA",
-   "youtubeVideoId": "iCy6q3pUfMQ",
+   "youtubeVideoId": "akrg9pkonIA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6140430",
    "description": {
     "en": "Colombian public television channel",
@@ -521,7 +523,7 @@
     "es"
    ],
    "youtubeChannelId": "UCUYokk2dJxFZf7NgxTL-ROg",
-   "youtubeVideoId": "pwK8wivlorY",
+   "youtubeVideoId": "RKUt0YoibcA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4672090",
@@ -646,9 +648,9 @@
     "es"
    ],
    "youtubeChannelId": "UCAq08FPNKlO0KQWJxugd2Ag",
-   "youtubeVideoId": "ZgGBypml5DY",
+   "youtubeVideoId": "ftULmN52gCM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -664,9 +666,9 @@
     "es"
    ],
    "youtubeChannelId": "UCFQhKIlC4_KtYmZYo2ZfQCQ",
-   "youtubeVideoId": "rfA7xOHmpBY",
+   "youtubeVideoId": "gTNE5kiT6gM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -682,9 +684,9 @@
     "es"
    ],
    "youtubeChannelId": "UClAlbNsawVywJF99roh7qvA",
-   "youtubeVideoId": "yiHY2-aZf8Y",
+   "youtubeVideoId": "u6YW0yPWdMw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -700,9 +702,9 @@
     "es"
    ],
    "youtubeChannelId": "UCQvBn9c3suKF626FtUljQ-A",
-   "youtubeVideoId": "fg5h23axk-Q",
+   "youtubeVideoId": "9E70EcGgEXw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

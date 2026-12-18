@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "IN",
- "version": 2026121806,
+ "version": 2026121813,
  "defaultTiles": [
   "in.ddnews",
+  "in.indiatv",
   "in.aajtak",
   "in.ndtvindia",
+  "in.abpnews",
+  "in.zeenews",
   "in.news18india",
-  "in.republicworld",
-  "in.firstpost",
-  "in.zee24taas",
-  "in.kolkatatv",
-  "in.argusnews"
+  "in.tv9bharatvarsh",
+  "in.republicworld"
  ],
  "channels": [
   {
@@ -23,9 +23,9 @@
     "hi"
    ],
    "youtubeChannelId": "UCttspZesZIDEwwpVIgoZtWQ",
-   "youtubeVideoId": "xZBnAoEM1rU",
+   "youtubeVideoId": "_EbX52fhmuI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6019415",
    "description": {
     "en": "News in English: Latest News, Breaking News, Live Updates - IndiaTV News",
@@ -53,7 +53,7 @@
     "hi"
    ],
    "youtubeChannelId": "UCt4t-jeY85JegMlZ-E5UWtA",
-   "youtubeVideoId": "yaqIt0okU7w",
+   "youtubeVideoId": "a9ZbQNaFFuA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3396358",
@@ -97,9 +97,9 @@
     "en"
    ],
    "youtubeChannelId": "UCZFMm1mMw0F81Z37aaEzTUA",
-   "youtubeVideoId": "87p_7Hh1sgg",
+   "youtubeVideoId": "mszMxRp5poI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2985356",
    "description": {
     "en": "Indian news network",
@@ -196,9 +196,9 @@
     "hi"
    ],
    "youtubeChannelId": "UCRWFSbif-RFENbBrSiez1DA",
-   "youtubeVideoId": "jgPpQYBRJMo",
+   "youtubeVideoId": "ZllyUXtzbBc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3630156",
    "description": {
     "en": "Indian news channel",
@@ -229,9 +229,9 @@
     "hi"
    ],
    "youtubeChannelId": "UCIvaYmXn910QMdemBG3v1pQ",
-   "youtubeVideoId": "WoUngjwoJNU",
+   "youtubeVideoId": "px0TBUpj-z0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5287969",
    "description": {
     "en": "news channel of Zee Media",
@@ -261,7 +261,7 @@
     "en"
    ],
    "youtubeChannelId": "UC_gUM8rL-Lrg6O3adPW9K1g",
-   "youtubeVideoId": "Ampdhjg1M6c",
+   "youtubeVideoId": "GpnTq59V7NM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q23058781",
@@ -300,9 +300,9 @@
     "en"
    ],
    "youtubeChannelId": "UCYPvAwZP8pZhSMW8qs7cVCw",
-   "youtubeVideoId": "1UR4MA5YSDQ",
+   "youtubeVideoId": "603XtWesIKg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5689808",
    "description": {
     "en": "24-hour English language television network based in India",
@@ -353,7 +353,7 @@
     "en"
    ],
    "youtubeChannelId": "UCPP3etACgdUWvizcES1dJ8Q",
-   "youtubeVideoId": "cs9y1u5BO7k",
+   "youtubeVideoId": "5FsOoCq3aiU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q19891764",
@@ -378,7 +378,7 @@
     "en"
    ],
    "youtubeChannelId": "UCef1-8eOpJgud7szVPlZQAQ",
-   "youtubeVideoId": "YtlGuMlKf0Q",
+   "youtubeVideoId": "N4Cb_3L_n4c",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1023924",
@@ -420,9 +420,9 @@
     "hi"
    ],
    "youtubeChannelId": "UCOutOIcn_oho8pyVN3Ng-Pg",
-   "youtubeVideoId": "eeBp9CMWvyE",
+   "youtubeVideoId": "0xFsp_AbmcY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q65042846",
    "description": {
     "en": "television station in India",
@@ -444,7 +444,7 @@
     "en"
    ],
    "youtubeChannelId": "UCw8Fc5R0Q5yyS3KrDCPM3xg",
-   "youtubeVideoId": "N9xVYNNZp1I",
+   "youtubeVideoId": "uYSVa2ouEqg",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -519,7 +519,7 @@
     "en"
    ],
    "youtubeChannelId": "UCtFQDgA8J8_iiwc5-KoAQlg",
-   "youtubeVideoId": "pbiI9deMLVs",
+   "youtubeVideoId": "hbkKIGnYydo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2613165",
@@ -627,7 +627,7 @@
     "gu"
    ],
    "youtubeChannelId": "UCeJWZgSMlzqYEDytDnvzHnw",
-   "youtubeVideoId": "07ePF9yzDH4",
+   "youtubeVideoId": "z2xDLwhltvw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2721416",
@@ -934,7 +934,7 @@
     "bn"
    ],
    "youtubeChannelId": "UCajVjEHDoVn_AHsunUZz_EQ",
-   "youtubeVideoId": "iZrQ10DnjK0",
+   "youtubeVideoId": "GBrNNzzHWfo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q105740328",
@@ -1129,9 +1129,9 @@
     "ml"
    ],
    "youtubeChannelId": "UCNVkxRPqsBNejO6B9thG9Xw",
-   "youtubeVideoId": "4MPYI6AU6V4",
+   "youtubeVideoId": "tbGwyQy_V3I",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q20950321",
    "description": {
     "en": "Indian News Channel",
@@ -1181,7 +1181,7 @@
     "ta"
    ],
    "youtubeChannelId": "UCmyKnNRH0wH-r8I-ceP-dsg",
-   "youtubeVideoId": "fnl4LpOav-c",
+   "youtubeVideoId": "Sof47kQGuGI",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -1199,7 +1199,7 @@
     "ta"
    ],
    "youtubeChannelId": "UC-JFyL0zDFOsPMpuWu39rPA",
-   "youtubeVideoId": "mWMogaUKV10",
+   "youtubeVideoId": "thitLZLzY_o",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7710631",
@@ -1223,9 +1223,9 @@
     "ta"
    ],
    "youtubeChannelId": "UCYlh4lH762HvHt6mmiecyWQ",
-   "youtubeVideoId": "RBoU5UkxKEc",
+   "youtubeVideoId": "r9m4ZKGMKq4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7638419",
    "description": {
     "en": "24-hour Tamil news channel",
@@ -1249,9 +1249,9 @@
     "ta"
    ],
    "youtubeChannelId": "UCat88i6_rELqI_prwvjspRA",
-   "youtubeVideoId": "4lJN4hrApFc",
+   "youtubeVideoId": "gBmvXOcSAuM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q24883199",
    "description": {
     "en": "Indian Tamil-language 24-hour news channel",
@@ -1290,9 +1290,9 @@
     "ta"
    ],
    "youtubeChannelId": "UC2ziCMHFPWkFHjocUMXT__Q",
-   "youtubeVideoId": "00D4j2opPDU",
+   "youtubeVideoId": "L6V-4oSuDlQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1326,7 +1326,7 @@
     "te"
    ],
    "youtubeChannelId": "UCPXTXMecYqnRKNdqdVOGSFg",
-   "youtubeVideoId": "pSWUbxoKowM",
+   "youtubeVideoId": "4OW1PbPLSxg",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7672131",
@@ -1352,9 +1352,9 @@
     "te"
    ],
    "youtubeChannelId": "UCumtYpCY26F6Jr3satUgMvA",
-   "youtubeVideoId": "wJ-Qy7oDqa0",
+   "youtubeVideoId": "MLVIhO5yc30",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1370,7 +1370,7 @@
     "te"
    ],
    "youtubeChannelId": "UC_2irx_BQR7RsBKmUV9fePQ",
-   "youtubeVideoId": "2_kWQ8Srg3Q",
+   "youtubeVideoId": "yjV9o4NGOPo",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -1428,9 +1428,9 @@
     "te"
    ],
    "youtubeChannelId": "UCDCMjD1XIAsCZsYHNMGVcog",
-   "youtubeVideoId": "J5dO6ihYcC0",
+   "youtubeVideoId": "u11Lv9nxEvI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7906400",
    "description": {
     "en": "Telugu language news television channel in the Indian State of Telangana"
@@ -1496,9 +1496,9 @@
     "te"
    ],
    "youtubeChannelId": "UC6ickpgDIsltU_-8CbZaksQ",
-   "youtubeVideoId": "ZnXMTp74U0A",
+   "youtubeVideoId": "5TkGXpA2wB8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1562,7 +1562,7 @@
     "en"
    ],
    "youtubeChannelId": "UCI_mwTKUhicNzFrhm33MzBQ",
-   "youtubeVideoId": "ieLXhCy0bVQ",
+   "youtubeVideoId": "0GkNxthdAY8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5324510",
@@ -1584,7 +1584,7 @@
     "en"
    ],
    "youtubeChannelId": "UC3uJIdRFTGgLWrUziaHbzrg",
-   "youtubeVideoId": "x0JksSpD5-w",
+   "youtubeVideoId": "4cWi8OBv9lU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q6953329",
@@ -1606,7 +1606,7 @@
     "hi"
    ],
    "youtubeChannelId": "UCQIycDaLsBpMKjOCeaKUYVg",
-   "youtubeVideoId": "MP7KDnFWJJ8",
+   "youtubeVideoId": "MsJBUV5BEVc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5013075",
@@ -1638,9 +1638,9 @@
     "hi"
    ],
    "youtubeChannelId": "UCkXopQ3ubd-rnXnStZqCl2w",
-   "youtubeVideoId": "ZgeSYG1ujgQ",
+   "youtubeVideoId": "0iaU1TVWfvI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q8068393",
    "description": {
     "en": "Zee Media Corporation Limited is an Indian mass media and news broadcasting company based in Mumbai."

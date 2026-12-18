@@ -1,11 +1,13 @@
 {
  "schema": 2,
  "code": "EG",
- "version": 2026121806,
+ "version": 2026121813,
  "defaultTiles": [
   "eg.alghad",
+  "eg.extranews",
   "eg.alkaherawalnas",
-  "eg.masperozaman"
+  "eg.masperozaman",
+  "eg.koraplus"
  ],
  "channels": [
   {
@@ -40,9 +42,9 @@
     "ar"
    ],
    "youtubeChannelId": "UC65F33K2cXk9hGDbOQYhTOw",
-   "youtubeVideoId": "TVcIyEtYB4Y",
+   "youtubeVideoId": "0y3dvCiznkw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -199,9 +201,9 @@
     "ar"
    ],
    "youtubeChannelId": "UCoTREVo1yJwXXDY0TbTA4EQ",
-   "youtubeVideoId": "O_Gz-CW5TtA",
+   "youtubeVideoId": "3xG8XqDZ8IM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q132058274",
    "description": {
     "en": "Electronic sports newspaper and Digital TV platform",

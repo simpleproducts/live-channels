@@ -1,14 +1,9 @@
 {
  "schema": 2,
  "code": "NL",
- "version": 2026121407,
+ "version": 2026121813,
  "defaultTiles": [
-  "nl.nhnieuws",
-  "nl.rtvoost",
-  "nl.rtvnoord",
-  "nl.omroepzeeland",
-  "nl.nporadio1",
-  "nl.nossport"
+  "nl.rtvoost"
  ],
  "channels": [
   {
@@ -46,9 +41,9 @@
     "nl"
    ],
    "youtubeChannelId": "UCM3TveAh-hbBBRj0FBGhUdg",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "vWI9hRUe0c8",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q2622712",
    "description": {
     "en": "Dutch radio and television station",

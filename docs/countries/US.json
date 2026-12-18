@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026121806,
+ "version": 2026121813,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
+  "us.livenow",
   "us.newsmax",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
   "us.realamerica39svoice",
-  "us.cbsnews",
-  "us.nbcnews"
+  "us.cbsnews"
  ],
  "channels": [
   {
@@ -133,7 +133,7 @@
     "en"
    ],
    "youtubeChannelId": "UC8p1vwvWtl6T73JiExfWs1g",
-   "youtubeVideoId": "-_D2x5vSXNE",
+   "youtubeVideoId": "RJz_Fy8L36s",
    "embeddable": true,
    "live": true,
    "wikidata": "Q861764",
@@ -189,7 +189,7 @@
     "en"
    ],
    "youtubeChannelId": "UCeY0bbntWzzVIaj2z3QigXg",
-   "youtubeVideoId": "rUIBfI8AZxM",
+   "youtubeVideoId": "7r0nbR3nnaA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2877626",
@@ -291,9 +291,9 @@
     "en"
    ],
    "youtubeChannelId": "UCTln5ss6h6L_xNfMeujfPbg",
-   "youtubeVideoId": "WXdTcs1Rjlc",
+   "youtubeVideoId": "UP7Gd_Ioxc4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q16957649",
    "description": {
     "en": "United States news network",
@@ -491,9 +491,9 @@
     "en"
    ],
    "youtubeChannelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-   "youtubeVideoId": "BlWCplL7YTQ",
+   "youtubeVideoId": "9u93L-NuMTY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q40469",
    "description": {
     "en": "American not-for-profit news agency",
@@ -659,9 +659,9 @@
     "en"
    ],
    "youtubeChannelId": "UCPWXiRWZ29zrxPFIQT7eHSA",
-   "youtubeVideoId": "KSarX6ihfFE",
+   "youtubeVideoId": "zK3EgQH1ye0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7739683",
    "description": {
     "en": "newspaper in Washington, D.C.",
@@ -707,9 +707,9 @@
     "en"
    ],
    "youtubeChannelId": "UCP6HGa63sBC7-KHtkme-p-g",
-   "youtubeVideoId": "VA5WYmZqfEw",
+   "youtubeVideoId": "l9MbVYi5pN8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q39681",
    "description": {
     "en": "American national daily newspaper",
@@ -763,9 +763,9 @@
     "en"
    ],
    "youtubeChannelId": "UCg40OxZ1GYh3u3jBntB6DLg",
-   "youtubeVideoId": "XnIylGpLI-Q",
+   "youtubeVideoId": "4glK1Xwpt0E",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -781,9 +781,9 @@
     "en"
    ],
    "youtubeChannelId": "UC8Ioh4atNDO5a0Vy2qFmauQ",
-   "youtubeVideoId": "X2sEs25ZPGU",
+   "youtubeVideoId": "cHUwSAYzQvs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1334450",
    "description": {
     "en": "television station",
@@ -963,9 +963,9 @@
     "en"
    ],
    "youtubeChannelId": "UCrvhNP_lWuPIP6QZzJmM-bw",
-   "youtubeVideoId": "h5xqmARQqd4",
+   "youtubeVideoId": "Fi7P8cBVBFw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q211374",
    "description": {
     "en": "daily tabloid newspaper (1801-)",
@@ -2104,9 +2104,9 @@
     "en"
    ],
    "youtubeChannelId": "UCmZJz1J64RD7Ur7tI09s-FA",
-   "youtubeVideoId": "A8FXoK4NySw",
+   "youtubeVideoId": "6cV62f0n9nQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6339150",
    "description": {
     "en": "NBC television affiliate in El Paso, Texas, United States",
@@ -2312,9 +2312,9 @@
     "en"
    ],
    "youtubeChannelId": "UCeJX2RHhMt-IR5MDoeGHXLA",
-   "youtubeVideoId": "9UIHO3BTNhk",
+   "youtubeVideoId": "CFTJicPqfiE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7949410",
    "description": {
     "en": "independent television station in Allentown, Pennsylvania, United States"
@@ -2691,9 +2691,9 @@
     "en"
    ],
    "youtubeChannelId": "UCNBmxc6FvKyxtCpUygcdINA",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "NQB23EiLTqo",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q408095",
    "description": {
     "en": "NBC television station in Cleveland",

@@ -1,14 +1,15 @@
 {
  "schema": 2,
  "code": "DE",
- "version": 2026121806,
+ "version": 2026121813,
  "defaultTiles": [
   "de.euronewsde",
   "de.welt",
-  "de.nius",
+  "de.phoenix",
   "de.dwnews",
   "de.dwespanol",
   "de.dw",
+  "de.echo",
   "de.tvberlin",
   "de.sat1"
  ],
@@ -63,9 +64,9 @@
     "de"
    ],
    "youtubeChannelId": "UCwyiPnNlT8UABRmGmU0T9jg",
-   "youtubeVideoId": "K4YkUDa32HM",
+   "youtubeVideoId": "II6HTHlKEZ0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3381361",
    "description": {
     "en": "television station in Germany",
@@ -430,9 +431,9 @@
     "ru"
    ],
    "youtubeChannelId": "UCs8I8inqV5b-_UY0Hm7K0Jg",
-   "youtubeVideoId": "e-90W2au9BU",
+   "youtubeVideoId": "fTWH0s8XakM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q114398988",
    "description": {
     "en": "Russian-language online media",
@@ -455,7 +456,7 @@
    "youtubeChannelId": "UCQGqiGhMjc_p4lZEhSTb12g",
    "youtubeVideoId": "jml527Ha89I",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q120979051",
    "description": {
     "en": "German right-wing populist news platform",
