@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026121818,
+ "version": 2026121822,
  "defaultTiles": [
   "gb.skynews",
   "gb.bbcnews",
   "gb.gbnews",
   "gb.talktv",
   "gb.reuters",
-  "gb.itvnews",
   "gb.mirror",
   "gb.bbcnewsarabic",
-  "gb.alhiwartv"
+  "gb.alhiwartv",
+  "gb.timesradio"
  ],
  "channels": [
   {
@@ -392,7 +392,7 @@
    "youtubeChannelId": "UCFQgi22Ht00CpaOQLtvZx2A",
    "youtubeVideoId": "J5WMDqorVFQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4189762",
    "description": {
     "en": "British broadcaster ITV's branded news programming",
@@ -777,9 +777,9 @@
     "en"
    ],
    "youtubeChannelId": "UCGxnmQJquvQwlV_ICDfAKNA",
-   "youtubeVideoId": "Avbf2OoSevQ",
+   "youtubeVideoId": "bl9cYf_iPXs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2014847",
    "description": {
     "en": "Television channel for babies, toddlers, and parents",

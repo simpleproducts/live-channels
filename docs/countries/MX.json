@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026121818,
+ "version": 2026121822,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
@@ -9,9 +9,9 @@
   "mx.heraldo",
   "mx.multimedios",
   "mx.canalonce",
-  "mx.imagenradio",
   "mx.distritocomedia",
-  "mx.imagentv"
+  "mx.imagentv",
+  "mx.gobmx"
  ],
  "channels": [
   {
@@ -139,7 +139,7 @@
     "es"
    ],
    "youtubeChannelId": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
-   "youtubeVideoId": "lceBr1vvdoY",
+   "youtubeVideoId": "xy8eFESbzVU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q65047709",
@@ -378,7 +378,7 @@
     "es"
    ],
    "youtubeChannelId": "UCl5JKSQsl-_WSU1rz7_BCJA",
-   "youtubeVideoId": "2qmixwjZjRo",
+   "youtubeVideoId": "YHLcKIC3lp0",
    "embeddable": true,
    "live": true,
    "dailymotionId": "x96n7we",
@@ -547,9 +547,9 @@
     "es"
    ],
    "youtubeChannelId": "UCvzHrtf9by1-UY67SfZse8w",
-   "youtubeVideoId": "8DCsGL_JFyY",
+   "youtubeVideoId": "vFygz4nLQuo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5440529",
    "description": {
     "en": "national government of the United Mexican States",
@@ -620,7 +620,7 @@
     "es"
    ],
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
-   "youtubeVideoId": "s4TVdEC7D00",
+   "youtubeVideoId": "_sXQFInM3gU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q20847624",
@@ -665,7 +665,7 @@
    "youtubeChannelId": "UCB0BUmdBOrH9mYU2ebs1eWA",
    "youtubeVideoId": "TS1XHezHaTc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -701,7 +701,7 @@
    "youtubeChannelId": "UC2Rzh4jFfYnk2VkUSDwCpyA",
    "youtubeVideoId": "aK1nMb4FT2s",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

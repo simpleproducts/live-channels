@@ -4,11 +4,11 @@
  "defaultTiles": [],
  "channels": [
   {"id": "suspilne", "name": "Суспільне Новини", "category": "news", "youtubeChannelId": "UCPY6gj8G7dqwPxg9KwHrj5Q", "youtubeVideoId": "6W2wymEbpf4", "embeddable": true, "live": true, "liveSince": "2026-12-17T11:47:51Z"},
-  {"id": "tsn", "name": "ТСН", "category": "news", "youtubeChannelId": "UCXoJ8kY9zpLBEz-8saaT3ew", "youtubeVideoId": "xuKcTYtoHrs", "embeddable": true, "live": true, "liveSince": "2026-12-17T20:30:58Z"},
-  {"id": "faktyictv", "name": "Факти ICTV", "category": "news", "youtubeChannelId": "UCG26bSkEjJc7SqGsxoHNnbA", "youtubeVideoId": "U_zk3RjUcyM", "embeddable": true, "live": true, "liveSince": "2026-12-18T04:59:36Z"},
+  {"id": "tsn", "name": "ТСН", "category": "news", "youtubeChannelId": "UCXoJ8kY9zpLBEz-8saaT3ew", "youtubeVideoId": "F13UFm1a6rc", "embeddable": true, "live": true, "liveSince": "2026-12-18T20:01:15Z"},
+  {"id": "faktyictv", "name": "Факти ICTV", "category": "news", "youtubeChannelId": "UCG26bSkEjJc7SqGsxoHNnbA", "youtubeVideoId": "2ngNLSHXJGs", "embeddable": true, "live": true, "liveSince": "2026-12-18T19:41:47Z"},
   {"id": "espreso", "name": "Еспресо", "category": "news", "youtubeChannelId": "UCMEiyV8N2J93GdPNltPYM6w", "youtubeVideoId": "ScdUZNkwcYc", "embeddable": true, "live": true, "liveSince": "2024-02-27T18:12:49Z"},
-  {"id": "kyiv24", "name": "Київ24", "category": "news", "youtubeChannelId": "UCT8m5Ltxs5tkhRzvHeAPrtA", "youtubeVideoId": "FfMD7vw4Ndw", "embeddable": true, "live": true, "liveSince": "2026-12-18T05:00:22Z"},
-  {"id": "freedom", "name": "FREEДOM", "category": "news", "youtubeChannelId": "UCt3igz3aIXfS108KV_jZsMA", "youtubeVideoId": "7N026DV09i0", "embeddable": true, "live": true, "liveSince": "2026-12-18T16:29:13Z", "languages": ["ru"]},
+  {"id": "kyiv24", "name": "Київ24", "category": "news", "youtubeChannelId": "UCT8m5Ltxs5tkhRzvHeAPrtA", "youtubeVideoId": "FfMD7vw4Ndw", "embeddable": true, "live": false},
+  {"id": "freedom", "name": "FREEДOM", "category": "news", "youtubeChannelId": "UCt3igz3aIXfS108KV_jZsMA", "youtubeVideoId": "FzrK6gf36DE", "embeddable": true, "live": true, "liveSince": "2026-12-18T20:40:57Z", "languages": ["ru"]},
   {"id": "pryamiy", "name": "Прямий", "category": "news", "youtubeChannelId": "UCH9H_b9oJtSHBovh94yB5HA", "youtubeVideoId": "63gdEsTgcqw", "embeddable": true, "live": false},
   {"id": "5kanal", "name": "5 канал", "category": "news", "youtubeChannelId": "UCkyrSWEcjZKpIwMxiPfOcgg", "youtubeVideoId": "S2ETBJ_eJOg", "embeddable": true, "live": true, "liveSince": "2026-12-08T17:40:32Z"},
   {"id": "24kanal", "name": "24 Канал", "category": "news", "youtubeChannelId": "UCEC4D0dTTJr_EEnEJz15hnQ", "youtubeVideoId": "rx1UesMaaFI", "embeddable": true, "live": false},
@@ -32,7 +32,7 @@
   {"id": "112", "name": "11 канал", "category": "regional", "youtubeChannelId": "UCwALNfmBX8f2XKt2xe4PMBA", "youtubeVideoId": "M949YA3R_NY", "embeddable": true, "live": true, "liveSince": "2026-12-18T04:46:01Z", "wikidata": "Q65155990"},
   {"id": "tv7plus", "name": "TV7plus", "category": "regional", "youtubeChannelId": "UCxAljB9DmPsN10Me6YYHDww", "youtubeVideoId": "hZHX5RvxBpU", "embeddable": true, "live": false, "wikidata": "Q116871524"},
   {"id": "rada", "name": "Телеканал Рада", "category": "government", "youtubeChannelId": "UC5V8mErVFOpcQXEb3y9IMZw", "youtubeVideoId": "ApdD9Z5m2g0", "embeddable": true, "live": true, "liveSince": "2026-11-25T10:42:17Z"},
-  {"id": "megogosport", "name": "MEGOGO SPORT", "category": "sports", "youtubeChannelId": "UCCKMcQ8NpxeEN0h8LLe-y6Q", "youtubeVideoId": "aEGgYuZeqYo", "embeddable": true, "live": true, "liveSince": "2026-12-18T18:39:42Z", "wikidata": "Q128911972"},
+  {"id": "megogosport", "name": "MEGOGO SPORT", "category": "sports", "youtubeChannelId": "UCCKMcQ8NpxeEN0h8LLe-y6Q", "youtubeVideoId": "aEGgYuZeqYo", "embeddable": true, "live": false, "wikidata": "Q128911972"},
   {"id": "radionv", "name": "Radio NV", "category": "radio", "youtubeChannelId": "UCVoPOHZYyNUr1GiVnRVm2ig", "youtubeVideoId": "1puI5L8Fgrw", "embeddable": true, "live": false, "wikidata": "Q50398001"}
  ]
 }

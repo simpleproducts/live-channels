@@ -1,12 +1,15 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026121818,
+ "version": 2026121822,
  "defaultTiles": [
   "ph.untv",
+  "ph.abscbn",
+  "ph.gma",
   "ph.dzrh",
-  "ph.loveradio",
-  "ph.yesfmmanila",
+  "ph.teleradyo",
+  "ph.dyvlaksyonradyo819khz",
+  "ph.aksyonradyoiloilo",
   "ph.easyrockmanila"
  ],
  "channels": [
@@ -19,9 +22,9 @@
     "en"
    ],
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
-   "youtubeVideoId": "jLw3MwXZ0Y8",
+   "youtubeVideoId": "okXUY-noN_w",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4261635",
    "description": {
     "en": "cable news TV channel of ABS-CBN Corporation",
@@ -56,9 +59,9 @@
     "en"
    ],
    "youtubeChannelId": "UCqYw-CTd1dU2yGI71sEyqNw",
-   "youtubeVideoId": "NbFbS3PBveU",
+   "youtubeVideoId": "3m0jknFN3ww",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5513725",
    "description": {
     "en": "news division of GMA Network Inc.",
@@ -599,9 +602,9 @@
     "en"
    ],
    "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
-   "youtubeVideoId": "kbmG0okf1sA",
+   "youtubeVideoId": "rf2ooqUiRrI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -639,7 +642,7 @@
    "youtubeChannelId": "UC934DvzBQQnB5qBJpc50obg",
    "youtubeVideoId": "wGnNqQeo4F4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6691186",
    "description": {
     "en": "Broadcast radio network in the Philippines",
@@ -661,9 +664,9 @@
     "en"
    ],
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
-   "youtubeVideoId": "aSHAkUO9g0I",
+   "youtubeVideoId": "BshcoQwZp_0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q85755437",
    "description": {
     "en": "radio station in Palo"
@@ -708,9 +711,9 @@
     "en"
    ],
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
-   "youtubeVideoId": "pI3Z7sCf9rQ",
+   "youtubeVideoId": "wIGWlnr8x1w",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5206882",
    "description": {
     "en": "radio station in Iloilo City, Philippines",
@@ -734,7 +737,7 @@
    "youtubeChannelId": "UCBb8SMaygsCq8Mo0cJA0b9g",
    "youtubeVideoId": "qISg4jhJPr8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q141126212",
    "description": {
     "en": "Broadcast radio network in the Philippines"
