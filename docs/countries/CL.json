@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "CL",
- "version": 2026121721,
+ "version": 2026121800,
  "defaultTiles": [
+  "cl.24horas",
   "cl.t13",
   "cl.meganoticias",
-  "cl.24horas",
   "cl.chvnoticias",
+  "cl.cnnchile",
   "cl.biobio",
-  "cl.senado",
-  "cl.cooperativa",
   "cl.tvn",
-  "cl.chilevision"
+  "cl.senado",
+  "cl.cooperativa"
  ],
  "channels": [
   {
@@ -103,9 +103,9 @@
     "es"
    ],
    "youtubeChannelId": "UCpOAcjJNAp0Y0fhznRrXIJQ",
-   "youtubeVideoId": "kWRKmmOU9yI",
+   "youtubeVideoId": "Tp-4YmGbw_o",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2931771",
    "description": {
     "en": "Chilean television news channel",
@@ -266,9 +266,9 @@
     "es"
    ],
    "youtubeChannelId": "UCEpId-jtRABuZyX6D2z6FZQ",
-   "youtubeVideoId": "sgE2hhqcZFY",
+   "youtubeVideoId": "qHWljEj7Pow",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q597946",
    "description": {
     "en": "Chilean private television network",
@@ -320,7 +320,7 @@
     "es"
    ],
    "youtubeChannelId": "UCd4D3LfXC_9MY2zSv_3gMgw",
-   "youtubeVideoId": "kMtPT-L2Pzw",
+   "youtubeVideoId": "GxWXEB-qptI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q600805",
@@ -480,7 +480,7 @@
    "youtubeChannelId": "UCYd5k2TyOyOmUJNx0SH17KA",
    "youtubeVideoId": "0vi3IuATkhE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2119518",
    "description": {
     "en": "Lower house of Chile's National Congress",
@@ -526,7 +526,7 @@
     "es"
    ],
    "youtubeChannelId": "UCczkrFICr0xEgDsk51zZojA",
-   "youtubeVideoId": "u2vu1X82Dh4",
+   "youtubeVideoId": "objX3h-7yM8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5653556",
@@ -555,7 +555,7 @@
    "youtubeChannelId": "UCQcmb3lvx7hZCoOXvcCvgBg",
    "youtubeVideoId": "KDjQAGLCAcg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -591,7 +591,7 @@
    "youtubeChannelId": "UCBkkqRIsRTbio4W7MwAZiEw",
    "youtubeVideoId": "ocUHQhkrBZ8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -609,7 +609,7 @@
    "youtubeChannelId": "UCqRSHnlmSRcHEnr0TjmmKow",
    "youtubeVideoId": "tWNYOA-kzJU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -627,7 +627,7 @@
    "youtubeChannelId": "UC4ZQZFCySssx8rM21sZ5z4A",
    "youtubeVideoId": "35lq3hFTOdQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -681,7 +681,7 @@
    "youtubeChannelId": "UC49MwUzUI2dF_phYTg7mBXw",
    "youtubeVideoId": "0wKaycVEg8U",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

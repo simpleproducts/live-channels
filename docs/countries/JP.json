@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "JP",
- "version": 2026121721,
+ "version": 2026121800,
  "defaultTiles": [
   "jp.fnn",
   "jp.ann",
   "jp.tbs",
   "jp.ntvnews",
   "jp.weathernews",
+  "jp.kyodo",
   "jp.nhkworld",
   "jp.mbs",
-  "jp.satv",
-  "jp.ytv"
+  "jp.satv"
  ],
  "channels": [
   {
@@ -222,9 +222,9 @@
     "ja"
    ],
    "youtubeChannelId": "UCwJXtk_1CKlCrh7YJDP2uPw",
-   "youtubeVideoId": "4NIGaFygXSU",
+   "youtubeVideoId": "_mIN5l09QIE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q779730",
    "description": {
     "en": "news agency",

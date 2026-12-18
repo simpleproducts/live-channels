@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026121721,
+ "version": 2026121800,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
   "mx.adnnoticias",
-  "mx.nmas",
-  "mx.latinus",
-  "mx.reporteindigo",
+  "mx.heraldo",
+  "mx.sinembargoalaire",
   "mx.multimedios",
   "mx.canalonce",
-  "mx.imagenradio"
+  "mx.imagenradio",
+  "mx.distritocomedia"
  ],
  "channels": [
   {
@@ -42,7 +42,7 @@
    "youtubeChannelId": "UCUsm-fannqOY02PNN67C0KA",
    "youtubeVideoId": "R1AbEsaXT4g",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -123,7 +123,7 @@
    "youtubeChannelId": "UC-FVhfqCwhzpJ4DTJOMMofA",
    "youtubeVideoId": "yF7VpcaHljQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -139,9 +139,9 @@
     "es"
    ],
    "youtubeChannelId": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
-   "youtubeVideoId": "SmolxuRs0wo",
+   "youtubeVideoId": "X8Q0DHI4u1U",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q65047709",
    "description": {
     "en": "Mexican daily newspaper",
@@ -235,7 +235,7 @@
    "youtubeChannelId": "UCCCjc1piE1mIrhcE3ejENeA",
    "youtubeVideoId": "Qe1U8KNphv8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q86493820",
    "description": {
     "en": "Mexican news website",
@@ -254,9 +254,9 @@
     "es"
    ],
    "youtubeChannelId": "UCt7k7y_xTkkc1Jeh7cdAjDQ",
-   "youtubeVideoId": "-abSLWGJu4I",
+   "youtubeVideoId": "Eb94fXS2XNE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q111978975",
    "description": {
     "en": "Mexican news publisher",
@@ -353,9 +353,9 @@
     "es"
    ],
    "youtubeChannelId": "UCvKhnicGlLpJWfgAcmX8zXQ",
-   "youtubeVideoId": "p0X4llFBNeo",
+   "youtubeVideoId": "JrwHC8-_6WE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q15623489",
    "description": {
     "en": "Mexican public TV network",
@@ -380,9 +380,9 @@
    "youtubeChannelId": "UCl5JKSQsl-_WSU1rz7_BCJA",
    "youtubeVideoId": "U6nPSzIRSfc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "dailymotionId": "x96n7we",
-   "dailymotionLive": false,
+   "dailymotionLive": true,
    "wikidata": "Q27031787",
    "description": {
     "en": "Mexican television network",
@@ -575,7 +575,7 @@
    "youtubeChannelId": "UC0qf7R7Vq3H8JSNYfIs3uKg",
    "youtubeVideoId": "kzTSx2eC7Cc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5746883",
    "description": {
     "en": "Mexican television channel covering congressional proceedings",
@@ -620,7 +620,7 @@
     "es"
    ],
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
-   "youtubeVideoId": "SlGHCLBT_3E",
+   "youtubeVideoId": "5dRnsxt9Zf4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q20847624",
@@ -645,7 +645,7 @@
     "es"
    ],
    "youtubeChannelId": "UCvBOzeIHYAxyucUBGxGlYWw",
-   "youtubeVideoId": "NWFbE4eQsro",
+   "youtubeVideoId": "uqkVjILOpv4",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -699,7 +699,7 @@
     "es"
    ],
    "youtubeChannelId": "UC2Rzh4jFfYnk2VkUSDwCpyA",
-   "youtubeVideoId": "2kwKu69ejrI",
+   "youtubeVideoId": "6D5CyXxDjis",
    "embeddable": true,
    "live": true,
    "wikidata": null,

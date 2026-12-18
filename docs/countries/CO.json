@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2026121721,
+ "version": 2026121800,
  "defaultTiles": [
   "co.ntn24",
   "co.noticiascaracol",
   "co.noticiasrcn",
   "co.eltiempo",
-  "co.semana",
+  "co.rtvc",
   "co.caracoltv",
   "co.citytv",
   "co.rcnradio",
-  "co.bluradio"
+  "co.canalcapital"
  ],
  "channels": [
   {
@@ -146,9 +146,9 @@
     "es"
    ],
    "youtubeChannelId": "UCykAfJIwT4VSQDFdRrZ1DXA",
-   "youtubeVideoId": "zc1k8vcQTio",
+   "youtubeVideoId": "c4EvS6qQHTE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -166,7 +166,7 @@
    "youtubeChannelId": "UC4oQAvXFuNlKivYjUynQKTA",
    "youtubeVideoId": "lbjs7gPtF1U",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -285,9 +285,9 @@
     "es"
    ],
    "youtubeChannelId": "UCwZjVanaSg019RVQea9V1kw",
-   "youtubeVideoId": "N82wKLOak5E",
+   "youtubeVideoId": "V0M41iwfOTo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2753712",
    "description": {
     "en": "Colombian TV channel",
@@ -338,9 +338,9 @@
     "es"
    ],
    "youtubeChannelId": "UCeSx6aU8UGIIHxGCQPbYY_A",
-   "youtubeVideoId": "gR2nYbkQ2nU",
+   "youtubeVideoId": "bhTP1WMPOu4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5030992",
    "description": {
     "en": "Colombian channel television",
@@ -364,9 +364,9 @@
     "es"
    ],
    "youtubeChannelId": "UC6bwdK-GgRTE1C4Sc9Pe3kg",
-   "youtubeVideoId": "AFlffVx21PU",
+   "youtubeVideoId": "UzAM9C6p2o4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -474,9 +474,9 @@
     "es"
    ],
    "youtubeChannelId": "UCoIrkYZ161GtRP9yl_F-YRA",
-   "youtubeVideoId": "ZEt7mkOrNjc",
+   "youtubeVideoId": "iCy6q3pUfMQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6140430",
    "description": {
     "en": "Colombian public television channel",
@@ -551,7 +551,7 @@
     "es"
    ],
    "youtubeChannelId": "UCNAJlRrXYFi8jo889TbxPiw",
-   "youtubeVideoId": "1ipUJnHkVqA",
+   "youtubeVideoId": "V6NEvW_KD_g",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4382447",
@@ -580,7 +580,7 @@
     "es"
    ],
    "youtubeChannelId": "UC6GkkHjigCzoVgvtYg8UB9g",
-   "youtubeVideoId": "F8w384Rl5C0",
+   "youtubeVideoId": "IHzph6lAqDM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2840179",
@@ -605,9 +605,9 @@
     "es"
    ],
    "youtubeChannelId": "UCb3zBdj2HbRQBR4-A4AQ91A",
-   "youtubeVideoId": "dnhUrB8x9II",
+   "youtubeVideoId": "gU5EGJ-ahUs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5843056",
    "description": {
     "en": "public radio network in Columbia",
@@ -668,7 +668,7 @@
    "youtubeChannelId": "UCFQhKIlC4_KtYmZYo2ZfQCQ",
    "youtubeVideoId": "rfA7xOHmpBY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

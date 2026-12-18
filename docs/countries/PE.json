@@ -1,14 +1,16 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026121721,
+ "version": 2026121800,
  "defaultTiles": [
   "pe.latina",
+  "pe.pbo",
   "pe.rpp",
   "pe.willax",
   "pe.tvperunoticias",
-  "pe.atv",
-  "pe.congreso"
+  "pe.congreso",
+  "pe.latinatv",
+  "pe.radionacional"
  ],
  "channels": [
   {
@@ -19,9 +21,9 @@
     "es"
    ],
    "youtubeChannelId": "UCgR0st4ZLABi-LQcWNu3wnQ",
-   "youtubeVideoId": "ffGrSf1oxnQ",
+   "youtubeVideoId": "Rvbi2z7vRco",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -72,7 +74,7 @@
     "es"
    ],
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
-   "youtubeVideoId": "uF_Na3liatU",
+   "youtubeVideoId": "z103ECR9usc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3090686",
@@ -120,7 +122,7 @@
     "es"
    ],
    "youtubeChannelId": "UCort3mldTtMErPqprSlSfng",
-   "youtubeVideoId": "La2o-66METk",
+   "youtubeVideoId": "9TprdSnop7o",
    "embeddable": true,
    "live": true,
    "dailymotionId": "xa63dow",
@@ -148,7 +150,7 @@
     "es"
    ],
    "youtubeChannelId": "UCkZCoc42IipR1ucqJmIehsA",
-   "youtubeVideoId": "pe6OGvudp4k",
+   "youtubeVideoId": "ucG6Z-gksHo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q17630941",
@@ -174,7 +176,7 @@
    "youtubeChannelId": "UCYG5uXS3xdsoaXIxum1pAEw",
    "youtubeVideoId": "Y1n__3SlBj8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -393,9 +395,9 @@
     "es"
    ],
    "youtubeChannelId": "UC3rDtLrcgr3JS3_3JOW4BAw",
-   "youtubeVideoId": "MKXqkngSJZI",
+   "youtubeVideoId": "BQMIKFEHuI0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q967752",
    "description": {
     "en": "Peruvian free-to-air television network",
@@ -426,7 +428,7 @@
     "es"
    ],
    "youtubeChannelId": "UC9HLcODpEZuBRLSKXZx5igw",
-   "youtubeVideoId": "w4Q7aPn6cxI",
+   "youtubeVideoId": "5R3gVJZGCkw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1357543",
@@ -492,9 +494,9 @@
     "es"
    ],
    "youtubeChannelId": "UCVW7J-lF26d3G3X8i2zmKow",
-   "youtubeVideoId": "xjW7y3YQp4Q",
+   "youtubeVideoId": "aG80k4gwNCQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6096493",
    "description": {
     "en": "radio station",
