@@ -1,16 +1,16 @@
 {
  "schema": 2,
  "code": "DE",
- "version": 2026121721,
+ "version": 2026121806,
  "defaultTiles": [
   "de.euronewsde",
   "de.welt",
+  "de.nius",
   "de.dwnews",
   "de.dwespanol",
   "de.dw",
   "de.tvberlin",
-  "de.sat1",
-  "de.bundestag"
+  "de.sat1"
  ],
  "channels": [
   {
@@ -21,7 +21,7 @@
     "de"
    ],
    "youtubeChannelId": "UCZMsvbAhhRblVGXmEXW8TSA",
-   "youtubeVideoId": "NS6J0_j7CdU",
+   "youtubeVideoId": "qPcaJ-ikNVQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1959672",
@@ -453,9 +453,9 @@
     "de"
    ],
    "youtubeChannelId": "UCQGqiGhMjc_p4lZEhSTb12g",
-   "youtubeVideoId": "hKESDsHKJdI",
+   "youtubeVideoId": "jml527Ha89I",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q120979051",
    "description": {
     "en": "German right-wing populist news platform",
@@ -506,7 +506,7 @@
    "youtubeChannelId": "UCbh5D3EdIHP4YQA5X-eK1ug",
    "youtubeVideoId": "9RRR2xOHfiI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q154797",
    "description": {
     "en": "legislature of Germany; parliament",

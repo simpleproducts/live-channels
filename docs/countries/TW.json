@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "TW",
- "version": 2026121800,
+ "version": 2026121806,
  "defaultTiles": [
   "tw.chungtientelevision",
   "tw.formosatvnewsnetwork",
@@ -10,7 +10,7 @@
   "tw.inews",
   "tw.globlenewschannel",
   "tw.mnews",
-  "tw.ctitvnews",
+  "tw.udnvideo",
   "tw.ustv"
  ],
  "channels": [
@@ -57,7 +57,7 @@
    "youtubeChannelId": "UCpu3bemTQwAU8PqM4kJdoEQ",
    "youtubeVideoId": "WeEzx5zeGYQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5014664",
    "description": {
     "en": "Pro-People's Republic of China online news channels in the Republic of China (Taiwan)",
@@ -193,9 +193,9 @@
     "zh"
    ],
    "youtubeChannelId": "UC2M61YK4ntt9iK-23XhDwcw",
-   "youtubeVideoId": "kpi2h2Su1f0",
+   "youtubeVideoId": "n5HXQU9ymH8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q697153",
    "description": {
     "en": "newspaper in Taiwan",
@@ -605,7 +605,7 @@
    "youtubeChannelId": "UCCKuLtumYbtQsSRASl9H_iw",
    "youtubeVideoId": "Lg-KCSmRGts",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q698965",
    "description": {
     "en": "radio broadcasting company of the Republic of China",
@@ -640,7 +640,7 @@
    "youtubeChannelId": "UCJ5rBA0z4WFGtUTS83sAb_A",
    "youtubeVideoId": "EBOKzUarLME",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3247910",
    "description": {
     "en": "radio station based in Taipei, Taiwan",
@@ -667,7 +667,7 @@
    "youtubeChannelId": "UCTTq-Hhcb_eUq0-dWpdlvpg",
    "youtubeVideoId": "oBOWzgC5OpQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5871347",
    "description": {
     "en": "pop music radio station",
@@ -698,7 +698,7 @@
    "youtubeChannelId": "UCUaf4I5TYCExf9mWzv1cB_A",
    "youtubeVideoId": "k-HzBOaLD7A",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5969604",
    "description": {
     "en": "radio station in Taiwan",
@@ -726,7 +726,7 @@
    "youtubeChannelId": "UCS5EoJjZ3vZzjoPCezowCdA",
    "youtubeVideoId": "acE8XCZo3uU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10956162",
    "description": {
     "en": "Taiwanese radio station",

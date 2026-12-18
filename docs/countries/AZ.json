@@ -1,10 +1,9 @@
 {
  "schema": 2,
  "code": "AZ",
- "version": 2026121721,
+ "version": 2026121806,
  "defaultTiles": [
-  "az.aztv",
-  "az.bakutv"
+  "az.tvmusavat"
  ],
  "channels": [
   {
@@ -83,7 +82,7 @@
    "youtubeChannelId": "UCVf7OL0jKiO1OMHN_qaNf0w",
    "youtubeVideoId": "PPLZ94tkYdw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q616799",
    "description": {
     "en": "state-controlled national television station in Azerbaijan",
@@ -132,7 +131,7 @@
    "youtubeChannelId": "UCINwqO8Scgq___xJAVjfn7g",
    "youtubeVideoId": "ZLKg0Vd6kh0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q119252675",
    "description": {
     "en": "Azerbaijani television channel",

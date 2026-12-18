@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "AR",
- "version": 2026121800,
+ "version": 2026121806,
  "defaultTiles": [
   "ar.tn",
   "ar.c5n",
   "ar.lnmas",
   "ar.a24",
+  "ar.canal26",
   "ar.cronica",
   "ar.canalrural",
   "ar.argentina12",
-  "ar.canal26",
-  "ar.infobae"
+  "ar.tvpublica"
  ],
  "channels": [
   {
@@ -197,7 +197,7 @@
    "youtubeChannelId": "UCvsU0EGXN7Su7MfNqcTGNHg",
    "youtubeVideoId": "7AYyFSVQ1WU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5915760",
    "description": {
     "en": "Argentine newspaper",
@@ -320,7 +320,7 @@
    "youtubeChannelId": "UCHc3el42hXKKhjs_1vzWk9A",
    "youtubeVideoId": "dVHzw75uWw4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1143518",
    "description": {
     "en": "Argentine television network",
@@ -802,7 +802,7 @@
    "youtubeChannelId": "UCStm2uvQKowSXrnCzTWAn6Q",
    "youtubeVideoId": "7fnW0HxReRE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2118303",
    "description": {
     "en": "upper house of Argentina Congress",
@@ -1141,7 +1141,7 @@
    "youtubeChannelId": "UCxHSIJgKZ8xVXwLGaGZEmKg",
    "youtubeVideoId": "ZL9ABFA9kUY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1311,7 +1311,7 @@
     "es"
    ],
    "youtubeChannelId": "UCLAj5TzCrNbqe3LosSKHLcQ",
-   "youtubeVideoId": "vxKk71_7frA",
+   "youtubeVideoId": "pZAnDT1hfls",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -1349,7 +1349,7 @@
    "youtubeChannelId": "UCz9Z9Qu-eZDkDnQ6lgI1YSQ",
    "youtubeVideoId": "vtnOQW3HD5g",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1391,7 +1391,7 @@
    "youtubeChannelId": "UCxDteokWBemJvLI_I0VUGdA",
    "youtubeVideoId": "bgClSDGyg3g",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1409,7 +1409,7 @@
    "youtubeChannelId": "UCC1kfsMJko54AqxtcFECt-A",
    "youtubeVideoId": "sNzK1tXTeM0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1577,7 +1577,7 @@
    "youtubeChannelId": "UCTJ0n6Hal7PpHERq4To6iHg",
    "youtubeVideoId": "2Sf83GYkWpc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q136091881",
    "description": {
     "en": "Argentine radio station",

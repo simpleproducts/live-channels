@@ -1,17 +1,15 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2026121800,
+ "version": 2026121806,
  "defaultTiles": [
   "co.ntn24",
   "co.noticiascaracol",
   "co.noticiasrcn",
   "co.eltiempo",
-  "co.rtvc",
   "co.caracoltv",
-  "co.citytv",
   "co.rcnradio",
-  "co.canalcapital"
+  "co.bluradio"
  ],
  "channels": [
   {
@@ -148,7 +146,7 @@
    "youtubeChannelId": "UCykAfJIwT4VSQDFdRrZ1DXA",
    "youtubeVideoId": "c4EvS6qQHTE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -287,7 +285,7 @@
    "youtubeChannelId": "UCwZjVanaSg019RVQea9V1kw",
    "youtubeVideoId": "V0M41iwfOTo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2753712",
    "description": {
     "en": "Colombian TV channel",
@@ -314,7 +312,7 @@
    "youtubeChannelId": "UCv5Oy_TJFvGKXjeNzzJE_PQ",
    "youtubeVideoId": "R-bwcmeD8yI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4144940",
    "description": {
     "en": "Television station in Bogotá, Colombia",
@@ -340,7 +338,7 @@
    "youtubeChannelId": "UCeSx6aU8UGIIHxGCQPbYY_A",
    "youtubeVideoId": "bhTP1WMPOu4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5030992",
    "description": {
     "en": "Colombian channel television",
@@ -366,7 +364,7 @@
    "youtubeChannelId": "UC6bwdK-GgRTE1C4Sc9Pe3kg",
    "youtubeVideoId": "UzAM9C6p2o4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -476,7 +474,7 @@
    "youtubeChannelId": "UCoIrkYZ161GtRP9yl_F-YRA",
    "youtubeVideoId": "iCy6q3pUfMQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6140430",
    "description": {
     "en": "Colombian public television channel",
@@ -523,7 +521,7 @@
     "es"
    ],
    "youtubeChannelId": "UCUYokk2dJxFZf7NgxTL-ROg",
-   "youtubeVideoId": "CQuVGBO7Tgs",
+   "youtubeVideoId": "pwK8wivlorY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4672090",
@@ -553,7 +551,7 @@
    "youtubeChannelId": "UCNAJlRrXYFi8jo889TbxPiw",
    "youtubeVideoId": "V6NEvW_KD_g",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4382447",
    "description": {
     "en": "radio network in Colombia",
@@ -582,7 +580,7 @@
    "youtubeChannelId": "UC6GkkHjigCzoVgvtYg8UB9g",
    "youtubeVideoId": "IHzph6lAqDM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2840179",
    "description": {
     "en": "radio station",
@@ -607,7 +605,7 @@
    "youtubeChannelId": "UCb3zBdj2HbRQBR4-A4AQ91A",
    "youtubeVideoId": "gU5EGJ-ahUs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5843056",
    "description": {
     "en": "public radio network in Columbia",

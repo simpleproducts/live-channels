@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026121800,
+ "version": 2026121806,
  "defaultTiles": [
   "ph.untv",
-  "ph.abscbn",
-  "ph.gma",
-  "ph.net25",
-  "ph.onenewsph",
   "ph.dzxlnews",
-  "ph.anc",
   "ph.dzrh",
-  "ph.teleradyo"
+  "ph.teleradyo",
+  "ph.loveradio",
+  "ph.aksyonradyoiloilo",
+  "ph.yesfmmanila",
+  "ph.easyrockmanila",
+  "ph.tv5philippines"
  ],
  "channels": [
   {
@@ -25,7 +25,7 @@
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
    "youtubeVideoId": "jLw3MwXZ0Y8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4261635",
    "description": {
     "en": "cable news TV channel of ABS-CBN Corporation",
@@ -62,7 +62,7 @@
    "youtubeChannelId": "UCqYw-CTd1dU2yGI71sEyqNw",
    "youtubeVideoId": "NbFbS3PBveU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5513725",
    "description": {
     "en": "news division of GMA Network Inc.",
@@ -90,7 +90,7 @@
    "youtubeChannelId": "UCvi6hEzLM-Z_unKPSuuzKvg",
    "youtubeVideoId": "vKMPVbSn4lo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -176,7 +176,7 @@
    "youtubeChannelId": "UCnYlMfpbCIg54cEyUiE42vw",
    "youtubeVideoId": "wFz4diGT5kU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -264,7 +264,7 @@
    "youtubeChannelId": "UCzEAC4xGrhpShopTYgBhGJA",
    "youtubeVideoId": "6fmZGDhoa8I",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q55627576",
    "description": {
     "en": "news channel in the Philippines",
@@ -287,7 +287,7 @@
     "en"
    ],
    "youtubeChannelId": "UC0x58b8W1OdhFcr3RJmJbmg",
-   "youtubeVideoId": "BbZpqivpopk",
+   "youtubeVideoId": "UHwgDVixC4Y",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3551666",
@@ -372,7 +372,7 @@
     "en"
    ],
    "youtubeChannelId": "UCZTlGPEnQ66TFG0m6Wa3KFQ",
-   "youtubeVideoId": "4c8HH3gkaAw",
+   "youtubeVideoId": "b_v4bcudKwc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3547823",
@@ -603,7 +603,7 @@
     "en"
    ],
    "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
-   "youtubeVideoId": "Vv2CFuCafks",
+   "youtubeVideoId": "O74mrfApkNA",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -667,7 +667,7 @@
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
    "youtubeVideoId": "aSHAkUO9g0I",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q85755437",
    "description": {
     "en": "radio station in Palo"
@@ -690,7 +690,7 @@
    "youtubeChannelId": "UC1f5yN0Hdibzm3JqqUswKvA",
    "youtubeVideoId": "2HmRQ7047WQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3545756",
    "description": {
     "en": "radio station in the Philippines",
@@ -712,7 +712,7 @@
     "en"
    ],
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
-   "youtubeVideoId": "e-VZ4divdBo",
+   "youtubeVideoId": "Bg_d8hPpBSM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5206882",

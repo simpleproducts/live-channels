@@ -1,12 +1,11 @@
 {
  "schema": 2,
  "code": "IL",
- "version": 2026121800,
+ "version": 2026121806,
  "defaultTiles": [
   "il.c14",
   "il.i24he",
-  "il.i24fr",
-  "il.hidabroot"
+  "il.i24fr"
  ],
  "channels": [
   {
@@ -363,7 +362,7 @@
    "youtubeChannelId": "UCzqiIOm_TUH0lG3pwlbMkyA",
    "youtubeVideoId": "GM_WGJSLwgc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6691090",
    "description": {
     "en": "Jewish organization"
