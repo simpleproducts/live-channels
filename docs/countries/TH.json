@@ -1,11 +1,13 @@
 {
  "schema": 2,
  "code": "TH",
- "version": 2026121822,
+ "version": 2026121902,
  "defaultTiles": [
-  "th.ch7news",
-  "th.workpoint",
-  "th.topnews"
+  "th.thaipbs",
+  "th.ch3news",
+  "th.pptv",
+  "th.topnews",
+  "th.8thaich8"
  ],
  "channels": [
   {
@@ -16,9 +18,9 @@
     "th"
    ],
    "youtubeChannelId": "UC5TOFhyb_LxL2VG_Zenhpzw",
-   "youtubeVideoId": "IMdo_74zi2g",
+   "youtubeVideoId": "u0xeea6WNkE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2603792",
    "description": {
     "en": "Thai public service broadcaster",
@@ -84,9 +86,9 @@
     "th"
    ],
    "youtubeChannelId": "UCirZPTc9IoKM_DsA9aKbc4g",
-   "youtubeVideoId": "yTN4cQHSMEI",
+   "youtubeVideoId": "JqGcPcVAVVQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -104,7 +106,7 @@
    "youtubeChannelId": "UC2OtDM92rLjt4mm43ED1Q-w",
    "youtubeVideoId": "M0LLiodpYr4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -138,9 +140,9 @@
     "th"
    ],
    "youtubeChannelId": "UC7FCQJFK1sfwD_uobB45Xng",
-   "youtubeVideoId": "CsYdppDBdbk",
+   "youtubeVideoId": "aVMs5yFak8M",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q16306127",
    "description": {
     "en": "Thai television station",
@@ -202,7 +204,7 @@
    "youtubeChannelId": "UC3WyfUir0HD8sFI4AVAl6SQ",
    "youtubeVideoId": "pPCNElr3E8E",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -410,9 +412,9 @@
     "th"
    ],
    "youtubeChannelId": "UCtBu8Wb2BUoduUXJS9Uss7Q",
-   "youtubeVideoId": "UJC03crofk4",
+   "youtubeVideoId": "m1gpDurY084",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q16307715",
    "description": {
     "en": "television channel in Thailand",

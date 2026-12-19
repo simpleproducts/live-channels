@@ -1,12 +1,17 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026121822,
+ "version": 2026121902,
  "defaultTiles": [
   "pe.latina",
+  "pe.pbo",
   "pe.rpp",
+  "pe.willax",
   "pe.tvperunoticias",
-  "pe.peru21"
+  "pe.atv",
+  "pe.panamericana",
+  "pe.latinatv",
+  "pe.exitosa"
  ],
  "channels": [
   {
@@ -17,9 +22,9 @@
     "es"
    ],
    "youtubeChannelId": "UCgR0st4ZLABi-LQcWNu3wnQ",
-   "youtubeVideoId": "mD-vzJdt33o",
+   "youtubeVideoId": "HmrrIRRS2VI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -70,7 +75,7 @@
     "es"
    ],
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
-   "youtubeVideoId": "nSExrs7KE24",
+   "youtubeVideoId": "YiwzehQTNww",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3090686",
@@ -118,9 +123,9 @@
     "es"
    ],
    "youtubeChannelId": "UCort3mldTtMErPqprSlSfng",
-   "youtubeVideoId": "Ea0cTvPnDKQ",
+   "youtubeVideoId": "Jkq0lKIfx1E",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "dailymotionId": "xa63dow",
    "dailymotionLive": true,
    "wikidata": "Q24038962",
@@ -146,7 +151,7 @@
     "es"
    ],
    "youtubeChannelId": "UCkZCoc42IipR1ucqJmIehsA",
-   "youtubeVideoId": "OzKNXWFXxdo",
+   "youtubeVideoId": "etePRqyM9Fw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q17630941",
@@ -170,9 +175,9 @@
     "es"
    ],
    "youtubeChannelId": "UCYG5uXS3xdsoaXIxum1pAEw",
-   "youtubeVideoId": "WMEC68Mh43k",
+   "youtubeVideoId": "soMR9FQh0E0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -259,7 +264,7 @@
    "youtubeChannelId": "UCNd09h2GugrdeT_80LxOFMw",
    "youtubeVideoId": "jE4txXzsdMw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -327,9 +332,9 @@
     "es"
    ],
    "youtubeChannelId": "UCOyD-kV3zB8Cm4LI4qtd9tA",
-   "youtubeVideoId": "kxBBsLaKPgo",
+   "youtubeVideoId": "uRqIfiZ1Q3Q",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "dailymotionId": "xa50i1c",
    "dailymotionLive": true,
    "wikidata": "Q586523",
@@ -391,9 +396,9 @@
     "es"
    ],
    "youtubeChannelId": "UC3rDtLrcgr3JS3_3JOW4BAw",
-   "youtubeVideoId": "BQMIKFEHuI0",
+   "youtubeVideoId": "lKJIaNCCxsw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q967752",
    "description": {
     "en": "Peruvian free-to-air television network",
@@ -466,9 +471,9 @@
     "es"
    ],
    "youtubeChannelId": "UCxgO_rak_BKZP8VNVmYqbWg",
-   "youtubeVideoId": "o1xtKMkxG24",
+   "youtubeVideoId": "H2306h4jI4E",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q24035627",
    "description": {
     "en": "Peruvian radio station",
@@ -490,9 +495,9 @@
     "es"
    ],
    "youtubeChannelId": "UCVW7J-lF26d3G3X8i2zmKow",
-   "youtubeVideoId": "43dc2KyHZdk",
+   "youtubeVideoId": "7phkO5ddYCk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6096493",
    "description": {
     "en": "radio station",

@@ -1,16 +1,17 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026121822,
+ "version": 2026121902,
  "defaultTiles": [
   "ph.untv",
   "ph.abscbn",
-  "ph.gma",
+  "ph.oneph",
+  "ph.dzxlnews",
+  "ph.anc",
   "ph.dzrh",
+  "ph.house",
   "ph.teleradyo",
-  "ph.dyvlaksyonradyo819khz",
-  "ph.aksyonradyoiloilo",
-  "ph.easyrockmanila"
+  "ph.dyvlaksyonradyo819khz"
  ],
  "channels": [
   {
@@ -22,7 +23,7 @@
     "en"
    ],
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
-   "youtubeVideoId": "okXUY-noN_w",
+   "youtubeVideoId": "z3qnF86Y2Go",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4261635",
@@ -61,7 +62,7 @@
    "youtubeChannelId": "UCqYw-CTd1dU2yGI71sEyqNw",
    "youtubeVideoId": "3m0jknFN3ww",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5513725",
    "description": {
     "en": "news division of GMA Network Inc.",
@@ -87,9 +88,9 @@
     "en"
    ],
    "youtubeChannelId": "UCvi6hEzLM-Z_unKPSuuzKvg",
-   "youtubeVideoId": "vKMPVbSn4lo",
+   "youtubeVideoId": "mNT4O8iTYAA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -106,9 +107,9 @@
     "en"
    ],
    "youtubeChannelId": "UCi-D5IxBR2HahDyfJfqy7jA",
-   "youtubeVideoId": "NKJL_kzo8AE",
+   "youtubeVideoId": "gIZGPHkPC4c",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q65074302",
    "description": {
     "en": "Philippine television channel",
@@ -286,9 +287,9 @@
     "en"
    ],
    "youtubeChannelId": "UC0x58b8W1OdhFcr3RJmJbmg",
-   "youtubeVideoId": "UHwgDVixC4Y",
+   "youtubeVideoId": "LKcfCWzhM9g",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3551666",
    "description": {
     "en": "radio station in Mega Manila",
@@ -373,7 +374,7 @@
    "youtubeChannelId": "UCZTlGPEnQ66TFG0m6Wa3KFQ",
    "youtubeVideoId": "b_v4bcudKwc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3547823",
    "description": {
     "en": "radio station in Mega Manila",
@@ -503,9 +504,9 @@
     "en"
    ],
    "youtubeChannelId": "UCtGmCfZ4O1zrl9c8BEhGvRg",
-   "youtubeVideoId": "493vb5cAB5U",
+   "youtubeVideoId": "OOPeIVjmPv4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q678545",
    "description": {
     "en": "lower house of the Congress of the Philippines",
@@ -664,7 +665,7 @@
     "en"
    ],
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
-   "youtubeVideoId": "BshcoQwZp_0",
+   "youtubeVideoId": "OSk9_BWh7aQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q85755437",
@@ -687,9 +688,9 @@
     "en"
    ],
    "youtubeChannelId": "UC1f5yN0Hdibzm3JqqUswKvA",
-   "youtubeVideoId": "2HmRQ7047WQ",
+   "youtubeVideoId": "JzS3POwnR-A",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3545756",
    "description": {
     "en": "radio station in the Philippines",
@@ -713,7 +714,7 @@
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
    "youtubeVideoId": "wIGWlnr8x1w",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5206882",
    "description": {
     "en": "radio station in Iloilo City, Philippines",
