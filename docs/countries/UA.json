@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "UA",
- "version": 2026121907,
+ "version": 2026121914,
  "defaultTiles": [
   "ua.suspilne",
   "ua.espreso",
@@ -9,9 +9,9 @@
   "ua.tv",
   "ua.tsn",
   "ua.faktyictv",
+  "ua.kyiv24",
   "ua.5kanal",
-  "ua.freedom",
-  "ua.tv2"
+  "ua.24kanal"
  ],
  "channels": [
   {
@@ -45,7 +45,7 @@
     "uk"
    ],
    "youtubeChannelId": "UCXoJ8kY9zpLBEz-8saaT3ew",
-   "youtubeVideoId": "L5kmx7TIGFA",
+   "youtubeVideoId": "nHv81vKfl3Q",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4449066",
@@ -145,9 +145,9 @@
     "uk"
    ],
    "youtubeChannelId": "UCT8m5Ltxs5tkhRzvHeAPrtA",
-   "youtubeVideoId": "FfMD7vw4Ndw",
+   "youtubeVideoId": "9qOF-LvCjEw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -163,7 +163,7 @@
     "ru"
    ],
    "youtubeChannelId": "UCt3igz3aIXfS108KV_jZsMA",
-   "youtubeVideoId": "FzrK6gf36DE",
+   "youtubeVideoId": "dLCdqMwXkug",
    "embeddable": true,
    "live": true,
    "wikidata": "Q27638992",
@@ -251,9 +251,9 @@
     "uk"
    ],
    "youtubeChannelId": "UCEC4D0dTTJr_EEnEJz15hnQ",
-   "youtubeVideoId": "rx1UesMaaFI",
+   "youtubeVideoId": "UT0UOOlYYy4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4030314",
    "description": {
     "en": "Ukrainian 24-hour news TV channel",
@@ -338,9 +338,9 @@
     "uk"
    ],
    "youtubeChannelId": "UCEduOt4TK8TtOaznB45TrhA",
-   "youtubeVideoId": "PvVW4Cmm6qI",
+   "youtubeVideoId": "uHmlGlsr4XY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q115118046",
    "description": {
     "en": "Ukrainian information channel",
@@ -473,9 +473,9 @@
     "en"
    ],
    "youtubeChannelId": "UC97O_ce8Rm7rE0hjE82joaA",
-   "youtubeVideoId": "k6T9YuyIm8s",
+   "youtubeVideoId": "HmIL95OCLc0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4329488",
    "description": {
     "en": "leading Ukrainian online news and media platform covering politics, economy, entertainment, sports, and lifestyle.",
@@ -501,9 +501,9 @@
     "uk"
    ],
    "youtubeChannelId": "UCKCVeAihEfJr-pGH7B73Wyg",
-   "youtubeVideoId": "d0imkKwfCmo",
+   "youtubeVideoId": "aYPpmS9CO5M",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2095222",
    "description": {
     "en": "Ukrainian news agency",
@@ -875,7 +875,7 @@
     "uk"
    ],
    "youtubeChannelId": "UCVoPOHZYyNUr1GiVnRVm2ig",
-   "youtubeVideoId": "FuPVSDANxzA",
+   "youtubeVideoId": "HBbV9J_V11A",
    "embeddable": true,
    "live": true,
    "wikidata": "Q50398001",

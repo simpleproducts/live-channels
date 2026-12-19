@@ -1,10 +1,11 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026121907,
+ "version": 2026121914,
  "defaultTiles": [
   "pe.latina",
-  "pe.exitosa"
+  "pe.pbo",
+  "pe.radionacional"
  ],
  "channels": [
   {
@@ -15,9 +16,9 @@
     "es"
    ],
    "youtubeChannelId": "UCgR0st4ZLABi-LQcWNu3wnQ",
-   "youtubeVideoId": "HmrrIRRS2VI",
+   "youtubeVideoId": "NqmoDEXMM-A",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -466,7 +467,7 @@
    "youtubeChannelId": "UCxgO_rak_BKZP8VNVmYqbWg",
    "youtubeVideoId": "GwRBWHQJLTA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q24035627",
    "description": {
     "en": "Peruvian radio station",
@@ -488,9 +489,9 @@
     "es"
    ],
    "youtubeChannelId": "UCVW7J-lF26d3G3X8i2zmKow",
-   "youtubeVideoId": "7phkO5ddYCk",
+   "youtubeVideoId": "rVV3chNki84",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6096493",
    "description": {
     "en": "radio station",

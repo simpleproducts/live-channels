@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "FR",
- "version": 2026121902,
+ "version": 2026121914,
  "defaultTiles": [
   "fr.france24",
   "fr.franceinfo",
   "fr.bfmtv",
   "fr.euronewsfr",
+  "fr.afp",
   "fr.france24en",
   "fr.euronews",
   "fr.france24es",
-  "fr.france24ar",
-  "fr.rfi"
+  "fr.france24ar"
  ],
  "channels": [
   {
@@ -584,9 +584,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCckz6n8QccTd6K_xdwKqa0A",
-   "youtubeVideoId": "2y8UxaPsErs",
+   "youtubeVideoId": "zuycnJEhQ_k",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q40464",
    "description": {
     "en": "international news agency headquartered in Paris",

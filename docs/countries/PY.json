@@ -1,9 +1,10 @@
 {
  "schema": 2,
  "code": "PY",
- "version": 2026121907,
+ "version": 2026121914,
  "defaultTiles": [
-  "py.abctv"
+  "py.abctv",
+  "py.monumental"
  ],
  "channels": [
   {
@@ -230,9 +231,9 @@
     "es"
    ],
    "youtubeChannelId": "UCApQkTY6oHoGjZr6jfMajwQ",
-   "youtubeVideoId": "op6Bfizja4g",
+   "youtubeVideoId": "sTjwlW6AuI8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
