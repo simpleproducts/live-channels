@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "BR",
- "version": 2026121902,
+ "version": 2026121907,
  "defaultTiles": [
   "br.jovempan",
   "br.recordnews",
   "br.cnnbrasil",
   "br.sbtnews",
-  "br.tv247",
   "br.tvthsbtvale",
   "br.canalgov",
   "br.riotvcamara",
-  "br.gaucha"
+  "br.gaucha",
+  "br.cbn"
  ],
  "channels": [
   {
@@ -52,7 +52,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCvdwhh_fDyWccR42-rReZLw",
-   "youtubeVideoId": "Mqu9SmskTxg",
+   "youtubeVideoId": "TfYyPRiYl6M",
    "embeddable": true,
    "live": true,
    "wikidata": "Q61037218",
@@ -267,7 +267,7 @@
    "youtubeChannelId": "UCRuy5PigeeBuecKnwqhM4yg",
    "youtubeVideoId": "es18Iqd9n4s",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q9663951",
    "description": {
     "en": "digital newspaper",
@@ -494,7 +494,7 @@
    "youtubeChannelId": "UCd7VVhgnd2eCv9JEghvR_1w",
    "youtubeVideoId": "u0jEKxMWO0M",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1090363",
    "description": {
     "en": "Brazilian broadcast television network",
@@ -528,7 +528,7 @@
    "youtubeChannelId": "UCjOJvvYe6tyEHY21OD33h8A",
    "youtubeVideoId": "BOy9I7JAAoY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3069919",
    "description": {
     "en": "Brazilian public television network",
@@ -1666,7 +1666,7 @@
    "youtubeChannelId": "UC9T0ZAarQHL4cJGFzORVsFg",
    "youtubeVideoId": "cW9BGaJ_ASs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10365899",
    "description": {
     "en": "Brazilian radio station in Minas Gerais",
@@ -1692,7 +1692,7 @@
    "youtubeChannelId": "UCF453hXTROcm9CfCERYUjtQ",
    "youtubeVideoId": "X_1TuzSUeic",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7385855",
    "description": {
     "en": "Brazilian radio network",
@@ -1806,7 +1806,7 @@
    "youtubeChannelId": "UCsahCqRiZarflb9vXpAOVtQ",
    "youtubeVideoId": "b0leV2ib0a0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3187172",
    "description": {
     "en": "Brazilian radio network for the younger crowd",
