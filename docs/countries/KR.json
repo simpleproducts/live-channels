@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "KR",
- "version": 2026121914,
+ "version": 2026121918,
  "defaultTiles": [
   "kr.ytn",
   "kr.yonhap",
@@ -10,8 +10,8 @@
   "kr.sbs",
   "kr.jtbc",
   "kr.channela",
-  "kr.tv",
-  "kr.wowtv"
+  "kr.wowtv",
+  "kr.mbn_economy"
  ],
  "channels": [
   {
@@ -332,7 +332,7 @@
    "youtubeChannelId": "UCHXvjavEtkPFJCfGlm0wTXw",
    "youtubeVideoId": "GfrcqhvaxX0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q497170",
    "description": {
     "en": "South Korean newspaper",
@@ -864,7 +864,7 @@
    "youtubeChannelId": "UCpzc0K6Y6AxQq9m3dPtQWXw",
    "youtubeVideoId": "j4xuNhLc-eM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q626100",
    "description": {
     "zh-Hans": "KBS全州放送总局 是位于韩国全罗北道的韓国放送公社（KBS）的地域总局。",
@@ -1361,9 +1361,9 @@
     "ko"
    ],
    "youtubeChannelId": "UC5BMQOsAB8hKUyHu9KI6yig",
-   "youtubeVideoId": "-rleEnGt__s",
+   "youtubeVideoId": "OxQQsIvJTTU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q484855",
    "description": {
     "en": "international broadcasting service",

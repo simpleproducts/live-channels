@@ -1,14 +1,16 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026121914,
+ "version": 2026121918,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
   "mx.adnnoticias",
+  "mx.latinus",
   "mx.multimedios",
   "mx.canalonce",
   "mx.distritocomedia",
+  "mx.tvaztecadeportes",
   "mx.radioformula"
  ],
  "channels": [
@@ -119,9 +121,9 @@
     "es"
    ],
    "youtubeChannelId": "UC-FVhfqCwhzpJ4DTJOMMofA",
-   "youtubeVideoId": "yF7VpcaHljQ",
+   "youtubeVideoId": "cggjpipvy4Y",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -595,9 +597,9 @@
     "es"
    ],
    "youtubeChannelId": "UCe3Ev4a4Sm9L5aO9sJJ_WXw",
-   "youtubeVideoId": "yo2M_jNaM74",
+   "youtubeVideoId": "PH_tPaGPVc0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5715132",
    "description": {
     "en": "sports division of TV Azteca",
@@ -618,7 +620,7 @@
     "es"
    ],
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
-   "youtubeVideoId": "5sNROUQ0ON4",
+   "youtubeVideoId": "dGuClJBCCJ0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q20847624",

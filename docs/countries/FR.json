@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "FR",
- "version": 2026121914,
+ "version": 2026121918,
  "defaultTiles": [
   "fr.france24",
   "fr.franceinfo",
   "fr.bfmtv",
   "fr.euronewsfr",
-  "fr.afp",
   "fr.france24en",
   "fr.euronews",
   "fr.france24es",
-  "fr.france24ar"
+  "fr.france24ar",
+  "fr.rfi"
  ],
  "channels": [
   {
@@ -586,7 +586,7 @@
    "youtubeChannelId": "UCckz6n8QccTd6K_xdwKqa0A",
    "youtubeVideoId": "zuycnJEhQ_k",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q40464",
    "description": {
     "en": "international news agency headquartered in Paris",
@@ -1420,9 +1420,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCg0L6cPMNLv1gjsyzYqMG7g",
-   "youtubeVideoId": "U_MGvUgNs2Q",
+   "youtubeVideoId": "gQanBaX5E_s",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q539409",
    "description": {
     "en": "French catholic TV channel",

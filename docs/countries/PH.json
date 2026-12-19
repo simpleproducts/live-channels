@@ -1,11 +1,10 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026121914,
+ "version": 2026121918,
  "defaultTiles": [
   "ph.untv",
-  "ph.dzrh",
-  "ph.aksyonradyoiloilo"
+  "ph.dzrh"
  ],
  "channels": [
   {
@@ -708,7 +707,7 @@
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
    "youtubeVideoId": "oqrC3sNXLfQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5206882",
    "description": {
     "en": "radio station in Iloilo City, Philippines",

@@ -14,7 +14,7 @@
   {"id": "mbn", "name": "MBN News", "category": "news", "youtubeChannelId": "UCG9aFJTZ-lMCHAiO1KJsirg", "youtubeVideoId": "7jp9blZX9Eo", "embeddable": true, "live": false},
   {"id": "arirang", "name": "Arirang TV", "category": "news", "youtubeChannelId": "UCzznO4xSV8BKnUBPyswtCUw", "youtubeVideoId": "64ybkQPd3BY", "embeddable": true, "live": false, "languages": ["en"]},
   {"id": "yonhapnews", "name": "연합뉴스 Yonhapnews", "category": "news", "youtubeChannelId": "UCj3_t5p4L4aFsvdW3uHjnnw", "live": false},
-  {"id": "tv", "name": "경향TV", "category": "news", "youtubeChannelId": "UCHXvjavEtkPFJCfGlm0wTXw", "youtubeVideoId": "GfrcqhvaxX0", "embeddable": true, "live": true, "liveSince": "2026-12-19T11:30:08Z", "wikidata": "Q497170"},
+  {"id": "tv", "name": "경향TV", "category": "news", "youtubeChannelId": "UCHXvjavEtkPFJCfGlm0wTXw", "youtubeVideoId": "GfrcqhvaxX0", "embeddable": true, "live": false, "wikidata": "Q497170"},
   {"id": "thechosunilbo", "name": "조선일보", "category": "news", "youtubeChannelId": "UCdp4_yTBhQmB8E339Lafzow", "youtubeVideoId": "jt8i3fHaAso", "embeddable": true, "live": false, "wikidata": "Q483924"},
   {"id": "tbn", "name": "한국도로교통공단tbn교통방송", "category": "broadcast", "youtubeChannelId": "UCz2tPcPyYNpTHHd3FdRduVA", "youtubeVideoId": "NBgILNjl-PE", "embeddable": true, "live": false, "wikidata": "Q11664010"},
   {"id": "sbsbiz", "name": "SBS Biz", "category": "economy", "youtubeChannelId": "UCbMjg2EvXs_RUGW-KrdM3pw", "youtubeVideoId": "7W2Cj1hnMnY", "embeddable": true, "live": false, "wikidata": "Q7388983"},
@@ -34,7 +34,7 @@
   {"id": "mbc4", "name": "광주MBC", "category": "regional", "youtubeChannelId": "UCRvrYUbatHPDc-snY-jCG0A", "youtubeVideoId": "OLzoMgJsLsM", "embeddable": true, "live": false, "wikidata": "Q1576864"},
   {"id": "kbs2", "name": "KBS뉴스 대구경북", "category": "regional", "youtubeChannelId": "UCoB4UzVRPcnNlosZfzJURhg", "youtubeVideoId": "hpaNaYo9xV8", "embeddable": true, "live": false, "wikidata": "Q625000"},
   {"id": "kbs3", "name": "KBS제주", "category": "regional", "youtubeChannelId": "UCV1i2By7x5vWxA5K7JVomdQ", "youtubeVideoId": "sX9JQ-q2G5s", "embeddable": true, "live": false, "wikidata": "Q625883"},
-  {"id": "kbsjeonju", "name": "KBS Jeonju", "category": "regional", "youtubeChannelId": "UCpzc0K6Y6AxQq9m3dPtQWXw", "youtubeVideoId": "j4xuNhLc-eM", "embeddable": true, "live": true, "liveSince": "2026-12-19T14:05:09Z", "wikidata": "Q626100"},
+  {"id": "kbsjeonju", "name": "KBS Jeonju", "category": "regional", "youtubeChannelId": "UCpzc0K6Y6AxQq9m3dPtQWXw", "youtubeVideoId": "j4xuNhLc-eM", "embeddable": true, "live": false, "wikidata": "Q626100"},
   {"id": "jtvon", "name": "JTV ON", "category": "regional", "youtubeChannelId": "UCZCH_GHFMsFO2hso59kwXHQ", "youtubeVideoId": "w27zBVmggwQ", "embeddable": true, "live": false, "wikidata": "Q6180346"},
   {"id": "cjbnews", "name": "CJB NEWS", "category": "regional", "youtubeChannelId": "UCNaTUVRdXYsPlZwxic63icw", "youtubeVideoId": "2b2mYC8zy5I", "embeddable": true, "live": false, "wikidata": "Q5091651"},
   {"id": "kbs4", "name": "KBS창원", "category": "regional", "youtubeChannelId": "UCUsCKdK1HlmBfAjaftDcEJw", "youtubeVideoId": "FyS32hSMVX8", "embeddable": true, "live": false, "wikidata": "Q626380"},
@@ -52,7 +52,7 @@
   {"id": "cbsjoy", "name": "CBSJOY", "category": "religious", "youtubeChannelId": "UC0NOO9jkIj_4ML7IbtTwQHQ", "youtubeVideoId": "cxtw2RuOYac", "embeddable": true, "live": true, "liveSince": "2024-10-25T06:22:51Z", "wikidata": "Q10855703"},
   {"id": "bbs", "name": "BBS 불교방송", "category": "religious", "youtubeChannelId": "UC3d8VqSnGnMofo35EM_fIVQ", "live": false, "wikidata": "Q11246661"},
   {"id": "arirangtv", "name": "Arirang TV", "category": "culture", "youtubeChannelId": "UC-PHIZjV-oX8H7zD1cCN2NQ", "youtubeVideoId": "hvVlyZ5GiE8", "embeddable": true, "live": true, "liveSince": "2026-07-10T02:56:12Z", "languages": ["en"]},
-  {"id": "kbsworld", "name": "KBS WORLD TV", "category": "entertainment", "youtubeChannelId": "UC5BMQOsAB8hKUyHu9KI6yig", "youtubeVideoId": "-rleEnGt__s", "embeddable": true, "live": false},
+  {"id": "kbsworld", "name": "KBS WORLD TV", "category": "entertainment", "youtubeChannelId": "UC5BMQOsAB8hKUyHu9KI6yig", "youtubeVideoId": "OxQQsIvJTTU", "embeddable": true, "live": true, "liveSince": "2023-06-21T01:49:09Z"},
   {"id": "ytnscience", "name": "YTN Science", "category": "culture", "youtubeChannelId": "UCZdBJIbJz0P9xyFipgOj1fA", "youtubeVideoId": "bMY1fJGc6kM", "embeddable": true, "live": false}
  ]
 }

@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "BR",
- "version": 2026121914,
+ "version": 2026121918,
  "defaultTiles": [
-  "br.jovempan",
   "br.recordnews",
+  "br.jovempan",
   "br.cnnbrasil",
   "br.sbtnews",
-  "br.uol",
   "br.tv247",
   "br.tvthsbtvale",
   "br.canalgov",
-  "br.riotvcamara"
+  "br.riotvcamara",
+  "br.gaucha"
  ],
  "channels": [
   {
@@ -52,7 +52,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCvdwhh_fDyWccR42-rReZLw",
-   "youtubeVideoId": "93-izn9JUbc",
+   "youtubeVideoId": "lFkrDM3B9UE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q61037218",
@@ -183,7 +183,7 @@
    "youtubeChannelId": "UCVFbXI6Gu8U2f9Gjtxw4A-Q",
    "youtubeVideoId": "PEbrcAHamJU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -265,7 +265,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCRuy5PigeeBuecKnwqhM4yg",
-   "youtubeVideoId": "ZFeQt7wa8QQ",
+   "youtubeVideoId": "thGMNcTdBqI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q9663951",
@@ -397,9 +397,9 @@
     "pt"
    ],
    "youtubeChannelId": "UC2vs-PnhPNxACC5wti_KMTg",
-   "youtubeVideoId": "6Tnpf8Q62tE",
+   "youtubeVideoId": "LY9RaP5w89k",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -883,7 +883,7 @@
    "youtubeChannelId": "UCsO2cCvQPPDl7MC_nsfnnwg",
    "youtubeVideoId": "mHB4bSER_NU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10376928",
    "description": {
     "en": "television station in Curitiba, Brazil",
@@ -979,7 +979,7 @@
    "youtubeChannelId": "UCfMTd6CM_6K0PAmhdfHv9Ag",
    "youtubeVideoId": "sj3ZJEJMEzo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10376942",
    "description": {
     "en": "television station in São Paulo, Brazil",
@@ -1402,7 +1402,7 @@
    "youtubeChannelId": "UCy_naU-R1MwrRNXkVXcUiIw",
    "youtubeVideoId": "6KjP4ILtCtk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q9669650",
    "description": {
     "pt-BR": "estação de rádio brasileira de Campinas, SP",
@@ -1426,7 +1426,7 @@
    "youtubeChannelId": "UCNVrdbEJ_n7EPoBKkNVKvfg",
    "youtubeVideoId": "cad_2J5abZw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q18285196",
    "description": {
     "en": "Brazilian newspaper based in Espírito Santo",
@@ -1607,7 +1607,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCbiGwU0-W1XCDUrt3BTVrag",
-   "youtubeVideoId": "2pGlgpJBA2E",
+   "youtubeVideoId": "XtfKtfgQOwM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7385857",
@@ -1639,7 +1639,7 @@
    "youtubeChannelId": "UCWijW6tW0iI5ghsAbWDFtTg",
    "youtubeVideoId": "bfsfBXRUJSw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4854200",
    "description": {
     "en": "Brazilian all news radio network",
@@ -1664,7 +1664,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC9T0ZAarQHL4cJGFzORVsFg",
-   "youtubeVideoId": "wNOfZmKYcyE",
+   "youtubeVideoId": "OarYLt80sjs",
    "embeddable": true,
    "live": true,
    "wikidata": "Q10365899",
@@ -1690,7 +1690,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCF453hXTROcm9CfCERYUjtQ",
-   "youtubeVideoId": "vL_bASPg2ro",
+   "youtubeVideoId": "2ExesHTqzPI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7385855",
@@ -1755,9 +1755,9 @@
    "youtubeChannelId": null,
    "youtubeVideoId": null,
    "embeddable": true,
-   "live": true,
+   "live": false,
    "dailymotionId": "x8tkmh4",
-   "dailymotionLive": true,
+   "dailymotionLive": false,
    "wikidata": "Q10365905",
    "description": {
     "en": "radio station in Brazil",
@@ -1859,7 +1859,7 @@
    "youtubeChannelId": "UC1utYBZoJk4zUN3KsTbAIKQ",
    "youtubeVideoId": "Br7jDS8P12Y",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10365620",
    "description": {
     "en": "Brazilian radio station in São Paulo city",
