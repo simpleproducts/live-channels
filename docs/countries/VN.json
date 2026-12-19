@@ -1,10 +1,11 @@
 {
  "schema": 2,
  "code": "VN",
- "version": 2026121918,
+ "version": 2026121922,
  "defaultTiles": [
   "vn.antv",
-  "vn.baotienphongnews"
+  "vn.baotienphongnews",
+  "vn.vtv8aitruyenhinhvietnam"
  ],
  "channels": [
   {
@@ -330,9 +331,9 @@
     "vi"
    ],
    "youtubeChannelId": "UCKSzIR-Eb4gol3Zj0kAjHNw",
-   "youtubeVideoId": "exphAxeW_Vc",
+   "youtubeVideoId": "X88M8fodPYE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q24958410",
    "description": {
     "en": "Vietnamese television channel",

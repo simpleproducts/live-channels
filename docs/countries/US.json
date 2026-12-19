@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026121918,
+ "version": 2026121922,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
+  "us.nbcnews",
   "us.livenow",
   "us.newsmax",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
-  "us.realamerica39svoice",
-  "us.nbcnews"
+  "us.realamerica39svoice"
  ],
  "channels": [
   {
@@ -475,7 +475,7 @@
    "youtubeChannelId": "UCCjG8NtOig0USdrT5D1FpxQ",
    "youtubeVideoId": "VHoxnKQdGQQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1553,9 +1553,9 @@
     "en"
    ],
    "youtubeChannelId": "UCp1KrVaZDZ7BOI_QBuTWWmg",
-   "youtubeVideoId": "y4D64ykmNFc",
+   "youtubeVideoId": "oZLHG_CDL_Q",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3191412",
    "description": {
     "en": "television station",
@@ -3365,7 +3365,7 @@
    "youtubeChannelId": "UC57YZqlPU8c3wQWLvncjzqQ",
    "youtubeVideoId": "nqe4bnAmI9Q",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7310975",
    "description": {
     "en": "Catholic talk radio network in the United States"

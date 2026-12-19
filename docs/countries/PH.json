@@ -1,10 +1,13 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026121918,
+ "version": 2026121922,
  "defaultTiles": [
   "ph.untv",
-  "ph.dzrh"
+  "ph.dzrh",
+  "ph.teleradyo",
+  "ph.dyvlaksyonradyo819khz",
+  "ph.aksyonradyoiloilo"
  ],
  "channels": [
   {
@@ -596,9 +599,9 @@
     "en"
    ],
    "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
-   "youtubeVideoId": "DQ9dMMRCi4k",
+   "youtubeVideoId": "SQfBZdPB00M",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -658,9 +661,9 @@
     "en"
    ],
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
-   "youtubeVideoId": "OSk9_BWh7aQ",
+   "youtubeVideoId": "iEMULjDTi1Q",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q85755437",
    "description": {
     "en": "radio station in Palo"
@@ -705,9 +708,9 @@
     "en"
    ],
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
-   "youtubeVideoId": "oqrC3sNXLfQ",
+   "youtubeVideoId": "EOs0qjSwG7I",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5206882",
    "description": {
     "en": "radio station in Iloilo City, Philippines",

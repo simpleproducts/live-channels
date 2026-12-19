@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026121918,
+ "version": 2026121922,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
   "mx.adnnoticias",
-  "mx.latinus",
   "mx.multimedios",
   "mx.canalonce",
   "mx.distritocomedia",
-  "mx.tvaztecadeportes",
-  "mx.radioformula"
+  "mx.gobmx",
+  "mx.radioformula",
+  "mx.imagenradio"
  ],
  "channels": [
   {
@@ -123,7 +123,7 @@
    "youtubeChannelId": "UC-FVhfqCwhzpJ4DTJOMMofA",
    "youtubeVideoId": "cggjpipvy4Y",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -547,9 +547,9 @@
     "es"
    ],
    "youtubeChannelId": "UCvzHrtf9by1-UY67SfZse8w",
-   "youtubeVideoId": "vFygz4nLQuo",
+   "youtubeVideoId": "jZ36ExJIOVo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5440529",
    "description": {
     "en": "national government of the United Mexican States",
@@ -599,7 +599,7 @@
    "youtubeChannelId": "UCe3Ev4a4Sm9L5aO9sJJ_WXw",
    "youtubeVideoId": "PH_tPaGPVc0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5715132",
    "description": {
     "en": "sports division of TV Azteca",
@@ -620,7 +620,7 @@
     "es"
    ],
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
-   "youtubeVideoId": "dGuClJBCCJ0",
+   "youtubeVideoId": "lp2fmLWyjuk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q20847624",
@@ -663,9 +663,9 @@
     "es"
    ],
    "youtubeChannelId": "UCB0BUmdBOrH9mYU2ebs1eWA",
-   "youtubeVideoId": "TS1XHezHaTc",
+   "youtubeVideoId": "1gxCu96FFw8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -717,9 +717,9 @@
     "es"
    ],
    "youtubeChannelId": "UCwFaHK7ir817prgY5Y-qemw",
-   "youtubeVideoId": "GBscTq_e124",
+   "youtubeVideoId": "XOJOQ0oxm94",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q42908534",
    "description": {
     "en": "Mexican public TV network",
