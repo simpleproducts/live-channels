@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "ID",
- "version": 2026122000,
+ "version": 2026122006,
  "defaultTiles": [
   "id.kompastv",
   "id.cnnid",
@@ -9,7 +9,6 @@
   "id.tvone",
   "id.inews",
   "id.tvri",
-  "id.rcti",
   "id.kompastvjambi"
  ],
  "channels": [
@@ -369,7 +368,7 @@
    "youtubeChannelId": "UCE9-bV_MCGgLnH7v4HSApDg",
    "youtubeVideoId": "hqjnoPuCGKM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5257835",
    "description": {
     "en": "television network in Indonesia",

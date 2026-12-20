@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026122000,
+ "version": 2026122006,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
@@ -9,9 +9,7 @@
   "mx.multimedios",
   "mx.canalonce",
   "mx.distritocomedia",
-  "mx.radioformula",
-  "mx.imagenradio",
-  "mx.canal22"
+  "mx.imagenradio"
  ],
  "channels": [
   {
@@ -622,7 +620,7 @@
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
    "youtubeVideoId": "TLJXRbTdCbM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q20847624",
    "description": {
     "en": "Mexican news/talk radio network",
@@ -719,7 +717,7 @@
    "youtubeChannelId": "UCwFaHK7ir817prgY5Y-qemw",
    "youtubeVideoId": "Z6idjaePI1k",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q42908534",
    "description": {
     "en": "Mexican public TV network",
