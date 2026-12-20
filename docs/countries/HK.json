@@ -1,10 +1,9 @@
 {
  "schema": 2,
  "code": "HK",
- "version": 2026122013,
+ "version": 2026122018,
  "defaultTiles": [
-  "hk.phoenixtv",
-  "hk.cablenews"
+  "hk.phoenixtv"
  ],
  "channels": [
   {
@@ -53,7 +52,7 @@
    "youtubeChannelId": "UC_q7e5XYJB0JDGagcF0KW0w",
    "youtubeVideoId": "3_0FIys3s_I",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -156,7 +155,7 @@
     "it": "https://it.wikipedia.org/wiki/South_China_Morning_Post",
     "ru": "https://ru.wikipedia.org/wiki/South_China_Morning_Post",
     "zh-Hant": "https://zh.wikipedia.org/zh-hant/%E5%8D%97%E8%8F%AF%E6%97%A9%E5%A0%B1",
-    "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B1%D9%8A%D8%AF%D8%A9_%D8%AC%D9%86%D9%88%D8%A8_%D8%A7%D9%84%D8%B5%D9%8A%D9%86_%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD%D9%8A%D8%A9",
+    "ar": "https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D9%88%D8%AB_%D8%AA%D8%B4%D8%A7%D9%8A%D9%86%D8%A7_%D9%85%D9%88%D8%B1%D9%86%D9%8A%D9%86%D8%BA_%D8%A8%D9%88%D8%B3%D8%AA",
     "tr": "https://tr.wikipedia.org/wiki/South_China_Morning_Post",
     "nl": "https://nl.wikipedia.org/wiki/South_China_Morning_Post",
     "pl": "https://pl.wikipedia.org/wiki/South_China_Morning_Post",

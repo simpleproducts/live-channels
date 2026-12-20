@@ -1,12 +1,13 @@
 {
  "schema": 2,
  "code": "IL",
- "version": 2026122013,
+ "version": 2026122018,
  "defaultTiles": [
   "il.c14",
   "il.i24fr",
   "il.i24en",
-  "il.hidabroot"
+  "il.i24ar",
+  "il.9"
  ],
  "channels": [
   {
@@ -101,9 +102,9 @@
     "ar"
    ],
    "youtubeChannelId": "UC4LYR3v6kOIgEjrVARODP3w",
-   "youtubeVideoId": "ZS_eXJuVlF8",
+   "youtubeVideoId": "lpxwSEXv8Z0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q13612085",
    "description": {
     "en": "International television news channel",
@@ -177,9 +178,9 @@
     "ru"
    ],
    "youtubeChannelId": "UCixtbfonx_QIjS1DB96zcFg",
-   "youtubeVideoId": "_Cd_O-p2kvU",
+   "youtubeVideoId": "W06sKrU9CZk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2910200",
    "description": {
     "en": "Russian-speaking Israeli television channel",
@@ -345,7 +346,7 @@
    "youtubeChannelId": "UCzqiIOm_TUH0lG3pwlbMkyA",
    "youtubeVideoId": "dtBoJ0NvfXk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6691090",
    "description": {
     "en": "Jewish organization"

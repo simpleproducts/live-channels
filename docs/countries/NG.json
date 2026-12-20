@@ -1,15 +1,14 @@
 {
  "schema": 2,
  "code": "NG",
- "version": 2026122013,
+ "version": 2026122018,
  "defaultTiles": [
   "ng.channelstv",
   "ng.arisenews",
   "ng.tvcnews",
-  "ng.ntalive",
   "ng.trusttvnews",
   "ng.nta",
-  "ng.christmercyland"
+  "ng.ait"
  ],
  "channels": [
   {
@@ -81,7 +80,7 @@
    "youtubeChannelId": "UCaiRlJZKn0bMRNutRWArrrg",
    "youtubeVideoId": "dEYYUSQyn3g",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -117,9 +116,9 @@
     "en"
    ],
    "youtubeChannelId": "UCBJvTeuSKEpZZV3E5EKEd4g",
-   "youtubeVideoId": "-X3d6ItPCh4",
+   "youtubeVideoId": "XTusLwlEx2k",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q979027",
    "description": {
     "en": "broadcast network",
@@ -227,7 +226,7 @@
    "youtubeChannelId": "UCwdHnoBwdoccyGV1bpetYWg",
    "youtubeVideoId": "ZhGcuN07Djk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q131375717",
    "description": {
     "en": "Christ Mercyland Deliverance Ministries – Arena of Solutions"

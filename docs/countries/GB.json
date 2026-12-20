@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026122013,
+ "version": 2026122018,
  "defaultTiles": [
   "gb.skynews",
   "gb.bbcnews",
@@ -10,8 +10,8 @@
   "gb.mirror",
   "gb.bbcnewsarabic",
   "gb.alhiwartv",
-  "gb.ibctamil",
-  "gb.timesradio"
+  "gb.timesradio",
+  "gb.babytvnurseryrhymescarto"
  ],
  "channels": [
   {
@@ -576,7 +576,7 @@
    "youtubeChannelId": "UCZinho9wu3iAeRpUXvAMzBQ",
    "youtubeVideoId": "MXLBwHPs6Io",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q12978896",
    "description": {
     "en": "London-based multimedia company",
@@ -910,9 +910,9 @@
     "en"
    ],
    "youtubeChannelId": "UCAPHc46G6sf7l7iVnSfuWLA",
-   "youtubeVideoId": "6XbKj0--WC8",
+   "youtubeVideoId": "xj7KQhPfWS4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4695180",
    "description": {
     "en": "British Shia Muslim TV channel"

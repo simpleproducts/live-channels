@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "FR",
- "version": 2026121922,
+ "version": 2026122018,
  "defaultTiles": [
   "fr.france24",
   "fr.franceinfo",
@@ -422,7 +422,7 @@
     "id": "https://id.wikipedia.org/wiki/CNews",
     "de": "https://de.wikipedia.org/wiki/CNews"
    },
-   "logo": null,
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Canal_News_logo.svg?width=256",
    "website": "http://www.cnews.fr/",
    "city": "Boulogne-Billancourt"
   },
@@ -1420,9 +1420,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCg0L6cPMNLv1gjsyzYqMG7g",
-   "youtubeVideoId": "gQanBaX5E_s",
+   "youtubeVideoId": "mzfFo8TUlA8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q539409",
    "description": {
     "en": "French catholic TV channel",

@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2026122013,
+ "version": 2026122018,
  "defaultTiles": [
   "co.ntn24",
   "co.noticiascaracol",
@@ -10,7 +10,8 @@
   "co.caracoltv",
   "co.citytv",
   "co.rcnradio",
-  "co.bluradio"
+  "co.bluradio",
+  "co.telepacifico"
  ],
  "channels": [
   {
@@ -296,8 +297,7 @@
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Se%C3%B1al_Colombia",
     "es": "https://es.wikipedia.org/wiki/Se%C3%B1al_Colombia",
-    "fr": "https://fr.wikipedia.org/wiki/Se%C3%B1al_Colombia",
-    "pt-BR": "https://pt.wikipedia.org/wiki/Se%C3%B1al_Colombia"
+    "fr": "https://fr.wikipedia.org/wiki/Se%C3%B1al_Colombia"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Se%C3%B1al_Colombia_logo.svg?width=256",
    "website": "https://www.senalcolombia.tv/",
@@ -431,9 +431,9 @@
     "es"
    ],
    "youtubeChannelId": "UC_AZE6OOfsr7CxzPfkjnM9A",
-   "youtubeVideoId": "a5_ylfo9EC0",
+   "youtubeVideoId": "kR5UwN_BujU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -449,9 +449,9 @@
     "es"
    ],
    "youtubeChannelId": "UC34ir-riqZUiCOy90X5AFjg",
-   "youtubeVideoId": "q6BlSjYk_TI",
+   "youtubeVideoId": "Dit-GrsEI9g",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7697153",
    "description": {
     "en": "television channel",
@@ -473,9 +473,9 @@
     "es"
    ],
    "youtubeChannelId": "UCoIrkYZ161GtRP9yl_F-YRA",
-   "youtubeVideoId": "_6bo6TNe3vc",
+   "youtubeVideoId": "uFJ9bwdIcvw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6140430",
    "description": {
     "en": "Colombian public television channel",
@@ -550,9 +550,9 @@
     "es"
    ],
    "youtubeChannelId": "UCNAJlRrXYFi8jo889TbxPiw",
-   "youtubeVideoId": "OeCyP2_zl_o",
+   "youtubeVideoId": "NVulislyGsA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4382447",
    "description": {
     "en": "radio network in Colombia",

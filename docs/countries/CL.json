@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "CL",
- "version": 2026122013,
+ "version": 2026122018,
  "defaultTiles": [
   "cl.24horas",
   "cl.chvnoticias",
@@ -10,8 +10,7 @@
   "cl.tvn",
   "cl.chilevision",
   "cl.senado",
-  "cl.cooperativa",
-  "cl.agricultura"
+  "cl.cooperativa"
  ],
  "channels": [
   {
@@ -591,7 +590,7 @@
    "youtubeChannelId": "UCBkkqRIsRTbio4W7MwAZiEw",
    "youtubeVideoId": "Ij9SXFPdNKE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

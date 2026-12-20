@@ -1,16 +1,17 @@
 {
  "schema": 2,
  "code": "BD",
- "version": 2026122013,
+ "version": 2026122018,
  "defaultTiles": [
   "bd.independenttelevision",
   "bd.channel24",
   "bd.ekhontv",
   "bd.somoytv",
+  "bd.banglavisionnews",
   "bd.atnnews",
   "bd.jamunatv",
-  "bd.dailyjugantor",
-  "bd.jagonews"
+  "bd.bangladeshtelevision",
+  "bd.tsports"
  ],
  "channels": [
   {
@@ -21,9 +22,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCA4y9g_GRdNrZLH_u5LLSdw",
-   "youtubeVideoId": "bnkXwqsAv4I",
+   "youtubeVideoId": "AB85seQOTmU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3346898",
    "description": {
     "en": "Bangladeshi TV channel",
@@ -272,7 +273,7 @@
    "youtubeChannelId": "UCKbhCXpZwAmFN4UHeT8HTjA",
    "youtubeVideoId": "9Obm5QWbZzA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6304791",
    "description": {
     "en": "Bangladeshi daily newspaper",
@@ -360,7 +361,7 @@
    "youtubeChannelId": "UCWJkfdG6J2HUxOHrORuHZ2g",
    "youtubeVideoId": "ByLF_Ky3erI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q61362171",
    "description": {
     "en": "Bangladeshi online news portal",
@@ -474,9 +475,9 @@
     "bn"
    ],
    "youtubeChannelId": "UClzwimpLoZu9us9MwalLbtA",
-   "youtubeVideoId": "XvWep8vm6xY",
+   "youtubeVideoId": "oM_VWB9KRQc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3348663",
    "description": {
     "en": "National Television channel of Bangladesh",
@@ -540,9 +541,9 @@
     "bn"
    ],
    "youtubeChannelId": "UC2t9imwIR7xlDfma3CmRKJQ",
-   "youtubeVideoId": "UWRyYqiLHCU",
+   "youtubeVideoId": "u2Pcx0UvyIc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q102037696",
    "description": {
     "en": "Bangladesh's first sports channel"

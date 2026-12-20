@@ -1,14 +1,17 @@
 {
  "schema": 2,
  "code": "TH",
- "version": 2026122013,
+ "version": 2026122018,
  "defaultTiles": [
+  "th.thaipbs",
   "th.thairath",
   "th.ch7news",
+  "th.ch3news",
+  "th.tnn",
+  "th.pptv",
   "th.amarin",
-  "th.topnews",
-  "th.prachatai",
-  "th.gmm25thailand"
+  "th.nation",
+  "th.workpoint"
  ],
  "channels": [
   {
@@ -71,7 +74,7 @@
    "youtubeChannelId": "UCrFDdD-EE05N7gjwZho2wqw",
    "youtubeVideoId": "oQ-0CNhanJk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -107,7 +110,7 @@
    "youtubeChannelId": "UC2OtDM92rLjt4mm43ED1Q-w",
    "youtubeVideoId": "yxpUL88PcVA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -169,7 +172,7 @@
    "youtubeChannelId": "UCzMoibQRslh_1bTuW0YXc6A",
    "youtubeVideoId": "JlxEMbbYl1Y",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -223,7 +226,7 @@
    "youtubeChannelId": "UCeF5sxjXSdWq80n3RA9gBpw",
    "youtubeVideoId": "xgTnB2zAxxo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -296,7 +299,7 @@
    "youtubeChannelId": "UCCKjgCudsO_Q52HJrmeb1wQ",
    "youtubeVideoId": "MUIBxSX8LLw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6579863",
    "description": {
     "en": "Thai independent online newspaper"
@@ -442,7 +445,7 @@
    "youtubeChannelId": "UCTP5z0kFg6-nPcZ79gTC67Q",
    "youtubeVideoId": "_uSzaxBzboQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q20574161",
    "description": {
     "en": "Thai Television Channel managed by GMM Channel Co., Ltd.",

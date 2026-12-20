@@ -1,12 +1,14 @@
 {
  "schema": 2,
  "code": "EG",
- "version": 2026122006,
+ "version": 2026122018,
  "defaultTiles": [
   "eg.alghad",
   "eg.extranews",
   "eg.alkaherawalnas",
-  "eg.masperozaman"
+  "eg.masperozaman",
+  "eg.sadaelbalad",
+  "eg.koraplus"
  ],
  "channels": [
   {
@@ -106,9 +108,9 @@
     "ar"
    ],
    "youtubeChannelId": "UCJWuV-EkLmRrGZ4afwUBenw",
-   "youtubeVideoId": "4AH3F2tDEso",
+   "youtubeVideoId": "_079cP6ALNU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q63121712",
    "description": {
     "en": "Egyptian news website and satellite television channel",
@@ -200,9 +202,9 @@
     "ar"
    ],
    "youtubeChannelId": "UCoTREVo1yJwXXDY0TbTA4EQ",
-   "youtubeVideoId": "we0YPzFji0o",
+   "youtubeVideoId": "cilYKJmPq60",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q132058274",
    "description": {
     "en": "Electronic sports newspaper and Digital TV platform",
@@ -289,7 +291,7 @@
    },
    "logo": null,
    "website": "https://www.ctvchannel.tv/en",
-   "city": null
+   "city": "القاهرة"
   }
  ]
 }
