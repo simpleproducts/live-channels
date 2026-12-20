@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "BD",
- "version": 2026122006,
+ "version": 2026122013,
  "defaultTiles": [
   "bd.independenttelevision",
   "bd.channel24",
@@ -9,7 +9,8 @@
   "bd.somoytv",
   "bd.atnnews",
   "bd.jamunatv",
-  "bd.prothomalo"
+  "bd.dailyjugantor",
+  "bd.jagonews"
  ],
  "channels": [
   {
@@ -46,7 +47,7 @@
     "bn"
    ],
    "youtubeChannelId": "UC9Rgo0CrNyd7OWliLekqqGA",
-   "youtubeVideoId": "MHvT_3qN8ak",
+   "youtubeVideoId": "tHDWxedyKy8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4654772",
@@ -115,7 +116,7 @@
     "bn"
    ],
    "youtubeChannelId": "UCN6sm8iHiPd0cnoUardDAnw",
-   "youtubeVideoId": "csvE-kH-Ybs",
+   "youtubeVideoId": "Oy9oIHgXssI",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -269,9 +270,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCKbhCXpZwAmFN4UHeT8HTjA",
-   "youtubeVideoId": "Di16asTC_7Y",
+   "youtubeVideoId": "9Obm5QWbZzA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6304791",
    "description": {
     "en": "Bangladeshi daily newspaper",
@@ -325,7 +326,7 @@
    "youtubeChannelId": "UCeG7m5-AJ4I0H4EIleIty4Q",
    "youtubeVideoId": "IGkhb32lZrg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2156338",
    "description": {
     "en": "Bangladeshi daily newspaper",
@@ -357,9 +358,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCWJkfdG6J2HUxOHrORuHZ2g",
-   "youtubeVideoId": "LlyxQJPi7es",
+   "youtubeVideoId": "ByLF_Ky3erI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q61362171",
    "description": {
     "en": "Bangladeshi online news portal",

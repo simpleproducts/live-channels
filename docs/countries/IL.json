@@ -1,11 +1,12 @@
 {
  "schema": 2,
  "code": "IL",
- "version": 2026121922,
+ "version": 2026122013,
  "defaultTiles": [
-  "il.i24he",
   "il.c14",
-  "il.i24fr"
+  "il.i24fr",
+  "il.i24en",
+  "il.hidabroot"
  ],
  "channels": [
   {
@@ -16,9 +17,9 @@
     "en"
    ],
    "youtubeChannelId": "UCvHDpsWKADrDia0c99X37vg",
-   "youtubeVideoId": "CoMu1qfxIXY",
+   "youtubeVideoId": "VM5cwr4AnH4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q13612085",
    "description": {
     "en": "International television news channel",
@@ -133,24 +134,6 @@
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/LOGO_i24NEWS.png?width=256",
    "website": "https://www.i24news.tv/en",
    "city": "Tel Aviv"
-  },
-  {
-   "id": "il.i24he",
-   "name": "i24NEWS עברית",
-   "category": "news",
-   "languages": [
-    "he"
-   ],
-   "youtubeChannelId": "UCisowXt5wZkp2sR3rFh9lnQ",
-   "youtubeVideoId": "qUa_eibk8o4",
-   "embeddable": true,
-   "live": true,
-   "wikidata": "Q136932915",
-   "description": {},
-   "wikipedia": {},
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/LOGO_i24NEWS.png?width=256",
-   "website": "https://www.i24news.tv/he",
-   "city": null
   },
   {
    "id": "il.c14",
@@ -360,9 +343,9 @@
     "he"
    ],
    "youtubeChannelId": "UCzqiIOm_TUH0lG3pwlbMkyA",
-   "youtubeVideoId": "GM_WGJSLwgc",
+   "youtubeVideoId": "dtBoJ0NvfXk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6691090",
    "description": {
     "en": "Jewish organization"

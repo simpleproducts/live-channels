@@ -1,12 +1,17 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026122006,
+ "version": 2026122013,
  "defaultTiles": [
   "ph.untv",
+  "ph.abscbn",
+  "ph.gma",
+  "ph.oneph",
+  "ph.onenewsph",
+  "ph.dzxlnews",
+  "ph.anc",
   "ph.dzrh",
-  "ph.teleradyo",
-  "ph.dyvlaksyonradyo819khz"
+  "ph.onesports"
  ],
  "channels": [
   {
@@ -18,9 +23,9 @@
     "en"
    ],
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
-   "youtubeVideoId": "gzqwLbeEi5E",
+   "youtubeVideoId": "yqJX1s5cMVU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4261635",
    "description": {
     "en": "cable news TV channel of ABS-CBN Corporation",
@@ -55,9 +60,9 @@
     "en"
    ],
    "youtubeChannelId": "UCqYw-CTd1dU2yGI71sEyqNw",
-   "youtubeVideoId": "3m0jknFN3ww",
+   "youtubeVideoId": "yEschErMBLI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5513725",
    "description": {
     "en": "news division of GMA Network Inc.",
@@ -83,9 +88,9 @@
     "en"
    ],
    "youtubeChannelId": "UCvi6hEzLM-Z_unKPSuuzKvg",
-   "youtubeVideoId": "ruc2pK8THvw",
+   "youtubeVideoId": "xJRGLLELlxk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -102,9 +107,9 @@
     "en"
    ],
    "youtubeChannelId": "UCi-D5IxBR2HahDyfJfqy7jA",
-   "youtubeVideoId": "gIZGPHkPC4c",
+   "youtubeVideoId": "GsgBprR8X_I",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q65074302",
    "description": {
     "en": "Philippine television channel",
@@ -257,9 +262,9 @@
     "en"
    ],
    "youtubeChannelId": "UCzEAC4xGrhpShopTYgBhGJA",
-   "youtubeVideoId": "6fmZGDhoa8I",
+   "youtubeVideoId": "7Eymj9j8WHU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q55627576",
    "description": {
     "en": "news channel in the Philippines",
@@ -282,9 +287,9 @@
     "en"
    ],
    "youtubeChannelId": "UC0x58b8W1OdhFcr3RJmJbmg",
-   "youtubeVideoId": "9yIfL-ucFHI",
+   "youtubeVideoId": "3PN6agN5LKE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3551666",
    "description": {
     "en": "radio station in Mega Manila",
@@ -391,9 +396,9 @@
     "en"
    ],
    "youtubeChannelId": "UCiFx0kZFjR29u0uJxTSq5MQ",
-   "youtubeVideoId": "28oxYAtTdeo",
+   "youtubeVideoId": "Gr2OBxbMHDw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4015057",
    "description": {
     "en": "commercial television network in the Philippines",
@@ -554,9 +559,9 @@
     "en"
    ],
    "youtubeChannelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
-   "youtubeVideoId": "BNdx1zn9jg4",
+   "youtubeVideoId": "h6FVsNC-j2E",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q60769590",
    "description": {
     "en": "Philippine sports television network",
@@ -600,7 +605,7 @@
    "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
    "youtubeVideoId": "fpEfUWis9xY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -660,7 +665,7 @@
     "en"
    ],
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
-   "youtubeVideoId": "RUMT7yo8Zeg",
+   "youtubeVideoId": "G5De3BT7tzk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q85755437",

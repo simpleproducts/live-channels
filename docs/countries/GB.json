@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026121922,
+ "version": 2026122013,
  "defaultTiles": [
   "gb.skynews",
   "gb.bbcnews",
@@ -10,8 +10,8 @@
   "gb.mirror",
   "gb.bbcnewsarabic",
   "gb.alhiwartv",
-  "gb.timesradio",
-  "gb.babytvnurseryrhymescarto"
+  "gb.ibctamil",
+  "gb.timesradio"
  ],
  "channels": [
   {
@@ -574,9 +574,9 @@
     "ta"
    ],
    "youtubeChannelId": "UCZinho9wu3iAeRpUXvAMzBQ",
-   "youtubeVideoId": "8_CsCHLTR-U",
+   "youtubeVideoId": "MXLBwHPs6Io",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q12978896",
    "description": {
     "en": "London-based multimedia company",

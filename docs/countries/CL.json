@@ -1,16 +1,17 @@
 {
  "schema": 2,
  "code": "CL",
- "version": 2026122006,
+ "version": 2026122013,
  "defaultTiles": [
-  "cl.meganoticias",
   "cl.24horas",
   "cl.chvnoticias",
   "cl.t13",
+  "cl.meganoticias",
   "cl.tvn",
   "cl.chilevision",
   "cl.senado",
-  "cl.cooperativa"
+  "cl.cooperativa",
+  "cl.agricultura"
  ],
  "channels": [
   {
@@ -21,7 +22,7 @@
     "es"
    ],
    "youtubeChannelId": "UCkccyEbqhhM3uKOI6Shm-4Q",
-   "youtubeVideoId": "15S3dXnyXKQ",
+   "youtubeVideoId": "r6VRc3d9kog",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -588,9 +589,9 @@
     "es"
    ],
    "youtubeChannelId": "UCBkkqRIsRTbio4W7MwAZiEw",
-   "youtubeVideoId": "53p_IoZiLwY",
+   "youtubeVideoId": "Ij9SXFPdNKE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
