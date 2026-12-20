@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026121922,
+ "version": 2026122000,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
@@ -9,9 +9,9 @@
   "mx.multimedios",
   "mx.canalonce",
   "mx.distritocomedia",
-  "mx.gobmx",
   "mx.radioformula",
-  "mx.imagenradio"
+  "mx.imagenradio",
+  "mx.canal22"
  ],
  "channels": [
   {
@@ -549,7 +549,7 @@
    "youtubeChannelId": "UCvzHrtf9by1-UY67SfZse8w",
    "youtubeVideoId": "jZ36ExJIOVo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5440529",
    "description": {
     "en": "national government of the United Mexican States",
@@ -620,7 +620,7 @@
     "es"
    ],
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
-   "youtubeVideoId": "lp2fmLWyjuk",
+   "youtubeVideoId": "TLJXRbTdCbM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q20847624",
@@ -717,7 +717,7 @@
     "es"
    ],
    "youtubeChannelId": "UCwFaHK7ir817prgY5Y-qemw",
-   "youtubeVideoId": "XOJOQ0oxm94",
+   "youtubeVideoId": "Z6idjaePI1k",
    "embeddable": true,
    "live": true,
    "wikidata": "Q42908534",

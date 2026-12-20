@@ -1,11 +1,9 @@
 {
  "schema": 2,
  "code": "CA",
- "version": 2026121922,
+ "version": 2026122000,
  "defaultTiles": [
   "ca.theweathernetwork",
-  "ca.globalnews",
-  "ca.aptnnews",
   "ca.lovenature"
  ],
  "channels": [
@@ -98,7 +96,7 @@
    "youtubeChannelId": "UChLtXXpo4Ge1ReTEboVvTDg",
    "youtubeVideoId": "5dN-j65cMn4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5570514",
    "description": {
     "en": "Canadian news network, division of Global Television Network",
@@ -292,7 +290,7 @@
    "youtubeChannelId": "UCA-IcIBtmwCirNr1f-n_SRA",
    "youtubeVideoId": "6TTwEzukfPA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2819340",
    "description": {
     "en": "Canadian national news program focusing on aboriginal issues",

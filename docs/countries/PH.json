@@ -1,13 +1,14 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026121922,
+ "version": 2026122000,
  "defaultTiles": [
   "ph.untv",
+  "ph.dzxlnews",
   "ph.dzrh",
+  "ph.ptv",
   "ph.teleradyo",
-  "ph.dyvlaksyonradyo819khz",
-  "ph.aksyonradyoiloilo"
+  "ph.dyvlaksyonradyo819khz"
  ],
  "channels": [
   {
@@ -283,9 +284,9 @@
     "en"
    ],
    "youtubeChannelId": "UC0x58b8W1OdhFcr3RJmJbmg",
-   "youtubeVideoId": "oiYr-X-fE4A",
+   "youtubeVideoId": "9yIfL-ucFHI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3551666",
    "description": {
     "en": "radio station in Mega Manila",
@@ -308,9 +309,9 @@
     "en"
    ],
    "youtubeChannelId": "UCJCUbMaY593_4SN1QPG7NFQ",
-   "youtubeVideoId": "EW6g1zru9pY",
+   "youtubeVideoId": "nRFtFA1mzSw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3550660",
    "description": {
     "en": "state television network in the Philippines",
@@ -599,7 +600,7 @@
     "en"
    ],
    "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
-   "youtubeVideoId": "SQfBZdPB00M",
+   "youtubeVideoId": "rXsEEPzPtZ8",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -661,7 +662,7 @@
     "en"
    ],
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
-   "youtubeVideoId": "iEMULjDTi1Q",
+   "youtubeVideoId": "gHS-nCnH3AU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q85755437",
@@ -710,7 +711,7 @@
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
    "youtubeVideoId": "EOs0qjSwG7I",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5206882",
    "description": {
     "en": "radio station in Iloilo City, Philippines",

@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "ES",
- "version": 2026121922,
+ "version": 2026122000,
  "defaultTiles": [
   "es.rtve24h",
   "es.euronewses",
   "es.libertaddigital",
   "es.elpais",
-  "es.eltorotv",
   "es.3cat324",
   "es.canalsur",
   "es.eitb",
-  "es.rtvcanarias"
+  "es.rtvcanarias",
+  "es.telemadrid"
  ],
  "channels": [
   {
@@ -328,7 +328,7 @@
    "youtubeChannelId": "UC2T6NU6-JLWzAzaGdqvNyzA",
    "youtubeVideoId": "1Ap5SZob-Cg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3064786",
    "description": {
     "en": "Spanish television network",
@@ -577,7 +577,7 @@
    "youtubeChannelId": "UC06jp6UgU3rzTNpuBk0OebQ",
    "youtubeVideoId": "VuTtSOEdkrQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q28918202",
    "description": {
     "en": "Valencian public television channel",
@@ -671,9 +671,9 @@
     "es"
    ],
    "youtubeChannelId": "UCv2BcgqxHSrl2QQfIkjR5Eg",
-   "youtubeVideoId": "gVKJj8OKusc",
+   "youtubeVideoId": "h1NzJdYtQNc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q279413",
    "description": {
     "en": "regional television channel of the Community of Madrid",
@@ -967,7 +967,7 @@
    "youtubeChannelId": "UCXISYK3xagaK5DHnhQ4X0hw",
    "youtubeVideoId": "9t6kj5zfmQk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q719880",
    "description": {
     "en": "Spanish sports newspaper",
@@ -1062,7 +1062,7 @@
    "youtubeChannelId": "UCPd-Lf5gQkAJD5XdTmT_GGA",
    "youtubeVideoId": "rWVmoj3gQPU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2748448",
    "description": {
     "en": "Spanish radio station",
