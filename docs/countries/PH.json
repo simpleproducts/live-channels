@@ -1,11 +1,17 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026122018,
+ "version": 2026122022,
  "defaultTiles": [
   "ph.untv",
+  "ph.abscbn",
+  "ph.gma",
+  "ph.net25",
+  "ph.dzxlnews",
+  "ph.anc",
   "ph.dzrh",
-  "ph.onesports"
+  "ph.ptv",
+  "ph.teleradyo"
  ],
  "channels": [
   {
@@ -17,9 +23,9 @@
     "en"
    ],
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
-   "youtubeVideoId": "yqJX1s5cMVU",
+   "youtubeVideoId": "CoiJd3CSecs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4261635",
    "description": {
     "en": "cable news TV channel of ABS-CBN Corporation",
@@ -54,9 +60,9 @@
     "en"
    ],
    "youtubeChannelId": "UCqYw-CTd1dU2yGI71sEyqNw",
-   "youtubeVideoId": "yEschErMBLI",
+   "youtubeVideoId": "3PJ5qVDCN40",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5513725",
    "description": {
     "en": "news division of GMA Network Inc.",
@@ -82,9 +88,9 @@
     "en"
    ],
    "youtubeChannelId": "UCvi6hEzLM-Z_unKPSuuzKvg",
-   "youtubeVideoId": "xJRGLLELlxk",
+   "youtubeVideoId": "EOtQnGUwm0Q",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -168,9 +174,9 @@
     "en"
    ],
    "youtubeChannelId": "UCnYlMfpbCIg54cEyUiE42vw",
-   "youtubeVideoId": "fh7OrvHgkfg",
+   "youtubeVideoId": "E-kILBtWHyQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -281,9 +287,9 @@
     "en"
    ],
    "youtubeChannelId": "UC0x58b8W1OdhFcr3RJmJbmg",
-   "youtubeVideoId": "3PN6agN5LKE",
+   "youtubeVideoId": "oaybp13eRYA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3551666",
    "description": {
     "en": "radio station in Mega Manila",
@@ -306,9 +312,9 @@
     "en"
    ],
    "youtubeChannelId": "UCJCUbMaY593_4SN1QPG7NFQ",
-   "youtubeVideoId": "nRFtFA1mzSw",
+   "youtubeVideoId": "5p2sUIzGiDU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3550660",
    "description": {
     "en": "state television network in the Philippines",
@@ -366,9 +372,9 @@
     "en"
    ],
    "youtubeChannelId": "UCZTlGPEnQ66TFG0m6Wa3KFQ",
-   "youtubeVideoId": "b_v4bcudKwc",
+   "youtubeVideoId": "hkztPce2uB8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3547823",
    "description": {
     "en": "radio station in Mega Manila",
@@ -390,9 +396,9 @@
     "en"
    ],
    "youtubeChannelId": "UCiFx0kZFjR29u0uJxTSq5MQ",
-   "youtubeVideoId": "Gr2OBxbMHDw",
+   "youtubeVideoId": "OZBqo_8EGkM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4015057",
    "description": {
     "en": "commercial television network in the Philippines",
@@ -555,7 +561,7 @@
    "youtubeChannelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
    "youtubeVideoId": "RsfNiXD3Vjs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q60769590",
    "description": {
     "en": "Philippine sports television network",
@@ -597,9 +603,9 @@
     "en"
    ],
    "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
-   "youtubeVideoId": "fpEfUWis9xY",
+   "youtubeVideoId": "yl1r6tYhPY0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -635,9 +641,9 @@
     "en"
    ],
    "youtubeChannelId": "UC934DvzBQQnB5qBJpc50obg",
-   "youtubeVideoId": "wGnNqQeo4F4",
+   "youtubeVideoId": "pV7ZGTH7eso",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6691186",
    "description": {
     "en": "Broadcast radio network in the Philippines",
@@ -659,9 +665,9 @@
     "en"
    ],
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
-   "youtubeVideoId": "G5De3BT7tzk",
+   "youtubeVideoId": "S2pYhdIvV8k",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q85755437",
    "description": {
     "en": "radio station in Palo"
@@ -682,9 +688,9 @@
     "en"
    ],
    "youtubeChannelId": "UC1f5yN0Hdibzm3JqqUswKvA",
-   "youtubeVideoId": "K1VDju9stPs",
+   "youtubeVideoId": "TgXM3E60cGA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3545756",
    "description": {
     "en": "radio station in the Philippines",
@@ -706,9 +712,9 @@
     "en"
    ],
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
-   "youtubeVideoId": "EOs0qjSwG7I",
+   "youtubeVideoId": "yjGnvh7bmzs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5206882",
    "description": {
     "en": "radio station in Iloilo City, Philippines",
@@ -730,9 +736,9 @@
     "en"
    ],
    "youtubeChannelId": "UCBb8SMaygsCq8Mo0cJA0b9g",
-   "youtubeVideoId": "qISg4jhJPr8",
+   "youtubeVideoId": "RKgnFMhRNfU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q141126212",
    "description": {
     "en": "Broadcast radio network in the Philippines"

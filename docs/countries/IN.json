@@ -1,16 +1,16 @@
 {
  "schema": 2,
  "code": "IN",
- "version": 2026122018,
+ "version": 2026122022,
  "defaultTiles": [
   "in.indiatv",
   "in.ddnews",
+  "in.tv9bharatvarsh",
   "in.aajtak",
   "in.ndtvindia",
   "in.abpnews",
   "in.zeenews",
   "in.news18india",
-  "in.tv9bharatvarsh",
   "in.republicworld"
  ],
  "channels": [
@@ -53,7 +53,7 @@
     "hi"
    ],
    "youtubeChannelId": "UCt4t-jeY85JegMlZ-E5UWtA",
-   "youtubeVideoId": "cpqVg2alIdw",
+   "youtubeVideoId": "HHHtjNTbc1g",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3396358",
@@ -168,7 +168,7 @@
     "en"
    ],
    "youtubeChannelId": "UC6RJ7-PaXg6TIH2BzZfTV7w",
-   "youtubeVideoId": "rB3Q6iB_kh0",
+   "youtubeVideoId": "A41BW2E6Y1o",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7806547",
@@ -378,7 +378,7 @@
     "en"
    ],
    "youtubeChannelId": "UCef1-8eOpJgud7szVPlZQAQ",
-   "youtubeVideoId": "JdWQ0PrYc5Y",
+   "youtubeVideoId": "Rcf-F4TQc9Y",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1023924",
@@ -519,7 +519,7 @@
     "en"
    ],
    "youtubeChannelId": "UCtFQDgA8J8_iiwc5-KoAQlg",
-   "youtubeVideoId": "7mBhwfD-h_4",
+   "youtubeVideoId": "EX0VQfkPsGY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2613165",
@@ -607,7 +607,7 @@
    "youtubeChannelId": "UCQLEbraENUGWh6p1Rv664rQ",
    "youtubeVideoId": "CR-OQ2pd7J8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q24905913",
    "description": {
     "en": "Indian Punjabi-language TV news channel"
@@ -1201,7 +1201,7 @@
    "youtubeChannelId": "UC-JFyL0zDFOsPMpuWu39rPA",
    "youtubeVideoId": "iNbY7wApJxY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7710631",
    "description": {
     "en": "Indian Tamil-language television news channel",
@@ -1406,9 +1406,9 @@
     "te"
    ],
    "youtubeChannelId": "UCZ9m4KOh8Ei60428xeGYDCQ",
-   "youtubeVideoId": "khAobMtkIbE",
+   "youtubeVideoId": "Kc4t0LOEC9Q",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7403093",
    "description": {
     "en": "Indian Telugu-language television news channel"
@@ -1430,7 +1430,7 @@
    "youtubeChannelId": "UCDCMjD1XIAsCZsYHNMGVcog",
    "youtubeVideoId": "HtxR8tLMRbk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7906400",
    "description": {
     "en": "Telugu language news television channel in the Indian State of Telangana"

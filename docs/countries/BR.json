@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "BR",
- "version": 2026122018,
+ "version": 2026122022,
  "defaultTiles": [
-  "br.recordnews",
   "br.jovempan",
+  "br.recordnews",
   "br.cnnbrasil",
   "br.sbtnews",
-  "br.tv247",
   "br.tvthsbtvale",
   "br.canalgov",
   "br.riotvcamara",
-  "br.gaucha"
+  "br.gaucha",
+  "br.tvbrasil"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCuiLR4p6wQ3xLEm15pEn1Xw",
-   "youtubeVideoId": "1lS5eRZ5i0Y",
+   "youtubeVideoId": "0PBSMs8LvGA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3056409",
@@ -52,7 +52,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCvdwhh_fDyWccR42-rReZLw",
-   "youtubeVideoId": "xECwrfaYmzo",
+   "youtubeVideoId": "BC8v0LTCciE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q61037218",
@@ -136,7 +136,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC376n347Ob5Lwzq2WGzF1AA",
-   "youtubeVideoId": "Xpd4uGS3Mk8",
+   "youtubeVideoId": "g4HJFva9KYk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q135520615",
@@ -267,7 +267,7 @@
    "youtubeChannelId": "UCRuy5PigeeBuecKnwqhM4yg",
    "youtubeVideoId": "TocGYmdUV8E",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q9663951",
    "description": {
     "en": "digital newspaper",
@@ -415,9 +415,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCSv9d0kQegylHWpP83jWSQg",
-   "youtubeVideoId": "rRCBdUjWwqA",
+   "youtubeVideoId": "BCsx7sS4L7M",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1788146",
    "description": {
     "en": "public broadcaster in Brazil",
@@ -526,7 +526,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCjOJvvYe6tyEHY21OD33h8A",
-   "youtubeVideoId": "ohUAePZqnGM",
+   "youtubeVideoId": "Cn1YL7NesMY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3069919",
@@ -1354,9 +1354,9 @@
     "pt"
    ],
    "youtubeChannelId": "UC3croy4Mmkr_CpssQihMytw",
-   "youtubeVideoId": "RF19jeyzspI",
+   "youtubeVideoId": "smRMGY48RuU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q10377135",
    "description": {
     "en": "television station in Bahia, Brazil",
@@ -1637,9 +1637,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCWijW6tW0iI5ghsAbWDFtTg",
-   "youtubeVideoId": "PyehCvSbC9U",
+   "youtubeVideoId": "CeHvXdXKymI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4854200",
    "description": {
     "en": "Brazilian all news radio network",
@@ -1690,7 +1690,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCF453hXTROcm9CfCERYUjtQ",
-   "youtubeVideoId": "B4vxmTOmJA8",
+   "youtubeVideoId": "f_6VFpAKmk4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7385855",
@@ -1932,9 +1932,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCEmUHwR_7CXNttDPGJuujpA",
-   "youtubeVideoId": "qwJc0brZ2QU",
+   "youtubeVideoId": "yJIEZJlWGAQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q10377200",
    "description": {
     "en": "television station in Pará, Brazil",

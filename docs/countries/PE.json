@@ -1,10 +1,13 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026122018,
+ "version": 2026122022,
  "defaultTiles": [
   "pe.latina",
-  "pe.rpp"
+  "pe.tvperunoticias",
+  "pe.panamericana",
+  "pe.tvperu",
+  "pe.arzobispadolima"
  ],
  "channels": [
   {
@@ -70,7 +73,7 @@
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
    "youtubeVideoId": "yzziGhW5AMk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3090686",
    "description": {
     "en": "Peruvian radio network",
@@ -144,9 +147,9 @@
     "es"
    ],
    "youtubeChannelId": "UCkZCoc42IipR1ucqJmIehsA",
-   "youtubeVideoId": "PocTIRMeeRY",
+   "youtubeVideoId": "CGIe1qexKEA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q17630941",
    "description": {
     "en": "Peruvian news television channel",
@@ -325,9 +328,9 @@
     "es"
    ],
    "youtubeChannelId": "UCOyD-kV3zB8Cm4LI4qtd9tA",
-   "youtubeVideoId": "fSXdKBYg7n0",
+   "youtubeVideoId": "sh-7vKMyHyA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "dailymotionId": "xa50i1c",
    "dailymotionLive": true,
    "wikidata": "Q586523",
@@ -360,9 +363,9 @@
     "es"
    ],
    "youtubeChannelId": "UCrAb_x80PtTiN3lCkQOSFPg",
-   "youtubeVideoId": "81p1qa1jZ18",
+   "youtubeVideoId": "Ntbi3Jxt3U0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3076196",
    "description": {
     "en": "Peruvian State-owned television broadcaster, owned by the government",
@@ -534,9 +537,9 @@
     "es"
    ],
    "youtubeChannelId": "UCkKMN1EphToEMcVeUrHHaMA",
-   "youtubeVideoId": "2oNDfkMl-yo",
+   "youtubeVideoId": "2W04PSAhUuM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

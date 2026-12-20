@@ -1,17 +1,13 @@
 {
  "schema": 2,
  "code": "BD",
- "version": 2026122018,
+ "version": 2026122022,
  "defaultTiles": [
   "bd.independenttelevision",
   "bd.channel24",
   "bd.ekhontv",
   "bd.somoytv",
-  "bd.banglavisionnews",
-  "bd.atnnews",
-  "bd.jamunatv",
-  "bd.bangladeshtelevision",
-  "bd.tsports"
+  "bd.jamunatv"
  ],
  "channels": [
   {
@@ -24,7 +20,7 @@
    "youtubeChannelId": "UCA4y9g_GRdNrZLH_u5LLSdw",
    "youtubeVideoId": "AB85seQOTmU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3346898",
    "description": {
     "en": "Bangladeshi TV channel",
@@ -50,7 +46,7 @@
    "youtubeChannelId": "UC9Rgo0CrNyd7OWliLekqqGA",
    "youtubeVideoId": "tHDWxedyKy8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4654772",
    "description": {
     "en": "Bangladeshi television channel",
@@ -477,7 +473,7 @@
    "youtubeChannelId": "UClzwimpLoZu9us9MwalLbtA",
    "youtubeVideoId": "oM_VWB9KRQc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3348663",
    "description": {
     "en": "National Television channel of Bangladesh",
@@ -543,7 +539,7 @@
    "youtubeChannelId": "UC2t9imwIR7xlDfma3CmRKJQ",
    "youtubeVideoId": "u2Pcx0UvyIc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q102037696",
    "description": {
     "en": "Bangladesh's first sports channel"

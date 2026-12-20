@@ -1,12 +1,10 @@
 {
  "schema": 2,
  "code": "RO",
- "version": 2026122018,
+ "version": 2026122022,
  "defaultTiles": [
   "ro.romaniatv",
-  "ro.gandul",
-  "ro.trinitastv",
-  "ro.antena1"
+  "ro.trinitastv"
  ],
  "channels": [
   {
@@ -91,7 +89,7 @@
    "youtubeChannelId": "UCQDHc1PDTAxM-8ca9ssR0bQ",
    "youtubeVideoId": "nRaHgE9XWkI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q954232",
    "description": {
     "en": "Romanian online newspaper",
@@ -173,7 +171,7 @@
    "youtubeChannelId": "UCbyawH6yI56MxZid7m2yLiA",
    "youtubeVideoId": "KBJLEHQPF1s",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q658376",
    "description": {
     "en": "television network in Romania",
