@@ -1,9 +1,10 @@
 {
  "schema": 2,
  "code": "IT",
- "version": 2026121902,
+ "version": 2026122108,
  "defaultTiles": [
   "it.euronewsit",
+  "it.camera",
   "it.senato"
  ],
  "channels": [
@@ -457,9 +458,9 @@
     "it"
    ],
    "youtubeChannelId": "UCwP4zsC0r9eqRQOethu5EFg",
-   "youtubeVideoId": "hXMt9zCi2r8",
+   "youtubeVideoId": "FXW4u-brbtA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q841424",
    "description": {
     "en": "lower house of the Italian Parliament",

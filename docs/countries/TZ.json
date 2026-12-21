@@ -1,9 +1,11 @@
 {
  "schema": 2,
  "code": "TZ",
- "version": 2026122102,
+ "version": 2026122108,
  "defaultTiles": [
-  "tz.hopechanneltanzania"
+  "tz.itvtanzania",
+  "tz.hopechanneltanzania",
+  "tz.ariseandshinetanzania"
  ],
  "channels": [
   {
@@ -41,7 +43,7 @@
    "youtubeChannelId": "UCd-Q13Ld2cuutzCcQk7OD8w",
    "youtubeVideoId": "s10d7oHsG_I",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q115209378",
    "description": {},
    "wikipedia": {},

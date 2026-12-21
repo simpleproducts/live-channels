@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026122102,
+ "version": 2026122108,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
   "us.nbcnews",
+  "us.livenow",
   "us.newsmax",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
-  "us.realamerica39svoice",
-  "us.livenow"
+  "us.realamerica39svoice"
  ],
  "channels": [
   {
@@ -491,9 +491,9 @@
     "en"
    ],
    "youtubeChannelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-   "youtubeVideoId": "9u93L-NuMTY",
+   "youtubeVideoId": "z3KvSexD1iU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q40469",
    "description": {
     "en": "American not-for-profit news agency",
@@ -1425,9 +1425,9 @@
     "en"
    ],
    "youtubeChannelId": "UCF8HUTbUwPKh2Q-KpGOCVGw",
-   "youtubeVideoId": "qkrr6Du5G_g",
+   "youtubeVideoId": "w0Hj3DdcueA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1555,7 +1555,7 @@
    "youtubeChannelId": "UCp1KrVaZDZ7BOI_QBuTWWmg",
    "youtubeVideoId": "8W6BYAIz9qU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3191412",
    "description": {
     "en": "television station",
@@ -3385,9 +3385,9 @@
     "en"
    ],
    "youtubeChannelId": "UCaJBwb7XkojUOPbz_6uzPag",
-   "youtubeVideoId": "TBpbAjeB9AY",
+   "youtubeVideoId": "V8-nnToRdLQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2899069",
    "description": {
     "en": "American news agency reporting on news related to the Catholic Church",
