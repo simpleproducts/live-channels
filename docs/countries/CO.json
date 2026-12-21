@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2026122022,
+ "version": 2026122102,
  "defaultTiles": [
   "co.ntn24",
   "co.noticiascaracol",
@@ -11,7 +11,7 @@
   "co.citytv",
   "co.rcnradio",
   "co.bluradio",
-  "co.teleantioquia"
+  "co.senalcolombia"
  ],
  "channels": [
   {
@@ -285,9 +285,9 @@
     "es"
    ],
    "youtubeChannelId": "UCwZjVanaSg019RVQea9V1kw",
-   "youtubeVideoId": "ghRLemt_r5Y",
+   "youtubeVideoId": "_VLn-trW7fw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2753712",
    "description": {
     "en": "Colombian TV channel",
@@ -383,7 +383,7 @@
    "youtubeChannelId": "UCeq_SgWZDF8h-ujzwBXI5jQ",
    "youtubeVideoId": "HWZYSne8fJ0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6140409",
    "description": {
     "en": "Colombian television network",
@@ -552,7 +552,7 @@
    "youtubeChannelId": "UCNAJlRrXYFi8jo889TbxPiw",
    "youtubeVideoId": "NVulislyGsA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4382447",
    "description": {
     "en": "radio network in Colombia",

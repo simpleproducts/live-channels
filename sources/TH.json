@@ -3,17 +3,17 @@
  "languages": ["th"],
  "defaultTiles": ["thaipbs", "thairath", "ch7news", "ch3news", "tnn", "pptv", "amarin", "nation", "workpoint"],
  "channels": [
-  {"id": "thaipbs", "name": "Thai PBS", "category": "news", "youtubeChannelId": "UC5TOFhyb_LxL2VG_Zenhpzw", "youtubeVideoId": "nKFrqi7E2EM", "embeddable": true, "live": true, "liveSince": "2026-12-20T21:59:03Z"},
-  {"id": "thaipbsnews", "name": "Thai PBS News", "category": "news", "youtubeChannelId": "UCOFvLl4bKwCIZg0r4EBQLug", "youtubeVideoId": "A1YgS8S0DxE", "embeddable": true, "live": false, "languages": ["th"]},
-  {"id": "thairath", "name": "Thairath TV", "category": "news", "youtubeChannelId": "UCrFDdD-EE05N7gjwZho2wqw", "youtubeVideoId": "oQ-0CNhanJk", "embeddable": true, "live": false},
+  {"id": "thaipbs", "name": "Thai PBS", "category": "news", "youtubeChannelId": "UC5TOFhyb_LxL2VG_Zenhpzw", "youtubeVideoId": "5coUBcEOQ54", "embeddable": true, "live": true, "liveSince": "2026-12-21T01:31:18Z"},
+  {"id": "thaipbsnews", "name": "Thai PBS News", "category": "news", "youtubeChannelId": "UCOFvLl4bKwCIZg0r4EBQLug", "youtubeVideoId": "emCyRHDKBws", "embeddable": true, "live": true, "liveSince": "2026-12-21T01:29:11Z", "languages": ["th"]},
+  {"id": "thairath", "name": "Thairath TV", "category": "news", "youtubeChannelId": "UCrFDdD-EE05N7gjwZho2wqw", "youtubeVideoId": "-IHq7OBRMjM", "embeddable": true, "live": true, "liveSince": "2026-12-21T01:37:49Z"},
   {"id": "ch3news", "name": "Khao 3 (Ch3)", "category": "news", "youtubeChannelId": "UCirZPTc9IoKM_DsA9aKbc4g", "youtubeVideoId": "JqGcPcVAVVQ", "embeddable": true, "live": false, "languages": ["th"]},
-  {"id": "ch7news", "name": "Ch7HD News", "category": "news", "youtubeChannelId": "UC2OtDM92rLjt4mm43ED1Q-w", "youtubeVideoId": "qHDCs5K9tX8", "embeddable": true, "live": true, "liveSince": "2026-12-20T21:28:10Z"},
-  {"id": "tnn", "name": "TNN16", "category": "news", "youtubeChannelId": "UCqUBA96OsqMgSFvTwLXY9yw", "youtubeVideoId": "wEuZLg0K6NQ", "embeddable": true, "live": false},
-  {"id": "pptv", "name": "PPTV HD 36", "category": "news", "youtubeChannelId": "UC7FCQJFK1sfwD_uobB45Xng", "youtubeVideoId": "LEP5I4JNWsQ", "embeddable": true, "live": false},
-  {"id": "amarin", "name": "Amarin TV", "category": "news", "youtubeChannelId": "UCzMoibQRslh_1bTuW0YXc6A", "youtubeVideoId": "JlxEMbbYl1Y", "embeddable": true, "live": false},
+  {"id": "ch7news", "name": "Ch7HD News", "category": "news", "youtubeChannelId": "UC2OtDM92rLjt4mm43ED1Q-w", "youtubeVideoId": "qHDCs5K9tX8", "embeddable": true, "live": false},
+  {"id": "tnn", "name": "TNN16", "category": "news", "youtubeChannelId": "UCqUBA96OsqMgSFvTwLXY9yw", "youtubeVideoId": "7wnpxItizwE", "embeddable": true, "live": true, "liveSince": "2026-12-21T01:58:29Z"},
+  {"id": "pptv", "name": "PPTV HD 36", "category": "news", "youtubeChannelId": "UC7FCQJFK1sfwD_uobB45Xng", "youtubeVideoId": "03rm9WIkUXY", "embeddable": true, "live": true, "liveSince": "2026-12-21T01:26:39Z"},
+  {"id": "amarin", "name": "Amarin TV", "category": "news", "youtubeChannelId": "UCzMoibQRslh_1bTuW0YXc6A", "youtubeVideoId": "HkmCIFut2H0", "embeddable": true, "live": true, "liveSince": "2026-12-21T02:01:11Z"},
   {"id": "nation", "name": "Nation TV", "category": "news", "youtubeChannelId": "UCIoFfVIOrRRbI-WVdDhTTwg", "youtubeVideoId": "pDXMSXZK5Rs", "embeddable": true, "live": false},
   {"id": "workpoint", "name": "Workpoint News", "category": "news", "youtubeChannelId": "UC3WyfUir0HD8sFI4AVAl6SQ", "youtubeVideoId": "2EqXjlAIzQQ", "embeddable": true, "live": false, "languages": ["th"]},
-  {"id": "topnews", "name": "TOP NEWS", "category": "news", "youtubeChannelId": "UCeF5sxjXSdWq80n3RA9gBpw", "youtubeVideoId": "xgTnB2zAxxo", "embeddable": true, "live": false, "languages": ["th"]},
+  {"id": "topnews", "name": "TOP NEWS", "category": "news", "youtubeChannelId": "UCeF5sxjXSdWq80n3RA9gBpw", "youtubeVideoId": "BoutuWWXYUU", "embeddable": true, "live": true, "liveSince": "2026-12-20T23:10:04Z", "languages": ["th"]},
   {"id": "tnamcot", "name": "TNA MCOT", "category": "news", "youtubeChannelId": "UC3SaG2jCoWuI50eC41OJ53Q", "youtubeVideoId": "1dqIJxNL4N8", "embeddable": true, "live": false, "languages": ["th"]},
   {"id": "thestandard", "name": "THE STANDARD", "category": "news", "youtubeChannelId": "UCk1v3FzlMu3r34LYgoHpH2w", "youtubeVideoId": "q0xrBnoahe4", "embeddable": true, "live": false, "languages": ["th"]},
   {"id": "today", "name": "TODAY", "category": "news", "youtubeChannelId": "UCQ2ABjf4gcrF0-zfDLQhWFQ", "youtubeVideoId": "Uuw_Gu63uSM", "embeddable": true, "live": false, "languages": ["th"]},
@@ -22,6 +22,6 @@
   {"id": "ch3thailand", "name": "Ch3Thailand", "category": "broadcast", "youtubeChannelId": "UC48h7Dst_hX82HxOf3xJw_w", "live": false, "wikidata": "Q1571768"},
   {"id": "8thaich8", "name": "ช่อง8 : Thai Ch8", "category": "broadcast", "youtubeChannelId": "UCtBu8Wb2BUoduUXJS9Uss7Q", "youtubeVideoId": "m1gpDurY084", "embeddable": true, "live": false, "wikidata": "Q16307715"},
   {"id": "gmm25thailand", "name": "GMM25Thailand", "category": "broadcast", "youtubeChannelId": "UCTP5z0kFg6-nPcZ79gTC67Q", "youtubeVideoId": "_uSzaxBzboQ", "embeddable": true, "live": false, "wikidata": "Q20574161"},
-  {"id": "tpchannel", "name": "TP Channel (Parliament)", "category": "government", "youtubeChannelId": "UC6O1yfOqU2BCkpegGMish7A", "youtubeVideoId": "y_sAGZ8apIY", "embeddable": true, "live": false, "languages": ["th"]}
+  {"id": "tpchannel", "name": "TP Channel (Parliament)", "category": "government", "youtubeChannelId": "UC6O1yfOqU2BCkpegGMish7A", "youtubeVideoId": "MeMtP2dYzlI", "embeddable": true, "live": true, "liveSince": "2026-12-21T02:03:21Z", "languages": ["th"]}
  ]
 }

@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026122022,
+ "version": 2026122102,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
@@ -10,7 +10,8 @@
   "mx.canalonce",
   "mx.imagenradio",
   "mx.distritocomedia",
-  "mx.lasestrellas"
+  "mx.tvazteca",
+  "mx.radioformula"
  ],
  "channels": [
   {
@@ -413,9 +414,9 @@
     "es"
    ],
    "youtubeChannelId": "UCNVrBkfp4_TG9x4h5kvLeAQ",
-   "youtubeVideoId": "_B0A3-_HhU8",
+   "youtubeVideoId": "ggD2pys9EA8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -433,7 +434,7 @@
    "youtubeChannelId": "UCZGYvP6WnVWGM5F0QEAyoyg",
    "youtubeVideoId": "NfGnQcC76cM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q80478",
    "description": {
     "en": "Mexican television channel",
@@ -619,9 +620,9 @@
     "es"
    ],
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
-   "youtubeVideoId": "mkPCr5kl548",
+   "youtubeVideoId": "gYz2WJ9wZHQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q20847624",
    "description": {
     "en": "Mexican news/talk radio network",
@@ -740,9 +741,9 @@
     "es"
    ],
    "youtubeChannelId": "UCrnbT_nd9Dvg87PXefx7pQA",
-   "youtubeVideoId": "UYepsvXCQ-g",
+   "youtubeVideoId": "ZFareioIiwQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q24729640",
    "description": {
     "en": "Mexican public TV network",

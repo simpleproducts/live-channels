@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "BR",
- "version": 2026122022,
+ "version": 2026122102,
  "defaultTiles": [
   "br.jovempan",
   "br.recordnews",
   "br.cnnbrasil",
+  "br.bandjornalismo",
   "br.sbtnews",
   "br.tvthsbtvale",
   "br.canalgov",
   "br.riotvcamara",
-  "br.gaucha",
-  "br.tvbrasil"
+  "br.gaucha"
  ],
  "channels": [
   {
@@ -52,7 +52,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCvdwhh_fDyWccR42-rReZLw",
-   "youtubeVideoId": "BC8v0LTCciE",
+   "youtubeVideoId": "qrrgIERX0yk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q61037218",
@@ -116,9 +116,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCoa-D_VfMkFrCYodrOC9-mA",
-   "youtubeVideoId": "MJ69wMSnXeY",
+   "youtubeVideoId": "-be3BAZKGjk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q137910166",
    "description": {
     "en": "Official Band Journalism channel with exclusive live streams, full news programs, expert commentary, special reports, and on-demand content from Band TV."
@@ -136,7 +136,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC376n347Ob5Lwzq2WGzF1AA",
-   "youtubeVideoId": "g4HJFva9KYk",
+   "youtubeVideoId": "orD-UUCSMzI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q135520615",
@@ -417,7 +417,7 @@
    "youtubeChannelId": "UCSv9d0kQegylHWpP83jWSQg",
    "youtubeVideoId": "BCsx7sS4L7M",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1788146",
    "description": {
     "en": "public broadcaster in Brazil",
@@ -446,9 +446,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCu_a6PAzp30Bn2mM-Ll09LA",
-   "youtubeVideoId": "mE-1hBtWrYM",
+   "youtubeVideoId": "BUagTdEIgaU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1458581",
    "description": {
     "en": "Brazilian commercial television network",
@@ -528,7 +528,7 @@
    "youtubeChannelId": "UCjOJvvYe6tyEHY21OD33h8A",
    "youtubeVideoId": "Cn1YL7NesMY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3069919",
    "description": {
     "en": "Brazilian public television network",
@@ -1356,7 +1356,7 @@
    "youtubeChannelId": "UC3croy4Mmkr_CpssQihMytw",
    "youtubeVideoId": "smRMGY48RuU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10377135",
    "description": {
     "en": "television station in Bahia, Brazil",
@@ -1609,7 +1609,7 @@
    "youtubeChannelId": "UCbiGwU0-W1XCDUrt3BTVrag",
    "youtubeVideoId": "UHq1GPZSr18",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7385857",
    "description": {
     "en": "Brazilian news radio network",
@@ -1664,7 +1664,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC9T0ZAarQHL4cJGFzORVsFg",
-   "youtubeVideoId": "ppDI_hCADNc",
+   "youtubeVideoId": "2yGrMRhOdzo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q10365899",
@@ -1690,7 +1690,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCF453hXTROcm9CfCERYUjtQ",
-   "youtubeVideoId": "f_6VFpAKmk4",
+   "youtubeVideoId": "rt2Cx743lyo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7385855",
@@ -1934,7 +1934,7 @@
    "youtubeChannelId": "UCEmUHwR_7CXNttDPGJuujpA",
    "youtubeVideoId": "yJIEZJlWGAQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10377200",
    "description": {
     "en": "television station in Pará, Brazil",

@@ -1,16 +1,16 @@
 {
  "schema": 2,
  "code": "IN",
- "version": 2026122022,
+ "version": 2026122102,
  "defaultTiles": [
   "in.indiatv",
   "in.ddnews",
-  "in.tv9bharatvarsh",
   "in.aajtak",
   "in.ndtvindia",
   "in.abpnews",
   "in.zeenews",
   "in.news18india",
+  "in.tv9bharatvarsh",
   "in.republicworld"
  ],
  "channels": [
@@ -53,7 +53,7 @@
     "hi"
    ],
    "youtubeChannelId": "UCt4t-jeY85JegMlZ-E5UWtA",
-   "youtubeVideoId": "HHHtjNTbc1g",
+   "youtubeVideoId": "HlrX5vhtZyo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3396358",
@@ -79,7 +79,7 @@
     "en"
    ],
    "youtubeChannelId": "UC9CYT9gSNLevX5ey2_6CK0Q",
-   "youtubeVideoId": "mTdw5CD65-A",
+   "youtubeVideoId": "4G_3_Zh1e1w",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -97,7 +97,7 @@
     "en"
    ],
    "youtubeChannelId": "UCZFMm1mMw0F81Z37aaEzTUA",
-   "youtubeVideoId": "8FrETltzUR0",
+   "youtubeVideoId": "9rq1Z5RTUls",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2985356",
@@ -168,7 +168,7 @@
     "en"
    ],
    "youtubeChannelId": "UC6RJ7-PaXg6TIH2BzZfTV7w",
-   "youtubeVideoId": "A41BW2E6Y1o",
+   "youtubeVideoId": "cy6m2mX-2JY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7806547",
@@ -353,7 +353,7 @@
     "en"
    ],
    "youtubeChannelId": "UCPP3etACgdUWvizcES1dJ8Q",
-   "youtubeVideoId": "lh4ZYnntPYQ",
+   "youtubeVideoId": "DSuTHosHlso",
    "embeddable": true,
    "live": true,
    "wikidata": "Q19891764",
@@ -378,7 +378,7 @@
     "en"
    ],
    "youtubeChannelId": "UCef1-8eOpJgud7szVPlZQAQ",
-   "youtubeVideoId": "Rcf-F4TQc9Y",
+   "youtubeVideoId": "KYkQaIEONK0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1023924",
@@ -420,7 +420,7 @@
     "hi"
    ],
    "youtubeChannelId": "UCOutOIcn_oho8pyVN3Ng-Pg",
-   "youtubeVideoId": "uRP2P0cRCZs",
+   "youtubeVideoId": "qE_t9E_Lhm4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q65042846",
@@ -462,7 +462,7 @@
     "en"
    ],
    "youtubeChannelId": "UCWCEYVwSqr7Epo6sSCfUgiw",
-   "youtubeVideoId": "cQPOPyJqb8Y",
+   "youtubeVideoId": "q5V61eFGWFo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q20647988",
@@ -521,7 +521,7 @@
    "youtubeChannelId": "UCtFQDgA8J8_iiwc5-KoAQlg",
    "youtubeVideoId": "EX0VQfkPsGY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2613165",
    "description": {
     "en": "Indian news agency",
@@ -864,7 +864,7 @@
    "youtubeChannelId": "UCm7lHFkt2yB_WzL67aruVBQ",
    "youtubeVideoId": "FRPhKs0MKbY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q41595",
    "description": {
     "en": "Indian English-language newspaper",
@@ -934,7 +934,7 @@
     "bn"
    ],
    "youtubeChannelId": "UCajVjEHDoVn_AHsunUZz_EQ",
-   "youtubeVideoId": "yIpEJ1Nl-Y8",
+   "youtubeVideoId": "o0ul7dNcJ8U",
    "embeddable": true,
    "live": true,
    "wikidata": "Q105740328",
@@ -1129,9 +1129,9 @@
     "ml"
    ],
    "youtubeChannelId": "UCNVkxRPqsBNejO6B9thG9Xw",
-   "youtubeVideoId": "xVTYzcr8t5s",
+   "youtubeVideoId": "8jpMw6vq13s",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q20950321",
    "description": {
     "en": "Indian News Channel",
@@ -1181,9 +1181,9 @@
     "ta"
    ],
    "youtubeChannelId": "UCmyKnNRH0wH-r8I-ceP-dsg",
-   "youtubeVideoId": "AvZDbADDjzM",
+   "youtubeVideoId": "KLZ0TFTJ4rU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1199,9 +1199,9 @@
     "ta"
    ],
    "youtubeChannelId": "UC-JFyL0zDFOsPMpuWu39rPA",
-   "youtubeVideoId": "iNbY7wApJxY",
+   "youtubeVideoId": "9h9pTtMQryU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7710631",
    "description": {
     "en": "Indian Tamil-language television news channel",
@@ -1223,7 +1223,7 @@
     "ta"
    ],
    "youtubeChannelId": "UCYlh4lH762HvHt6mmiecyWQ",
-   "youtubeVideoId": "Kt-_CmQ7INs",
+   "youtubeVideoId": "C1_mCWdfX6E",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7638419",
@@ -1249,7 +1249,7 @@
     "ta"
    ],
    "youtubeChannelId": "UCat88i6_rELqI_prwvjspRA",
-   "youtubeVideoId": "dNHBn8TsX8E",
+   "youtubeVideoId": "pCIcQbUCWWA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q24883199",
@@ -1272,7 +1272,7 @@
     "ta"
    ],
    "youtubeChannelId": "UCtbo6_eDG7zEtaOtcSltJkA",
-   "youtubeVideoId": "EmIe96ZSj1I",
+   "youtubeVideoId": "qz_cPbGxjWQ",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -1290,9 +1290,9 @@
     "ta"
    ],
    "youtubeChannelId": "UC2ziCMHFPWkFHjocUMXT__Q",
-   "youtubeVideoId": "pFACpCg1vyw",
+   "youtubeVideoId": "c8XxO0LPQuA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1326,7 +1326,7 @@
     "te"
    ],
    "youtubeChannelId": "UCPXTXMecYqnRKNdqdVOGSFg",
-   "youtubeVideoId": "hnnk3VPH2GE",
+   "youtubeVideoId": "O0VEVmSVTwU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7672131",
@@ -1370,9 +1370,9 @@
     "te"
    ],
    "youtubeChannelId": "UC_2irx_BQR7RsBKmUV9fePQ",
-   "youtubeVideoId": "OWiK6K2BPsU",
+   "youtubeVideoId": "TS89fzPOc_E",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1450,7 +1450,7 @@
     "te"
    ],
    "youtubeChannelId": "UCfymZbh17_3T_UhgjkQ9fRQ",
-   "youtubeVideoId": "ZIlDOQJwVRI",
+   "youtubeVideoId": "eom7rDP2zKw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q12989721",
@@ -1562,7 +1562,7 @@
     "en"
    ],
    "youtubeChannelId": "UCI_mwTKUhicNzFrhm33MzBQ",
-   "youtubeVideoId": "kbqlDBpKAqk",
+   "youtubeVideoId": "wx3Phg_feu0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5324510",
@@ -1606,7 +1606,7 @@
     "hi"
    ],
    "youtubeChannelId": "UCQIycDaLsBpMKjOCeaKUYVg",
-   "youtubeVideoId": "-5pVUS2iRWk",
+   "youtubeVideoId": "mgkiHvFpTyM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5013075",
@@ -1638,7 +1638,7 @@
     "hi"
    ],
    "youtubeChannelId": "UCkXopQ3ubd-rnXnStZqCl2w",
-   "youtubeVideoId": "IYDiQn4ASGg",
+   "youtubeVideoId": "5cBYoEnJxzM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q8068393",

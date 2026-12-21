@@ -1,11 +1,12 @@
 {
  "schema": 2,
  "code": "MY",
- "version": 2026122018,
+ "version": 2026122102,
  "defaultTiles": [
   "my.awani",
   "my.beritartm",
-  "my.suriamalaysia"
+  "my.suriamalaysia",
+  "my.parlimen"
  ],
  "channels": [
   {
@@ -260,9 +261,9 @@
     "ms"
    ],
    "youtubeChannelId": "UCu2I5HXcZudP59E5Ld10K_g",
-   "youtubeVideoId": "9O5DtAnoq3E",
+   "youtubeVideoId": "VrNfe8s6rYA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2986392",
    "description": {
     "en": "Bicameral legislature of Malaysia",

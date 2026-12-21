@@ -1,14 +1,17 @@
 {
  "schema": 2,
  "code": "ID",
- "version": 2026122013,
+ "version": 2026122102,
  "defaultTiles": [
   "id.kompastv",
   "id.cnnid",
   "id.metrotv",
   "id.tvone",
   "id.inews",
-  "id.kompastvjambi"
+  "id.beritasatu",
+  "id.kompastvjambi",
+  "id.tvri",
+  "id.tvriworld"
  ],
  "channels": [
   {
@@ -193,9 +196,9 @@
     "id"
    ],
    "youtubeChannelId": "UCqLsfkQSM0yfyGvONAGWd3Q",
-   "youtubeVideoId": "cGagPunXydo",
+   "youtubeVideoId": "ZEQ7Yz4n5GI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q317541",
    "description": {
     "en": "Indonesian television network",
@@ -315,9 +318,9 @@
     "id"
    ],
    "youtubeChannelId": "UCyIMsCzDRm8_y_6wM26_PWQ",
-   "youtubeVideoId": "4uQj-of8GHQ",
+   "youtubeVideoId": "iYQZYZ3RX2A",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1973495",
    "description": {
     "en": "Indonesian public television network",
@@ -415,9 +418,9 @@
     "id"
    ],
    "youtubeChannelId": "UCR2p5aYh29pVfgh2xvtq8Nw",
-   "youtubeVideoId": "fv8Qvz6c1SE",
+   "youtubeVideoId": "UBY2DRfn1SY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q97587290",
    "description": {
     "en": "Indonesian television channel",

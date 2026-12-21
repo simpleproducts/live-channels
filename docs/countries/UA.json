@@ -1,15 +1,15 @@
 {
  "schema": 2,
  "code": "UA",
- "version": 2026122022,
+ "version": 2026122102,
  "defaultTiles": [
   "ua.suspilne",
   "ua.espreso",
-  "ua.5kanal",
   "ua.united24",
   "ua.tv",
   "ua.tsn",
   "ua.faktyictv",
+  "ua.obozua",
   "ua.ukrainianindependentinfo",
   "ua.tv2"
  ],
@@ -219,7 +219,7 @@
    "youtubeChannelId": "UCkyrSWEcjZKpIwMxiPfOcgg",
    "youtubeVideoId": "GSApWBcpnYU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2987894",
    "description": {
     "en": "Ukrainian television network",
@@ -473,9 +473,9 @@
     "en"
    ],
    "youtubeChannelId": "UC97O_ce8Rm7rE0hjE82joaA",
-   "youtubeVideoId": "HmIL95OCLc0",
+   "youtubeVideoId": "AB9q-1Cv4Ic",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4329488",
    "description": {
     "en": "leading Ukrainian online news and media platform covering politics, economy, entertainment, sports, and lifestyle.",

@@ -1,12 +1,13 @@
 {
  "schema": 2,
  "code": "CN",
- "version": 2026121813,
+ "version": 2026122102,
  "defaultTiles": [
   "cn.cgtneurope",
   "cn.cgtnes",
   "cn.cgtnfr",
-  "cn.cgtnru"
+  "cn.cgtnru",
+  "cn.cgtn"
  ],
  "channels": [
   {
@@ -17,9 +18,9 @@
     "en"
    ],
    "youtubeChannelId": "UCgrNz-aDmcr2uuto8_DL2jg",
-   "youtubeVideoId": "tc_3rTY-ruo",
+   "youtubeVideoId": "Fr-touh-Fg0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q28089296",
    "description": {
     "en": "Chinese international state-media organization",
@@ -67,7 +68,7 @@
    "embeddable": true,
    "live": true,
    "dailymotionId": "x8p5u0u",
-   "dailymotionLive": true,
+   "dailymotionLive": false,
    "wikidata": "Q97238770",
    "description": {
     "en": "television news channel",
