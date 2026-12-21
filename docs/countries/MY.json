@@ -1,13 +1,11 @@
 {
  "schema": 2,
  "code": "MY",
- "version": 2026122108,
+ "version": 2026122118,
  "defaultTiles": [
   "my.awani",
   "my.beritartm",
-  "my.buletintv3",
-  "my.suriamalaysia",
-  "my.parlimen"
+  "my.suriamalaysia"
  ],
  "channels": [
   {
@@ -84,7 +82,7 @@
    "youtubeChannelId": "UC2p8wkJVSjsMsRv0MjTikgA",
    "youtubeVideoId": "FZzIWZgL89s",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1087303",
    "description": {
     "en": "Malaysian private television station",
@@ -264,7 +262,7 @@
    "youtubeChannelId": "UCu2I5HXcZudP59E5Ld10K_g",
    "youtubeVideoId": "QcTjFdxdSDw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2986392",
    "description": {
     "en": "Bicameral legislature of Malaysia",

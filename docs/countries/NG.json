@@ -1,15 +1,14 @@
 {
  "schema": 2,
  "code": "NG",
- "version": 2026122108,
+ "version": 2026122118,
  "defaultTiles": [
   "ng.channelstv",
   "ng.arisenews",
   "ng.tvcnews",
-  "ng.trusttvnews",
   "ng.ntalive",
-  "ng.nta",
-  "ng.businessdaytelevision"
+  "ng.trusttvnews",
+  "ng.nta"
  ],
  "channels": [
   {
@@ -161,7 +160,7 @@
    "youtubeChannelId": "UCsVZWCV-LutMa89JgR8-KGw",
    "youtubeVideoId": "vgIyfFZXZvM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q16733394",
    "description": {
     "en": "Nigerian business newspaper",

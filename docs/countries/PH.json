@@ -1,17 +1,13 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026122108,
+ "version": 2026122118,
  "defaultTiles": [
   "ph.untv",
-  "ph.abscbn",
-  "ph.gma",
-  "ph.oneph",
-  "ph.news5",
-  "ph.net25",
-  "ph.onenewsph",
-  "ph.dzxlnews",
-  "ph.anc"
+  "ph.dzrh",
+  "ph.loveradio",
+  "ph.yesfmmanila",
+  "ph.easyrockmanila"
  ],
  "channels": [
   {
@@ -25,7 +21,7 @@
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
    "youtubeVideoId": "Dwc48n8JQ6E",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4261635",
    "description": {
     "en": "cable news TV channel of ABS-CBN Corporation",
@@ -62,7 +58,7 @@
    "youtubeChannelId": "UCqYw-CTd1dU2yGI71sEyqNw",
    "youtubeVideoId": "OkoLkwGNPsU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5513725",
    "description": {
     "en": "news division of GMA Network Inc.",
@@ -90,7 +86,7 @@
    "youtubeChannelId": "UCvi6hEzLM-Z_unKPSuuzKvg",
    "youtubeVideoId": "H37w-HfISTw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -109,7 +105,7 @@
    "youtubeChannelId": "UCi-D5IxBR2HahDyfJfqy7jA",
    "youtubeVideoId": "5S6GDVSi6_s",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q65074302",
    "description": {
     "en": "Philippine television channel",
@@ -134,7 +130,7 @@
    "youtubeChannelId": "UCN7ChsGhcFqyhGVKoG1uaQg",
    "youtubeVideoId": "EQxBer504ok",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -176,7 +172,7 @@
    "youtubeChannelId": "UCnYlMfpbCIg54cEyUiE42vw",
    "youtubeVideoId": "yH-jWdKgT4o",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -264,7 +260,7 @@
    "youtubeChannelId": "UCzEAC4xGrhpShopTYgBhGJA",
    "youtubeVideoId": "mq6k32hyojU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q55627576",
    "description": {
     "en": "news channel in the Philippines",
@@ -289,7 +285,7 @@
    "youtubeChannelId": "UC0x58b8W1OdhFcr3RJmJbmg",
    "youtubeVideoId": "fCW1JxP7wNs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3551666",
    "description": {
     "en": "radio station in Mega Manila",
@@ -372,7 +368,7 @@
     "en"
    ],
    "youtubeChannelId": "UCZTlGPEnQ66TFG0m6Wa3KFQ",
-   "youtubeVideoId": "UFJ-9a2iq_Y",
+   "youtubeVideoId": "XNkaLQkKB6k",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3547823",
@@ -398,7 +394,7 @@
    "youtubeChannelId": "UCiFx0kZFjR29u0uJxTSq5MQ",
    "youtubeVideoId": "OZBqo_8EGkM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4015057",
    "description": {
     "en": "commercial television network in the Philippines",
@@ -605,7 +601,7 @@
    "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
    "youtubeVideoId": "Axj4x3JWx-c",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -641,7 +637,7 @@
     "en"
    ],
    "youtubeChannelId": "UC934DvzBQQnB5qBJpc50obg",
-   "youtubeVideoId": "3qjEJEFX_jw",
+   "youtubeVideoId": "raK9uYvtM1g",
    "embeddable": true,
    "live": true,
    "wikidata": "Q6691186",
@@ -667,7 +663,7 @@
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
    "youtubeVideoId": "ZiFYx3sDbW8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q85755437",
    "description": {
     "en": "radio station in Palo"
@@ -690,7 +686,7 @@
    "youtubeChannelId": "UC1f5yN0Hdibzm3JqqUswKvA",
    "youtubeVideoId": "GxyM8SC8CCA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3545756",
    "description": {
     "en": "radio station in the Philippines",
@@ -736,7 +732,7 @@
     "en"
    ],
    "youtubeChannelId": "UCBb8SMaygsCq8Mo0cJA0b9g",
-   "youtubeVideoId": "6yonhlI-iME",
+   "youtubeVideoId": "ReiOXat1o9o",
    "embeddable": true,
    "live": true,
    "wikidata": "Q141126212",

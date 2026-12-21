@@ -1,13 +1,12 @@
 {
  "schema": 2,
  "code": "PL",
- "version": 2026122108,
+ "version": 2026122118,
  "defaultTiles": [
   "pl.tvpinfo",
   "pl.republika",
   "pl.wpolsce24",
   "pl.tvpworld",
-  "pl.vottak",
   "pl.radiozet"
  ],
  "channels": [
@@ -215,7 +214,7 @@
    "youtubeChannelId": "UCSqO8lV-ric7ow5G5q9roWw",
    "youtubeVideoId": "lrw0wsytomQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q134391702",
    "description": {
     "en": "Polish international news outlet",

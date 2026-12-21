@@ -1,9 +1,15 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026122108,
+ "version": 2026122118,
  "defaultTiles": [
-  "pe.latina"
+  "pe.latina",
+  "pe.larepublica",
+  "pe.rpp",
+  "pe.tvperunoticias",
+  "pe.panamericana",
+  "pe.congreso",
+  "pe.radionacional"
  ],
  "channels": [
   {
@@ -32,9 +38,9 @@
     "es"
    ],
    "youtubeChannelId": "UC-B7Xv56uNRDkj0vC3QW8Cg",
-   "youtubeVideoId": "xva-Uv2j7nw",
+   "youtubeVideoId": "rnHXYBkr3hU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1330217",
    "description": {
     "en": "Peruvian newspaper",
@@ -67,9 +73,9 @@
     "es"
    ],
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
-   "youtubeVideoId": "yzziGhW5AMk",
+   "youtubeVideoId": "w59m1-SVyCs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3090686",
    "description": {
     "en": "Peruvian radio network",
@@ -143,9 +149,9 @@
     "es"
    ],
    "youtubeChannelId": "UCkZCoc42IipR1ucqJmIehsA",
-   "youtubeVideoId": "CGIe1qexKEA",
+   "youtubeVideoId": "l3E0GLFYro0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q17630941",
    "description": {
     "en": "Peruvian news television channel",
@@ -324,9 +330,9 @@
     "es"
    ],
    "youtubeChannelId": "UCOyD-kV3zB8Cm4LI4qtd9tA",
-   "youtubeVideoId": "sh-7vKMyHyA",
+   "youtubeVideoId": "8ByFVVr62bw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "dailymotionId": "xa50i1c",
    "dailymotionLive": true,
    "wikidata": "Q586523",
@@ -421,9 +427,9 @@
     "es"
    ],
    "youtubeChannelId": "UC9HLcODpEZuBRLSKXZx5igw",
-   "youtubeVideoId": "5R3gVJZGCkw",
+   "youtubeVideoId": "xVIv6HONTCQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1357543",
    "description": {
     "en": "unicameral body that has assumed legislative power in Peru from 1995 to 2026",
@@ -487,9 +493,9 @@
     "es"
    ],
    "youtubeChannelId": "UCVW7J-lF26d3G3X8i2zmKow",
-   "youtubeVideoId": "vkRw2MAgFaI",
+   "youtubeVideoId": "iz0fZpzQWto",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6096493",
    "description": {
     "en": "radio station",

@@ -1,12 +1,14 @@
 {
  "schema": 2,
  "code": "IL",
- "version": 2026122108,
+ "version": 2026122118,
  "defaultTiles": [
-  "il.i24he",
   "il.c14",
   "il.i24fr",
-  "il.knesset"
+  "il.i24en",
+  "il.9",
+  "il.knesset",
+  "il.pervoeradio"
  ],
  "channels": [
   {
@@ -17,9 +19,9 @@
     "en"
    ],
    "youtubeChannelId": "UCvHDpsWKADrDia0c99X37vg",
-   "youtubeVideoId": "VM5cwr4AnH4",
+   "youtubeVideoId": "lUk_XQtSP6U",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q13612085",
    "description": {
     "en": "International television news channel",
@@ -136,24 +138,6 @@
    "city": "Tel Aviv"
   },
   {
-   "id": "il.i24he",
-   "name": "i24NEWS עברית",
-   "category": "news",
-   "languages": [
-    "he"
-   ],
-   "youtubeChannelId": "UCisowXt5wZkp2sR3rFh9lnQ",
-   "youtubeVideoId": "-0vMjIgfpO8",
-   "embeddable": true,
-   "live": true,
-   "wikidata": "Q136932915",
-   "description": {},
-   "wikipedia": {},
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/LOGO_i24NEWS.png?width=256",
-   "website": "https://www.i24news.tv/he",
-   "city": null
-  },
-  {
    "id": "il.c14",
    "name": "ערוץ 14",
    "category": "news",
@@ -195,9 +179,9 @@
     "ru"
    ],
    "youtubeChannelId": "UCixtbfonx_QIjS1DB96zcFg",
-   "youtubeVideoId": "W06sKrU9CZk",
+   "youtubeVideoId": "nrRgho24uH0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2910200",
    "description": {
     "en": "Russian-speaking Israeli television channel",
@@ -312,7 +296,7 @@
     "he"
    ],
    "youtubeChannelId": "UCpjNXONNE-JUz7QACB1Cgcw",
-   "youtubeVideoId": "dGHvkPkakA8",
+   "youtubeVideoId": "qrprvZ_V8J8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q279320",
@@ -336,9 +320,9 @@
     "ru"
    ],
    "youtubeChannelId": "UC9GyDf7Dju8U74cLeqKwmaQ",
-   "youtubeVideoId": "bYDnTUAPvPs",
+   "youtubeVideoId": "evIFqFHLHNI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4349233",
    "description": {
     "en": "Russian-language radio station in Israel broadcasting on 89.1 FM since 2001",

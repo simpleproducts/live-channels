@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026122108,
+ "version": 2026122118,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
-  "us.nbcnews",
-  "us.livenow",
   "us.newsmax",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
-  "us.realamerica39svoice"
+  "us.realamerica39svoice",
+  "us.nbcnews",
+  "us.livenow"
  ],
  "channels": [
   {
@@ -189,7 +189,7 @@
     "en"
    ],
    "youtubeChannelId": "UCeY0bbntWzzVIaj2z3QigXg",
-   "youtubeVideoId": "UcCVR3sMY24",
+   "youtubeVideoId": "AeOUDFwDesE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2877626",
@@ -239,7 +239,7 @@
     "en"
    ],
    "youtubeChannelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
-   "youtubeVideoId": "L3yA1U1bEuY",
+   "youtubeVideoId": "rBDtR1zyvAA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q121917610",
@@ -429,9 +429,9 @@
     "en"
    ],
    "youtubeChannelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-   "youtubeVideoId": "bmEDwBMPMas",
+   "youtubeVideoId": "VHVpJ0hhQxo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7118447",
    "description": {
     "en": "daily public television news program in the United States",
@@ -493,7 +493,7 @@
    "youtubeChannelId": "UC52X5wxOL_s5yw0dQk7NtgA",
    "youtubeVideoId": "z3KvSexD1iU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q40469",
    "description": {
     "en": "American not-for-profit news agency",
@@ -659,9 +659,9 @@
     "en"
    ],
    "youtubeChannelId": "UCPWXiRWZ29zrxPFIQT7eHSA",
-   "youtubeVideoId": "zK3EgQH1ye0",
+   "youtubeVideoId": "gqRvtoS36uo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7739683",
    "description": {
     "en": "newspaper in Washington, D.C.",
@@ -763,9 +763,9 @@
     "en"
    ],
    "youtubeChannelId": "UCg40OxZ1GYh3u3jBntB6DLg",
-   "youtubeVideoId": "vYDqTJJf4No",
+   "youtubeVideoId": "h-845YFOLwg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -781,9 +781,9 @@
     "en"
    ],
    "youtubeChannelId": "UC8Ioh4atNDO5a0Vy2qFmauQ",
-   "youtubeVideoId": "VsByAMxbHQ8",
+   "youtubeVideoId": "tgiuUCGVTFM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1334450",
    "description": {
     "en": "television station",
@@ -1017,9 +1017,9 @@
     "en"
    ],
    "youtubeChannelId": "UC8BxSGcBKriJvoeyKOnJ6tA",
-   "youtubeVideoId": "nq7SZsVDx34",
+   "youtubeVideoId": "yW_lmJ6exZ8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q255700",
    "description": {
     "en": "American newspaper",
@@ -1427,7 +1427,7 @@
    "youtubeChannelId": "UCF8HUTbUwPKh2Q-KpGOCVGw",
    "youtubeVideoId": "w0Hj3DdcueA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1553,9 +1553,9 @@
     "en"
    ],
    "youtubeChannelId": "UCp1KrVaZDZ7BOI_QBuTWWmg",
-   "youtubeVideoId": "8W6BYAIz9qU",
+   "youtubeVideoId": "D0TyEnUXyLY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3191412",
    "description": {
     "en": "television station",
@@ -1610,9 +1610,9 @@
     "en"
    ],
    "youtubeChannelId": "UCx_SjDi4CS5ALkWCS9ffldQ",
-   "youtubeVideoId": "x8KwVe8Chws",
+   "youtubeVideoId": "ZBSXme-uMpg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3564675",
    "description": {
     "en": "PBS member television station in Boston",
@@ -1693,7 +1693,7 @@
    "youtubeChannelId": "UCqMdEOPBZbGPykVOhUqWqfA",
    "youtubeVideoId": "5pmcyy5yu5Y",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3564661",
    "description": {
     "en": "NBC affiliate in Detroit",
@@ -3299,9 +3299,9 @@
     "fa"
    ],
    "youtubeChannelId": "UC_MJPm4CvGV9PMV5QA8HlpQ",
-   "youtubeVideoId": "H-4TZp0JqMw",
+   "youtubeVideoId": "Q3EGOac0leM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q125107089",
    "description": {},
    "wikipedia": {},
@@ -3387,7 +3387,7 @@
    "youtubeChannelId": "UCaJBwb7XkojUOPbz_6uzPag",
    "youtubeVideoId": "V8-nnToRdLQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2899069",
    "description": {
     "en": "American news agency reporting on news related to the Catholic Church",
@@ -3835,7 +3835,7 @@
     "en"
    ],
    "youtubeChannelId": "UCqf2gzmKtH3PaAbt-qgFFsw",
-   "youtubeVideoId": "tfE2uL7_c3w",
+   "youtubeVideoId": "ysoqNcEppTo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q130866",
