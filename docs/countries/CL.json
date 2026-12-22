@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "CL",
- "version": 2026122118,
+ "version": 2026122201,
  "defaultTiles": [
   "cl.24horas",
-  "cl.t13",
   "cl.chvnoticias",
+  "cl.t13",
+  "cl.meganoticias",
+  "cl.cnnchile",
   "cl.chilevision",
   "cl.senado",
   "cl.cooperativa",
-  "cl.tvn",
-  "cl.mega",
-  "cl.canal13"
+  "cl.tvn"
  ],
  "channels": [
   {
@@ -22,9 +22,9 @@
     "es"
    ],
    "youtubeChannelId": "UCkccyEbqhhM3uKOI6Shm-4Q",
-   "youtubeVideoId": "pZcFX3rM64U",
+   "youtubeVideoId": "eDUEHPsm6QY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -103,9 +103,9 @@
     "es"
    ],
    "youtubeChannelId": "UCpOAcjJNAp0Y0fhznRrXIJQ",
-   "youtubeVideoId": "1JoYG_ypWQc",
+   "youtubeVideoId": "z-cxCRbEt2M",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2931771",
    "description": {
     "en": "Chilean television news channel",
@@ -168,7 +168,7 @@
     "es"
    ],
    "youtubeChannelId": "UCaVaCaiG6qRzDiJDuEGKOhQ",
-   "youtubeVideoId": "QmMzf3uZ8WU",
+   "youtubeVideoId": "7EoEklfFh0I",
    "embeddable": true,
    "live": true,
    "wikidata": "Q597933",
@@ -266,7 +266,7 @@
     "es"
    ],
    "youtubeChannelId": "UCEpId-jtRABuZyX6D2z6FZQ",
-   "youtubeVideoId": "xtMh8iQCD6U",
+   "youtubeVideoId": "CnpxyoEuC-0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q597946",
@@ -320,7 +320,7 @@
     "es"
    ],
    "youtubeChannelId": "UCd4D3LfXC_9MY2zSv_3gMgw",
-   "youtubeVideoId": "QRTVlXUPMeI",
+   "youtubeVideoId": "wYoVn72tYK8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q600805",
@@ -376,7 +376,7 @@
    "youtubeChannelId": "UCZnboDa_k5jxFCGp6jVhpUQ",
    "youtubeVideoId": "lqu7WNA-VnY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3547157",
    "description": {
     "en": "Chilean television channel, formerly known as UCV Televisión",
@@ -480,7 +480,7 @@
    "youtubeChannelId": "UCYd5k2TyOyOmUJNx0SH17KA",
    "youtubeVideoId": "CLJe3mdA9Ik",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2119518",
    "description": {
     "en": "Lower house of Chile's National Congress",

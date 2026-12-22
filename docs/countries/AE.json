@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "AE",
- "version": 2026122118,
+ "version": 2026122201,
  "defaultTiles": [
   "ae.alarabiya",
   "ae.skynewsarabia",
@@ -9,9 +9,7 @@
   "ae.almashhad",
   "ae.cnbcarabia",
   "ae.alarabiyabusiness",
-  "ae.alarabiyafm",
-  "ae.adsports",
-  "ae.spacetoon"
+  "ae.alarabiyafm"
  ],
  "channels": [
   {
@@ -225,7 +223,7 @@
    "youtubeChannelId": "UCF8Fpc7bPHC8Jrflci-mUiQ",
    "youtubeVideoId": "7sp4yQifBUw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2055675",
    "description": {
     "en": "Abu Dhabi Arabic language sports TV channel",
@@ -253,7 +251,7 @@
    "youtubeChannelId": "UCuQKih3Ac3NABADQKQdeV6A",
    "youtubeVideoId": "OLAZ-bCurfA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q497465",
    "description": {
     "en": "Arabic-language children's television channel",

@@ -1,11 +1,10 @@
 {
  "schema": 2,
  "code": "RO",
- "version": 2026122118,
+ "version": 2026122201,
  "defaultTiles": [
   "ro.romaniatv",
-  "ro.trinitastv",
-  "ro.cancan"
+  "ro.trinitastv"
  ],
  "channels": [
   {
@@ -251,7 +250,7 @@
    "youtubeChannelId": "UCLvPuOCRIk8-fmUVbGY6K7w",
    "youtubeVideoId": "gcx7cA-8vfc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q18538556",
    "description": {
     "en": "newspaper"

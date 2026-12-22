@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "JP",
- "version": 2026122118,
+ "version": 2026122201,
  "defaultTiles": [
   "jp.fnn",
   "jp.ann",
   "jp.tbs",
   "jp.ntvnews",
   "jp.weathernews",
+  "jp.kyodo",
   "jp.nhkworld",
   "jp.mbs",
-  "jp.satv",
-  "jp.ytv"
+  "jp.satv"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCGCZAYq5Xxojl_tSXcVJhiQ",
-   "youtubeVideoId": "fGL7aBukD3E",
+   "youtubeVideoId": "tV4-X0IIYFg",
    "embeddable": true,
    "live": true,
    "wikidata": "Q843772",
@@ -87,7 +87,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCuTAXTexrhetbOe3zgskJBQ",
-   "youtubeVideoId": "gTkdsCFR2O4",
+   "youtubeVideoId": "Gn7oZ9Yh1RQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q11504671",
@@ -222,9 +222,9 @@
     "ja"
    ],
    "youtubeChannelId": "UCwJXtk_1CKlCrh7YJDP2uPw",
-   "youtubeVideoId": "_mIN5l09QIE",
+   "youtubeVideoId": "ofQL9X3LJJM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q779730",
    "description": {
     "en": "news agency",
@@ -969,9 +969,9 @@
     "ja"
    ],
    "youtubeChannelId": "UCtK2jtkcUh59o3RdfinlZ4Q",
-   "youtubeVideoId": "Gh0x-9zR0Yw",
+   "youtubeVideoId": "V3_Ce3bPTF0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q843448",
    "description": {
     "en": "radio station in Tokyo",

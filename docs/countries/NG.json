@@ -1,14 +1,13 @@
 {
  "schema": 2,
  "code": "NG",
- "version": 2026122118,
+ "version": 2026122201,
  "defaultTiles": [
   "ng.channelstv",
   "ng.arisenews",
   "ng.tvcnews",
   "ng.ntalive",
-  "ng.trusttvnews",
-  "ng.nta"
+  "ng.trusttvnews"
  ],
  "channels": [
   {
@@ -96,7 +95,7 @@
     "en"
    ],
    "youtubeChannelId": "UCTlqstA2Wrt4fimd_VWKr8g",
-   "youtubeVideoId": "MCuIRo-Cbcw",
+   "youtubeVideoId": "_8DU7pildHk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q109578701",
@@ -142,7 +141,7 @@
    "youtubeChannelId": "UCLLWAXn5F415g2kNAcE_T1g",
    "youtubeVideoId": "lCp5wfmVspY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

@@ -1,14 +1,11 @@
 {
  "schema": 2,
  "code": "IL",
- "version": 2026122118,
+ "version": 2026122201,
  "defaultTiles": [
   "il.c14",
-  "il.i24fr",
-  "il.i24en",
-  "il.9",
-  "il.knesset",
-  "il.pervoeradio"
+  "il.i24he",
+  "il.i24fr"
  ],
  "channels": [
   {
@@ -21,7 +18,7 @@
    "youtubeChannelId": "UCvHDpsWKADrDia0c99X37vg",
    "youtubeVideoId": "lUk_XQtSP6U",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q13612085",
    "description": {
     "en": "International television news channel",
@@ -138,6 +135,24 @@
    "city": "Tel Aviv"
   },
   {
+   "id": "il.i24he",
+   "name": "i24NEWS עברית",
+   "category": "news",
+   "languages": [
+    "he"
+   ],
+   "youtubeChannelId": "UCisowXt5wZkp2sR3rFh9lnQ",
+   "youtubeVideoId": "PDTM-8fJeZc",
+   "embeddable": true,
+   "live": true,
+   "wikidata": "Q136932915",
+   "description": {},
+   "wikipedia": {},
+   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/LOGO_i24NEWS.png?width=256",
+   "website": "https://www.i24news.tv/he",
+   "city": null
+  },
+  {
    "id": "il.c14",
    "name": "ערוץ 14",
    "category": "news",
@@ -181,7 +196,7 @@
    "youtubeChannelId": "UCixtbfonx_QIjS1DB96zcFg",
    "youtubeVideoId": "nrRgho24uH0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2910200",
    "description": {
     "en": "Russian-speaking Israeli television channel",
@@ -298,7 +313,7 @@
    "youtubeChannelId": "UCpjNXONNE-JUz7QACB1Cgcw",
    "youtubeVideoId": "qrprvZ_V8J8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q279320",
    "description": {
     "en": "Israeli television channel",
@@ -322,7 +337,7 @@
    "youtubeChannelId": "UC9GyDf7Dju8U74cLeqKwmaQ",
    "youtubeVideoId": "evIFqFHLHNI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4349233",
    "description": {
     "en": "Russian-language radio station in Israel broadcasting on 89.1 FM since 2001",
