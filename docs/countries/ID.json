@@ -1,15 +1,17 @@
 {
  "schema": 2,
  "code": "ID",
- "version": 2026122201,
+ "version": 2026122208,
  "defaultTiles": [
   "id.kompastv",
   "id.cnnid",
   "id.metrotv",
   "id.tvone",
   "id.inews",
-  "id.kompastvjambi",
-  "id.tvri"
+  "id.beritasatu",
+  "id.cnbcid",
+  "id.tvri",
+  "id.rcti"
  ],
  "channels": [
   {
@@ -194,9 +196,9 @@
     "id"
    ],
    "youtubeChannelId": "UCqLsfkQSM0yfyGvONAGWd3Q",
-   "youtubeVideoId": "o5L18NeC5Eo",
+   "youtubeVideoId": "BuJGq8w3JGo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q317541",
    "description": {
     "en": "Indonesian television network",
@@ -287,9 +289,9 @@
     "id"
    ],
    "youtubeChannelId": "UCGN9JsnkvK05v2lnTI_-uGA",
-   "youtubeVideoId": "pjixlv7TSgI",
+   "youtubeVideoId": "Oi6L7mrC1KM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q25469731",
    "description": {
     "en": "Indonesian television news network",
@@ -316,7 +318,7 @@
     "id"
    ],
    "youtubeChannelId": "UCyIMsCzDRm8_y_6wM26_PWQ",
-   "youtubeVideoId": "170SXt2klME",
+   "youtubeVideoId": "w4MQWLpfpG4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1973495",
@@ -366,9 +368,9 @@
     "id"
    ],
    "youtubeChannelId": "UCE9-bV_MCGgLnH7v4HSApDg",
-   "youtubeVideoId": "21aJ79qX87w",
+   "youtubeVideoId": "kGyiTHn2ZEY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5257835",
    "description": {
     "en": "television network in Indonesia",
@@ -442,7 +444,7 @@
    "youtubeChannelId": "UCKaq83ZVkCk5g2Kqdr4aLeA",
    "youtubeVideoId": "cKyfJLZluLw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q115114658",
    "description": {
     "en": "Indonesian television station",

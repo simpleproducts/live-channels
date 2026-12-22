@@ -1,13 +1,14 @@
 {
  "schema": 2,
  "code": "BD",
- "version": 2026122201,
+ "version": 2026122208,
  "defaultTiles": [
   "bd.atnnews",
   "bd.jamunatv",
   "bd.channel24",
   "bd.ekhontv",
-  "bd.somoytv"
+  "bd.somoytv",
+  "bd.tsports"
  ],
  "channels": [
   {
@@ -537,9 +538,9 @@
     "bn"
    ],
    "youtubeChannelId": "UC2t9imwIR7xlDfma3CmRKJQ",
-   "youtubeVideoId": "y8ivPh1GOoE",
+   "youtubeVideoId": "D3SwzmbomZE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q102037696",
    "description": {
     "en": "Bangladesh's first sports channel"

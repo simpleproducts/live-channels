@@ -1,11 +1,12 @@
 {
  "schema": 2,
  "code": "IL",
- "version": 2026122201,
+ "version": 2026122208,
  "defaultTiles": [
   "il.c14",
   "il.i24he",
-  "il.i24fr"
+  "il.i24fr",
+  "il.knesset"
  ],
  "channels": [
   {
@@ -311,9 +312,9 @@
     "he"
    ],
    "youtubeChannelId": "UCpjNXONNE-JUz7QACB1Cgcw",
-   "youtubeVideoId": "qrprvZ_V8J8",
+   "youtubeVideoId": "PHxo3pITQe0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q279320",
    "description": {
     "en": "Israeli television channel",
