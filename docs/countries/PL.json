@@ -1,14 +1,13 @@
 {
  "schema": 2,
  "code": "PL",
- "version": 2026122216,
+ "version": 2026122221,
  "defaultTiles": [
   "pl.tvpinfo",
   "pl.republika",
   "pl.wpolsce24",
   "pl.tvpworld",
-  "pl.radiozet",
-  "pl.polskieradio24"
+  "pl.radiozet"
  ],
  "channels": [
   {
@@ -446,7 +445,7 @@
    "youtubeChannelId": "UCTKxkwZp-aWyNsV3vdV2EpA",
    "youtubeVideoId": "P2LKyydW-28",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

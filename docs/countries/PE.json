@@ -1,13 +1,13 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026122216,
+ "version": 2026122221,
  "defaultTiles": [
   "pe.latina",
+  "pe.pbo",
   "pe.larepublica",
   "pe.rpp",
   "pe.tvperunoticias",
-  "pe.elcomercio",
   "pe.congreso"
  ],
  "channels": [
@@ -19,9 +19,9 @@
     "es"
    ],
    "youtubeChannelId": "UCgR0st4ZLABi-LQcWNu3wnQ",
-   "youtubeVideoId": "PoXINppNkCQ",
+   "youtubeVideoId": "tYyZfE0NkOQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -37,7 +37,7 @@
     "es"
    ],
    "youtubeChannelId": "UC-B7Xv56uNRDkj0vC3QW8Cg",
-   "youtubeVideoId": "lTjCf_Ztxok",
+   "youtubeVideoId": "PGl217NNV4Y",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1330217",
@@ -72,7 +72,7 @@
     "es"
    ],
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
-   "youtubeVideoId": "Krmf836lLvI",
+   "youtubeVideoId": "PbTv99FTbmw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3090686",
@@ -148,7 +148,7 @@
     "es"
    ],
    "youtubeChannelId": "UCkZCoc42IipR1ucqJmIehsA",
-   "youtubeVideoId": "OSNPK3mmVfs",
+   "youtubeVideoId": "DEs5tfSfA-M",
    "embeddable": true,
    "live": true,
    "wikidata": "Q17630941",
@@ -217,7 +217,7 @@
    "youtubeChannelId": "UCLtGUPjKLqa3zgdmhKCZONg",
    "youtubeVideoId": "98jdLVSkIfo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1324020",
    "description": {
     "en": "newspaper from Peru",
@@ -426,7 +426,7 @@
     "es"
    ],
    "youtubeChannelId": "UC9HLcODpEZuBRLSKXZx5igw",
-   "youtubeVideoId": "5HYBdYmiSJo",
+   "youtubeVideoId": "ce_UROAZUzo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1357543",

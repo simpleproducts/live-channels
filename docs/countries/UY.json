@@ -1,14 +1,15 @@
 {
  "schema": 2,
  "code": "UY",
- "version": 2026122216,
+ "version": 2026122221,
  "defaultTiles": [
+  "uy.elobservadoruy",
+  "uy.ladiaria",
   "uy.tnu",
   "uy.carve",
   "uy.delsol",
   "uy.sarandi",
-  "uy.tvciudad",
-  "uy.universal"
+  "uy.tvciudad"
  ],
  "channels": [
   {
@@ -19,9 +20,9 @@
     "es"
    ],
    "youtubeChannelId": "UCLvbVJDsVX4-qoyladIiVaQ",
-   "youtubeVideoId": "NSld7gyrM-I",
+   "youtubeVideoId": "KX8hZn7QmpY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q892935",
    "description": {
     "en": "Uruguayan newspaper",
@@ -53,9 +54,9 @@
     "es"
    ],
    "youtubeChannelId": "UCu0rrtxKLExB_fNSAJ_SU9A",
-   "youtubeVideoId": "0EjD5WEqb2g",
+   "youtubeVideoId": "sQVY24W-OuY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1292957",
    "description": {
     "en": "Uruguayan newspaper",
@@ -101,7 +102,7 @@
     "es"
    ],
    "youtubeChannelId": "UCMHQqhtbpxfcnPPYpryapHA",
-   "youtubeVideoId": "wLb17ewsvPA",
+   "youtubeVideoId": "5RT_4YmXPOA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1775667",
@@ -228,7 +229,7 @@
     "es"
    ],
    "youtubeChannelId": "UCcEFFCUo9fD5DK1FcclyKUA",
-   "youtubeVideoId": "_VBifQdR38U",
+   "youtubeVideoId": "nch3qz75flg",
    "embeddable": true,
    "live": true,
    "wikidata": "Q17630938",
@@ -327,7 +328,7 @@
     "es"
    ],
    "youtubeChannelId": "UCwxfiP2WBmLEblsrGgwWNMA",
-   "youtubeVideoId": "vobHCesjgJw",
+   "youtubeVideoId": "1_R6UGWSpjU",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -365,7 +366,7 @@
    "youtubeChannelId": "UCYfmi4AKY-kMDkt7BtvOKxg",
    "youtubeVideoId": "br7U86xTMCY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

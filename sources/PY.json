@@ -3,16 +3,16 @@
  "languages": ["es"],
  "defaultTiles": ["abctv", "telefuturo"],
  "channels": [
-  {"id": "abctv", "name": "ABC TV Paraguay", "category": "news", "youtubeChannelId": "UCEklbFbPoMaV1ciEb-0mAxg", "youtubeVideoId": "sApv-96Ikbk", "embeddable": true, "live": true, "liveSince": "2026-12-22T14:55:40Z"},
-  {"id": "npy", "name": "NPY", "category": "news", "youtubeChannelId": "UCXm5UbX1eXIFmFE0lz1etiA", "youtubeVideoId": "BDgYjkGqYT8", "embeddable": true, "live": true, "liveSince": "2026-12-22T08:02:39Z"},
+  {"id": "abctv", "name": "ABC TV Paraguay", "category": "news", "youtubeChannelId": "UCEklbFbPoMaV1ciEb-0mAxg", "youtubeVideoId": "LREkvX2muuI", "embeddable": true, "live": true, "liveSince": "2026-12-22T20:52:17Z"},
+  {"id": "npy", "name": "NPY", "category": "news", "youtubeChannelId": "UCXm5UbX1eXIFmFE0lz1etiA", "youtubeVideoId": "5GQfNWrPzhI", "embeddable": true, "live": true, "liveSince": "2026-12-22T20:05:23Z"},
   {"id": "ultimahora", "name": "Última Hora", "category": "news", "youtubeChannelId": "UCjrwumB0Pzw_PNNYGXD8Vbw", "youtubeVideoId": "rW6zKeFNZVA", "embeddable": true, "live": false, "wikidata": "Q6175024"},
   {"id": "gen", "name": "GEN", "category": "news", "youtubeChannelId": "UC9FQShRxvepLNn6lLfvBhyA", "youtubeVideoId": "Z75SPh57hzA", "embeddable": true, "live": false},
-  {"id": "telefuturo", "name": "Telefuturo", "category": "broadcast", "youtubeChannelId": "UCtM-kY8-zx8zzsrWKVUffyA", "youtubeVideoId": "1S_dsUKHjiw", "embeddable": true, "live": true, "liveSince": "2026-12-22T15:57:42Z", "wikidata": "Q3140411"},
+  {"id": "telefuturo", "name": "Telefuturo", "category": "broadcast", "youtubeChannelId": "UCtM-kY8-zx8zzsrWKVUffyA", "youtubeVideoId": "1S_dsUKHjiw", "embeddable": true, "live": false, "wikidata": "Q3140411"},
   {"id": "snt", "name": "SNT", "category": "broadcast", "youtubeChannelId": "UC8NNg2qEuMQIXlqPS-eu_ig", "youtubeVideoId": "CywbLCd0cCg", "embeddable": true, "live": false, "wikidata": "Q523293"},
   {"id": "unicanal", "name": "Unicanal", "category": "broadcast", "youtubeChannelId": "UCT9-9nG-go0cQGn9rVBzaxA", "live": false, "dailymotionId": "xak2lou", "dailymotionLive": false, "wikidata": "Q3549937"},
   {"id": "americatv", "name": "América TV Paraguay", "category": "broadcast", "embeddable": true, "dailymotionId": "x9lh4mu", "dailymotionLive": true, "languages": ["es"]},
-  {"id": "nanduti", "name": "Ñanduti 1020 AM", "category": "radio", "youtubeChannelId": "UC3MzWfxWB6ImezkL5_DSd4A", "youtubeVideoId": "LRNzP4JCqgg", "embeddable": true, "live": false},
+  {"id": "nanduti", "name": "Ñanduti 1020 AM", "category": "radio", "youtubeChannelId": "UC3MzWfxWB6ImezkL5_DSd4A", "youtubeVideoId": "2LvV6PFX7Ps", "embeddable": true, "live": true, "liveSince": "2026-12-22T20:55:26Z"},
   {"id": "monumental", "name": "Monumental 1080 AM", "category": "radio", "youtubeChannelId": "UCApQkTY6oHoGjZr6jfMajwQ", "youtubeVideoId": "NfFVbuOtWnA", "embeddable": true, "live": true, "liveSince": "2026-12-21T04:20:54Z"},
-  {"id": "caacupe", "name": "Basílica de Caacupé", "category": "religious", "youtubeChannelId": "UClVqt_hyTvioJrly4ALnzTA", "youtubeVideoId": "_z8A2uM5Xuc", "embeddable": true, "live": false}
+  {"id": "caacupe", "name": "Basílica de Caacupé", "category": "religious", "youtubeChannelId": "UClVqt_hyTvioJrly4ALnzTA", "youtubeVideoId": "2JABTBol7Lk", "embeddable": true, "live": true, "liveSince": "2026-12-22T20:54:04Z"}
  ]
 }

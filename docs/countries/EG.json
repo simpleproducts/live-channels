@@ -1,13 +1,13 @@
 {
  "schema": 2,
  "code": "EG",
- "version": 2026122216,
+ "version": 2026122221,
  "defaultTiles": [
   "eg.alghad",
+  "eg.extranews",
   "eg.alkaherawalnas",
   "eg.masperozaman",
-  "eg.alnahar",
-  "eg.alahlytv"
+  "eg.ctvegypt"
  ],
  "channels": [
   {
@@ -42,9 +42,9 @@
     "ar"
    ],
    "youtubeChannelId": "UC65F33K2cXk9hGDbOQYhTOw",
-   "youtubeVideoId": "Y0qnNZq8Abw",
+   "youtubeVideoId": "xh-dJaHp7S4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -133,7 +133,7 @@
    "youtubeChannelId": "UCtpL6HyBK-z16GbJguHf3JQ",
    "youtubeVideoId": "60h6mDmVOu4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3547019",
    "description": {
     "en": "Egyptian television channel",
@@ -226,7 +226,7 @@
    "youtubeChannelId": "UCmeqakSoEdmxEtTnCFSbunw",
    "youtubeVideoId": "FQjtPuisNBY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4702164",
    "description": {
     "en": "Sports television channel for Al Ahly SC Egypt",
@@ -274,9 +274,9 @@
     "ar"
    ],
    "youtubeChannelId": "UCYohbAToXhhGvZONgZ1xAGw",
-   "youtubeVideoId": "v4PszIz8opE",
+   "youtubeVideoId": "3Dh8_KnVOr8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q847733",
    "description": {
     "en": "Egyptian TV channel",

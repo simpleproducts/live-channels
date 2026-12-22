@@ -1,11 +1,10 @@
 {
  "schema": 2,
  "code": "ZA",
- "version": 2026122216,
+ "version": 2026122221,
  "defaultTiles": [
   "za.cnbcafrica",
-  "za.radio702",
-  "za.sabcsport"
+  "za.radio702"
  ],
  "channels": [
   {
@@ -208,7 +207,7 @@
    "youtubeChannelId": "UCfqRpFJSVSUKMO-LwrvPUOw",
    "youtubeVideoId": "5RCYLaeg5p4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q107584236",
    "description": {
     "en": "South African television channel"

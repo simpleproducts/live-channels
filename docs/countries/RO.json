@@ -1,13 +1,10 @@
 {
  "schema": 2,
  "code": "RO",
- "version": 2026122216,
+ "version": 2026122221,
  "defaultTiles": [
   "ro.romaniatv",
-  "ro.gandul",
-  "ro.adevarul",
-  "ro.trinitastv",
-  "ro.cancan"
+  "ro.trinitastv"
  ],
  "channels": [
   {
@@ -92,7 +89,7 @@
    "youtubeChannelId": "UCQDHc1PDTAxM-8ca9ssR0bQ",
    "youtubeVideoId": "J5OfePsWHxQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q954232",
    "description": {
     "en": "Romanian online newspaper",
@@ -120,7 +117,7 @@
    "youtubeChannelId": "UC7mCSbw-7a7m3U1W0wxy2VA",
    "youtubeVideoId": "XrN1j6__XAA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q426356",
    "description": {
     "en": "Romanian newspaper",
@@ -253,7 +250,7 @@
    "youtubeChannelId": "UCLvPuOCRIk8-fmUVbGY6K7w",
    "youtubeVideoId": "qWF1dPcSIhA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q18538556",
    "description": {
     "en": "newspaper"

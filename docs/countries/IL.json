@@ -1,13 +1,12 @@
 {
  "schema": 2,
  "code": "IL",
- "version": 2026122216,
+ "version": 2026122221,
  "defaultTiles": [
   "il.c14",
   "il.i24he",
-  "il.i24en",
-  "il.i24ar",
-  "il.9"
+  "il.israelhayom",
+  "il.i24en"
  ],
  "channels": [
   {
@@ -62,7 +61,7 @@
    "youtubeChannelId": "UC4LYR3v6kOIgEjrVARODP3w",
    "youtubeVideoId": "c8wSqY_kG7k",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q13612085",
    "description": {
     "en": "International television news channel",
@@ -156,7 +155,7 @@
    "youtubeChannelId": "UCixtbfonx_QIjS1DB96zcFg",
    "youtubeVideoId": "ZYpK6SrtjXY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2910200",
    "description": {
     "en": "Russian-speaking Israeli television channel",
@@ -183,9 +182,9 @@
     "he"
    ],
    "youtubeChannelId": "UCYNmQ9W-0CYoW8a4thzxB0g",
-   "youtubeVideoId": "wkHYZUlVYsE",
+   "youtubeVideoId": "gE2UNzoIPEc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1632726",
    "description": {
     "en": "Israeli daily newspaper",

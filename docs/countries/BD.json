@@ -1,15 +1,13 @@
 {
  "schema": 2,
  "code": "BD",
- "version": 2026122216,
+ "version": 2026122221,
  "defaultTiles": [
   "bd.atnnews",
   "bd.jamunatv",
   "bd.channel24",
   "bd.ekhontv",
-  "bd.somoytv",
-  "bd.dailyjugantor",
-  "bd.jagonews"
+  "bd.somoytv"
  ],
  "channels": [
   {
@@ -271,7 +269,7 @@
    "youtubeChannelId": "UCKbhCXpZwAmFN4UHeT8HTjA",
    "youtubeVideoId": "Dxpw0I3dXMM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6304791",
    "description": {
     "en": "Bangladeshi daily newspaper",
@@ -359,7 +357,7 @@
    "youtubeChannelId": "UCWJkfdG6J2HUxOHrORuHZ2g",
    "youtubeVideoId": "QGO_zI4Isdw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q61362171",
    "description": {
     "en": "Bangladeshi online news portal",
