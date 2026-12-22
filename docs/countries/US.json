@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026122208,
+ "version": 2026122216,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
+  "us.livenow",
   "us.newsmax",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
   "us.realamerica39svoice",
-  "us.nbcnews",
-  "us.livenow"
+  "us.nbcnews"
  ],
  "channels": [
   {
@@ -189,7 +189,7 @@
     "en"
    ],
    "youtubeChannelId": "UCeY0bbntWzzVIaj2z3QigXg",
-   "youtubeVideoId": "_pHI24HBdMQ",
+   "youtubeVideoId": "k0GEj6r44RI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2877626",
@@ -291,9 +291,9 @@
     "en"
    ],
    "youtubeChannelId": "UCTln5ss6h6L_xNfMeujfPbg",
-   "youtubeVideoId": "UP7Gd_Ioxc4",
+   "youtubeVideoId": "lk6POow0IsM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q16957649",
    "description": {
     "en": "United States news network",
@@ -431,7 +431,7 @@
    "youtubeChannelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
    "youtubeVideoId": "CQ6sXahVl_4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7118447",
    "description": {
     "en": "daily public television news program in the United States",
@@ -781,9 +781,9 @@
     "en"
    ],
    "youtubeChannelId": "UC8Ioh4atNDO5a0Vy2qFmauQ",
-   "youtubeVideoId": "tgiuUCGVTFM",
+   "youtubeVideoId": "OjWcthZbtv8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1334450",
    "description": {
     "en": "television station",
@@ -1427,7 +1427,7 @@
    "youtubeChannelId": "UCF8HUTbUwPKh2Q-KpGOCVGw",
    "youtubeVideoId": "ycQJsG30U7A",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1610,9 +1610,9 @@
     "en"
    ],
    "youtubeChannelId": "UCx_SjDi4CS5ALkWCS9ffldQ",
-   "youtubeVideoId": "ZBSXme-uMpg",
+   "youtubeVideoId": "NZzRf-cs_18",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3564675",
    "description": {
     "en": "PBS member television station in Boston",
@@ -2081,9 +2081,9 @@
     "en"
    ],
    "youtubeChannelId": "UCNXjJ4Igw2Ir8774eBNb4yA",
-   "youtubeVideoId": "aNNdkegpLLA",
+   "youtubeVideoId": "bOTHAVBSVLA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6336552",
    "description": {
     "en": "CBS television affiliate in Jefferson City, Missouri, United States",
@@ -2104,9 +2104,9 @@
     "en"
    ],
    "youtubeChannelId": "UCmZJz1J64RD7Ur7tI09s-FA",
-   "youtubeVideoId": "6cV62f0n9nQ",
+   "youtubeVideoId": "8DEtXzT265k",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6339150",
    "description": {
     "en": "NBC television affiliate in El Paso, Texas, United States",
@@ -2416,9 +2416,9 @@
     "en"
    ],
    "youtubeChannelId": "UCWElIIlFx2JiyI9UVrbrEcw",
-   "youtubeVideoId": "BAhgX_YSRZg",
+   "youtubeVideoId": "OVOdsf0TkJw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7949690",
    "description": {
     "en": "Independent television station in Atlanta",

@@ -1,14 +1,15 @@
 {
  "schema": 2,
  "code": "BD",
- "version": 2026122208,
+ "version": 2026122216,
  "defaultTiles": [
   "bd.atnnews",
   "bd.jamunatv",
   "bd.channel24",
   "bd.ekhontv",
   "bd.somoytv",
-  "bd.tsports"
+  "bd.dailyjugantor",
+  "bd.jagonews"
  ],
  "channels": [
   {
@@ -268,9 +269,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCKbhCXpZwAmFN4UHeT8HTjA",
-   "youtubeVideoId": "9Obm5QWbZzA",
+   "youtubeVideoId": "Dxpw0I3dXMM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6304791",
    "description": {
     "en": "Bangladeshi daily newspaper",
@@ -356,9 +357,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCWJkfdG6J2HUxOHrORuHZ2g",
-   "youtubeVideoId": "ByLF_Ky3erI",
+   "youtubeVideoId": "QGO_zI4Isdw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q61362171",
    "description": {
     "en": "Bangladeshi online news portal",
@@ -540,7 +541,7 @@
    "youtubeChannelId": "UC2t9imwIR7xlDfma3CmRKJQ",
    "youtubeVideoId": "D3SwzmbomZE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q102037696",
    "description": {
     "en": "Bangladesh's first sports channel"

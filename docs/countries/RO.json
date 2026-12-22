@@ -1,10 +1,13 @@
 {
  "schema": 2,
  "code": "RO",
- "version": 2026122201,
+ "version": 2026122216,
  "defaultTiles": [
   "ro.romaniatv",
-  "ro.trinitastv"
+  "ro.gandul",
+  "ro.adevarul",
+  "ro.trinitastv",
+  "ro.cancan"
  ],
  "channels": [
   {
@@ -15,7 +18,7 @@
     "ro"
    ],
    "youtubeChannelId": "UC5Bb0itu0pB46xykW32ck0g",
-   "youtubeVideoId": "QZ6kSefWlmY",
+   "youtubeVideoId": "DchKr5QyDCk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7363432",
@@ -87,9 +90,9 @@
     "ro"
    ],
    "youtubeChannelId": "UCQDHc1PDTAxM-8ca9ssR0bQ",
-   "youtubeVideoId": "nRaHgE9XWkI",
+   "youtubeVideoId": "J5OfePsWHxQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q954232",
    "description": {
     "en": "Romanian online newspaper",
@@ -115,9 +118,9 @@
     "ro"
    ],
    "youtubeChannelId": "UC7mCSbw-7a7m3U1W0wxy2VA",
-   "youtubeVideoId": "5-s5XwqFdL0",
+   "youtubeVideoId": "XrN1j6__XAA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q426356",
    "description": {
     "en": "Romanian newspaper",
@@ -248,9 +251,9 @@
     "ro"
    ],
    "youtubeChannelId": "UCLvPuOCRIk8-fmUVbGY6K7w",
-   "youtubeVideoId": "gcx7cA-8vfc",
+   "youtubeVideoId": "qWF1dPcSIhA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q18538556",
    "description": {
     "en": "newspaper"

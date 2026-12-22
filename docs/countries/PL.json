@@ -1,14 +1,14 @@
 {
  "schema": 2,
  "code": "PL",
- "version": 2026122208,
+ "version": 2026122216,
  "defaultTiles": [
   "pl.tvpinfo",
   "pl.republika",
   "pl.wpolsce24",
   "pl.tvpworld",
-  "pl.vottak",
-  "pl.radiozet"
+  "pl.radiozet",
+  "pl.polskieradio24"
  ],
  "channels": [
   {
@@ -215,7 +215,7 @@
    "youtubeChannelId": "UCSqO8lV-ric7ow5G5q9roWw",
    "youtubeVideoId": "pyzdaQQZzsg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q134391702",
    "description": {
     "en": "Polish international news outlet",
@@ -444,9 +444,9 @@
     "pl"
    ],
    "youtubeChannelId": "UCTKxkwZp-aWyNsV3vdV2EpA",
-   "youtubeVideoId": "Y0fmlRosN7A",
+   "youtubeVideoId": "P2LKyydW-28",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "JP",
- "version": 2026122208,
+ "version": 2026122216,
  "defaultTiles": [
   "jp.fnn",
   "jp.ann",
   "jp.tbs",
   "jp.ntvnews",
   "jp.weathernews",
-  "jp.theasahishimbuncompany",
   "jp.nhkworld",
   "jp.mbs",
-  "jp.satv"
+  "jp.satv",
+  "jp.ytv"
  ],
  "channels": [
   {
@@ -60,7 +60,7 @@
     "ja"
    ],
    "youtubeChannelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
-   "youtubeVideoId": "6raOcNFaHZ0",
+   "youtubeVideoId": "ahELTHasgQw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16143608",
@@ -87,7 +87,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCuTAXTexrhetbOe3zgskJBQ",
-   "youtubeVideoId": "USMBVLAWLMI",
+   "youtubeVideoId": "SsWEA21NU2o",
    "embeddable": true,
    "live": true,
    "wikidata": "Q11504671",
@@ -189,7 +189,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCNsidkYpIAQ4QaufptQBPHQ",
-   "youtubeVideoId": "Rir55EyR7vA",
+   "youtubeVideoId": "4CM_4u1o2fQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q492412",
@@ -353,7 +353,7 @@
    "youtubeChannelId": "UCMKvT0YVLufHMdGLH89J1oA",
    "youtubeVideoId": "fWZ_IBcLJTY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q720503",
    "description": {
     "en": "Japanese newspaper",
@@ -603,7 +603,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCgrmHAblzN-QzMMgl2oNRog",
-   "youtubeVideoId": "ChxYrt7xrSU",
+   "youtubeVideoId": "hWdtWDxM7P0",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -723,9 +723,9 @@
     "ja"
    ],
    "youtubeChannelId": "UCzeRR8rMI8IkjqGx_MFlUjQ",
-   "youtubeVideoId": "wygXqzZ1jaI",
+   "youtubeVideoId": "DQ4I3iUkmQ8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q843432",
    "description": {
     "en": "company",
@@ -759,7 +759,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCF5te9Y8oBT7oVJNyQkhWWQ",
-   "youtubeVideoId": "yGV0NrhC8Xs",
+   "youtubeVideoId": "gWdk9SCtdTA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q843469",
@@ -896,7 +896,7 @@
    "youtubeChannelId": "UCoslznRuvXIAriI5z51-DPg",
    "youtubeVideoId": "y2rIGl-pV28",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q328268",
    "description": {
     "en": "Japanese commercial TV station in Kobe, Hyogo Prefecture",
