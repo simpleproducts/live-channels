@@ -1,15 +1,17 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026122310,
+ "version": 2026122317,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
   "mx.adnnoticias",
+  "mx.heraldo",
   "mx.multimedios",
   "mx.canalonce",
   "mx.imagenradio",
-  "mx.distritocomedia"
+  "mx.distritocomedia",
+  "mx.imagentv"
  ],
  "channels": [
   {
@@ -137,9 +139,9 @@
     "es"
    ],
    "youtubeChannelId": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
-   "youtubeVideoId": "wm9lwelRQ7w",
+   "youtubeVideoId": "Sps8TyoQhG4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q65047709",
    "description": {
     "en": "Mexican daily newspaper",
@@ -376,9 +378,9 @@
     "es"
    ],
    "youtubeChannelId": "UCl5JKSQsl-_WSU1rz7_BCJA",
-   "youtubeVideoId": "CmkGoYg-62Y",
+   "youtubeVideoId": "AyyxJnYuAn8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "dailymotionId": "x96n7we",
    "dailymotionLive": false,
    "wikidata": "Q27031787",
@@ -618,9 +620,9 @@
     "es"
    ],
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
-   "youtubeVideoId": "EHSXMeuO244",
+   "youtubeVideoId": "WNQEkWDeqAo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q20847624",
    "description": {
     "en": "Mexican news/talk radio network",
@@ -643,9 +645,9 @@
     "es"
    ],
    "youtubeChannelId": "UCvBOzeIHYAxyucUBGxGlYWw",
-   "youtubeVideoId": "gAVIkPZTDvE",
+   "youtubeVideoId": "sgeF_m-g3yw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -679,9 +681,9 @@
     "es"
    ],
    "youtubeChannelId": "UCckBTKevnC_JOB_q0OO9dgg",
-   "youtubeVideoId": "VOd41C-6c3I",
+   "youtubeVideoId": "B9HWDQo-eF8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -697,9 +699,9 @@
     "es"
    ],
    "youtubeChannelId": "UC2Rzh4jFfYnk2VkUSDwCpyA",
-   "youtubeVideoId": "Rdqzc0FfPRk",
+   "youtubeVideoId": "UUZ6TlEYilo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

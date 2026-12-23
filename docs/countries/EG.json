@@ -1,11 +1,15 @@
 {
  "schema": 2,
  "code": "EG",
- "version": 2026122310,
+ "version": 2026122317,
  "defaultTiles": [
   "eg.alghad",
+  "eg.extranews",
   "eg.alkaherawalnas",
-  "eg.masperozaman"
+  "eg.masperozaman",
+  "eg.alahlytv",
+  "eg.aghapytv",
+  "eg.ctvegypt"
  ],
  "channels": [
   {
@@ -40,9 +44,9 @@
     "ar"
    ],
    "youtubeChannelId": "UC65F33K2cXk9hGDbOQYhTOw",
-   "youtubeVideoId": "xh-dJaHp7S4",
+   "youtubeVideoId": "ENxe2znSWEg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -222,9 +226,9 @@
     "ar"
    ],
    "youtubeChannelId": "UCmeqakSoEdmxEtTnCFSbunw",
-   "youtubeVideoId": "FQjtPuisNBY",
+   "youtubeVideoId": "FAX3P8rIM_A",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4702164",
    "description": {
     "en": "Sports television channel for Al Ahly SC Egypt",
@@ -246,9 +250,9 @@
     "ar"
    ],
    "youtubeChannelId": "UC97YtaFaO3lUTcG4dCmgr5Q",
-   "youtubeVideoId": "ArCDZXmJBHw",
+   "youtubeVideoId": "1rP5Cv8Mm-4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q390496",
    "description": {
     "en": "Coptic Christian TV channel",
@@ -272,9 +276,9 @@
     "ar"
    ],
    "youtubeChannelId": "UCYohbAToXhhGvZONgZ1xAGw",
-   "youtubeVideoId": "3Dh8_KnVOr8",
+   "youtubeVideoId": "M5tdo20gclM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q847733",
    "description": {
     "en": "Egyptian TV channel",

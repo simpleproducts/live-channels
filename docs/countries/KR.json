@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "KR",
- "version": 2026122310,
+ "version": 2026122317,
  "defaultTiles": [
   "kr.ytn",
   "kr.yonhap",
   "kr.mbc",
   "kr.kbs",
   "kr.sbs",
-  "kr.jtbc",
   "kr.channela",
   "kr.tvchosun",
-  "kr.mbn"
+  "kr.mbn",
+  "kr.wowtv"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "ko"
    ],
    "youtubeChannelId": "UChlgI3UHCOnwUGzWzbJ3H5w",
-   "youtubeVideoId": "RaCHgAk1aeU",
+   "youtubeVideoId": "2P-bgCcdu0o",
    "embeddable": true,
    "live": true,
    "wikidata": "Q487590",
@@ -59,7 +59,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCTHCOPwqNfZ0uiKOvFyhGwg",
-   "youtubeVideoId": "Y_HE5430B5g",
+   "youtubeVideoId": "kQgkOyTDDo0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16162835",
@@ -127,7 +127,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCcQTRi69dsVYHN3exePtZ1A",
-   "youtubeVideoId": "OEzi05t8hd0",
+   "youtubeVideoId": "qiz_p0miHgo",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -145,7 +145,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCkinYTS9IHqOEwR1Sze2JTw",
-   "youtubeVideoId": "UTp3vGv2OfA",
+   "youtubeVideoId": "-Gf6ea32IuQ",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -165,7 +165,7 @@
    "youtubeChannelId": "UCsU-I-vHLiaMfV_ceaYz5rQ",
    "youtubeVideoId": "KohpZy2IhGg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -181,7 +181,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCfq4V1DAuaojnr2ryvWNysw",
-   "youtubeVideoId": "e6h3PMYN1bM",
+   "youtubeVideoId": "N_sPqqPIOgU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q492438",
@@ -226,7 +226,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCWlV3Lz_55UaX4JsMj-z__Q",
-   "youtubeVideoId": "XUeYOzsQg80",
+   "youtubeVideoId": "NOyJ1UjQ0SE",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -244,7 +244,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCG9aFJTZ-lMCHAiO1KJsirg",
-   "youtubeVideoId": "Fs_XRCmcWkQ",
+   "youtubeVideoId": "aYKrX9Wah_k",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -373,7 +373,7 @@
    "youtubeChannelId": "UCdp4_yTBhQmB8E339Lafzow",
    "youtubeVideoId": "yTHXDs-4oo8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q483924",
    "description": {
     "en": "newspaper in Korea",
@@ -450,7 +450,7 @@
    "youtubeChannelId": "UCbMjg2EvXs_RUGW-KrdM3pw",
    "youtubeVideoId": "Mbv27TPQf2c",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7388983",
    "description": {
     "en": "news channel in South Korea",
@@ -486,7 +486,7 @@
    "youtubeChannelId": "UC6kZpTl39-_SqfBrF1-N2oQ",
    "youtubeVideoId": "ckQqt8uk4ZI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -592,7 +592,7 @@
     "ko"
    ],
    "youtubeChannelId": "UC1ifSsWUG241rRfK0ezYCgA",
-   "youtubeVideoId": "X68vaOj-UT0",
+   "youtubeVideoId": "eYxWmIfQ040",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -777,7 +777,7 @@
    "youtubeChannelId": "UCRvrYUbatHPDc-snY-jCG0A",
    "youtubeVideoId": "Ufe-ejYprpE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1576864",
    "description": {
     "en": "TV and radio station in South Korea",
@@ -807,7 +807,7 @@
    "youtubeChannelId": "UCoB4UzVRPcnNlosZfzJURhg",
    "youtubeVideoId": "_cDngynbDzM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q625000",
    "description": {
     "en": "South Korean broadcasting station",
@@ -1015,7 +1015,7 @@
    "youtubeChannelId": "UCL-WOj1FxKR8Hlzg5tvnWKg",
    "youtubeVideoId": "6ZlfQy8hDSo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q83624247",
    "description": {
     "en": "Korean public-service television network",
@@ -1122,7 +1122,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCMLJc_D3jgFcS_48G7i4V0A",
-   "youtubeVideoId": "KafHrIWYUBY",
+   "youtubeVideoId": "6WjFvQvMzio",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -1226,7 +1226,7 @@
    "youtubeChannelId": "UCV4cmyiTY4g8zlF2_1uCTYw",
    "youtubeVideoId": "o5VhhBxy-nM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q12585810",
    "description": {
     "ko": "대한민국 국방부가 운영하고 있는 라디오 방송국"

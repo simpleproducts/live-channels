@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026122310,
+ "version": 2026122317,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
-  "us.livenow",
   "us.newsmax",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
   "us.realamerica39svoice",
-  "us.nbcnews"
+  "us.nbcnews",
+  "us.livenow"
  ],
  "channels": [
   {
@@ -189,7 +189,7 @@
     "en"
    ],
    "youtubeChannelId": "UCeY0bbntWzzVIaj2z3QigXg",
-   "youtubeVideoId": "wlAikcwiWX4",
+   "youtubeVideoId": "PrbfQAH9cuI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2877626",
@@ -239,7 +239,7 @@
     "en"
    ],
    "youtubeChannelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
-   "youtubeVideoId": "rBDtR1zyvAA",
+   "youtubeVideoId": "dFS9zcQ2Rv4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q121917610",
@@ -291,9 +291,9 @@
     "en"
    ],
    "youtubeChannelId": "UCTln5ss6h6L_xNfMeujfPbg",
-   "youtubeVideoId": "lk6POow0IsM",
+   "youtubeVideoId": "fhbvu6drIIw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q16957649",
    "description": {
     "en": "United States news network",
@@ -473,9 +473,9 @@
     "en"
    ],
    "youtubeChannelId": "UCCjG8NtOig0USdrT5D1FpxQ",
-   "youtubeVideoId": "VHoxnKQdGQQ",
+   "youtubeVideoId": "kdNx3LQrCHg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -493,7 +493,7 @@
    "youtubeChannelId": "UC52X5wxOL_s5yw0dQk7NtgA",
    "youtubeVideoId": "UnMoDyddN6M",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q40469",
    "description": {
     "en": "American not-for-profit news agency",
@@ -781,9 +781,9 @@
     "en"
    ],
    "youtubeChannelId": "UC8Ioh4atNDO5a0Vy2qFmauQ",
-   "youtubeVideoId": "OjWcthZbtv8",
+   "youtubeVideoId": "6Wt64CXkJFY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1334450",
    "description": {
     "en": "television station",
@@ -845,9 +845,9 @@
     "es"
    ],
    "youtubeChannelId": "UCT6G68lD2FQvHwIJ5FEZgcg",
-   "youtubeVideoId": "BKnC1ATlYgM",
+   "youtubeVideoId": "QEDIMfLCLhA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1621355",
    "description": {
     "en": "international broadcaster based in Miami, Florida, financed by the federal government of the United States through the U.S. Agency for Global Media",
@@ -1427,7 +1427,7 @@
    "youtubeChannelId": "UCF8HUTbUwPKh2Q-KpGOCVGw",
    "youtubeVideoId": "kPWUfy0zNSo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1610,9 +1610,9 @@
     "en"
    ],
    "youtubeChannelId": "UCx_SjDi4CS5ALkWCS9ffldQ",
-   "youtubeVideoId": "NZzRf-cs_18",
+   "youtubeVideoId": "HJOyyLxWbTk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3564675",
    "description": {
     "en": "PBS member television station in Boston",
@@ -1889,7 +1889,7 @@
    "youtubeChannelId": "UCxXTyFekH99JnS3qaXIQW7A",
    "youtubeVideoId": "dq6tH7diM_E",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6340321",
    "description": {
     "en": "ABC television affiliate in Austin, Texas, United States",
@@ -2081,9 +2081,9 @@
     "en"
    ],
    "youtubeChannelId": "UCNXjJ4Igw2Ir8774eBNb4yA",
-   "youtubeVideoId": "bOTHAVBSVLA",
+   "youtubeVideoId": "Z74DnxJnnho",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6336552",
    "description": {
     "en": "CBS television affiliate in Jefferson City, Missouri, United States",
@@ -2246,7 +2246,7 @@
    "youtubeChannelId": "UCHyFuvaP40uvL0RE48NbsMw",
    "youtubeVideoId": "oy7oX6_zKNs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7954042",
    "description": {
     "en": "NBC television affiliate in Omaha, Nebraska, United States",
@@ -2416,9 +2416,9 @@
     "en"
    ],
    "youtubeChannelId": "UCWElIIlFx2JiyI9UVrbrEcw",
-   "youtubeVideoId": "OVOdsf0TkJw",
+   "youtubeVideoId": "Mg2BQrvQs5I",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7949690",
    "description": {
     "en": "Independent television station in Atlanta",

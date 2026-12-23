@@ -1,10 +1,13 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026122310,
+ "version": 2026122317,
  "defaultTiles": [
   "pe.latina",
-  "pe.congreso"
+  "pe.rpp",
+  "pe.tvperunoticias",
+  "pe.congreso",
+  "pe.panamericana"
  ],
  "channels": [
   {
@@ -68,9 +71,9 @@
     "es"
    ],
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
-   "youtubeVideoId": "-RzPOqHjyiI",
+   "youtubeVideoId": "MbplQQvWafA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3090686",
    "description": {
     "en": "Peruvian radio network",
@@ -144,9 +147,9 @@
     "es"
    ],
    "youtubeChannelId": "UCkZCoc42IipR1ucqJmIehsA",
-   "youtubeVideoId": "DEs5tfSfA-M",
+   "youtubeVideoId": "WbvPLouCFLs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q17630941",
    "description": {
     "en": "Peruvian news television channel",
@@ -325,9 +328,9 @@
     "es"
    ],
    "youtubeChannelId": "UCOyD-kV3zB8Cm4LI4qtd9tA",
-   "youtubeVideoId": "zsH1TOAx3X0",
+   "youtubeVideoId": "aE_6K-ka1j0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "dailymotionId": "xa50i1c",
    "dailymotionLive": true,
    "wikidata": "Q586523",

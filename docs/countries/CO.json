@@ -1,16 +1,17 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2026122310,
+ "version": 2026122317,
  "defaultTiles": [
   "co.ntn24",
   "co.noticiascaracol",
   "co.noticiasrcn",
   "co.eltiempo",
+  "co.canal1",
+  "co.semana",
   "co.caracoltv",
   "co.citytv",
-  "co.rcnradio",
-  "co.bluradio"
+  "co.rcnradio"
  ],
  "channels": [
   {
@@ -127,9 +128,9 @@
     "es"
    ],
    "youtubeChannelId": "UCFL53cSDsmpEinezLSleHBA",
-   "youtubeVideoId": "DkZ1kTJNinI",
+   "youtubeVideoId": "2pPo1qDkxZI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -163,9 +164,9 @@
     "es"
    ],
    "youtubeChannelId": "UC4oQAvXFuNlKivYjUynQKTA",
-   "youtubeVideoId": "zDVB8wo8jgw",
+   "youtubeVideoId": "iOdwKUCgeZ4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -521,7 +522,7 @@
     "es"
    ],
    "youtubeChannelId": "UCUYokk2dJxFZf7NgxTL-ROg",
-   "youtubeVideoId": "0YhuZCYiJe4",
+   "youtubeVideoId": "zZf7Xo_48ok",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4672090",
@@ -549,9 +550,9 @@
     "es"
    ],
    "youtubeChannelId": "UCNAJlRrXYFi8jo889TbxPiw",
-   "youtubeVideoId": "X-qnzb0Pu5o",
+   "youtubeVideoId": "ZcyHlAmQbKk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4382447",
    "description": {
     "en": "radio network in Colombia",
@@ -578,9 +579,9 @@
     "es"
    ],
    "youtubeChannelId": "UC6GkkHjigCzoVgvtYg8UB9g",
-   "youtubeVideoId": "VFk3PFuSvO4",
+   "youtubeVideoId": "zKaXMs6WiRo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2840179",
    "description": {
     "en": "radio station",
@@ -664,9 +665,9 @@
     "es"
    ],
    "youtubeChannelId": "UCFQhKIlC4_KtYmZYo2ZfQCQ",
-   "youtubeVideoId": "IEwzp8UzLL4",
+   "youtubeVideoId": "0e2GPqjDF7E",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

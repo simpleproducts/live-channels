@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "ES",
- "version": 2026122310,
+ "version": 2026122317,
  "defaultTiles": [
   "es.rtve24h",
   "es.euronewses",
   "es.libertaddigital",
-  "es.elpais",
-  "es.elmundo",
-  "es.europapress",
-  "es.theobjective",
-  "es.eldebate",
-  "es.canalred"
+  "es.3cat324",
+  "es.eitb",
+  "es.rtvcanarias",
+  "es.telemadrid",
+  "es.laseptima",
+  "es.apunt"
  ],
  "channels": [
   {
@@ -101,7 +101,7 @@
    "youtubeChannelId": "UCnsvJeZO4RigQ898WdDNoBw",
    "youtubeVideoId": "BHXf8YIDVLs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q50009",
    "description": {
     "en": "Spanish newspaper",
@@ -173,7 +173,7 @@
    "youtubeChannelId": "UCGXbLrVe8vnkiFv7q2vYv3w",
    "youtubeVideoId": "9mtkrSwXTtU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q921217",
    "description": {
     "en": "Spanish daily newspaper",
@@ -265,7 +265,7 @@
    "youtubeChannelId": "UCh_chnQ7OJPQ8mZ7vbXFpIQ",
    "youtubeVideoId": "AEJ1BwGA7NQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3060712",
    "description": {
     "en": "Spanish news agency",
@@ -406,7 +406,7 @@
    "youtubeChannelId": "UCkCYv06O4w0GOfdW2Ey8jvg",
    "youtubeVideoId": "dy0ikp6MQwQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q30034736",
    "description": {
     "en": "Spanish online newspaper",
@@ -429,7 +429,7 @@
    "youtubeChannelId": "UC8FOhz3iXhF1iqqzAFfBjmA",
    "youtubeVideoId": "RrFAxXYPjwE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q114050859",
    "description": {
     "en": "Spanish online newspaper since 2021",
@@ -454,7 +454,7 @@
    "youtubeChannelId": "UC3PhLH0Rj2e_-0hNvwTLxGA",
    "youtubeVideoId": "Tf7AZAD6bWw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q119628658",
    "description": {
     "en": "television channel",
@@ -478,9 +478,9 @@
     "es"
    ],
    "youtubeChannelId": "UCX_GBaJP8CtYdI8-lH2VrJA",
-   "youtubeVideoId": "-D5aNzVGWAg",
+   "youtubeVideoId": "Vqp1agMmnC4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q21834504",
    "description": {
     "en": "Private Spanish Entertainment Television Network",
@@ -506,7 +506,7 @@
    "youtubeChannelId": "UChtLgH7ZJLqLGWJpBnzy9Lg",
    "youtubeVideoId": "HRGr6hykS14",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2712921",
    "description": {
     "en": "public broadcaster of Andalusia, Spain",
@@ -575,9 +575,9 @@
     "es"
    ],
    "youtubeChannelId": "UC06jp6UgU3rzTNpuBk0OebQ",
-   "youtubeVideoId": "gH6aeMs3jGw",
+   "youtubeVideoId": "HbXw6NkBfrg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q28918202",
    "description": {
     "en": "Valencian public television channel",
@@ -810,7 +810,7 @@
    "youtubeChannelId": "UCT3tvU3bVxOa3ZiVD-B7h9g",
    "youtubeVideoId": "5tTukpOp-jY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q539149",
    "description": {
     "en": "lower house of the Cortes Generales (legislative branch of Spain's national government)",
@@ -864,7 +864,7 @@
    "youtubeChannelId": "UCvux6CMNQuTBRZn3aaoTH7w",
    "youtubeVideoId": "wu-BlqN4wYY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q855343",
    "description": {
     "en": "upper house of Spain's parliament, the Cortes Generales",
@@ -967,7 +967,7 @@
    "youtubeChannelId": "UCXISYK3xagaK5DHnhQ4X0hw",
    "youtubeVideoId": "1K7tNkAnLnU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q719880",
    "description": {
     "en": "Spanish sports newspaper",
@@ -1015,7 +1015,7 @@
     "es"
    ],
    "youtubeChannelId": "UCQ2Fej5pr1ipVeBWTX8Sc_Q",
-   "youtubeVideoId": "TppGLzHXr9o",
+   "youtubeVideoId": "y8cJMiuc2DI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1025113",
@@ -1062,7 +1062,7 @@
    "youtubeChannelId": "UCPd-Lf5gQkAJD5XdTmT_GGA",
    "youtubeVideoId": "6nMAG6dxhgs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2748448",
    "description": {
     "en": "Spanish radio station",
@@ -1128,7 +1128,7 @@
    "youtubeChannelId": "UC1IYhBFQbBWIxirTRbcfIUw",
    "youtubeVideoId": "b5PWtuOoVQA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3390195",
    "description": {
     "en": "network of private radio stations",
