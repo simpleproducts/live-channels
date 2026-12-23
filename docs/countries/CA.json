@@ -1,10 +1,9 @@
 {
  "schema": 2,
  "code": "CA",
- "version": 2026122302,
+ "version": 2026122310,
  "defaultTiles": [
   "ca.theweathernetwork",
-  "ca.thenational",
   "ca.lovenature"
  ],
  "channels": [
@@ -190,7 +189,7 @@
    "youtubeChannelId": "UCKjU3KzdbJE1EFcHVqXC3_g",
    "youtubeVideoId": "KPY_8bjq-wE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2413021",
    "description": {
     "en": "flagship daily evening television news program of CBC News",

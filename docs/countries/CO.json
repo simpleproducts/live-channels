@@ -1,13 +1,12 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2026122302,
+ "version": 2026122310,
  "defaultTiles": [
   "co.ntn24",
   "co.noticiascaracol",
   "co.noticiasrcn",
   "co.eltiempo",
-  "co.canal1",
   "co.caracoltv",
   "co.citytv",
   "co.rcnradio",
@@ -130,7 +129,7 @@
    "youtubeChannelId": "UCFL53cSDsmpEinezLSleHBA",
    "youtubeVideoId": "DkZ1kTJNinI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -287,7 +286,7 @@
    "youtubeChannelId": "UCwZjVanaSg019RVQea9V1kw",
    "youtubeVideoId": "K_x8TLZXpnI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2753712",
    "description": {
     "en": "Colombian TV channel",
@@ -552,7 +551,7 @@
    "youtubeChannelId": "UCNAJlRrXYFi8jo889TbxPiw",
    "youtubeVideoId": "X-qnzb0Pu5o",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4382447",
    "description": {
     "en": "radio network in Colombia",

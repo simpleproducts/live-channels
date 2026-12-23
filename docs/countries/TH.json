@@ -1,14 +1,17 @@
 {
  "schema": 2,
  "code": "TH",
- "version": 2026122302,
+ "version": 2026122310,
  "defaultTiles": [
+  "th.thaipbs",
   "th.thairath",
+  "th.ch7news",
   "th.ch3news",
   "th.tnn",
   "th.pptv",
   "th.amarin",
-  "th.tpchannel"
+  "th.workpoint",
+  "th.thaipbsnews"
  ],
  "channels": [
   {
@@ -19,9 +22,9 @@
     "th"
    ],
    "youtubeChannelId": "UC5TOFhyb_LxL2VG_Zenhpzw",
-   "youtubeVideoId": "OHeY2kSsFqk",
+   "youtubeVideoId": "4OnA17NHnL4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2603792",
    "description": {
     "en": "Thai public service broadcaster",
@@ -51,9 +54,9 @@
     "th"
    ],
    "youtubeChannelId": "UCOFvLl4bKwCIZg0r4EBQLug",
-   "youtubeVideoId": "emCyRHDKBws",
+   "youtubeVideoId": "K-qW7Lo9h8I",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -69,7 +72,7 @@
     "th"
    ],
    "youtubeChannelId": "UCrFDdD-EE05N7gjwZho2wqw",
-   "youtubeVideoId": "e88kmelD1TQ",
+   "youtubeVideoId": "SUfqrpY3Abs",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -87,7 +90,7 @@
     "th"
    ],
    "youtubeChannelId": "UCirZPTc9IoKM_DsA9aKbc4g",
-   "youtubeVideoId": "7n4LVcKBuVA",
+   "youtubeVideoId": "S-ZcbP2YXxo",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -105,9 +108,9 @@
     "th"
    ],
    "youtubeChannelId": "UC2OtDM92rLjt4mm43ED1Q-w",
-   "youtubeVideoId": "vAwyYysQ-Jc",
+   "youtubeVideoId": "TIIbsN3121g",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -123,7 +126,7 @@
     "th"
    ],
    "youtubeChannelId": "UCqUBA96OsqMgSFvTwLXY9yw",
-   "youtubeVideoId": "Rx6rLOMRnLY",
+   "youtubeVideoId": "jsw9YRNw3sE",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -141,7 +144,7 @@
     "th"
    ],
    "youtubeChannelId": "UC7FCQJFK1sfwD_uobB45Xng",
-   "youtubeVideoId": "iStBJUp5ZpE",
+   "youtubeVideoId": "TZEnp_jCNWI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16306127",
@@ -167,7 +170,7 @@
     "th"
    ],
    "youtubeChannelId": "UCzMoibQRslh_1bTuW0YXc6A",
-   "youtubeVideoId": "LbSOAt_f5tA",
+   "youtubeVideoId": "jup3JQY_Z3c",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -203,9 +206,9 @@
     "th"
    ],
    "youtubeChannelId": "UC3WyfUir0HD8sFI4AVAl6SQ",
-   "youtubeVideoId": "IUsP39k4PB0",
+   "youtubeVideoId": "9fyzkOyf49U",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -257,9 +260,9 @@
     "th"
    ],
    "youtubeChannelId": "UCk1v3FzlMu3r34LYgoHpH2w",
-   "youtubeVideoId": "q0xrBnoahe4",
+   "youtubeVideoId": "vLr_tCZpseE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -275,9 +278,9 @@
     "th"
    ],
    "youtubeChannelId": "UCQ2ABjf4gcrF0-zfDLQhWFQ",
-   "youtubeVideoId": "Uuw_Gu63uSM",
+   "youtubeVideoId": "5IduY7JQ774",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -487,7 +490,7 @@
    "youtubeChannelId": "UC6O1yfOqU2BCkpegGMish7A",
    "youtubeVideoId": "L-jeSS99hzo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

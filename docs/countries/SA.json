@@ -1,14 +1,15 @@
 {
  "schema": 2,
  "code": "SA",
- "version": 2026122201,
+ "version": 2026122310,
  "defaultTiles": [
   "sa.alekhbariya",
   "sa.asharq",
   "sa.asharqbusiness",
   "sa.quran",
   "sa.sunnah",
-  "sa.iqraatv"
+  "sa.iqraatv",
+  "sa.almajdtvnetwork"
  ],
  "channels": [
   {
@@ -184,9 +185,9 @@
     "ar"
    ],
    "youtubeChannelId": "UCwrOzs_R_1zmb5HZr3DDilg",
-   "youtubeVideoId": "4HmZqcROA6U",
+   "youtubeVideoId": "LrvBh9CQQ5A",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4121863",
    "description": {
     "en": "Television Saudi Network",

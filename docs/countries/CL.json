@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "CL",
- "version": 2026122302,
+ "version": 2026122310,
  "defaultTiles": [
   "cl.24horas",
   "cl.t13",
   "cl.meganoticias",
   "cl.chvnoticias",
+  "cl.cnnchile",
   "cl.biobio",
   "cl.chilevision",
   "cl.senado",
-  "cl.cooperativa",
-  "cl.tvn"
+  "cl.cooperativa"
  ],
  "channels": [
   {
@@ -103,9 +103,9 @@
     "es"
    ],
    "youtubeChannelId": "UCpOAcjJNAp0Y0fhznRrXIJQ",
-   "youtubeVideoId": "z-cxCRbEt2M",
+   "youtubeVideoId": "pBDzfXQEAqQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2931771",
    "description": {
     "en": "Chilean television news channel",
@@ -137,7 +137,7 @@
     "es"
    ],
    "youtubeChannelId": "UCuvM3c8rmdApmk-g22shZ7w",
-   "youtubeVideoId": "snmG-t6l9-o",
+   "youtubeVideoId": "4Clk4f3xSS8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q6096198",
@@ -168,7 +168,7 @@
     "es"
    ],
    "youtubeChannelId": "UCaVaCaiG6qRzDiJDuEGKOhQ",
-   "youtubeVideoId": "HuaJOWZprj8",
+   "youtubeVideoId": "H04BTS3MRRI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q597933",
@@ -322,7 +322,7 @@
    "youtubeChannelId": "UCd4D3LfXC_9MY2zSv_3gMgw",
    "youtubeVideoId": "xEh1OyUorHs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q600805",
    "description": {
     "en": "Chilean media network",
@@ -553,9 +553,9 @@
     "es"
    ],
    "youtubeChannelId": "UCQcmb3lvx7hZCoOXvcCvgBg",
-   "youtubeVideoId": "hBxTmBsB2_o",
+   "youtubeVideoId": "qUcbr3uavmU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -589,7 +589,7 @@
     "es"
    ],
    "youtubeChannelId": "UCBkkqRIsRTbio4W7MwAZiEw",
-   "youtubeVideoId": "2SoSOIgr0CA",
+   "youtubeVideoId": "cGQBDFRnmCQ",
    "embeddable": true,
    "live": true,
    "wikidata": null,

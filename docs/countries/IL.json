@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "IL",
- "version": 2026122302,
+ "version": 2026122310,
  "defaultTiles": [
   "il.c14",
-  "il.i24he"
+  "il.knesset"
  ],
  "channels": [
   {
@@ -90,24 +90,6 @@
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/LOGO_i24NEWS.png?width=256",
    "website": "https://www.i24news.tv/en",
    "city": "Tel Aviv"
-  },
-  {
-   "id": "il.i24he",
-   "name": "i24NEWS עברית",
-   "category": "news",
-   "languages": [
-    "he"
-   ],
-   "youtubeChannelId": "UCisowXt5wZkp2sR3rFh9lnQ",
-   "youtubeVideoId": "wCwyn78HmF8",
-   "embeddable": true,
-   "live": true,
-   "wikidata": "Q136932915",
-   "description": {},
-   "wikipedia": {},
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/LOGO_i24NEWS.png?width=256",
-   "website": "https://www.i24news.tv/he",
-   "city": null
   },
   {
    "id": "il.c14",
@@ -268,9 +250,9 @@
     "he"
    ],
    "youtubeChannelId": "UCpjNXONNE-JUz7QACB1Cgcw",
-   "youtubeVideoId": "PHxo3pITQe0",
+   "youtubeVideoId": "wOx34X2Jgcs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q279320",
    "description": {
     "en": "Israeli television channel",
