@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026122221,
+ "version": 2026122302,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
   "mx.adnnoticias",
-  "mx.nmas",
+  "mx.heraldo",
+  "mx.sinembargoalaire",
   "mx.multimedios",
   "mx.canalonce",
   "mx.imagenradio",
-  "mx.distritocomedia",
-  "mx.imagentv"
+  "mx.distritocomedia"
  ],
  "channels": [
   {
@@ -42,7 +42,7 @@
    "youtubeChannelId": "UCUsm-fannqOY02PNN67C0KA",
    "youtubeVideoId": "Iw-V6R1-UyE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -139,9 +139,9 @@
     "es"
    ],
    "youtubeChannelId": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
-   "youtubeVideoId": "3hrYx_CZ5Uk",
+   "youtubeVideoId": "wm9lwelRQ7w",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q65047709",
    "description": {
     "en": "Mexican daily newspaper",
@@ -254,9 +254,9 @@
     "es"
    ],
    "youtubeChannelId": "UCt7k7y_xTkkc1Jeh7cdAjDQ",
-   "youtubeVideoId": "-twPqsQvQ5g",
+   "youtubeVideoId": "xUXH47YYQtU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q111978975",
    "description": {
     "en": "Mexican news publisher",
@@ -353,9 +353,9 @@
     "es"
    ],
    "youtubeChannelId": "UCvKhnicGlLpJWfgAcmX8zXQ",
-   "youtubeVideoId": "AIrlI6uarCs",
+   "youtubeVideoId": "66av_KRBspQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q15623489",
    "description": {
     "en": "Mexican public TV network",
@@ -380,9 +380,9 @@
    "youtubeChannelId": "UCl5JKSQsl-_WSU1rz7_BCJA",
    "youtubeVideoId": "CmkGoYg-62Y",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "dailymotionId": "x96n7we",
-   "dailymotionLive": false,
+   "dailymotionLive": true,
    "wikidata": "Q27031787",
    "description": {
     "en": "Mexican television network",
@@ -620,7 +620,7 @@
     "es"
    ],
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
-   "youtubeVideoId": "eSgZmDrVLp0",
+   "youtubeVideoId": "EHSXMeuO244",
    "embeddable": true,
    "live": true,
    "wikidata": "Q20847624",
@@ -683,7 +683,7 @@
    "youtubeChannelId": "UCckBTKevnC_JOB_q0OO9dgg",
    "youtubeVideoId": "VOd41C-6c3I",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

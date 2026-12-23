@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "CA",
- "version": 2026122221,
+ "version": 2026122302,
  "defaultTiles": [
   "ca.theweathernetwork",
-  "ca.aptnnews",
+  "ca.thenational",
   "ca.lovenature"
  ],
  "channels": [
@@ -188,9 +188,9 @@
     "en"
    ],
    "youtubeChannelId": "UCKjU3KzdbJE1EFcHVqXC3_g",
-   "youtubeVideoId": "zG_AqBvSVig",
+   "youtubeVideoId": "KPY_8bjq-wE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2413021",
    "description": {
     "en": "flagship daily evening television news program of CBC News",
@@ -291,7 +291,7 @@
    "youtubeChannelId": "UCA-IcIBtmwCirNr1f-n_SRA",
    "youtubeVideoId": "AZBwTJLI_ks",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2819340",
    "description": {
     "en": "Canadian national news program focusing on aboriginal issues",

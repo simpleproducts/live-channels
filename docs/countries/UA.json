@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "UA",
- "version": 2026122221,
+ "version": 2026122302,
  "defaultTiles": [
   "ua.suspilne",
   "ua.espreso",
-  "ua.5kanal",
   "ua.united24",
   "ua.tv",
   "ua.tsn",
   "ua.faktyictv",
   "ua.ukrainianindependentinfo",
-  "ua.freedom"
+  "ua.freedom",
+  "ua.tv2"
  ],
  "channels": [
   {
@@ -219,7 +219,7 @@
    "youtubeChannelId": "UCkyrSWEcjZKpIwMxiPfOcgg",
    "youtubeVideoId": "WJsZDC42fF4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2987894",
    "description": {
     "en": "Ukrainian television network",
@@ -859,7 +859,7 @@
    "youtubeChannelId": "UCCKMcQ8NpxeEN0h8LLe-y6Q",
    "youtubeVideoId": "nHp86iSXs5o",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q128911972",
    "description": {},
    "wikipedia": {},
