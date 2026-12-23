@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "ES",
- "version": 2026122317,
+ "version": 2026122322,
  "defaultTiles": [
   "es.rtve24h",
   "es.euronewses",
   "es.libertaddigital",
+  "es.elpais",
+  "es.elmundo",
+  "es.eltorotv",
   "es.3cat324",
   "es.eitb",
-  "es.rtvcanarias",
-  "es.telemadrid",
-  "es.laseptima",
-  "es.apunt"
+  "es.rtvcanarias"
  ],
  "channels": [
   {
@@ -99,9 +99,9 @@
     "en"
    ],
    "youtubeChannelId": "UCnsvJeZO4RigQ898WdDNoBw",
-   "youtubeVideoId": "BHXf8YIDVLs",
+   "youtubeVideoId": "Vtdt8TCubhw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q50009",
    "description": {
     "en": "Spanish newspaper",
@@ -171,9 +171,9 @@
     "es"
    ],
    "youtubeChannelId": "UCGXbLrVe8vnkiFv7q2vYv3w",
-   "youtubeVideoId": "9mtkrSwXTtU",
+   "youtubeVideoId": "f8Cf6qZgobU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q921217",
    "description": {
     "en": "Spanish daily newspaper",
@@ -326,9 +326,9 @@
     "es"
    ],
    "youtubeChannelId": "UC2T6NU6-JLWzAzaGdqvNyzA",
-   "youtubeVideoId": "ml2jxcwsCjE",
+   "youtubeVideoId": "yhMp7TIWawE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3064786",
    "description": {
     "en": "Spanish television network",
@@ -480,7 +480,7 @@
    "youtubeChannelId": "UCX_GBaJP8CtYdI8-lH2VrJA",
    "youtubeVideoId": "Vqp1agMmnC4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q21834504",
    "description": {
     "en": "Private Spanish Entertainment Television Network",
@@ -504,9 +504,9 @@
     "es"
    ],
    "youtubeChannelId": "UChtLgH7ZJLqLGWJpBnzy9Lg",
-   "youtubeVideoId": "HRGr6hykS14",
+   "youtubeVideoId": "_zSE_krSHIY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2712921",
    "description": {
     "en": "public broadcaster of Andalusia, Spain",
@@ -577,7 +577,7 @@
    "youtubeChannelId": "UC06jp6UgU3rzTNpuBk0OebQ",
    "youtubeVideoId": "HbXw6NkBfrg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q28918202",
    "description": {
     "en": "Valencian public television channel",
@@ -1060,9 +1060,9 @@
     "es"
    ],
    "youtubeChannelId": "UCPd-Lf5gQkAJD5XdTmT_GGA",
-   "youtubeVideoId": "6nMAG6dxhgs",
+   "youtubeVideoId": "ssdis210yjk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2748448",
    "description": {
     "en": "Spanish radio station",
@@ -1126,9 +1126,9 @@
     "es"
    ],
    "youtubeChannelId": "UC1IYhBFQbBWIxirTRbcfIUw",
-   "youtubeVideoId": "b5PWtuOoVQA",
+   "youtubeVideoId": "jpOBHPW5dKU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3390195",
    "description": {
     "en": "network of private radio stations",

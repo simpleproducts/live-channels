@@ -1,11 +1,12 @@
 {
  "schema": 2,
  "code": "VE",
- "version": 2026122317,
+ "version": 2026122322,
  "defaultTiles": [
   "ve.vpitv",
   "ve.laiguanatv",
   "ve.telesurenglish",
+  "ve.unionradio",
   "ve.vtv"
  ],
  "channels": [
@@ -216,9 +217,9 @@
     "es"
    ],
    "youtubeChannelId": "UC9LrWd-4NU7NJYhBvwIgFkQ",
-   "youtubeVideoId": "FDT81-4CN1E",
+   "youtubeVideoId": "r2_8jkkZWKA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5770016",
    "description": {
     "en": "Venezuela",

@@ -1,13 +1,11 @@
 {
  "schema": 2,
  "code": "IL",
- "version": 2026122317,
+ "version": 2026122322,
  "defaultTiles": [
   "il.c14",
-  "il.i24en",
-  "il.9",
   "il.knesset",
-  "il.hidabroot"
+  "il.pervoeradio"
  ],
  "channels": [
   {
@@ -20,7 +18,7 @@
    "youtubeChannelId": "UCvHDpsWKADrDia0c99X37vg",
    "youtubeVideoId": "by-Q82HVgPM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q13612085",
    "description": {
     "en": "International television news channel",
@@ -138,7 +136,7 @@
    "youtubeChannelId": "UCixtbfonx_QIjS1DB96zcFg",
    "youtubeVideoId": "BYFjxw6b1vQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2910200",
    "description": {
     "en": "Russian-speaking Israeli television channel",
@@ -277,9 +275,9 @@
     "ru"
    ],
    "youtubeChannelId": "UC9GyDf7Dju8U74cLeqKwmaQ",
-   "youtubeVideoId": "evIFqFHLHNI",
+   "youtubeVideoId": "ISv8iQqgns0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4349233",
    "description": {
     "en": "Russian-language radio station in Israel broadcasting on 89.1 FM since 2001",
@@ -304,7 +302,7 @@
    "youtubeChannelId": "UCzqiIOm_TUH0lG3pwlbMkyA",
    "youtubeVideoId": "qFjkourH21A",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6691090",
    "description": {
     "en": "Jewish organization"

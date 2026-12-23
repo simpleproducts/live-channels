@@ -1,12 +1,10 @@
 {
  "schema": 2,
  "code": "RU",
- "version": 2026122317,
+ "version": 2026122322,
  "defaultTiles": [
   "ru.currenttime",
-  "ru.euronewsru",
-  "ru.zhivoygvozd",
-  "ru.tvsoyuz"
+  "ru.euronewsru"
  ],
  "channels": [
   {
@@ -183,7 +181,7 @@
    "youtubeChannelId": "UCWAIvx2yYLK_xTYD4F2mUNw",
    "youtubeVideoId": "XKjOZ7QCj2c",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q749928",
    "description": {
     "en": "Russian radio station",
@@ -229,7 +227,7 @@
    "youtubeChannelId": "UCmT_7bJwaBtmKqhBpwV6hmA",
    "youtubeVideoId": "9dFBaJEYYAk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4430446",
    "description": {
     "ru": "Телеканал «Союз» — первый православный телеканал России.",

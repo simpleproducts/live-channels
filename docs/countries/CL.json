@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "CL",
- "version": 2026122317,
+ "version": 2026122322,
  "defaultTiles": [
   "cl.24horas",
+  "cl.chvnoticias",
   "cl.t13",
   "cl.meganoticias",
-  "cl.chvnoticias",
   "cl.biobio",
   "cl.chilevision",
-  "cl.senado",
   "cl.cooperativa",
-  "cl.tvn"
+  "cl.tvn",
+  "cl.canal13"
  ],
  "channels": [
   {
@@ -268,7 +268,7 @@
    "youtubeChannelId": "UCEpId-jtRABuZyX6D2z6FZQ",
    "youtubeVideoId": "8l5qjmQR2QY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q597946",
    "description": {
     "en": "Chilean private television network",
@@ -320,9 +320,9 @@
     "es"
    ],
    "youtubeChannelId": "UCd4D3LfXC_9MY2zSv_3gMgw",
-   "youtubeVideoId": "xEh1OyUorHs",
+   "youtubeVideoId": "lqCd10IL82w",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q600805",
    "description": {
     "en": "Chilean media network",
@@ -434,7 +434,7 @@
    "youtubeChannelId": "UC4GJ43VNn4AYfiYa0RBCHQg",
    "youtubeVideoId": "Fxsd4UYqFAU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2119458",
    "description": {
     "en": "Upper house of Chile's National Congress",
@@ -480,7 +480,7 @@
    "youtubeChannelId": "UCYd5k2TyOyOmUJNx0SH17KA",
    "youtubeVideoId": "seayuZhjpjw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2119518",
    "description": {
     "en": "Lower house of Chile's National Congress",
@@ -526,7 +526,7 @@
     "es"
    ],
    "youtubeChannelId": "UCczkrFICr0xEgDsk51zZojA",
-   "youtubeVideoId": "votCYmrLCxM",
+   "youtubeVideoId": "GHXUr6_5VBQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5653556",
@@ -591,7 +591,7 @@
    "youtubeChannelId": "UCBkkqRIsRTbio4W7MwAZiEw",
    "youtubeVideoId": "HOOUZzfIXEs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -625,9 +625,9 @@
     "es"
    ],
    "youtubeChannelId": "UC4ZQZFCySssx8rM21sZ5z4A",
-   "youtubeVideoId": "wgwNG-1biF0",
+   "youtubeVideoId": "7-QsF6YFP0o",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -645,7 +645,7 @@
    "youtubeChannelId": "UCoWsL-wFoohh78hRo_eZARA",
    "youtubeVideoId": "upDJ5OS95Hs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -679,9 +679,9 @@
     "es"
    ],
    "youtubeChannelId": "UC49MwUzUI2dF_phYTg7mBXw",
-   "youtubeVideoId": "BLQLme4qTJA",
+   "youtubeVideoId": "9f8IZpOuGTg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

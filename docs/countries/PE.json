@@ -1,13 +1,13 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026122317,
+ "version": 2026122322,
  "defaultTiles": [
   "pe.latina",
+  "pe.pbo",
   "pe.rpp",
   "pe.tvperunoticias",
-  "pe.congreso",
-  "pe.panamericana"
+  "pe.congreso"
  ],
  "channels": [
   {
@@ -18,9 +18,9 @@
     "es"
    ],
    "youtubeChannelId": "UCgR0st4ZLABi-LQcWNu3wnQ",
-   "youtubeVideoId": "bER8ZBd1HFI",
+   "youtubeVideoId": "l2fAbCGVX3A",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -71,7 +71,7 @@
     "es"
    ],
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
-   "youtubeVideoId": "MbplQQvWafA",
+   "youtubeVideoId": "3fXI7JxKLaY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3090686",
@@ -147,7 +147,7 @@
     "es"
    ],
    "youtubeChannelId": "UCkZCoc42IipR1ucqJmIehsA",
-   "youtubeVideoId": "WbvPLouCFLs",
+   "youtubeVideoId": "Z2tsndHml3o",
    "embeddable": true,
    "live": true,
    "wikidata": "Q17630941",
@@ -330,7 +330,7 @@
    "youtubeChannelId": "UCOyD-kV3zB8Cm4LI4qtd9tA",
    "youtubeVideoId": "aE_6K-ka1j0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "dailymotionId": "xa50i1c",
    "dailymotionLive": true,
    "wikidata": "Q586523",

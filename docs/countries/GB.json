@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026122317,
+ "version": 2026122322,
  "defaultTiles": [
   "gb.skynews",
   "gb.bbcnews",
   "gb.gbnews",
   "gb.talktv",
+  "gb.reuters",
+  "gb.thesun",
   "gb.bbcnewsarabic",
   "gb.alhiwartv",
-  "gb.timesradio",
-  "gb.talksport",
-  "gb.mtaonline1"
+  "gb.timesradio"
  ],
  "channels": [
   {
@@ -93,7 +93,7 @@
     "it": "divisione della BBC",
     "ru": "BBC",
     "zh-Hant": "英国广播公司新闻部门",
-    "ar": "بي بي سي نيوز هو قسم من هيئة الاذاعة البريطانية، المسؤولة عن جمع وإذاعة الأخبار والشؤون الجارية.",
+    "ar": "بي بي سي نيوز هو قسم من هيئة الإذاعة البريطانية، المسؤولة عن جمع وإذاعة الأخبار والشؤون الجارية.",
     "tr": "BBC News, British Broadcasting Corporation'ın (BBC) Birleşik Krallık'ta ve dünyadaki haberlerin ve güncel olayların derlenmesi ve yayınlanmasından sorumlu departmanıdır.",
     "nl": "nieuwsafdeling van de British Broadcasting Corporation",
     "pl": "BBC News – operacyjny oddział biznesowy British Broadcasting Corporation (BBC) odpowiedzialny za nadawanie i zbieranie wiadomości o sprawach bieżących w Wielkiej Brytanii i na całym świecie.",
@@ -172,9 +172,9 @@
     "en"
    ],
    "youtubeChannelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-   "youtubeVideoId": "CBmk_HW2atQ",
+   "youtubeVideoId": "AOSY-eLpxP8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q130879",
    "description": {
     "en": "international news agency",
@@ -403,7 +403,7 @@
     "ko": "ITV 뉴스(ITV News)는 영국의 ITN에서 제작하고 ITV에서 방송하는 보도 프로그램의 총칭이다.",
     "zh-Hant": "ITV新聞 是英國獨立電視台製作的新聞節目的統稱。自1955年開始播出以來，獨立電視台的新聞節目就是由獨立電視新聞（ITN）制作。獨立電視台的新聞節目曾多次獲得艾美獎，皇家電視學會和英國電影和電視藝術學院頒發的獎項。ITV每年用於製作的預算約是4300萬英鎊。ITV新聞的觀眾數僅次於BBC新聞，是英國觀眾數第二多的電視新聞。現在ITV的主要新聞節目包括ITV午餐時間新聞、ITV晚間新聞、ITV十點新聞。",
     "ar": "شركة",
-    "nl": "ITV News is de merknaam van de nieuwsprogramma's die worden uitgezonden op ITV1 in het Verenigd Koninkrijk.",
+    "nl": "ITV News is de merknaam van de nieuwsprogramma's die worden uitgezonden op de commerciële zender ITV1 in het Verenigd Koninkrijk.",
     "id": "ITV News ialah salah satu divisi penyiaran milik stasiun tv ITV di Britania Raya yang dimiliki Independent Television News dan menyajikan program berita."
    },
    "wikipedia": {
@@ -502,9 +502,9 @@
     "en"
    ],
    "youtubeChannelId": "UCIzXayRP7-P0ANpq-nD-h5g",
-   "youtubeVideoId": "kMyEEYH1hWk",
+   "youtubeVideoId": "nMJ67Ruf3pU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q208875",
    "description": {
     "en": "British tabloid newspaper",
