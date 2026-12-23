@@ -1,13 +1,13 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026122322,
+ "version": 2026122323,
  "defaultTiles": [
   "pe.latina",
   "pe.pbo",
   "pe.rpp",
-  "pe.tvperunoticias",
-  "pe.congreso"
+  "pe.congreso",
+  "pe.radionacional"
  ],
  "channels": [
   {
@@ -18,7 +18,7 @@
     "es"
    ],
    "youtubeChannelId": "UCgR0st4ZLABi-LQcWNu3wnQ",
-   "youtubeVideoId": "l2fAbCGVX3A",
+   "youtubeVideoId": "uUI9-Sl2g44",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -71,7 +71,7 @@
     "es"
    ],
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
-   "youtubeVideoId": "3fXI7JxKLaY",
+   "youtubeVideoId": "s5lQtvwwbqw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3090686",
@@ -149,7 +149,7 @@
    "youtubeChannelId": "UCkZCoc42IipR1ucqJmIehsA",
    "youtubeVideoId": "Z2tsndHml3o",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q17630941",
    "description": {
     "en": "Peruvian news television channel",
@@ -491,9 +491,9 @@
     "es"
    ],
    "youtubeChannelId": "UCVW7J-lF26d3G3X8i2zmKow",
-   "youtubeVideoId": "kDeT3D2ZWv8",
+   "youtubeVideoId": "s7rG88OolaI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6096493",
    "description": {
     "en": "radio station",

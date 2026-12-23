@@ -1,9 +1,14 @@
 {
  "schema": 2,
  "code": "TH",
- "version": 2026122322,
+ "version": 2026122323,
  "defaultTiles": [
-  "th.ch7news"
+  "th.thaipbs",
+  "th.thairath",
+  "th.ch7news",
+  "th.tnn",
+  "th.workpoint",
+  "th.topnews"
  ],
  "channels": [
   {
@@ -14,9 +19,9 @@
     "th"
    ],
    "youtubeChannelId": "UC5TOFhyb_LxL2VG_Zenhpzw",
-   "youtubeVideoId": "4OnA17NHnL4",
+   "youtubeVideoId": "q2MY4zN6OD0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2603792",
    "description": {
     "en": "Thai public service broadcaster",
@@ -64,9 +69,9 @@
     "th"
    ],
    "youtubeChannelId": "UCrFDdD-EE05N7gjwZho2wqw",
-   "youtubeVideoId": "SuIEqPcuQKs",
+   "youtubeVideoId": "iYFpgGwgsDA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -100,7 +105,7 @@
     "th"
    ],
    "youtubeChannelId": "UC2OtDM92rLjt4mm43ED1Q-w",
-   "youtubeVideoId": "QZWfSIMYGho",
+   "youtubeVideoId": "j2xXRKK0EHc",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -118,9 +123,9 @@
     "th"
    ],
    "youtubeChannelId": "UCqUBA96OsqMgSFvTwLXY9yw",
-   "youtubeVideoId": "jsw9YRNw3sE",
+   "youtubeVideoId": "BFYWoy-_G74",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -198,9 +203,9 @@
     "th"
    ],
    "youtubeChannelId": "UC3WyfUir0HD8sFI4AVAl6SQ",
-   "youtubeVideoId": "9fyzkOyf49U",
+   "youtubeVideoId": "HmhT2MHCu88",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -216,9 +221,9 @@
     "th"
    ],
    "youtubeChannelId": "UCeF5sxjXSdWq80n3RA9gBpw",
-   "youtubeVideoId": "LWw783ZAZ1w",
+   "youtubeVideoId": "Y4LJ46S3iRs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

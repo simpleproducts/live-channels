@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026122322,
+ "version": 2026122323,
  "defaultTiles": [
   "ph.untv",
   "ph.abscbn",
   "ph.gma",
-  "ph.net25",
   "ph.anc",
   "ph.dzrh",
+  "ph.ptv",
   "ph.teleradyo",
-  "ph.loveradio",
-  "ph.dyvlaksyonradyo819khz"
+  "ph.bombo",
+  "ph.loveradio"
  ],
  "channels": [
   {
@@ -176,7 +176,7 @@
    "youtubeChannelId": "UCnYlMfpbCIg54cEyUiE42vw",
    "youtubeVideoId": "lZAf8JAuYsQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -312,9 +312,9 @@
     "en"
    ],
    "youtubeChannelId": "UCJCUbMaY593_4SN1QPG7NFQ",
-   "youtubeVideoId": "5p2sUIzGiDU",
+   "youtubeVideoId": "xe1dVbpqOgg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3550660",
    "description": {
     "en": "state television network in the Philippines",
@@ -622,9 +622,9 @@
     "en"
    ],
    "youtubeChannelId": "UCVVw9u0pZ3nnWxx7WyE8YkQ",
-   "youtubeVideoId": "WS8qZn2eejo",
+   "youtubeVideoId": "Q4irtjuqaO8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -665,7 +665,7 @@
     "en"
    ],
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
-   "youtubeVideoId": "gnWVI-PurUM",
+   "youtubeVideoId": "eR3Vi-MAsKs",
    "embeddable": true,
    "live": true,
    "wikidata": "Q85755437",
@@ -688,9 +688,9 @@
     "en"
    ],
    "youtubeChannelId": "UC1f5yN0Hdibzm3JqqUswKvA",
-   "youtubeVideoId": "cF959ttsEIk",
+   "youtubeVideoId": "nlyp2HjNzys",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3545756",
    "description": {
     "en": "radio station in the Philippines",
