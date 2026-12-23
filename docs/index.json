@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-23T22:02:22Z",
+ "updated": "2026-12-23T23:46:53Z",
  "countries": [
   {
    "code": "AE",
@@ -209,7 +209,7 @@
     "pt"
    ],
    "channelCount": 78,
-   "version": 2026122322,
+   "version": 2026122323,
    "file": "countries/BR.json"
   },
   {
@@ -239,8 +239,8 @@
     "en",
     "fr"
    ],
-   "channelCount": 15,
-   "version": 2026122322,
+   "channelCount": 17,
+   "version": 2026122323,
    "file": "countries/CA.json"
   },
   {
@@ -331,8 +331,8 @@
    "languages": [
     "zh"
    ],
-   "channelCount": 9,
-   "version": 2026122322,
+   "channelCount": 10,
+   "version": 2026122323,
    "file": "countries/CN.json"
   },
   {
@@ -511,8 +511,8 @@
    "languages": [
     "en"
    ],
-   "channelCount": 27,
-   "version": 2026122322,
+   "channelCount": 28,
+   "version": 2026122323,
    "file": "countries/GB.json"
   },
   {
@@ -602,7 +602,7 @@
     "id"
    ],
    "channelCount": 13,
-   "version": 2026122317,
+   "version": 2026122323,
    "file": "countries/ID.json"
   },
   {
@@ -663,7 +663,7 @@
     "en"
    ],
    "channelCount": 69,
-   "version": 2026122322,
+   "version": 2026122323,
    "file": "countries/IN.json"
   },
   {
@@ -722,8 +722,8 @@
    "languages": [
     "ja"
    ],
-   "channelCount": 36,
-   "version": 2026122322,
+   "channelCount": 37,
+   "version": 2026122323,
    "file": "countries/JP.json"
   },
   {
@@ -784,7 +784,7 @@
     "ko"
    ],
    "channelCount": 51,
-   "version": 2026122322,
+   "version": 2026122323,
    "file": "countries/KR.json"
   },
   {
@@ -995,8 +995,8 @@
    "languages": [
     "nl"
    ],
-   "channelCount": 6,
-   "version": 2026121818,
+   "channelCount": 7,
+   "version": 2026122323,
    "file": "countries/NL.json"
   },
   {
@@ -1538,7 +1538,7 @@
     "uk"
    ],
    "channelCount": 31,
-   "version": 2026122322,
+   "version": 2026122323,
    "file": "countries/UA.json"
   },
   {
@@ -1567,8 +1567,8 @@
    "languages": [
     "en"
    ],
-   "channelCount": 120,
-   "version": 2026122322,
+   "channelCount": 138,
+   "version": 2026122323,
    "file": "countries/US.json"
   },
   {
@@ -1658,7 +1658,7 @@
     "es"
    ],
    "channelCount": 10,
-   "version": 2026122322,
+   "version": 2026122323,
    "file": "countries/VE.json"
   },
   {
@@ -1717,8 +1717,8 @@
    "languages": [
     "en"
    ],
-   "channelCount": 10,
-   "version": 2026122317,
+   "channelCount": 12,
+   "version": 2026122323,
    "file": "countries/ZA.json"
   }
  ],
@@ -1823,6 +1823,73 @@
     "us.cnbctv",
     "in.cnbctv18",
     "in.etnow"
+   ],
+   "featured": true
+  },
+  {
+   "id": "animal-cams",
+   "title": {
+    "en": "Live animal cams",
+    "es": "Cámaras de animales en vivo",
+    "zh-Hans": "动物直播镜头",
+    "ja": "動物ライブカメラ",
+    "fr": "Animaux en direct",
+    "pt-BR": "Câmeras de animais ao vivo",
+    "ko": "동물 라이브 카메라",
+    "it": "Animali in diretta",
+    "ru": "Животные в прямом эфире",
+    "zh-Hant": "動物直播鏡頭",
+    "ar": "كاميرات الحيوانات المباشرة",
+    "tr": "Canlı hayvan kameraları",
+    "nl": "Live dierencamera’s",
+    "pl": "Zwierzęta na żywo",
+    "sv": "Djurkameror live",
+    "id": "Kamera hewan langsung",
+    "de": "Tierkameras live",
+    "ms": "Kamera haiwan langsung"
+   },
+   "tiles": [
+    "us.montereybayaquarium",
+    "us.moodygardens",
+    "cn.ipanda",
+    "ca.vancouveraquarium",
+    "za.africam",
+    "us.bigbeareagles",
+    "us.kittenacademy",
+    "us.exploredogs",
+    "us.exploretigers"
+   ],
+   "featured": true
+  },
+  {
+   "id": "cat-tv",
+   "title": {
+    "en": "Cat TV: birds, squirrels, fish",
+    "es": "TV para gatos: pájaros, ardillas y peces",
+    "zh-Hans": "猫咪电视：小鸟、松鼠和鱼",
+    "ja": "猫用テレビ：鳥・リス・魚",
+    "fr": "Télé pour chats : oiseaux, écureuils, poissons",
+    "pt-BR": "TV para gatos: pássaros, esquilos e peixes",
+    "ko": "고양이 TV: 새, 다람쥐, 물고기",
+    "it": "TV per gatti: uccelli, scoiattoli, pesci",
+    "ru": "ТВ для кошек: птицы, белки, рыбы",
+    "zh-Hant": "貓咪電視：小鳥、松鼠和魚",
+    "ar": "تلفزيون القطط: طيور وسناجب وأسماك",
+    "tr": "Kedi TV’si: kuşlar, sincaplar, balıklar",
+    "nl": "Katten-tv: vogels, eekhoorns, vissen",
+    "pl": "TV dla kotów: ptaki, wiewiórki, ryby",
+    "sv": "Katt-tv: fåglar, ekorrar, fiskar",
+    "id": "TV kucing: burung, tupai, ikan",
+    "de": "Katzen-TV: Vögel, Eichhörnchen, Fische",
+    "ms": "TV kucing: burung, tupai, ikan"
+   },
+   "tiles": [
+    "ca.birderking",
+    "us.explorecams",
+    "us.hummingbirdspot",
+    "us.cornellbirdcams",
+    "us.birdwatchinghq",
+    "us.coralcitycamera"
    ],
    "featured": true
   },

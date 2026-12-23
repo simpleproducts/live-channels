@@ -383,7 +383,7 @@ def build_walls(walls, live_gids, published_gids, now):
 def pick_defaults(src, excluded, now, langs, n=9):
     """Up to 9 channels that were genuinely live (status OK, embeddable) at the last live check.
     Order: news first, then channels in the country's main language, then 24/7 streams (live for 20h+), then the hand-written "defaultTiles"
-    preference order, then source order. Dailymotion-only channels are never picked: older apps can't play them."""
+    preference order, then source order. Live cameras only when "defaultTiles" names them. Dailymotion-only channels are never picked: older apps can't play them."""
     excluded = set(excluded) | {ch["id"] for ch in src["channels"] if dailymotion_only(ch)}
     pref = {t: i for i, t in enumerate(src.get("defaultTiles", []))}
     main_lang = (src.get("languages") or ["en"])[0]
@@ -391,6 +391,8 @@ def pick_defaults(src, excluded, now, langs, n=9):
     for i, ch in enumerate(src["channels"]):
         if ch["id"] in excluded or ch.get("live") is not True:
             continue
+        if ch["category"] == "cameras" and ch["id"] not in pref:
+            continue  # animal and street cams run day and night: on a quiet night they'd be a country's first wall
         always_on = False
         if ch.get("liveSince"):
             try:

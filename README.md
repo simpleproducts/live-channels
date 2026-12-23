@@ -248,6 +248,11 @@ A channel that streams on Dailymotion gets a `dailymotionId`: the id of its offi
 `youtubeChannelId` out, and set `"wikidata"` by hand when a clear match exists (Wikidata isn't matched any
 other way). Logos come only from Wikidata, never from the Dailymotion avatar.
 
+**Live cameras** (`cameras`, category added for animals on 2026-12-24): only the channel of whoever runs the cams (an
+aquarium, a sanctuary, explore.org, a bird lab), live day and night, embedding allowed. A channel with several streams
+shows the pinned `youtubeVideoId`: pick the stream by hand, it stays while it is live. They are never in a country's
+published defaultTiles unless the source's `defaultTiles` names them. Ready-made walls: `animal-cams` and `cat-tv`.
+
 ## Pruning
 
 Channels with no live broadcast in the last 30 days are removed by hand. Check the /streams tab

@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "CA",
- "version": 2026122322,
+ "version": 2026122323,
  "defaultTiles": [
   "ca.theweathernetwork",
   "ca.aptnnews",
@@ -454,6 +454,62 @@
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Love_Nature_logo_%282025%29.svg?width=256",
    "website": "https://lovenature.com",
    "city": "Toronto"
+  },
+  {
+   "id": "ca.vancouveraquarium",
+   "name": "Vancouver Aquarium",
+   "category": "cameras",
+   "languages": [
+    "en"
+   ],
+   "youtubeChannelId": "UCbzl-qtfTKY9QNgtnqmuyBw",
+   "youtubeVideoId": "9mg9PoFEX2U",
+   "embeddable": true,
+   "live": true,
+   "wikidata": "Q185228",
+   "description": {
+    "en": "public aquarium in Vancouver, British Columbia, Canada",
+    "es": "El Acuario de Vancouver es un acuario público ubicado en el parque Stanley en Vancouver, Columbia Británica, al oeste de Canadá.",
+    "zh-Hans": "加拿大不列颠哥伦比亚省温哥华史丹利公园内一座公共水族馆",
+    "ja": "バンクーバー水族館 は、カナダ、バンクーバーのスタンレーパーク内に位置する一般向けの水族館である。水族館として海洋研究、海洋保全、海洋生物の保護の中心を成していて、バンクーバーの主要な観光スポットにもなっている。水族館の入り口前には先住民族とオルカとのつながりの深さを物語るビル・リードがデザインしたオルカのブロンズ彫刻がある。",
+    "fr": "aquarium public canadien",
+    "it": "acquario canadese",
+    "zh-Hant": "加拿大不列颠哥伦比亚省温哥华史丹利公园内一座公共水族馆",
+    "nl": "publiek aquarium in Brits-Columbia, Canada",
+    "pl": "akwarium publiczne w Vancouver w Kanadzie",
+    "de": "Aquarium in Vancouver"
+   },
+   "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Vancouver_Aquarium",
+    "es": "https://es.wikipedia.org/wiki/Acuario_de_Vancouver",
+    "zh-Hans": "https://zh.wikipedia.org/zh-hans/%E6%BA%AB%E5%93%A5%E8%8F%AF%E6%B0%B4%E6%97%8F%E9%A4%A8",
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%B3%E3%82%AF%E3%83%BC%E3%83%90%E3%83%BC%E6%B0%B4%E6%97%8F%E9%A4%A8",
+    "fr": "https://fr.wikipedia.org/wiki/Aquarium_de_Vancouver",
+    "it": "https://it.wikipedia.org/wiki/Acquario_di_Vancouver",
+    "zh-Hant": "https://zh.wikipedia.org/zh-hant/%E6%BA%AB%E5%93%A5%E8%8F%AF%E6%B0%B4%E6%97%8F%E9%A4%A8",
+    "de": "https://de.wikipedia.org/wiki/Vancouver_Aquarium"
+   },
+   "logo": null,
+   "website": "https://www.vanaqua.org/",
+   "city": "Vancouver"
+  },
+  {
+   "id": "ca.birderking",
+   "name": "Birder King (Cat TV)",
+   "category": "cameras",
+   "languages": [
+    "en"
+   ],
+   "youtubeChannelId": "UC7wafFu5c8AO0YF5U7R7xFA",
+   "youtubeVideoId": "5z137-37cyI",
+   "embeddable": true,
+   "live": true,
+   "wikidata": null,
+   "description": {},
+   "wikipedia": {},
+   "logo": null,
+   "website": null,
+   "city": null
   }
  ]
 }

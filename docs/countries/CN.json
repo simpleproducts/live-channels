@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "CN",
- "version": 2026122322,
+ "version": 2026122323,
  "defaultTiles": [
   "cn.cgtnfr",
   "cn.cgtnru",
@@ -392,6 +392,32 @@
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/CCTVNewLogo.svg?width=256",
    "website": "https://www.cctv.com/",
    "city": "朝阳区"
+  },
+  {
+   "id": "cn.ipanda",
+   "name": "iPanda",
+   "category": "cameras",
+   "languages": [
+    "zh"
+   ],
+   "youtubeChannelId": "UCtEgLf0_j1vJLz0aNEdO2SQ",
+   "youtubeVideoId": "SUXPnIEpbn4",
+   "embeddable": true,
+   "live": true,
+   "wikidata": "Q28223932",
+   "description": {
+    "en": "Chinese animal webcam site",
+    "zh-Hans": "中国中央电视台旗下网站",
+    "zh-Hant": "中国中央电视台旗下网站"
+   },
+   "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/IPanda",
+    "zh-Hans": "https://zh.wikipedia.org/zh-hans/%E7%86%8A%E7%8C%AB%E9%A2%91%E9%81%93",
+    "zh-Hant": "https://zh.wikipedia.org/zh-hant/%E7%86%8A%E7%8C%AB%E9%A2%91%E9%81%93"
+   },
+   "logo": null,
+   "website": "https://www.ipanda.com/",
+   "city": null
   }
  ]
 }

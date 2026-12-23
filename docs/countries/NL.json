@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "NL",
- "version": 2026121818,
+ "version": 2026122323,
  "defaultTiles": [
   "nl.nhnieuws",
   "nl.rtvoost",
@@ -147,6 +147,27 @@
    "wikipedia": {},
    "logo": null,
    "website": null,
+   "city": null
+  },
+  {
+   "id": "nl.zeehondencentrum",
+   "name": "Zeehondencentrum Pieterburen",
+   "category": "cameras",
+   "languages": [
+    "nl"
+   ],
+   "youtubeChannelId": "UCaqwCONkIsKkpMK2UlU_B4g",
+   "youtubeVideoId": "XviHGq0UC6c",
+   "embeddable": true,
+   "live": true,
+   "wikidata": "Q137271252",
+   "description": {
+    "en": "nonprofit organisation from the Netherlands",
+    "de": "gemeinnützige Organisation aus den Niederlanden"
+   },
+   "wikipedia": {},
+   "logo": null,
+   "website": "https://www.zeehondencentrum.nl",
    "city": null
   }
  ]

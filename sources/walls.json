@@ -19,6 +19,18 @@
    "featured": true
   },
   {
+   "id": "animal-cams",
+   "title": {"en": "Live animal cams", "es": "Cámaras de animales en vivo", "zh-Hans": "动物直播镜头", "ja": "動物ライブカメラ", "fr": "Animaux en direct", "pt-BR": "Câmeras de animais ao vivo", "ko": "동물 라이브 카메라", "it": "Animali in diretta", "ru": "Животные в прямом эфире", "zh-Hant": "動物直播鏡頭", "ar": "كاميرات الحيوانات المباشرة", "tr": "Canlı hayvan kameraları", "nl": "Live dierencamera’s", "pl": "Zwierzęta na żywo", "sv": "Djurkameror live", "id": "Kamera hewan langsung", "de": "Tierkameras live", "ms": "Kamera haiwan langsung"},
+   "tiles": ["us.montereybayaquarium", "us.moodygardens", "cn.ipanda", "ca.vancouveraquarium", "za.africam", "us.bigbeareagles", "us.kittenacademy", "us.exploredogs", "us.exploretigers"],
+   "featured": true
+  },
+  {
+   "id": "cat-tv",
+   "title": {"en": "Cat TV: birds, squirrels, fish", "es": "TV para gatos: pájaros, ardillas y peces", "zh-Hans": "猫咪电视：小鸟、松鼠和鱼", "ja": "猫用テレビ：鳥・リス・魚", "fr": "Télé pour chats : oiseaux, écureuils, poissons", "pt-BR": "TV para gatos: pássaros, esquilos e peixes", "ko": "고양이 TV: 새, 다람쥐, 물고기", "it": "TV per gatti: uccelli, scoiattoli, pesci", "ru": "ТВ для кошек: птицы, белки, рыбы", "zh-Hant": "貓咪電視：小鳥、松鼠和魚", "ar": "تلفزيون القطط: طيور وسناجب وأسماك", "tr": "Kedi TV’si: kuşlar, sincaplar, balıklar", "nl": "Katten-tv: vogels, eekhoorns, vissen", "pl": "TV dla kotów: ptaki, wiewiórki, ryby", "sv": "Katt-tv: fåglar, ekorrar, fiskar", "id": "TV kucing: burung, tupai, ikan", "de": "Katzen-TV: Vögel, Eichhörnchen, Fische", "ms": "TV kucing: burung, tupai, ikan"},
+   "tiles": ["ca.birderking", "us.explorecams", "us.hummingbirdspot", "us.cornellbirdcams", "us.birdwatchinghq", "us.coralcitycamera"],
+   "featured": true
+  },
+  {
    "id": "us-midterms-2026",
    "title": {"en": "US midterm election night 2026", "es": "Noche electoral: midterms de EE. UU. 2026", "zh-Hans": "2026 美国中期选举之夜", "ja": "2026年 米中間選挙 開票速報", "fr": "Midterms américaines 2026 : soirée électorale", "pt-BR": "Noite eleitoral: midterms dos EUA 2026", "ko": "2026 미국 중간선거 개표 방송", "it": "Notte elettorale: midterm USA 2026", "ru": "Ночь промежуточных выборов в США 2026", "zh-Hant": "2026 美國期中選舉之夜", "ar": "ليلة الانتخابات النصفية الأمريكية 2026", "tr": "2026 ABD ara seçim gecesi", "nl": "Verkiezingsnacht: Amerikaanse midterms 2026", "pl": "Wieczór wyborczy: wybory połówkowe w USA 2026", "sv": "Valnatt: mellanårsvalet i USA 2026", "id": "Malam pemilu sela AS 2026", "de": "US-Zwischenwahlen 2026: die Wahlnacht", "ms": "Malam pilihan raya pertengahan penggal AS 2026"},
    "tiles": ["us.abcnews", "us.cbsnews", "us.nbcnews", "us.cnn", "us.foxnews", "us.pbsnewshour", "us.livenow", "us.newsnation", "us.ap"],

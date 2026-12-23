@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "ZA",
- "version": 2026122317,
+ "version": 2026122323,
  "defaultTiles": [
   "za.cnbcafrica",
   "za.radio702"
@@ -248,6 +248,42 @@
    "youtubeVideoId": "QYT8sWZbELA",
    "embeddable": true,
    "live": false,
+   "wikidata": null,
+   "description": {},
+   "wikipedia": {},
+   "logo": null,
+   "website": null,
+   "city": null
+  },
+  {
+   "id": "za.africam",
+   "name": "Africam",
+   "category": "cameras",
+   "languages": [
+    "en"
+   ],
+   "youtubeChannelId": "UCuoNAKa3P0QR1Lw9QdpmoVg",
+   "youtubeVideoId": "EdDdTrahHjI",
+   "embeddable": true,
+   "live": true,
+   "wikidata": null,
+   "description": {},
+   "wikipedia": {},
+   "logo": null,
+   "website": null,
+   "city": null
+  },
+  {
+   "id": "za.djumacam",
+   "name": "Djuma Cam",
+   "category": "cameras",
+   "languages": [
+    "en"
+   ],
+   "youtubeChannelId": "UCWh93l9snW90iP2ybPHikAg",
+   "youtubeVideoId": "4xaPISwTpJ8",
+   "embeddable": true,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "JP",
- "version": 2026122322,
+ "version": 2026122323,
  "defaultTiles": [
   "jp.fnn",
   "jp.ann",
@@ -1083,6 +1083,46 @@
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Hbc_logo.svg?width=256",
    "website": "https://www.hbc.co.jp/radio/",
    "city": "中央区"
+  },
+  {
+   "id": "jp.tobaaquarium",
+   "name": "鳥羽水族館",
+   "category": "cameras",
+   "languages": [
+    "ja"
+   ],
+   "youtubeChannelId": "UCQcj-JgG6XA0hGcTYWnK3ig",
+   "youtubeVideoId": "YonXVFE9C3g",
+   "embeddable": true,
+   "live": true,
+   "wikidata": "Q1073067",
+   "description": {
+    "en": "aquarium in Toba, Mie, Japan",
+    "es": "Acuario en Toba, Mie, Japón",
+    "zh-Hans": "日本三重县鸟羽市的水族馆",
+    "ja": "三重県鳥羽市にある水族館",
+    "fr": "aquarium public japonais",
+    "ko": "일본 미에현 도바시에 있는 수족관",
+    "it": "acquario a Toba, Mie, Giappone",
+    "zh-Hant": "日本三重縣鳥羽市的水族館",
+    "nl": "publiek aquarium in Japan",
+    "id": "akuarium di Toba, Mie, Jepang",
+    "de": "Das Toba Aquarium ist ein in der Stadt Toba gelegenes Aquarium."
+   },
+   "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Toba_Aquarium",
+    "es": "https://es.wikipedia.org/wiki/Acuario_de_Toba",
+    "zh-Hans": "https://zh.wikipedia.org/zh-hans/%E9%B3%A5%E7%BE%BD%E6%B0%B4%E6%97%8F%E9%A4%A8",
+    "ja": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E7%BE%BD%E6%B0%B4%E6%97%8F%E9%A4%A8",
+    "fr": "https://fr.wikipedia.org/wiki/Aquarium_de_Toba",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%8F%84%EB%B0%94_%EC%88%98%EC%A1%B1%EA%B4%80",
+    "it": "https://it.wikipedia.org/wiki/Acquario_di_Toba",
+    "zh-Hant": "https://zh.wikipedia.org/zh-hant/%E9%B3%A5%E7%BE%BD%E6%B0%B4%E6%97%8F%E9%A4%A8",
+    "de": "https://de.wikipedia.org/wiki/Toba_Aquarium"
+   },
+   "logo": null,
+   "website": "https://aquarium.co.jp/",
+   "city": "鳥羽市"
   }
  ]
 }
