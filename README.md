@@ -92,6 +92,8 @@ docs/live.json             what is live right now and since when (a few KB), for
    items it pulls:
    - labels and descriptions in the 18 app locales, with the first sentence of the Wikipedia
      summary when an article exists but Wikidata has no description
+     (Chinese goes through Chinese Wikipedia's own converter, so zh-Hans and zh-Hant each keep to their script;
+     the space Wikipedia leaves where it cut a bracket goes too)
    - Wikipedia sitelinks
    - the logo, P154 (always a Wikimedia Commons file, published as a
      `Special:FilePath/…?width=256` PNG thumbnail)

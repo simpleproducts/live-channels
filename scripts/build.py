@@ -31,6 +31,7 @@ Stdlib only.
 """
 import datetime
 import hashlib
+import html
 import json
 import os
 import re
@@ -224,6 +225,45 @@ def wikipedia_summary(host, title):
     url = "https://%s.wikipedia.org/api/rest_v1/page/summary/%s" % (host, urllib.parse.quote(title.replace(" ", "_"), safe=""))
     res = http_json(url)
     return first_sentence(res.get("extract")) if res and res.get("extract") else None
+
+
+# Han and kana, where a space between two characters is a slip (Korean writes spaces, so not Hangul)
+_CJK = "\u3005-\u30ff\u3400-\u9fff"
+
+
+def tidy(loc, text):
+    """One description as a person would type it. Wikipedia's summaries lose the brackets after a name but keep the space
+    before them ("シリア国営放送 は、"), and a few articles start with a broken template. None when nothing usable is left."""
+    text = re.sub(r"\s+", " ", text or "").strip()
+    if not text or text.startswith("{{"):
+        return None
+    if loc in ("ja", "zh-Hans", "zh-Hant"):
+        text = re.sub(r"(?<=[%s、。，」』”）]) (?=[%s、。，」』”）])" % (_CJK, _CJK), "", text)
+        if loc == "ja":
+            text = re.sub(r" (?=[はがとの、。])", "", text)
+    return re.sub(r" (?=[,.](?:\s|$))" if loc == "fr" else r" (?=[,.;:](?:\s|$))", "", text)
+
+
+# App locale -> the variant Wikipedia's own converter writes it in
+ZH_VARIANTS = {"zh-Hans": "zh-hans", "zh-Hant": "zh-hant"}
+
+
+def convert_zh(texts, variant):
+    """{text: the same text in that script}, by the converter Chinese Wikipedia shows its articles with (it knows words,
+    not only characters). Wikidata's Chinese fields mix both scripts: on 2026-12-24 about 175 Traditional descriptions
+    held Simplified characters and 114 Simplified ones the reverse. A text it couldn't convert is left out."""
+    out = {}
+    for batch in chunks(sorted(texts), 60):
+        res = http_json("https://zh.wikipedia.org/w/api.php", data=urllib.parse.urlencode({
+            "action": "parse", "format": "json", "contentmodel": "wikitext", "variant": variant, "prop": "text",
+            "disablelimitreport": 1, "text": "\n".join("* " + html.escape(t) for t in batch)}))
+        body = ((res or {}).get("parse") or {}).get("text", {}).get("*", "")
+        got = [html.unescape(re.sub(r"<[^>]+>", "", li)).strip() for li in re.findall(r"<li>(.*?)</li>", body, re.S)]
+        if len(got) == len(batch) and all(got):
+            out.update(zip(batch, got))
+        else:
+            print("WARN: Chinese converter (%s): %d answers for %d texts" % (variant, len(got), len(batch)), file=sys.stderr)
+    return out
 
 
 # ---------------------------------------------------------------- validation
@@ -501,6 +541,17 @@ def main():
     with ThreadPoolExecutor(4) as ex:
         summaries = dict(zip([(w[0], w[1]) for w in wanted], ex.map(lambda w: wikipedia_summary(w[2], w[3]), wanted)))
 
+    # Each channel's description per locale, tidied; the Chinese ones each in their own script
+    descriptions = {}
+    for q in set(chan_q.values()):
+        texts = (ents.get(q) or {}).get("descriptions", {})
+        for loc, chain in LOCALES.items():
+            d = tidy(loc, pick(texts, chain)) or tidy(loc, summaries.get((q, loc)))
+            if d:
+                descriptions[q, loc] = d
+    in_script = {loc: convert_zh({d for (_q, lo), d in descriptions.items() if lo == loc}, variant)
+                 for loc, variant in ZH_VARIANTS.items()}
+
     now = datetime.datetime.now(datetime.timezone.utc)
     version_now = int(now.strftime("%Y%m%d%H"))
     index_countries = []
@@ -535,8 +586,11 @@ def main():
                     if code and re.match(r"^[a-z]{2}$", code) and code not in langs:
                         langs.append(code)
                 desc = {}
-                for loc, chain in LOCALES.items():
-                    d = pick(e.get("descriptions", {}), chain) or summaries.get((q, loc))
+                for loc in LOCALES:
+                    d = descriptions.get((q, loc))
+                    if d and loc in ZH_VARIANTS:
+                        # the converter didn't answer: what was published last time, rather than a mixed script
+                        d = in_script[loc].get(d) or (prev_by_id.get(gid, {}).get("description") or {}).get(loc) or d
                     if d:
                         desc[loc] = d
                 wiki = {}
@@ -555,10 +609,10 @@ def main():
                 enrich = {"languages": langs, "wikidata": q, "description": desc, "wikipedia": wiki,
                           "logo": commons_png(logos[0]) if logos else None, "website": sites[0] if sites else None,
                           "city": city}
-            elif DEGRADED and ch["id"] in prev_by_id and all(prev_by_id[ch["id"]].get(k) == ch.get(k) for k in (
+            elif DEGRADED and gid in prev_by_id and all(prev_by_id[gid].get(k) == ch.get(k) for k in (
                     ("youtubeChannelId",) if ch.get("youtubeChannelId") else ("youtubeChannelId", "dailymotionId"))):
                 # Wikidata unreachable this run: keep what was published last time
-                p = prev_by_id[ch["id"]]
+                p = prev_by_id[gid]
                 matched += bool(p.get("wikidata"))
                 enrich = {k: p.get(k) for k in ("wikidata", "description", "wikipedia", "logo", "website", "city")}
                 enrich["languages"] = p.get("languages") or []
