@@ -1,12 +1,11 @@
 {
  "schema": 2,
  "code": "NG",
- "version": 2026122419,
+ "version": 2026122422,
  "defaultTiles": [
   "ng.channelstv",
   "ng.arisenews",
   "ng.tvcnews",
-  "ng.ntalive",
   "ng.trusttvnews",
   "ng.nta",
   "ng.ait"
@@ -81,7 +80,7 @@
    "youtubeChannelId": "UCaiRlJZKn0bMRNutRWArrrg",
    "youtubeVideoId": "UYHgSO_Q26w",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

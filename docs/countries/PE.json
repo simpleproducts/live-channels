@@ -1,16 +1,16 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026122419,
+ "version": 2026122422,
  "defaultTiles": [
   "pe.latina",
   "pe.larepublica",
   "pe.rpp",
   "pe.willax",
   "pe.tvperunoticias",
+  "pe.elcomercio",
   "pe.congreso",
-  "pe.panamericana",
-  "pe.exitosa"
+  "pe.panamericana"
  ],
  "channels": [
   {
@@ -74,7 +74,7 @@
     "es"
    ],
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
-   "youtubeVideoId": "xlzFWsZWLlY",
+   "youtubeVideoId": "CIHdOc_fTKI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3090686",
@@ -150,7 +150,7 @@
     "es"
    ],
    "youtubeChannelId": "UCkZCoc42IipR1ucqJmIehsA",
-   "youtubeVideoId": "1gt9v_1Of8w",
+   "youtubeVideoId": "e_9LlDhh5uQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q17630941",
@@ -217,9 +217,9 @@
     "es"
    ],
    "youtubeChannelId": "UCLtGUPjKLqa3zgdmhKCZONg",
-   "youtubeVideoId": "98jdLVSkIfo",
+   "youtubeVideoId": "cER2qLrbTgs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1324020",
    "description": {
     "en": "newspaper from Peru",
@@ -331,7 +331,7 @@
     "es"
    ],
    "youtubeChannelId": "UCOyD-kV3zB8Cm4LI4qtd9tA",
-   "youtubeVideoId": "PkTtP5nZNd4",
+   "youtubeVideoId": "bWnVkgtn0jA",
    "embeddable": true,
    "live": true,
    "dailymotionId": "xa50i1c",
@@ -472,7 +472,7 @@
    "youtubeChannelId": "UCxgO_rak_BKZP8VNVmYqbWg",
    "youtubeVideoId": "U5zFAjjiV7s",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q24035627",
    "description": {
     "en": "Peruvian radio station",

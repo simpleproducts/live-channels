@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026122419,
+ "version": 2026122422,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
   "mx.adnnoticias",
   "mx.heraldo",
-  "mx.reporteindigo",
   "mx.multimedios",
   "mx.canalonce",
   "mx.imagenradio",
-  "mx.distritocomedia"
+  "mx.distritocomedia",
+  "mx.imagentv"
  ],
  "channels": [
   {
@@ -235,7 +235,7 @@
    "youtubeChannelId": "UCCCjc1piE1mIrhcE3ejENeA",
    "youtubeVideoId": "df6HDlTSsQA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q86493820",
    "description": {
     "en": "Mexican news website",
@@ -620,7 +620,7 @@
     "es"
    ],
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
-   "youtubeVideoId": "mJrA1MBSbas",
+   "youtubeVideoId": "lVGF1aieggI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q20847624",
@@ -647,7 +647,7 @@
    "youtubeChannelId": "UCvBOzeIHYAxyucUBGxGlYWw",
    "youtubeVideoId": "edrnPMPhCpw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -701,7 +701,7 @@
    "youtubeChannelId": "UC2Rzh4jFfYnk2VkUSDwCpyA",
    "youtubeVideoId": "ZIQZfvqQZzg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
