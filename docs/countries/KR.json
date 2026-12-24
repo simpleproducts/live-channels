@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "KR",
- "version": 2026122323,
+ "version": 2026122402,
  "defaultTiles": [
   "kr.ytn",
   "kr.yonhap",
   "kr.mbc",
   "kr.kbs",
   "kr.sbs",
-  "kr.jtbc",
   "kr.channela",
   "kr.tvchosun",
-  "kr.mbn"
+  "kr.wowtv",
+  "kr.mbn_economy"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "ko"
    ],
    "youtubeChannelId": "UChlgI3UHCOnwUGzWzbJ3H5w",
-   "youtubeVideoId": "2P-bgCcdu0o",
+   "youtubeVideoId": "2JwgpjDtu60",
    "embeddable": true,
    "live": true,
    "wikidata": "Q487590",
@@ -59,7 +59,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCTHCOPwqNfZ0uiKOvFyhGwg",
-   "youtubeVideoId": "kQgkOyTDDo0",
+   "youtubeVideoId": "4U2YyTcx3iE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16162835",
@@ -127,7 +127,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCcQTRi69dsVYHN3exePtZ1A",
-   "youtubeVideoId": "dQU4SnEFh6g",
+   "youtubeVideoId": "JEUeaLz1Nys",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -165,7 +165,7 @@
    "youtubeChannelId": "UCsU-I-vHLiaMfV_ceaYz5rQ",
    "youtubeVideoId": "IpFiyLsmKq4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -181,7 +181,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCfq4V1DAuaojnr2ryvWNysw",
-   "youtubeVideoId": "N_sPqqPIOgU",
+   "youtubeVideoId": "aUO8wz-ES3Y",
    "embeddable": true,
    "live": true,
    "wikidata": "Q492438",
@@ -226,7 +226,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCWlV3Lz_55UaX4JsMj-z__Q",
-   "youtubeVideoId": "NOyJ1UjQ0SE",
+   "youtubeVideoId": "ahG1vXaGkTE",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -246,7 +246,7 @@
    "youtubeChannelId": "UCG9aFJTZ-lMCHAiO1KJsirg",
    "youtubeVideoId": "c4QDSM9IT54",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -540,7 +540,7 @@
    "youtubeChannelId": "UC3p-0EWA8OXko2EUDUXAy5w",
    "youtubeVideoId": "H8_A4iMw_dY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -592,7 +592,7 @@
     "ko"
    ],
    "youtubeChannelId": "UC1ifSsWUG241rRfK0ezYCgA",
-   "youtubeVideoId": "9HxqJxGrO0s",
+   "youtubeVideoId": "_655kfBzk_o",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -836,7 +836,7 @@
    "youtubeChannelId": "UCV1i2By7x5vWxA5K7JVomdQ",
    "youtubeVideoId": "lEmc14pm6aI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q625883",
    "description": {
     "zh-Hans": "KBS济州放送总局 是位于韩国济州特别自治道的韓国放送公社（KBS）的地域总局。",
@@ -864,7 +864,7 @@
    "youtubeChannelId": "UCpzc0K6Y6AxQq9m3dPtQWXw",
    "youtubeVideoId": "U65PGGAYLWU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q626100",
    "description": {
     "zh-Hans": "KBS全州放送总局 是位于韩国全罗北道的韓国放送公社（KBS）的地域总局。",
@@ -1122,7 +1122,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCMLJc_D3jgFcS_48G7i4V0A",
-   "youtubeVideoId": "zrwXW8y-9vk",
+   "youtubeVideoId": "vGd2jLz--W8",
    "embeddable": true,
    "live": true,
    "wikidata": null,

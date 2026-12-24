@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "JP",
- "version": 2026122323,
+ "version": 2026122402,
  "defaultTiles": [
   "jp.fnn",
   "jp.ann",
   "jp.tbs",
-  "jp.ntvnews",
   "jp.weathernews",
   "jp.nhkworld",
   "jp.mbs",
   "jp.satv",
-  "jp.ytv"
+  "jp.ytv",
+  "jp.abctv"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCGCZAYq5Xxojl_tSXcVJhiQ",
-   "youtubeVideoId": "qivfVxhAMlA",
+   "youtubeVideoId": "_LBATXzujyE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q843772",
@@ -60,7 +60,7 @@
     "ja"
    ],
    "youtubeChannelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
-   "youtubeVideoId": "MBeNbSszbkY",
+   "youtubeVideoId": "BbXnU8C6DUo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16143608",
@@ -89,7 +89,7 @@
    "youtubeChannelId": "UCuTAXTexrhetbOe3zgskJBQ",
    "youtubeVideoId": "MIvdG9GrJJo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q11504671",
    "description": {
     "en": "Japanese television news network",
@@ -603,7 +603,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCgrmHAblzN-QzMMgl2oNRog",
-   "youtubeVideoId": "BjPovCHUcgU",
+   "youtubeVideoId": "-LMD8BLA8PY",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -971,7 +971,7 @@
    "youtubeChannelId": "UCtK2jtkcUh59o3RdfinlZ4Q",
    "youtubeVideoId": "H-TgXIBJK40",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q843448",
    "description": {
     "en": "radio station in Tokyo",

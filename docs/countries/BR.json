@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "BR",
- "version": 2026122323,
+ "version": 2026122402,
  "defaultTiles": [
-  "br.recordnews",
   "br.jovempan",
+  "br.recordnews",
   "br.cnnbrasil",
   "br.sbtnews",
-  "br.metropoles",
-  "br.g1",
   "br.tv247",
   "br.tvthsbtvale",
-  "br.canalgov"
+  "br.canalgov",
+  "br.riotvcamara",
+  "br.gaucha"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCuiLR4p6wQ3xLEm15pEn1Xw",
-   "youtubeVideoId": "gLXUmwJnF94",
+   "youtubeVideoId": "5GzuPSfyMTc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3056409",
@@ -52,7 +52,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCvdwhh_fDyWccR42-rReZLw",
-   "youtubeVideoId": "rh3JSroFBRg",
+   "youtubeVideoId": "a0FbCOJHEZw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q61037218",
@@ -136,7 +136,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC376n347Ob5Lwzq2WGzF1AA",
-   "youtubeVideoId": "KcAxfqlOX3U",
+   "youtubeVideoId": "LuMXBDf5Eps",
    "embeddable": true,
    "live": true,
    "wikidata": "Q135520615",
@@ -201,7 +201,7 @@
    "youtubeChannelId": "UC9mdw2mmn49ZuqGOpSri7Fw",
    "youtubeVideoId": "ZFWnZI0TPRI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q56350071",
    "description": {
     "en": "Brazilian news portal",
@@ -225,7 +225,7 @@
    "youtubeChannelId": "UCaGmdJSSiR7fkh2A-c6emsA",
    "youtubeVideoId": "e5XD1Pm5sMI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5512664",
    "description": {
     "en": "Brazilian online news portal",
@@ -265,7 +265,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCRuy5PigeeBuecKnwqhM4yg",
-   "youtubeVideoId": "mZp46lK10ic",
+   "youtubeVideoId": "XqP9qNr6X8c",
    "embeddable": true,
    "live": true,
    "wikidata": "Q9663951",
@@ -528,7 +528,7 @@
    "youtubeChannelId": "UCjOJvvYe6tyEHY21OD33h8A",
    "youtubeVideoId": "CV8lyvvJDlI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3069919",
    "description": {
     "en": "Brazilian public television network",
@@ -1027,7 +1027,7 @@
    "youtubeChannelId": "UCOFMoDHG-vKXs-f5vcG7JaQ",
    "youtubeVideoId": "7veTw2y7IZc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10377072",
    "description": {
     "en": "television station in Pernambuco, Brazil",
@@ -1692,7 +1692,7 @@
    "youtubeChannelId": "UCF453hXTROcm9CfCERYUjtQ",
    "youtubeVideoId": "h3Gq1ktWxxY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7385855",
    "description": {
     "en": "Brazilian radio network",

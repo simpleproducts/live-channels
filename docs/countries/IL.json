@@ -1,12 +1,11 @@
 {
  "schema": 2,
  "code": "IL",
- "version": 2026122323,
+ "version": 2026122402,
  "defaultTiles": [
   "il.i24he",
   "il.c14",
-  "il.knesset",
-  "il.pervoeradio"
+  "il.knesset"
  ],
  "channels": [
   {
@@ -296,7 +295,7 @@
    "youtubeChannelId": "UC9GyDf7Dju8U74cLeqKwmaQ",
    "youtubeVideoId": "ISv8iQqgns0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4349233",
    "description": {
     "en": "Russian-language radio station in Israel broadcasting on 89.1 FM since 2001",

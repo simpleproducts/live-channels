@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026122323,
+ "version": 2026122402,
  "defaultTiles": [
   "ph.untv",
   "ph.abscbn",
   "ph.gma",
   "ph.anc",
   "ph.dzrh",
-  "ph.ptv",
   "ph.teleradyo",
-  "ph.bombo",
-  "ph.loveradio"
+  "ph.loveradio",
+  "ph.dyvlaksyonradyo819khz",
+  "ph.dzrj810amradyobandido"
  ],
  "channels": [
   {
@@ -23,7 +23,7 @@
     "en"
    ],
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
-   "youtubeVideoId": "Iv3-sBLV92Y",
+   "youtubeVideoId": "o_lkx4Okpmc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4261635",
@@ -60,7 +60,7 @@
     "en"
    ],
    "youtubeChannelId": "UCqYw-CTd1dU2yGI71sEyqNw",
-   "youtubeVideoId": "-AME4ygDvgA",
+   "youtubeVideoId": "cejYze4p0QI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5513725",
@@ -88,7 +88,7 @@
     "en"
    ],
    "youtubeChannelId": "UCvi6hEzLM-Z_unKPSuuzKvg",
-   "youtubeVideoId": "r-WKLQldt3Y",
+   "youtubeVideoId": "iGnviJsZiO4",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -314,7 +314,7 @@
    "youtubeChannelId": "UCJCUbMaY593_4SN1QPG7NFQ",
    "youtubeVideoId": "xe1dVbpqOgg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3550660",
    "description": {
     "en": "state television network in the Philippines",
@@ -624,7 +624,7 @@
    "youtubeChannelId": "UCVVw9u0pZ3nnWxx7WyE8YkQ",
    "youtubeVideoId": "Q4irtjuqaO8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -665,7 +665,7 @@
     "en"
    ],
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
-   "youtubeVideoId": "eR3Vi-MAsKs",
+   "youtubeVideoId": "weckjbK-JUA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q85755437",
@@ -688,7 +688,7 @@
     "en"
    ],
    "youtubeChannelId": "UC1f5yN0Hdibzm3JqqUswKvA",
-   "youtubeVideoId": "nlyp2HjNzys",
+   "youtubeVideoId": "tV_Y4jmPwLY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3545756",
@@ -714,7 +714,7 @@
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
    "youtubeVideoId": "YABNXfjeqEU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5206882",
    "description": {
     "en": "radio station in Iloilo City, Philippines",
