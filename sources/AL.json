@@ -3,9 +3,9 @@
  "languages": ["sq"],
  "defaultTiles": ["teve1", "syritv"],
  "channels": [
-  {"id": "teve1", "name": "TËVË 1", "category": "news", "youtubeChannelId": "UCm7xhcX-x1Yi3E0WYy4RiZQ", "youtubeVideoId": "IK5w4wn50bo", "embeddable": true, "live": false, "wikidata": "Q112195066"},
-  {"id": "syritv", "name": "SYRI TV", "category": "news", "youtubeChannelId": "UCrhOdWxeea0IF_H7jV4y7tQ", "youtubeVideoId": "QDl1malFRwo", "embeddable": true, "live": false, "wikidata": "Q115801956"},
+  {"id": "teve1", "name": "TËVË 1", "category": "news", "youtubeChannelId": "UCm7xhcX-x1Yi3E0WYy4RiZQ", "youtubeVideoId": "pNRIXdeBm9M", "embeddable": true, "live": true, "liveSince": "2026-12-24T09:16:46Z", "wikidata": "Q112195066"},
+  {"id": "syritv", "name": "SYRI TV", "category": "news", "youtubeChannelId": "UCrhOdWxeea0IF_H7jV4y7tQ", "youtubeVideoId": "oxY4uISrqU4", "embeddable": true, "live": true, "liveSince": "2026-12-24T10:12:04Z", "wikidata": "Q115801956"},
   {"id": "topchannelalbania", "name": "Top Channel Albania", "category": "broadcast", "youtubeChannelId": "UCyny-dfYPbE-CjAkzkZqF8A", "youtubeVideoId": "LWKuaZIdJ0I", "embeddable": true, "live": false, "wikidata": "Q968899"},
-  {"id": "rtsh", "name": "RTSH", "category": "broadcast", "youtubeChannelId": "UCpiewjt_Bvzkebn6l1hwWOg", "youtubeVideoId": "vmvw0GYwTHc", "embeddable": true, "live": false, "wikidata": "Q1334457"}
+  {"id": "rtsh", "name": "RTSH", "category": "broadcast", "youtubeChannelId": "UCpiewjt_Bvzkebn6l1hwWOg", "youtubeVideoId": "Eqj8mbnyl4Y", "embeddable": true, "live": true, "liveSince": "2026-12-24T10:01:10Z", "wikidata": "Q1334457"}
  ]
 }

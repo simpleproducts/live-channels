@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "KR",
- "version": 2026122402,
+ "version": 2026122410,
  "defaultTiles": [
   "kr.ytn",
   "kr.yonhap",
   "kr.mbc",
   "kr.kbs",
   "kr.sbs",
+  "kr.jtbc",
   "kr.channela",
   "kr.tvchosun",
-  "kr.wowtv",
-  "kr.mbn_economy"
+  "kr.wowtv"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "ko"
    ],
    "youtubeChannelId": "UChlgI3UHCOnwUGzWzbJ3H5w",
-   "youtubeVideoId": "2JwgpjDtu60",
+   "youtubeVideoId": "Ldlp8Ltw1I0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q487590",
@@ -127,7 +127,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCcQTRi69dsVYHN3exePtZ1A",
-   "youtubeVideoId": "JEUeaLz1Nys",
+   "youtubeVideoId": "fo8FO55XCLI",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -145,7 +145,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCkinYTS9IHqOEwR1Sze2JTw",
-   "youtubeVideoId": "-Gf6ea32IuQ",
+   "youtubeVideoId": "CjwME11-2Fc",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -163,9 +163,9 @@
     "ko"
    ],
    "youtubeChannelId": "UCsU-I-vHLiaMfV_ceaYz5rQ",
-   "youtubeVideoId": "IpFiyLsmKq4",
+   "youtubeVideoId": "QDhS7R3kEI0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -181,7 +181,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCfq4V1DAuaojnr2ryvWNysw",
-   "youtubeVideoId": "aUO8wz-ES3Y",
+   "youtubeVideoId": "6oUPcBEiR0A",
    "embeddable": true,
    "live": true,
    "wikidata": "Q492438",
@@ -448,7 +448,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCbMjg2EvXs_RUGW-KrdM3pw",
-   "youtubeVideoId": "ZwUfQBITigo",
+   "youtubeVideoId": "A8JeXiqAC78",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7388983",
@@ -484,7 +484,7 @@
     "ko"
    ],
    "youtubeChannelId": "UC6kZpTl39-_SqfBrF1-N2oQ",
-   "youtubeVideoId": "by45If8AwOY",
+   "youtubeVideoId": "dg7grM2xogQ",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -592,7 +592,7 @@
     "ko"
    ],
    "youtubeChannelId": "UC1ifSsWUG241rRfK0ezYCgA",
-   "youtubeVideoId": "_655kfBzk_o",
+   "youtubeVideoId": "0HO_ZzdK_jQ",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -805,9 +805,9 @@
     "ko"
    ],
    "youtubeChannelId": "UCoB4UzVRPcnNlosZfzJURhg",
-   "youtubeVideoId": "_cDngynbDzM",
+   "youtubeVideoId": "9F5qJq9p81E",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q625000",
    "description": {
     "en": "South Korean broadcasting station",
@@ -890,9 +890,9 @@
     "ko"
    ],
    "youtubeChannelId": "UCZCH_GHFMsFO2hso59kwXHQ",
-   "youtubeVideoId": "w27zBVmggwQ",
+   "youtubeVideoId": "33LccYkVfVI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6180346",
    "description": {
     "en": "television station in North Jeolla Province, South Korea",
@@ -1072,9 +1072,9 @@
     "ko"
    ],
    "youtubeChannelId": "UC_kyhuCGhgbur6g7NJ_Nrqw",
-   "youtubeVideoId": "y1TyXkE37gE",
+   "youtubeVideoId": "p51PqNNAD3k",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q12596397",
    "description": {
     "en": "South Korean TV station",
@@ -1122,7 +1122,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCMLJc_D3jgFcS_48G7i4V0A",
-   "youtubeVideoId": "vGd2jLz--W8",
+   "youtubeVideoId": "cNSOxgzIRt4",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -1224,9 +1224,9 @@
     "ko"
    ],
    "youtubeChannelId": "UCV4cmyiTY4g8zlF2_1uCTYw",
-   "youtubeVideoId": "o5VhhBxy-nM",
+   "youtubeVideoId": "wVcY-D6cngg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q12585810",
    "description": {
     "ko": "대한민국 국방부가 운영하고 있는 라디오 방송국"
@@ -1399,7 +1399,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCZdBJIbJz0P9xyFipgOj1fA",
-   "youtubeVideoId": "DJuo0TPHpUw",
+   "youtubeVideoId": "CfxbAMwJEmg",
    "embeddable": true,
    "live": true,
    "wikidata": null,

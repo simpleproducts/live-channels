@@ -1,15 +1,16 @@
 {
  "schema": 2,
  "code": "NG",
- "version": 2026122323,
+ "version": 2026122410,
  "defaultTiles": [
   "ng.channelstv",
   "ng.arisenews",
   "ng.tvcnews",
   "ng.trusttvnews",
   "ng.ntalive",
-  "ng.ait",
-  "ng.nta"
+  "ng.nta",
+  "ng.businessdaytelevision",
+  "ng.thelord39schosencharisma"
  ],
  "channels": [
   {
@@ -119,7 +120,7 @@
    "youtubeChannelId": "UCBJvTeuSKEpZZV3E5EKEd4g",
    "youtubeVideoId": "_DYIMpfUr8Q",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q979027",
    "description": {
     "en": "broadcast network",
@@ -159,9 +160,9 @@
     "en"
    ],
    "youtubeChannelId": "UCsVZWCV-LutMa89JgR8-KGw",
-   "youtubeVideoId": "RtvKYNkmDrM",
+   "youtubeVideoId": "Y8sS_jfczZk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q16733394",
    "description": {
     "en": "Nigerian business newspaper",
@@ -204,9 +205,9 @@
     "en"
    ],
    "youtubeChannelId": "UCTpSz18J4PkEN6a2_HsZsSw",
-   "youtubeVideoId": "rGqjNPnybp0",
+   "youtubeVideoId": "D_Juxne5WTA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q131274225",
    "description": {
     "en": "The Lord's Chosen Charismatic Revival Church, founded by Pastor Lazarus Muoka, is a Christian Ministry. The channel is based in Lagos, Nigeria.",

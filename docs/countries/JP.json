@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "JP",
- "version": 2026122402,
+ "version": 2026122410,
  "defaultTiles": [
   "jp.fnn",
   "jp.ann",
   "jp.tbs",
+  "jp.ntvnews",
   "jp.weathernews",
   "jp.nhkworld",
   "jp.mbs",
   "jp.satv",
-  "jp.ytv",
-  "jp.abctv"
+  "jp.ytv"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCGCZAYq5Xxojl_tSXcVJhiQ",
-   "youtubeVideoId": "_LBATXzujyE",
+   "youtubeVideoId": "XVULp1Ln87A",
    "embeddable": true,
    "live": true,
    "wikidata": "Q843772",
@@ -60,7 +60,7 @@
     "ja"
    ],
    "youtubeChannelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
-   "youtubeVideoId": "BbXnU8C6DUo",
+   "youtubeVideoId": "5Cw58AEvvdk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16143608",
@@ -87,9 +87,9 @@
     "ja"
    ],
    "youtubeChannelId": "UCuTAXTexrhetbOe3zgskJBQ",
-   "youtubeVideoId": "MIvdG9GrJJo",
+   "youtubeVideoId": "6u0vmpJ2JkU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q11504671",
    "description": {
     "en": "Japanese television news network",
@@ -513,9 +513,9 @@
     "ja"
    ],
    "youtubeChannelId": "UCQhaZjODkIjuv38d-i5TVRw",
-   "youtubeVideoId": "1dY5_2BScEE",
+   "youtubeVideoId": "M9tb1eYl1TI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -723,9 +723,9 @@
     "ja"
    ],
    "youtubeChannelId": "UCzeRR8rMI8IkjqGx_MFlUjQ",
-   "youtubeVideoId": "DQ4I3iUkmQ8",
+   "youtubeVideoId": "ooWUnmzEUoI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q843432",
    "description": {
     "en": "company",
@@ -759,7 +759,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCF5te9Y8oBT7oVJNyQkhWWQ",
-   "youtubeVideoId": "tymAsrR-lAA",
+   "youtubeVideoId": "7kbWuxA_rNk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q843469",
@@ -944,9 +944,9 @@
     "ja"
    ],
    "youtubeChannelId": "UCc8GvFE9z3j6vphwhGpyjMQ",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "fotWnwzK1rw",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q11200860",
    "description": {
     "en": "television channel",

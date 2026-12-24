@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2026122402,
+ "version": 2026122410,
  "defaultTiles": [
   "co.ntn24",
   "co.noticiascaracol",
@@ -9,7 +9,9 @@
   "co.eltiempo",
   "co.caracoltv",
   "co.citytv",
-  "co.rcnradio"
+  "co.rcnradio",
+  "co.bluradio",
+  "co.lafm"
  ],
  "channels": [
   {
@@ -520,9 +522,9 @@
     "es"
    ],
    "youtubeChannelId": "UCUYokk2dJxFZf7NgxTL-ROg",
-   "youtubeVideoId": "zZf7Xo_48ok",
+   "youtubeVideoId": "0-vwD5cVLjw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4672090",
    "description": {
     "en": "radio station in Bogotá, Colombia",
@@ -577,9 +579,9 @@
     "es"
    ],
    "youtubeChannelId": "UC6GkkHjigCzoVgvtYg8UB9g",
-   "youtubeVideoId": "NeyE_jDscxs",
+   "youtubeVideoId": "vTNvQ8Nuf-U",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2840179",
    "description": {
     "en": "radio station",

@@ -1,12 +1,9 @@
 {
  "schema": 2,
  "code": "GR",
- "version": 2026122322,
+ "version": 2026122410,
  "defaultTiles": [
-  "gr.open",
-  "gr.enachannelgreece",
-  "gr.besttv",
-  "gr.4etv"
+  "gr.open"
  ],
  "channels": [
   {
@@ -75,9 +72,9 @@
     "el"
    ],
    "youtubeChannelId": "UCllCEPTcZ_GplDaFsdq_utA",
-   "youtubeVideoId": "meQ_M-qcYgo",
+   "youtubeVideoId": "AlYM5OiQj2A",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q19571549",
    "description": {
     "en": "Greek television channel"

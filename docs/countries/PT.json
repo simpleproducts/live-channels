@@ -1,9 +1,11 @@
 {
  "schema": 2,
  "code": "PT",
- "version": 2026122302,
+ "version": 2026122410,
  "defaultTiles": [
-  "pt.euronewspt"
+  "pt.euronewspt",
+  "pt.observador",
+  "pt.sporttv"
  ],
  "channels": [
   {
@@ -72,9 +74,9 @@
     "pt"
    ],
    "youtubeChannelId": "UC35F6ktZodINwjQZjuwLcjg",
-   "youtubeVideoId": "LZ0Axsi1CIE",
+   "youtubeVideoId": "cMtzsKuUMpM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q25442845",
    "description": {
     "en": "Portuguese electronic newspaper",
@@ -241,9 +243,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCINrlkmrXi4a-kOl6unb51A",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "26YtSqZ3YnU",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q890729",
    "description": {
     "en": "television station",

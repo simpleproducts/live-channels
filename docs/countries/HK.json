@@ -1,9 +1,11 @@
 {
  "schema": 2,
  "code": "HK",
- "version": 2026122322,
+ "version": 2026122410,
  "defaultTiles": [
-  "hk.phoenixtv"
+  "hk.phoenixtv",
+  "hk.cablenews",
+  "hk.passiontimeshk"
  ],
  "channels": [
   {
@@ -35,6 +37,24 @@
    "youtubeVideoId": null,
    "embeddable": null,
    "live": false,
+   "wikidata": null,
+   "description": {},
+   "wikipedia": {},
+   "logo": null,
+   "website": null,
+   "city": null
+  },
+  {
+   "id": "hk.cablenews",
+   "name": "有線新聞 Cable News",
+   "category": "news",
+   "languages": [
+    "zh"
+   ],
+   "youtubeChannelId": "UC_q7e5XYJB0JDGagcF0KW0w",
+   "youtubeVideoId": "N4BCSrph3W0",
+   "embeddable": true,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -77,9 +97,9 @@
     "zh"
    ],
    "youtubeChannelId": "UCoAf_IAZKhnUb0AajE5VSyA",
-   "youtubeVideoId": "jWWSNaVbdAU",
+   "youtubeVideoId": "8qs9gh44W4w",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q15904208",
    "description": {
     "en": "Hong Kong news company",
