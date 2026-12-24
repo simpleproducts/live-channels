@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "TR",
- "version": 2026122418,
+ "version": 2026122419,
  "defaultTiles": [
   "tr.cnnturk",
   "tr.trthaber",
   "tr.haberturk",
   "tr.ntv",
   "tr.sozcu",
+  "tr.ahaber",
   "tr.tgrthaber",
   "tr.haberglobal",
-  "tr.tv100",
-  "tr.24tv"
+  "tr.tv100"
  ],
  "channels": [
   {
@@ -29,12 +29,12 @@
    "description": {
     "en": "Turkish news channel",
     "es": "CNN Türk es la versión en turco del popular canal de noticias CNN, propiedad compartida entre Skydance Corporation y Demirören Group.",
-    "zh-Hans": "有线电视新闻网土耳其语频道 是美国特纳广播公司（CNN的母公司）与土耳其Doğan Media Group合资成立的一家电视台，也是土耳其最大的私营电视台。",
+    "zh-Hans": "有线电视新闻网土耳其语频道是美国特纳广播公司（CNN的母公司）与土耳其Doğan Media Group合资成立的一家电视台，也是土耳其最大的私营电视台。",
     "fr": "CNN Türk est la version locale en Turquie de CNN, la chaîne d'information internationale en continu originaire des États-Unis.",
     "pt-BR": "canal de notícias por assinatura turco",
     "it": "rete televisiva turca",
     "ru": "CNN Türk — турецкая версия американского новостного телеканала CNN.",
-    "zh-Hant": "有线电视新闻网土耳其语频道 是美国特纳广播公司（CNN的母公司）与土耳其Doğan Media Group合资成立的一家电视台，也是土耳其最大的私营电视台。",
+    "zh-Hant": "有線電視新聞網土耳其語頻道是美國特納廣播公司（CNN的母公司）與土耳其Doğan Media Group合資成立的一家電視台，也是土耳其最大的私營電視台。",
     "ar": "قناة تلفزيونية تركية",
     "tr": "Türkiye merkezli ulusal haber kanalı",
     "nl": "CNN Türk is een Turkse nieuwszender die gelanceerd is op 11 oktober 1999 als de gelokaliseerde variant van het Amerikaanse CNN.",
@@ -77,11 +77,11 @@
    "description": {
     "en": "Turkish public broadcasting news station",
     "es": "TRT Haber es un canal de televisión público turco.",
-    "zh-Hans": "土耳其廣播電視公司新聞頻道 是土耳其廣播電視公司一條於2010年開播的電視頻道，主要播放各類新聞和時事節目。這條頻道跟公司其他電視頻道一樣均為每日24小時不停播放，並在2013年11月18日正式開播高清電視訊號。",
+    "zh-Hans": "土耳其广播电视公司新闻频道是土耳其广播电视公司一条于2010年开播的电视频道，主要播放各类新闻和时事节目。这条频道跟公司其他电视频道一样均为每日24小时不停播放，并在2013年11月18日正式开播高清电视讯号。",
     "fr": "chaîne de télévision turque",
     "it": "rete televisiva turca",
     "ru": "TRT Haber — турецкий новостной канал, основанный TRT 18 марта 2010 года, когда он начал вещание на предыдущей частоте TRT 2.",
-    "zh-Hant": "土耳其廣播電視公司新聞頻道 是土耳其廣播電視公司一條於2010年開播的電視頻道，主要播放各類新聞和時事節目。這條頻道跟公司其他電視頻道一樣均為每日24小時不停播放，並在2013年11月18日正式開播高清電視訊號。",
+    "zh-Hant": "土耳其廣播電視公司新聞頻道是土耳其廣播電視公司一條於2010年開播的電視頻道，主要播放各類新聞和時事節目。這條頻道跟公司其他電視頻道一樣均為每日24小時不停播放，並在2013年11月18日正式開播高清電視訊號。",
     "ar": "تي أر تي هابير هي قناة إخبارية تابعة لهيئة الإذاعة والتلفزيون التركية، بدأت بثها على مدار 24 ساعة في 10 مارس 2010م.",
     "tr": "Türk ulusal devlet haber kanalı",
     "pl": "turecki kanał telewizyjny",
@@ -237,9 +237,9 @@
    "description": {
     "en": "Turkish public radio and television broadcaster",
     "es": "canal de televisión turca en inglés",
-    "zh-Hans": "土耳其廣播電視公司國際頻道 是土耳其广播电视公司一条24小时播放的英语国际新闻频道，于2015年5月18日试播以及在6月30日正式开播，並通过卫星电视、有线电视和网络电视向全球播出。这条频道的总部位于土耳其伊斯坦布尔，並在美国华盛顿、英国伦敦以及新加坡设有演播室。",
+    "zh-Hans": "土耳其广播电视公司国际频道是土耳其广播电视公司一条24小时播放的英语国际新闻频道，于2015年5月18日试播以及在6月30日正式开播，并通过卫星电视、有线电视和网络电视向全球播出。这条频道的总部位于土耳其伊斯坦布尔，并在美国华盛顿、英国伦敦以及新加坡设有演播室。",
     "fr": "chaine de télévision turque",
-    "zh-Hant": "土耳其廣播電視公司國際頻道 是土耳其广播电视公司一条24小时播放的英语国际新闻频道，于2015年5月18日试播以及在6月30日正式开播，並通过卫星电视、有线电视和网络电视向全球播出。这条频道的总部位于土耳其伊斯坦布尔，並在美国华盛顿、英国伦敦以及新加坡设有演播室。",
+    "zh-Hant": "土耳其廣播電視公司國際頻道是土耳其廣播電視公司一條24小時播放的英語國際新聞頻道，於2015年5月18日試播以及在6月30日正式開播，並通過衛星電視、有線電視和網絡電視向全球播出。這條頻道的總部位於土耳其伊斯坦布爾，並在美國華盛頓、英國倫敦以及新加坡設有演播室。",
     "ar": "قناة تلفزيونية تركية",
     "tr": "Türk ulusal devlet televizyon kanalı",
     "nl": "TRT World is een Turkse publieke omroep die 24 uur per dag uitzendt, in het Turks, Engels, Arabisch, Azerbeidzjaans en Koerdisch.",
@@ -272,7 +272,7 @@
     "tr"
    ],
    "youtubeChannelId": "UCKQhfw-lzz0uKnE1fY1PsAA",
-   "youtubeVideoId": "OOKmEf8uiHQ",
+   "youtubeVideoId": "LQwQwLysG2c",
    "embeddable": true,
    "live": true,
    "wikidata": "Q6089384",
@@ -458,9 +458,9 @@
    "wikidata": "Q1571990",
    "description": {
     "en": "Turkish international Arabic-language television channel",
-    "zh-Hans": "土耳其廣播電視公司阿拉伯頻道 是土耳其廣播電視公司一條於2010年4月4日開播的阿拉伯語電視頻道，主要向中東地區民眾播放與土耳其相關的婦女、兒童、綜藝、戲劇和新聞等各類節目，而其頻道總監則是記者圖蘭·克什拉克徹。",
+    "zh-Hans": "土耳其广播电视公司阿拉伯频道是土耳其广播电视公司一条于2010年4月4日开播的阿拉伯语电视频道，主要向中东地区民众播放与土耳其相关的妇女、儿童、综艺、戏剧和新闻等各类节目，而其频道总监则是记者图兰·克什拉克彻。",
     "fr": "TRT Arabi est une chaîne de télévision arabophone de TRT, diffusant 24 heures sur 24 auprès des communautés arabes en Türkiye et au Moyen Orient, sur des sujets tels que des événements et des actualités ainsi que des feuilletons en provenance et concernant la Türkiye.",
-    "zh-Hant": "土耳其廣播電視公司阿拉伯頻道 是土耳其廣播電視公司一條於2010年4月4日開播的阿拉伯語電視頻道，主要向中東地區民眾播放與土耳其相關的婦女、兒童、綜藝、戲劇和新聞等各類節目，而其頻道總監則是記者圖蘭·克什拉克徹。",
+    "zh-Hant": "土耳其廣播電視公司阿拉伯頻道是土耳其廣播電視公司一條於2010年4月4日開播的阿拉伯語電視頻道，主要向中東地區民眾播放與土耳其相關的婦女、兒童、綜藝、戲劇和新聞等各類節目，而其頻道總監則是記者圖蘭·克什拉克徹。",
     "ar": "قناة تركية موجهة للعرب",
     "tr": "Araplara yönelik Türk kanalı",
     "nl": "televisiezender",
@@ -622,7 +622,7 @@
     "pt-BR": "Agência Anadolu é uma agência de notícias estatal com sede em Ancara, Turquia.",
     "it": "Anadolu Ajansı è un'agenzia di stampa di proprietà del governo della Turchia.",
     "ru": "турецкое информационное агентство",
-    "zh-Hant": "土耳其通讯社",
+    "zh-Hant": "土耳其通訊社",
     "ar": "وكالة أنباء في تركيا",
     "tr": "Türk kamu haber ajansı",
     "id": "BAGIAN PENTING DI KOTA TURKI",
@@ -723,9 +723,9 @@
    "wikidata": "Q683816",
    "description": {
     "en": "Turkish news agency",
-    "zh-Hans": "德米罗伦通讯社，原名為多安通讯社，是一家成立于1999年的土耳其通讯社。原隶属于多安传媒集团，於2018年出售予德米罗伦传媒集团。它提供英语、德语和汉语以及土耳其语的新闻。截止2011年，多安通讯社在土耳其有41个办事处，在国外有26个办事处。德米罗伦通讯社以它对土耳其总统雷杰普·塔伊普·埃尔多安的批评性报道闻名。",
+    "zh-Hans": "德米罗伦通讯社，原名为多安通讯社，是一家成立于1999年的土耳其通讯社。原隶属于多安传媒集团，于2018年出售予德米罗伦传媒集团。它提供英语、德语和汉语以及土耳其语的新闻。截止2011年，多安通讯社在土耳其有41个办事处，在国外有26个办事处。德米罗伦通讯社以它对土耳其总统雷杰普·塔伊普·埃尔多安的批评性报道闻名。",
     "fr": "agence de presse turque",
-    "zh-Hant": "德米罗伦通讯社，原名為多安通讯社，是一家成立于1999年的土耳其通讯社。原隶属于多安传媒集团，於2018年出售予德米罗伦传媒集团。它提供英语、德语和汉语以及土耳其语的新闻。截止2011年，多安通讯社在土耳其有41个办事处，在国外有26个办事处。德米罗伦通讯社以它对土耳其总统雷杰普·塔伊普·埃尔多安的批评性报道闻名。",
+    "zh-Hant": "德米羅倫通訊社，原名為多安通訊社，是一家成立於1999年的土耳其通訊社。原隸屬於多安傳媒集團，於2018年出售予德米羅倫傳媒集團。它提供英語、德語和漢語以及土耳其語的新聞。截止2011年，多安通訊社在土耳其有41個辦事處，在國外有26個辦事處。德米羅倫通訊社以它對土耳其總統雷傑普·塔伊普·埃爾多安的批評性報道聞名。",
     "ar": "وكالة انباء تركية",
     "tr": "Türk haber ajansı",
     "de": "türkische Presseagentur"
@@ -751,7 +751,7 @@
     "ar"
    ],
    "youtubeChannelId": "UCxx-W7y5qIoFKHp7W-Efhcw",
-   "youtubeVideoId": "3AmSk3RAvGs",
+   "youtubeVideoId": "YmSd9nV2kgk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q20402644",
@@ -969,9 +969,9 @@
    "wikidata": "Q262070",
    "description": {
     "en": "television station",
-    "zh-Hans": "土耳其廣播電視公司聲音頻道 是土耳其廣播電視公司一條於2009年開播的國際電視頻道，其名稱「Avaz」是由時任土耳其總統阿卜杜拉·居爾親自命名，而這個詞語在很多突厥語系語言當中都是「聲音」的意思。這條頻道以阿塞拜疆語、波斯尼亞語、哈薩克語、吉爾吉斯語、烏茲別克語、韃靼語以及土庫曼語向全球特別是中亞地區播放，而其節目種類則包括紀錄片、清談節目、文化節目、音樂節目、地區特色電影和肥皂劇，此外觀眾也可以透過各個節目附有的土耳其語字幕學習土耳其語。",
+    "zh-Hans": "土耳其广播电视公司声音频道是土耳其广播电视公司一条于2009年开播的国际电视频道，其名称“Avaz”是由时任土耳其总统阿卜杜拉·居尔亲自命名，而这个词语在很多突厥语系语言当中都是“声音”的意思。这条频道以阿塞拜疆语、波斯尼亚语、哈萨克语、吉尔吉斯语、乌兹别克语、鞑靼语以及土库曼语向全球特别是中亚地区播放，而其节目种类则包括纪录片、清谈节目、文化节目、音乐节目、地区特色电影和肥皂剧，此外观众也可以透过各个节目附有的土耳其语字幕学习土耳其语。",
     "fr": "chaîne de télévision turque",
-    "zh-Hant": "土耳其廣播電視公司聲音頻道 是土耳其廣播電視公司一條於2009年開播的國際電視頻道，其名稱「Avaz」是由時任土耳其總統阿卜杜拉·居爾親自命名，而這個詞語在很多突厥語系語言當中都是「聲音」的意思。這條頻道以阿塞拜疆語、波斯尼亞語、哈薩克語、吉爾吉斯語、烏茲別克語、韃靼語以及土庫曼語向全球特別是中亞地區播放，而其節目種類則包括紀錄片、清談節目、文化節目、音樂節目、地區特色電影和肥皂劇，此外觀眾也可以透過各個節目附有的土耳其語字幕學習土耳其語。",
+    "zh-Hant": "土耳其廣播電視公司聲音頻道是土耳其廣播電視公司一條於2009年開播的國際電視頻道，其名稱「Avaz」是由時任土耳其總統阿卜杜拉·居爾親自命名，而這個詞語在很多突厥語系語言當中都是「聲音」的意思。這條頻道以阿塞拜疆語、波斯尼亞語、哈薩克語、吉爾吉斯語、烏茲別克語、韃靼語以及土庫曼語向全球特別是中亞地區播放，而其節目種類則包括紀錄片、清談節目、文化節目、音樂節目、地區特色電影和肥皂劇，此外觀眾也可以透過各個節目附有的土耳其語字幕學習土耳其語。",
     "tr": "TRT avaz",
     "de": "türkischer Fernsehsender"
    },
@@ -1093,7 +1093,7 @@
    "youtubeChannelId": "UClCgbxpUpdi6I1p-bATd1OA",
    "youtubeVideoId": "nF3Rh0eiAyA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6096587",
    "description": {
     "tr": "Meltem TV, Türkiye'de 25 Aralık 1994'te kurulan televizyon kanalıdır.",
@@ -1120,8 +1120,8 @@
    "wikidata": "Q16875533",
    "description": {
     "en": "Turkish public broadcasting station",
-    "zh-Hans": "土耳其大國民議會電視台 是土耳其廣播電視公司一條於1994年開播的電視頻道，主要用作轉播土耳其大國民議會內部開會情況，並與土耳其廣播電視公司第三台共用一條頻道播放。儘管這條頻道不允許審查任何議員言論，不過在野黨派議員的發言時常會以“技術故障”为由不能夠透過頻道播出。",
-    "zh-Hant": "土耳其大國民議會電視台 是土耳其廣播電視公司一條於1994年開播的電視頻道，主要用作轉播土耳其大國民議會內部開會情況，並與土耳其廣播電視公司第三台共用一條頻道播放。儘管這條頻道不允許審查任何議員言論，不過在野黨派議員的發言時常會以“技術故障”为由不能夠透過頻道播出。",
+    "zh-Hans": "土耳其大国民议会电视台是土耳其广播电视公司一条于1994年开播的电视频道，主要用作转播土耳其大国民议会内部开会情况，并与土耳其广播电视公司第三台共用一条频道播放。尽管这条频道不允许审查任何议员言论，不过在野党派议员的发言时常会以“技术故障”为由不能够透过频道播出。",
+    "zh-Hant": "土耳其大國民議會電視台是土耳其廣播電視公司一條於1994年開播的電視頻道，主要用作轉播土耳其大國民議會內部開會情況，並與土耳其廣播電視公司第三台共用一條頻道播放。儘管這條頻道不允許審查任何議員言論，不過在野黨派議員的發言時常會以「技術故障」為由不能夠透過頻道播出。",
     "tr": "Türk ulusal devlet televizyon kanalı"
    },
    "wikipedia": {
@@ -1148,11 +1148,11 @@
    "wikidata": "Q1897352",
    "description": {
     "en": "Turkey-based cable television channel",
-    "zh-Hans": "土耳其廣播電視公司第三台 是土耳其廣播電視公司一條於1989年開播的電視頻道，主要播放體育、教育、文化、音樂和新聞節目。這條頻道會與土耳其大國民議會電視台共用一條頻道，並曾經在2008年8月8日至24日期間以高清格式轉播2008年夏季奧林匹克運動會。",
+    "zh-Hans": "土耳其广播电视公司第三台是土耳其广播电视公司一条于1989年开播的电视频道，主要播放体育、教育、文化、音乐和新闻节目。这条频道会与土耳其大国民议会电视台共用一条频道，并曾经在2008年8月8日至24日期间以高清格式转播2008年夏季奥林匹克运动会。",
     "fr": "TRT 3 est une chaîne de télévision publique turque appartenant au groupe Radio-télévision de Turquie (TRT).",
     "ko": "터키 텔레비전 방송국",
     "it": "rete televisiva turca",
-    "zh-Hant": "土耳其廣播電視公司第三台 是土耳其廣播電視公司一條於1989年開播的電視頻道，主要播放體育、教育、文化、音樂和新聞節目。這條頻道會與土耳其大國民議會電視台共用一條頻道，並曾經在2008年8月8日至24日期間以高清格式轉播2008年夏季奧林匹克運動會。",
+    "zh-Hant": "土耳其廣播電視公司第三台是土耳其廣播電視公司一條於1989年開播的電視頻道，主要播放體育、教育、文化、音樂和新聞節目。這條頻道會與土耳其大國民議會電視台共用一條頻道，並曾經在2008年8月8日至24日期間以高清格式轉播2008年夏季奧林匹克運動會。",
     "ar": "تي أر تي 3 هي قناة تلفزيونية تركية تبث الأحداث الرياضية في الغالب.",
     "tr": "Türk televizyon kanalı",
     "pl": "turecki kanał telewizyjny",
@@ -1330,7 +1330,7 @@
     "tr"
    ],
    "youtubeChannelId": "UC_j0_bVI1bL2UFvGiKRyEsw",
-   "youtubeVideoId": "n8fRsGuDRg0",
+   "youtubeVideoId": "g6MY-7Jqt48",
    "embeddable": true,
    "live": true,
    "wikidata": "Q86594874",

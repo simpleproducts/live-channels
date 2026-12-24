@@ -1,13 +1,14 @@
 {
  "schema": 2,
  "code": "PL",
- "version": 2026122322,
+ "version": 2026122419,
  "defaultTiles": [
   "pl.tvpinfo",
   "pl.republika",
   "pl.wpolsce24",
   "pl.tvpworld",
-  "pl.radiozet"
+  "pl.radiozet",
+  "pl.kanalzero"
  ],
  "channels": [
   {
@@ -25,11 +26,11 @@
    "description": {
     "en": "Polish television channel",
     "es": "TVP Info es un canal de televisión público de Polonia, perteneciente a TVP.",
-    "zh-Hans": "波蘭電視台資訊頻道 是波蘭電視台一條於2007年開播的電視頻道，主要播放各類新聞和時事節目。這條頻道的播放時間為每日早上六時至淩晨十二時，並自2015年起逐漸加強其親政府立場。",
+    "zh-Hans": "波兰电视台资讯频道是波兰电视台一条于2007年开播的电视频道，主要播放各类新闻和时事节目。这条频道的播放时间为每日早上六时至凌晨十二时，并自2015年起逐渐加强其亲政府立场。",
     "fr": "TVP Info est une chaîne de télévision d'information en continu polonaise appartenant au groupe public Telewizja Polska.",
     "it": "rete televisiva polacca",
     "ru": "TVP Info — польский информационный телеканал, заменивший TVP3, который несколькими годами позже был восстановлен в качестве нового отдельного канала.",
-    "zh-Hant": "波蘭電視台資訊頻道 是波蘭電視台一條於2007年開播的電視頻道，主要播放各類新聞和時事節目。這條頻道的播放時間為每日早上六時至淩晨十二時，並自2015年起逐漸加強其親政府立場。",
+    "zh-Hant": "波蘭電視台資訊頻道是波蘭電視台一條於2007年開播的電視頻道，主要播放各類新聞和時事節目。這條頻道的播放時間為每日早上六時至淩晨十二時，並自2015年起逐漸加強其親政府立場。",
     "pl": "polski publiczny kanał informacyjny",
     "id": "TVP Info adalah saluran televisi berita 24 jam Polandia.",
     "de": "polnischer Fernsehsender"
@@ -82,7 +83,7 @@
    "wikidata": "Q11836859",
    "description": {
     "en": "Polish television station",
-    "ja": "Telewizja Republika – は、2013年に開局したポーランドのニュース専門保守系テレビ放送局である。.",
+    "ja": "Telewizja Republika –は、2013年に開局したポーランドのニュース専門保守系テレビ放送局である。.",
     "fr": "chaine privée de télévision polonaise",
     "pl": "polska stacja telewizyjna",
     "de": "polnischer Fernsehsender"
@@ -170,7 +171,7 @@
     "ko": "유로뉴스(영어: Euronews)는 여러 언어(영어, 독일어, 스페인어, 러시아어, 아랍어, 프랑스어, 이탈리아어, 페르시아어, 폴란드어, 포르투갈어, 튀르키예어, 우크라이나어)로 시청 가능한 방송되는 국제적 TV 채널이다.",
     "it": "rete televisiva paneuropea",
     "ru": "европейский телеканал",
-    "zh-Hant": "欧洲电视台",
+    "zh-Hant": "歐洲電視台",
     "ar": "قناة تلفزيونية اخبارية اوروبية",
     "tr": "Avrupa ağırlıklı yayın yapmakta olan çok dilli haber kanalı",
     "nl": "Europese televisiezender",
@@ -278,7 +279,7 @@
    "description": {
     "en": "lower house of Polish parliament",
     "es": "cámara baja del Parlamento de Polonia",
-    "zh-Hans": "波蘭國會的下議院",
+    "zh-Hans": "波兰国会的下议院",
     "ja": "ポーランドの下院議会",
     "fr": "chambre basse du pouvoir législatif de Pologne",
     "pt-BR": "câmara baixa do parlamento polonês",
@@ -334,11 +335,11 @@
    "description": {
     "en": "television station",
     "es": "TVP Sport es un canal de televisión público de Polonia, perteneciente a TVP.",
-    "zh-Hans": "波蘭電視台體育頻道 是波蘭電視台一條於2006年開播的電視頻道，主要播放全球各類體育賽事。這條頻道在2010年改用 16:9 比例播出，並於2014年正式開播高清電視訊號。",
+    "zh-Hans": "波兰电视台体育频道是波兰电视台一条于2006年开播的电视频道，主要播放全球各类体育赛事。这条频道在2010年改用 16:9 比例播出，并于2014年正式开播高清电视讯号。",
     "fr": "station de télévision",
     "it": "rete televisiva polacca",
     "ru": "польский телеканал",
-    "zh-Hant": "波蘭電視台體育頻道 是波蘭電視台一條於2006年開播的電視頻道，主要播放全球各類體育賽事。這條頻道在2010年改用 16:9 比例播出，並於2014年正式開播高清電視訊號。",
+    "zh-Hant": "波蘭電視台體育頻道是波蘭電視台一條於2006年開播的電視頻道，主要播放全球各類體育賽事。這條頻道在2010年改用 16:9 比例播出，並於2014年正式開播高清電視訊號。",
     "pl": "polska publiczna stacja telewizyjna (2006–)",
     "de": "Polnischer Fernsehkanal"
    },
@@ -365,9 +366,9 @@
     "pl"
    ],
    "youtubeChannelId": "UClhEl4bMD8_escGCCTmRAYg",
-   "youtubeVideoId": "NTli_HB8W4c",
+   "youtubeVideoId": "z65oHEzp8_o",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q124607345",
    "description": {
     "en": "Polish online general-interest channel",

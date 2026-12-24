@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026122418,
+ "version": 2026122419,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
   "mx.adnnoticias",
   "mx.heraldo",
+  "mx.reporteindigo",
   "mx.multimedios",
   "mx.canalonce",
   "mx.imagenradio",
-  "mx.distritocomedia",
-  "mx.imagentv"
+  "mx.distritocomedia"
  ],
  "channels": [
   {
@@ -139,7 +139,7 @@
     "es"
    ],
    "youtubeChannelId": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
-   "youtubeVideoId": "IMlX0JCdQBQ",
+   "youtubeVideoId": "F4VHMuaPoho",
    "embeddable": true,
    "live": true,
    "wikidata": "Q65047709",
@@ -148,7 +148,7 @@
     "es": "El Heraldo de México es un periódico mexicano publicado en Ciudad de México.",
     "zh-Hans": "墨西哥报纸",
     "fr": "quotidien mexicain",
-    "zh-Hant": "墨西哥报纸",
+    "zh-Hant": "墨西哥報紙",
     "nl": "krant uit Mexico"
    },
    "wikipedia": {
@@ -233,9 +233,9 @@
     "es"
    ],
    "youtubeChannelId": "UCCCjc1piE1mIrhcE3ejENeA",
-   "youtubeVideoId": "Qe1U8KNphv8",
+   "youtubeVideoId": "df6HDlTSsQA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q86493820",
    "description": {
     "en": "Mexican news website",
@@ -284,7 +284,7 @@
    "description": {
     "en": "Mexican daily newspaper",
     "es": "periódico mexicano especializado en economía y finanzas",
-    "ja": "『エル・フィナンシエロ』 は、ビジネスや金融市場について扱っている、メキシコの日刊全国紙。Grupo Multimedia Lauman, S.A.P.I.",
+    "ja": "『エル・フィナンシエロ』は、ビジネスや金融市場について扱っている、メキシコの日刊全国紙。Grupo Multimedia Lauman, S.A.P.I.",
     "fr": "périodique mexicain",
     "nl": "Mexicaanse krant"
    },
@@ -311,10 +311,10 @@
    "wikidata": "Q11693969",
    "description": {
     "en": "Mexican television network",
-    "es": "canal de televisión mexicano,  operado por Grupo Multimedios",
-    "zh-Hans": "運河6 是一个可以在墨西哥东北部和美国西南部收看的西班牙语电视台。該電視台的總部位於蒙特雷。該電視台的节目内容包括本地新闻、体育、儿童节目和综艺节目。",
+    "es": "canal de televisión mexicano, operado por Grupo Multimedios",
+    "zh-Hans": "运河6 是一个可以在墨西哥东北部和美国西南部收看的西班牙语电视台。该电视台的总部位于蒙特雷。该电视台的节目内容包括本地新闻、体育、儿童节目和综艺节目。",
     "pt-BR": "Rede de televisão mexicana, propriedade do Grupo Multimedios",
-    "zh-Hant": "運河6 是一个可以在墨西哥东北部和美国西南部收看的西班牙语电视台。該電視台的總部位於蒙特雷。該電視台的节目内容包括本地新闻、体育、儿童节目和综艺节目。"
+    "zh-Hant": "運河6 是一個可以在墨西哥東北部和美國西南部收看的西班牙語電視台。該電視台的總部位於蒙特雷。該電視台的節目內容包括本地新聞、體育、兒童節目和綜藝節目。"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Canal_6_(Mexico)",
@@ -378,7 +378,7 @@
     "es"
    ],
    "youtubeChannelId": "UCl5JKSQsl-_WSU1rz7_BCJA",
-   "youtubeVideoId": "s2nPWg0CCNI",
+   "youtubeVideoId": "9h9Xa33FTEE",
    "embeddable": true,
    "live": true,
    "dailymotionId": "x96n7we",
@@ -439,14 +439,14 @@
    "description": {
     "en": "Mexican television channel",
     "es": "canal de televisión privada de México, propiedad de Grupo Televisa.",
-    "zh-Hans": "明星频道 是墨西哥的一个地面电视频道，隶属特莱维萨集团，于1951年3月27日开播。该频道通过特莱维萨的电视联播网，向墨西哥全国的129个转播台、2个附属台及1个数字子频道转播台播出。",
+    "zh-Hans": "明星频道是墨西哥的一个地面电视频道，隶属特莱维萨集团，于1951年3月27日开播。该频道通过特莱维萨的电视联播网，向墨西哥全国的129个转播台、2个附属台及1个数字子频道转播台播出。",
     "ja": "ラス・エストレージャス(スペイン語:Las Estrellas, スター)は、メキシコのテレビチャンネルである。正式名称はカナル・デ・ラス・エストレージャス(スペイン語:Canal de Las Estrellas)。",
     "fr": "réseau de télévision mexicain",
     "pt-BR": "rede de televisão aberta mexicana pertencente a Televisa",
     "ko": "라스 에스트레야스(Las Estrellas)는 멕시코의 방송 텔레비사에 속해 있는 텔레비전 네트워크의 하나이다.",
     "it": "rete televisiva messicana",
     "ru": "«Las Estrellas» — мексиканский телеканал, входящий в состав телекомпании Televisa.",
-    "zh-Hant": "明星频道 是墨西哥的一个地面电视频道，隶属特莱维萨集团，于1951年3月27日开播。该频道通过特莱维萨的电视联播网，向墨西哥全国的129个转播台、2个附属台及1个数字子频道转播台播出。",
+    "zh-Hant": "明星頻道是墨西哥的一個地面電視頻道，隸屬特萊維薩集團，於1951年3月27日開播。該頻道通過特萊維薩的電視聯播網，向墨西哥全國的129個轉播台、2個附屬台及1個數字子頻道轉播台播出。",
     "ar": "قناة النجوم قناة تلفزيونية مكسيكية، إحدى قنوات تيلفيزا، تبثّ في جميع أنحاء المكسيك، الولايات المتحدة، أمريكا اللاتينية وأوربا.",
     "tr": "Las Estrellas, Televisa'nın sahibi olduğu bir Meksikalı TV kanalıdır.",
     "pl": "Las Estrellas – meksykańska stacja telewizyjna, założona 21 marca 1951.",
@@ -620,7 +620,7 @@
     "es"
    ],
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
-   "youtubeVideoId": "343VEUJKq6E",
+   "youtubeVideoId": "mJrA1MBSbas",
    "embeddable": true,
    "live": true,
    "wikidata": "Q20847624",
@@ -645,7 +645,7 @@
     "es"
    ],
    "youtubeChannelId": "UCvBOzeIHYAxyucUBGxGlYWw",
-   "youtubeVideoId": "9ux-SmPbI2s",
+   "youtubeVideoId": "edrnPMPhCpw",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -743,7 +743,7 @@
    "youtubeChannelId": "UCrnbT_nd9Dvg87PXefx7pQA",
    "youtubeVideoId": "dUQA0eXxkOE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q24729640",
    "description": {
     "en": "Mexican public TV network",

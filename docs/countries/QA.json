@@ -1,14 +1,13 @@
 {
  "schema": 2,
  "code": "QA",
- "version": 2026122417,
+ "version": 2026122419,
  "defaultTiles": [
   "qa.aja",
   "qa.alaraby",
   "qa.aje",
   "qa.qatartv",
-  "qa.alkass",
-  "qa.alrayyan"
+  "qa.alkass"
  ],
  "channels": [
   {
@@ -30,7 +29,7 @@
     "fr": "chaîne d'information internationale en continu en anglais",
     "ko": "알자지라 잉글리시(Al Jazeera English)는 카타르의 방송 채널로, 24시간 방송되는 영어 뉴스 채널이다.",
     "ru": "Международный новостной канал",
-    "zh-Hant": "电视新闻频道",
+    "zh-Hant": "電視新聞頻道",
     "ar": "قناة إخبارية",
     "tr": "Al Jazeera English, Katar merkezli Al Jazeera kanalına ait uluslararası bir haber kanalıdır.",
     "pl": "anglojęzyczna telewizja informacyjna (siedziba: Katar)",
@@ -79,10 +78,10 @@
     "ko": "아랍어 영어 위성 채널",
     "it": "rete televisiva qatariota",
     "ru": "катарский телеканал",
-    "zh-Hant": "卡塔尔的一家电视台",
+    "zh-Hant": "卡塔爾的一家電視台",
     "ar": "قناة إخبارية قطرية مدعومة من الحكومة القطرية",
     "tr": "Katar hükûmeti merkezli yayın kuruluşu",
-    "nl": "een televisienetwerk, gevestigd in Qatar",
+    "nl": "een televisienetwerk, gevestigd in Qatar",
     "pl": "Al-Dżazira – arabska stacja telewizyjna z siedzibą w Dosze, stolicy Kataru.",
     "sv": "tv-kanal",
     "id": "Stasiun televisi",
@@ -191,7 +190,7 @@
     "es": "Qatar Televisión, abreviado como Qatar TV o QTV, es un servicio público de televisión nacional propiedad del Gobierno de Catar, y está gestionado por el organismo Catar Media Corporation.",
     "fr": "Qatar Television est une chaîne de télévision publique qatarie.",
     "ar": "التلفزيون الحكومي الرسمي لدولة قطر",
-    "id": "Qatar Television, ; disingkat Qatar TV atau QTV), adalah sebuah saluran televisi nasional layanan publik milik Pemerintah Qatar di Qatar yang dimiliki dan dijalankan oleh Qatar General Broadcasting and Television Corporation."
+    "id": "Qatar Television,; disingkat Qatar TV atau QTV), adalah sebuah saluran televisi nasional layanan publik milik Pemerintah Qatar di Qatar yang dimiliki dan dijalankan oleh Qatar General Broadcasting and Television Corporation."
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Qatar_Television",
@@ -214,7 +213,7 @@
    "youtubeChannelId": "UCK8LcweIXy4BGzTqjoj01DA",
    "youtubeVideoId": "iO8_bToZpfI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

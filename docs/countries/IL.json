@@ -1,11 +1,13 @@
 {
  "schema": 2,
  "code": "IL",
- "version": 2026122418,
+ "version": 2026122419,
  "defaultTiles": [
-  "il.i24he",
   "il.c14",
-  "il.9"
+  "il.i24he",
+  "il.9",
+  "il.kan11",
+  "il.hidabroot"
  ],
  "channels": [
   {
@@ -23,7 +25,7 @@
    "description": {
     "en": "International television news channel",
     "es": "canal de televisión israelí",
-    "zh-Hans": "i24news是一個報導國際與時事新聞的電視頻道，其總部設於以色列特拉維夫之雅法港，以英語，法語，阿拉伯語播出，所有人為Patrick Drahi，而執行長為Frank Melloul。",
+    "zh-Hans": "i24news是一个报导国际与时事新闻的电视频道，其总部设于以色列特拉维夫之雅法港，以英语，法语，阿拉伯语播出，所有人为Patrick Drahi，而执行长为Frank Melloul。",
     "fr": "chaîne de télévision israélienne d'information en continu",
     "pt-BR": "i24NEWS é um canal de televisão internacional de notícias e atualidades 24 horas com sede em Israel, localizado no Porto de Jaffa, Tel Aviv, Israel.",
     "it": "rete televisiva israeliana",
@@ -65,7 +67,7 @@
    "description": {
     "en": "International television news channel",
     "es": "canal de televisión israelí",
-    "zh-Hans": "i24news是一個報導國際與時事新聞的電視頻道，其總部設於以色列特拉維夫之雅法港，以英語，法語，阿拉伯語播出，所有人為Patrick Drahi，而執行長為Frank Melloul。",
+    "zh-Hans": "i24news是一个报导国际与时事新闻的电视频道，其总部设于以色列特拉维夫之雅法港，以英语，法语，阿拉伯语播出，所有人为Patrick Drahi，而执行长为Frank Melloul。",
     "fr": "chaîne de télévision israélienne d'information en continu",
     "pt-BR": "i24NEWS é um canal de televisão internacional de notícias e atualidades 24 horas com sede em Israel, localizado no Porto de Jaffa, Tel Aviv, Israel.",
     "it": "rete televisiva israeliana",
@@ -188,14 +190,14 @@
    "description": {
     "en": "Israeli daily newspaper",
     "es": "diario gratuito israelí",
-    "zh-Hans": "《今日以色列報》 是以色列全國性的希伯來語免費日報。",
-    "ja": "イスラエル・ハヨム は、イスラエル全国紙のヘブライ語日刊フリーペーパーである。2007年7月30日に発刊され、タブロイド判で出版され流通している。その名前イスラエル・ハヨム は、よく知られるUSAトゥデイ と同様のバリエーションであるが、その2紙間に関連性はない。イスラエル・ハヨムはイスラエルで2番目の発行部数で、2009年後半に23.2パーセントから26.6パーセントにマーケットシェアを拡大した。",
+    "zh-Hans": "《今日以色列报》是以色列全国性的希伯来语免费日报。",
+    "ja": "イスラエル・ハヨムは、イスラエル全国紙のヘブライ語日刊フリーペーパーである。2007年7月30日に発刊され、タブロイド判で出版され流通している。その名前イスラエル・ハヨムは、よく知られるUSAトゥデイと同様のバリエーションであるが、その2紙間に関連性はない。イスラエル・ハヨムはイスラエルで2番目の発行部数で、2009年後半に23.2パーセントから26.6パーセントにマーケットシェアを拡大した。",
     "fr": "quotidien israélien conservateur",
     "pt-BR": "Israel Hayom é um jornal diário gratuito hebraico nacional israelense, publicado pela primeira vez em 2007.",
     "ko": "이스라엘 하욤(히브리어: ישראל היום, 영어: Israel HaYom→이스라엘 오늘)은 이스라엘의 전국 신문 히브리어 일간 무료 신문이다.",
     "it": "quotidiano israeliano",
     "ru": "«Исраэ́ль хайо́м» — бесплатная ежедневная израильская газета на иврите, выходящая с 30 июля 2007 года.",
-    "zh-Hant": "《今日以色列報》 是以色列全國性的希伯來語免費日報。",
+    "zh-Hant": "《今日以色列報》是以色列全國性的希伯來語免費日報。",
     "ar": "صحيفة إسرائيلية",
     "tr": "Israil Hayom İsrail'in İbranice yayınlanan milli gazetelerden biridir.",
     "sv": "israelisk dagstidning",
@@ -231,9 +233,9 @@
     "he"
    ],
    "youtubeChannelId": "UCKqFqiCe1dCUxRe0_YNZ6gg",
-   "youtubeVideoId": "BwFWOYCZ24I",
+   "youtubeVideoId": "q1__N8peeh0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q29946049",
    "description": {
     "en": "Israeli Public Broadcasting television channel",
@@ -318,9 +320,9 @@
     "he"
    ],
    "youtubeChannelId": "UCzqiIOm_TUH0lG3pwlbMkyA",
-   "youtubeVideoId": "f967yjD-_9E",
+   "youtubeVideoId": "an5ajvsiw8U",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6691090",
    "description": {
     "en": "Jewish organization"

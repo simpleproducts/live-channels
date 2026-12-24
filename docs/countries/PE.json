@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026122418,
+ "version": 2026122419,
  "defaultTiles": [
   "pe.latina",
   "pe.larepublica",
@@ -9,7 +9,8 @@
   "pe.willax",
   "pe.tvperunoticias",
   "pe.congreso",
-  "pe.panamericana"
+  "pe.panamericana",
+  "pe.exitosa"
  ],
  "channels": [
   {
@@ -73,7 +74,7 @@
     "es"
    ],
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
-   "youtubeVideoId": "M28DhBJ6ysg",
+   "youtubeVideoId": "xlzFWsZWLlY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3090686",
@@ -149,7 +150,7 @@
     "es"
    ],
    "youtubeChannelId": "UCkZCoc42IipR1ucqJmIehsA",
-   "youtubeVideoId": "aPWsP8cVui4",
+   "youtubeVideoId": "1gt9v_1Of8w",
    "embeddable": true,
    "live": true,
    "wikidata": "Q17630941",
@@ -223,13 +224,13 @@
    "description": {
     "en": "newspaper from Peru",
     "es": "periódico peruano",
-    "zh-Hans": "《商报》 是一份在秘鲁出版的西班牙语日報，報社总部位于首都利马，它是美洲报业联盟的成員之一。其历史可以追溯到1839年5月4日。现由商報報業集團持有，並以右翼、保守主義的政治立场著称。",
+    "zh-Hans": "《商报》是一份在秘鲁出版的西班牙语日报，报社总部位于首都利马，它是美洲报业联盟的成员之一。其历史可以追溯到1839年5月4日。现由商报报业集团持有，并以右翼、保守主义的政治立场著称。",
     "fr": "journal quotidien péruvien",
     "pt-BR": "El Comercio é um jornal diário peruano com sede em Lima.",
     "it": "quotidiano peruviano",
     "ru": "«Комерсио» — качественная ежедневная газета, издаётся в Лиме, Перу с 1839 года.",
-    "zh-Hant": "《商报》 是一份在秘鲁出版的西班牙语日報，報社总部位于首都利马，它是美洲报业联盟的成員之一。其历史可以追溯到1839年5月4日。现由商報報業集團持有，並以右翼、保守主義的政治立场著称。",
-    "ar": "إل كوميرشيو : هي صحيفة بيروفية تصدر في البيرو، مقرها في ليما، تأسست عام 1839م، وهي أقدم صحيفة في البيرو وواحدة من أقدم الصحف التي تكتب باللغة الإسبانية في العالم.",
+    "zh-Hant": "《商報》是一份在秘魯出版的西班牙語日報，報社總部位於首都利馬，它是美洲報業聯盟的成員之一。其歷史可以追溯到1839年5月4日。現由商報報業集團持有，並以右翼、保守主義的政治立場著稱。",
+    "ar": "إل كوميرشيو: هي صحيفة بيروفية تصدر في البيرو، مقرها في ليما، تأسست عام 1839م، وهي أقدم صحيفة في البيرو وواحدة من أقدم الصحف التي تكتب باللغة الإسبانية في العالم.",
     "nl": "dagblad in Peru",
     "sv": "Peruansk tidning",
     "de": "peruanische Tageszeitung"
@@ -285,14 +286,14 @@
    "description": {
     "en": "Peruvian free-to-air television channel",
     "es": "cadena de televisión abierta peruana",
-    "zh-Hans": "美洲電視網 是秘魯的主要電視台之一，隸屬於複數電視集團。",
-    "ja": "アメリカ・テレビシオン は、ペルーのテレビネットワークである。",
+    "zh-Hans": "美洲电视网是秘鲁的主要电视台之一，隶属于复数电视集团。",
+    "ja": "アメリカ・テレビシオンは、ペルーのテレビネットワークである。",
     "fr": "América Televisión est une chaîne de télévision généraliste péruvienne privée qui diffuse depuis 1958.",
     "pt-BR": "América Televisión é uma rede de televisão aberta do Peru.",
     "ko": "아메리카 텔레비시온(스페인어: América Televisión)는 페루의 텔레비전 채널이다.",
     "it": "rete televisiva peruviana",
     "ru": "«América Televisión» — перуанский телеканал, владелецем телеканала является «Grupo Plural TV».",
-    "zh-Hant": "美洲電視網 是秘魯的主要電視台之一，隸屬於複數電視集團。",
+    "zh-Hant": "美洲電視網是秘魯的主要電視台之一，隸屬於複數電視集團。",
     "ar": "شبكة تلفزيونية",
     "tr": "America Television ya da, daha çok bilinen ismiyle America-TV, Peru televizyon kanalı.",
     "nl": "televisiezender uit Peru",
@@ -440,7 +441,7 @@
     "ko": "페루의 입법부",
     "it": "Il Congresso della Repubblica è stato il parlamento unicamerale del Perù dal 1992 al 2026.",
     "ru": "законодательный орган Перу",
-    "zh-Hant": "秘鲁国家立法机关",
+    "zh-Hant": "秘魯國家立法機關",
     "ar": "مجلس شيوخ بيرو هو الهيئة التشريعية في بيرو، ويتكون من 130 مقعداً، يقع المقر الرئيسي له في Legislative Palace (Peru) ‏.",
     "tr": "Peru’da yasama gücü olan tek meclis organı",
     "nl": "Het Congres van de Republiek Peru is het parlement dat de wetgevende macht van Peru vertegenwoordigt.",
@@ -469,9 +470,9 @@
     "es"
    ],
    "youtubeChannelId": "UCxgO_rak_BKZP8VNVmYqbWg",
-   "youtubeVideoId": "x9y7ZSjLpXs",
+   "youtubeVideoId": "U5zFAjjiV7s",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q24035627",
    "description": {
     "en": "Peruvian radio station",

@@ -1,10 +1,9 @@
 {
  "schema": 2,
  "code": "CA",
- "version": 2026122418,
+ "version": 2026122419,
  "defaultTiles": [
   "ca.theweathernetwork",
-  "ca.aptnnews",
   "ca.lovenature",
   "ca.cp24"
  ],
@@ -25,13 +24,13 @@
    "description": {
     "en": "news division of the Canadian broadcast network CBC",
     "es": "División informativo de la cadena CBC",
-    "zh-Hans": "CBC新闻 是加拿大广播公司的一个部门，负责该公司的英语新闻和新闻节目制作。CBC新聞成立于1941年，是加拿大最大的新闻广播公司。",
-    "ja": "CBCニュース は、カナダの公共放送・カナダ放送協会（CBC）の英語放送部門における報道の取材およびニュース番組制作を担当する部門であり、CBCテレビジョンやCBCラジオ、CBCニュースネットワーク、CBC.caなどのサービスを含んでいる。1941年に公共放送局によって設立されたCBCニュースは、同国最大の報道機関であり、地方・地域・全国規模の放送および放送局を展開している。また、組織上は別法人であるフランス語系のニュース部門であるラジオ＝カナダ・アンフォ と頻繁に協力している。",
+    "zh-Hans": "CBC新闻是加拿大广播公司的一个部门，负责该公司的英语新闻和新闻节目制作。CBC新闻成立于1941年，是加拿大最大的新闻广播公司。",
+    "ja": "CBCニュースは、カナダの公共放送・カナダ放送協会（CBC）の英語放送部門における報道の取材およびニュース番組制作を担当する部門であり、CBCテレビジョンやCBCラジオ、CBCニュースネットワーク、CBC.caなどのサービスを含んでいる。1941年に公共放送局によって設立されたCBCニュースは、同国最大の報道機関であり、地方・地域・全国規模の放送および放送局を展開している。また、組織上は別法人であるフランス語系のニュース部門であるラジオ＝カナダ・アンフォと頻繁に協力している。",
     "fr": "service d'information de la Canadian Broadcasting Corporation (CBC), en langue anglaise",
     "pt-BR": "divisão de notícias da rede de televisão canadense CBC",
     "ko": "CBC 뉴스(영어: CBC News)는 캐나다 방송 협회 산하의 뉴스 제작 자회사이다.",
     "ru": "новостное подразделение канадской радиовещательной корпорации CBC",
-    "zh-Hant": "CBC新闻 是加拿大广播公司的一个部门，负责该公司的英语新闻和新闻节目制作。CBC新聞成立于1941年，是加拿大最大的新闻广播公司。",
+    "zh-Hant": "CBC新聞是加拿大廣播公司的一個部門，負責該公司的英語新聞和新聞節目製作。CBC新聞成立於1941年，是加拿大最大的新聞廣播公司。",
     "ar": "شركة كندية",
     "tr": "CBC News, CBC Television, CBC Radio ve çevrimiçi hizmetlerdeki haber programlarını hazırlamakla ve haber toplamakla görevli olan Canadian Broadcasting Corporation departmanı.",
     "nl": "bedrijf uit Canada",
@@ -70,7 +69,7 @@
    "description": {
     "en": "news division of CTV Television Network",
     "es": "división de CTV Television Network",
-    "ja": "CTVニュース は、カナダのCTVテレビジョンネットワークのニュース部門。『CTV News』という名前は、全国のニュース部門と密接に関連している同ネットワークの直営局（O&O）での地方及び地域のニュース放送のタイトルとしても使用される。CTV 2のローカルニュース番組も『CTV News』としてブランド化されているが、殆どの場合、メインのCTVネットワークのニュース番組とは別に運営されている。",
+    "ja": "CTVニュースは、カナダのCTVテレビジョンネットワークのニュース部門。『CTV News』という名前は、全国のニュース部門と密接に関連している同ネットワークの直営局（O&O）での地方及び地域のニュース放送のタイトルとしても使用される。CTV 2のローカルニュース番組も『CTV News』としてブランド化されているが、殆どの場合、メインのCTVネットワークのニュース番組とは別に運営されている。",
     "ko": "CTV 뉴스(영어: CTV News)는 캐나다의 CTV 텔레비전 네트워크 산하의 뉴스 제작 자회사이다.",
     "ar": "شركة كندية",
     "id": "divisi berita dari CTV Television Network",
@@ -107,7 +106,7 @@
     "ja": "カナダのグローバルテレビジョンネットワークのニュース・時事部門",
     "fr": "chaine de télévision canadienne",
     "ko": "글로벌 뉴스(Global News)는 캐나다 글로벌 텔레비전 네트워크의 뉴스 및 시사 부서이다.",
-    "zh-Hant": "加拿大新闻媒体",
+    "zh-Hant": "加拿大新聞媒體",
     "ar": "شركة كندية",
     "de": "kanadischer Fernsehkanal"
    },
@@ -196,7 +195,7 @@
    "description": {
     "en": "flagship daily evening television news program of CBC News",
     "es": "serie de televisión",
-    "ja": "『ザ・ナショナル 』 は、カナダ・カナダ放送協会によるCBCニュースの英語ニュース部門の旗艦放送として機能する全国テレビニュース番組。カナダ及び国際的な主要なニュース記事を報じており、日曜日〜金曜日まで現地時間22:00（ニューファンドランド時間22:30）に全国のCBCテレビジョン放送局で放送される。",
+    "ja": "『ザ・ナショナル』は、カナダ・カナダ放送協会によるCBCニュースの英語ニュース部門の旗艦放送として機能する全国テレビニュース番組。カナダ及び国際的な主要なニュース記事を報じており、日曜日〜金曜日まで現地時間22:00（ニューファンドランド時間22:30）に全国のCBCテレビジョン放送局で放送される。",
     "fr": "journal télévisé phare de la CBC",
     "pt-BR": "The National é um telejornal canadense produzido e transmitido pela CBC desde 1954.",
     "ko": "더 내셔널(The National)은 캐나다 방송협회의 영어 채널 CBC 텔레비전에서 방송되는 전국 종합 뉴스 프로그램이다.",
@@ -232,7 +231,7 @@
    "wikidata": "Q2410130",
    "description": {
     "en": "Canadian private news agency established in 1917",
-    "zh-Hans": "加新社，又譯加通社，是加拿大的通訊社，1917年加拿大國會立法成立，總部設在多倫多。",
+    "zh-Hans": "加新社，又译加通社，是加拿大的通讯社，1917年加拿大国会立法成立，总部设在多伦多。",
     "fr": "agence de presse",
     "ru": "Канадиан Пресс — крупнейшее информационное агентство Канады.",
     "zh-Hant": "加新社，又譯加通社，是加拿大的通訊社，1917年加拿大國會立法成立，總部設在多倫多。",
@@ -292,7 +291,7 @@
    "youtubeChannelId": "UCA-IcIBtmwCirNr1f-n_SRA",
    "youtubeVideoId": "Ng51-NX0MME",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2819340",
    "description": {
     "en": "Canadian national news program focusing on aboriginal issues",
@@ -377,9 +376,9 @@
    "wikidata": "Q2931869",
    "description": {
     "en": "Canadian parliamentary broadcaster",
-    "zh-Hans": "CPAC，可譯為有線電視公共事務台，是加拿大唯一一間使用英法雙語的非牟利私營電視台，由該國的多間有線電視台合辦，1992年創立，專門直播政治新聞，并製作政經節目。",
+    "zh-Hans": "CPAC，可译为有线电视公共事务台，是加拿大唯一一间使用英法双语的非牟利私营电视台，由该国的多间有线电视台合办，1992年创立，专门直播政治新闻，并制作政经节目。",
     "fr": "chaîne de télévision canadienne d'affaires publiques",
-    "zh-Hant": "CPAC，可譯為有線電視公共事務台，是加拿大唯一一間使用英法雙語的非牟利私營電視台，由該國的多間有線電視台合辦，1992年創立，專門直播政治新聞，并製作政經節目。"
+    "zh-Hant": "CPAC，可譯為有線電視公共事務台，是加拿大唯一一間使用英法雙語的非牟利私營電視台，由該國的多間有線電視台合辦，1992年創立，專門直播政治新聞，並製作政經節目。"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/CPAC_(TV_channel)",
@@ -436,7 +435,7 @@
    "description": {
     "en": "Canadian-based English language television channel",
     "es": "Canal de televisión en inglés en Canadá",
-    "zh-Hans": "Love Nature是以自然生態及野生動物為主要內容的國際電視頻道品牌，由加拿大媒體公司Blue Ant Media營運。頻道前身為Oasis HD，2006年於加拿大開播，2015年更名為Love Nature，並發展4K自然紀實節目及國際頻道服務。",
+    "zh-Hans": "Love Nature是以自然生态及野生动物为主要内容的国际电视频道品牌，由加拿大媒体公司Blue Ant Media营运。频道前身为Oasis HD，2006年于加拿大开播，2015年更名为Love Nature，并发展4K自然纪实节目及国际频道服务。",
     "fr": "chaîne de télévision spécialisée canadienne",
     "pt-BR": "Love Nature é um canal de televisão por assinatura canadense, de propriedade da Blue Ant Media.",
     "ru": "канадский телеканал",
@@ -472,10 +471,10 @@
     "en": "public aquarium in Vancouver, British Columbia, Canada",
     "es": "El Acuario de Vancouver es un acuario público ubicado en el parque Stanley en Vancouver, Columbia Británica, al oeste de Canadá.",
     "zh-Hans": "加拿大不列颠哥伦比亚省温哥华史丹利公园内一座公共水族馆",
-    "ja": "バンクーバー水族館 は、カナダ、バンクーバーのスタンレーパーク内に位置する一般向けの水族館である。水族館として海洋研究、海洋保全、海洋生物の保護の中心を成していて、バンクーバーの主要な観光スポットにもなっている。水族館の入り口前には先住民族とオルカとのつながりの深さを物語るビル・リードがデザインしたオルカのブロンズ彫刻がある。",
+    "ja": "バンクーバー水族館は、カナダ、バンクーバーのスタンレーパーク内に位置する一般向けの水族館である。水族館として海洋研究、海洋保全、海洋生物の保護の中心を成していて、バンクーバーの主要な観光スポットにもなっている。水族館の入り口前には先住民族とオルカとのつながりの深さを物語るビル・リードがデザインしたオルカのブロンズ彫刻がある。",
     "fr": "aquarium public canadien",
     "it": "acquario canadese",
-    "zh-Hant": "加拿大不列颠哥伦比亚省温哥华史丹利公园内一座公共水族馆",
+    "zh-Hant": "加拿大不列顛哥倫比亞省溫哥華史丹利公園內一座公共水族館",
     "nl": "publiek aquarium in Brits-Columbia, Canada",
     "pl": "akwarium publiczne w Vancouver w Kanadzie",
     "de": "Aquarium in Vancouver"

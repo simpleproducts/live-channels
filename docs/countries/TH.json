@@ -1,9 +1,17 @@
 {
  "schema": 2,
  "code": "TH",
- "version": 2026122417,
+ "version": 2026122419,
  "defaultTiles": [
-  "th.thairath"
+  "th.thaipbs",
+  "th.thairath",
+  "th.ch7news",
+  "th.ch3news",
+  "th.tnn",
+  "th.pptv",
+  "th.amarin",
+  "th.nation",
+  "th.workpoint"
  ],
  "channels": [
   {
@@ -22,7 +30,7 @@
     "en": "Thai public service broadcaster",
     "zh-Hans": "泰国公共电视台，是泰国的公共广播机构，2008年根据相关法案成立，同年1月15日正式开播。其前身为私营电视台iTV及TITV。旗下拥有ALTV4频道，用于播放教育节目及纪录片。",
     "ko": "타이의 방송국",
-    "zh-Hant": "泰国公共电视台，是泰国的公共广播机构，2008年根据相关法案成立，同年1月15日正式开播。其前身为私营电视台iTV及TITV。旗下拥有ALTV4频道，用于播放教育节目及纪录片。",
+    "zh-Hant": "泰國公共電視台，是泰國的公共廣播機構，2008年根據相關法案成立，同年1月15日正式開播。其前身為私營電視台iTV及TITV。旗下擁有ALTV4頻道，用於播放教育節目及紀錄片。",
     "de": "thailändische Rundfunkanstalt",
     "ms": "Perkhidmatan Penyiaran Awam Thai, atau Thai PBS,Templat:EFN ialah perkhidmatan penyiaran awam di Thailand."
    },
@@ -66,7 +74,7 @@
    "youtubeChannelId": "UCrFDdD-EE05N7gjwZho2wqw",
    "youtubeVideoId": "3zBKtg67CVc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -318,11 +326,11 @@
    "description": {
     "en": "Thai free-to-air television network",
     "zh-Hans": "泰国首个电视台，称作MCOT",
-    "ja": "Channel 9 MCOT HD は、タイで最初の地上波テレビチャンネルである。Dhewindra Wongwanichが社長を務める、オーソーモートー が運営する。",
+    "ja": "Channel 9 MCOT HDは、タイで最初の地上波テレビチャンネルである。Dhewindra Wongwanichが社長を務める、オーソーモートーが運営する。",
     "fr": "MCOT HD, anciennement Channel 9 et ModerNine TV est une chaîne de télévision thaï en libre accès lancée le 24 juin 1955 et détenue par la Mass Communication Organization of Thailand (MCOT).",
     "pt-BR": "Channel 9 MCOT HD é uma rede de televisão aberta tailandesa, fundada em 24 de junho de 1955.",
     "it": "rete televisiva thailandese",
-    "zh-Hant": "泰国首个电视台，称作MCOT",
+    "zh-Hant": "泰國首個電視台，稱作MCOT",
     "ar": "إم سي أو تي إتش دي هي شبكة تلفزيونية أرضية تايلاندية تم إطلاقها في 24 يونيو 1955 وتملكها إم سي أو تي.",
     "pl": "tajski kanał telewizyjny",
     "id": "jaringan televisi siaran gratis Thailand",
@@ -361,7 +369,7 @@
    "description": {
     "en": "TV channel in Thailand",
     "es": "canal de televisión de Tailandia",
-    "zh-Hans": "泰國電視頻道",
+    "zh-Hans": "泰国电视频道",
     "ja": "チャンネル3(タイ語： สถานีโทรทัศน์ไทยทีวีสีช่อง 3 )は、1970年3月26日にタイで最初の商業テレビ局として開始されたタイの無料テレビネットワーク。",
     "fr": "Channel 3 HD, est une chaîne de télévision de service public thaïlandaise exploité par BEC en vertu de l'accord de concession conclu avec MCOT PCL (Thaïlande).",
     "pt-BR": "rede de televisão aberta tailandesa",
@@ -414,7 +422,7 @@
    "wikidata": "Q16307715",
    "description": {
     "en": "television channel in Thailand",
-    "zh-Hans": "泰國有線電視頻道",
+    "zh-Hans": "泰国有线电视频道",
     "zh-Hant": "泰國有線電視頻道",
     "de": "thailändischer Fernsehsender"
    },
@@ -442,8 +450,8 @@
    "description": {
     "en": "Thai Television Channel managed by GMM Channel Co., Ltd.",
     "es": "es un canal de televisión digital terrestre de Tailandia propiedad del grupo GMM Grammy.",
-    "zh-Hans": "GMM 25，是泰國的一條地面數碼電視頻道，由演藝公司GMM Grammy持有。此頻道製作各種節目予觀眾收看，包括電視劇、音樂節目、新聞等，亦有為年輕人製作的娛樂節目。",
-    "ja": "Channel GMM 25 は、GMMグラミーが所有し、The One Enterpriseが運営する地上デジタルテレビ放送チャンネル。ドラマ、音楽、ニュース、エンターテインメント番組を含む10代の若者向けの多様なコンテンツを提供している。",
+    "zh-Hans": "GMM 25，是泰国的一条地面数码电视频道，由演艺公司GMM Grammy持有。此频道制作各种节目予观众收看，包括电视剧、音乐节目、新闻等，亦有为年轻人制作的娱乐节目。",
+    "ja": "Channel GMM 25は、GMMグラミーが所有し、The One Enterpriseが運営する地上デジタルテレビ放送チャンネル。ドラマ、音楽、ニュース、エンターテインメント番組を含む10代の若者向けの多様なコンテンツを提供している。",
     "fr": "chaîne de télévision thaïlandaise",
     "pt-BR": "GMM 25 é um canal de televisão aberta tailandesa que faz parte da GMM Grammy.",
     "ko": "GMM 25(태국어: จีเอ็มเอ็ม 25)는 GMM 그램미가 소유한 태국의 텔레비전 채널이다.",

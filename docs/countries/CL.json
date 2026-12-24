@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "CL",
- "version": 2026122418,
+ "version": 2026122419,
  "defaultTiles": [
   "cl.24horas",
   "cl.chvnoticias",
@@ -11,7 +11,7 @@
   "cl.chilevision",
   "cl.cooperativa",
   "cl.tvn",
-  "cl.mega"
+  "cl.senado"
  ],
  "channels": [
   {
@@ -110,10 +110,10 @@
    "description": {
     "en": "Chilean television news channel",
     "es": "canal de televisión chileno",
-    "zh-Hans": "有线电视新闻网智利频道 是于2008年12月4日在智利开播的付费新闻频道。该台的运用商最初为VTR Chile和华纳媒体的合资企业。频道这部位于智利圣地亚哥。",
+    "zh-Hans": "有线电视新闻网智利频道是于2008年12月4日在智利开播的付费新闻频道。该台的运用商最初为VTR Chile和华纳媒体的合资企业。频道这部位于智利圣地亚哥。",
     "fr": "CNN Chile est la chaîne chilienne d'information lancée conjointement par CNN et VTR.",
     "pt-BR": "canal de notícias da televisão chilena",
-    "zh-Hant": "有线电视新闻网智利频道 是于2008年12月4日在智利开播的付费新闻频道。该台的运用商最初为VTR Chile和华纳媒体的合资企业。频道这部位于智利圣地亚哥。",
+    "zh-Hant": "有線電視新聞網智利頻道是於2008年12月4日在智利開播的付費新聞頻道。該台的運用商最初為VTR Chile和華納媒體的合資企業。頻道這部位於智利聖地亞哥。",
     "de": "chilenischer Fernsehsender"
    },
    "wikipedia": {
@@ -268,19 +268,19 @@
    "youtubeChannelId": "UCEpId-jtRABuZyX6D2z6FZQ",
    "youtubeVideoId": "EienFLJOBNQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q597946",
    "description": {
     "en": "Chilean private television network",
     "es": "cadena de televisión chilena",
-    "zh-Hans": "美佳电视网 是一家总部设在圣地亚哥的智利私人电视网络。",
+    "zh-Hans": "美佳电视网是一家总部设在圣地亚哥的智利私人电视网络。",
     "ja": "メガ(MEGA)は、サンティアゴに本部を置くチリの無料テレビ放送網です。",
     "fr": "chaine de télévision chilienne",
     "pt-BR": "rede de televisão chilena",
     "ko": "메가(Mega)는 칠레의 텔레비전 네트워크다.",
     "it": "rete televisiva cilena",
     "ru": "чилийский телеканал",
-    "zh-Hant": "美佳电视网 是一家总部设在圣地亚哥的智利私人电视网络。",
+    "zh-Hant": "美佳電視網是一家總部設在聖地亞哥的智利私人電視網絡。",
     "ar": "قناة تلفزيونية تشيلية",
     "tr": "Mega, Şili merkezli bir özel televizyon kanalıdır.",
     "pl": "chilijska stacja telewizyjna",
@@ -327,14 +327,14 @@
    "description": {
     "en": "Chilean media network",
     "es": "canal de televisión chileno",
-    "zh-Hans": "13频道 是智利的一家地面电视频道，1959年8月21日由智利天主教大学的工程师创办。是智利第二古老的电视台。曾由智利天主教大学管理，该电视台由卢克希奇集团持有，其总部位于圣地亚哥。",
-    "ja": "チャンネル13 は、チリのテレビチャンネルである。",
+    "zh-Hans": "13频道是智利的一家地面电视频道，1959年8月21日由智利天主教大学的工程师创办。是智利第二古老的电视台。曾由智利天主教大学管理，该电视台由卢克希奇集团持有，其总部位于圣地亚哥。",
+    "ja": "チャンネル13は、チリのテレビチャンネルである。",
     "fr": "chaîne de télévision chilienne",
     "pt-BR": "rede de televisão do Chile",
     "ko": "카날 13(스페인어: Canal 13)는 칠레의 텔레비전 네트워크로, 칠레에서 두번째로 오래된 텔레비전 방송국이다.",
     "it": "rete televisiva cilena",
     "ru": "чилийский телеканал",
-    "zh-Hant": "13频道 是智利的一家地面电视频道，1959年8月21日由智利天主教大学的工程师创办。是智利第二古老的电视台。曾由智利天主教大学管理，该电视台由卢克希奇集团持有，其总部位于圣地亚哥。",
+    "zh-Hant": "13頻道是智利的一家地面電視頻道，1959年8月21日由智利天主教大學的工程師創辦。是智利第二古老的電視台。曾由智利天主教大學管理，該電視台由盧克希奇集團持有，其總部位於聖地亞哥。",
     "ar": "قناة تلفزيونية تشيلية",
     "tr": "Şilili televizyon kanalı",
     "pl": "Canal 13 – chilijska stacja telewizyjna.",
@@ -412,7 +412,7 @@
    "youtubeChannelId": "UCdrMBPlRp8mzz1YWO1revxA",
    "youtubeVideoId": "r63y_Wm9mBA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5979248",
    "description": {
     "es": "cadena de radio musical privada chilena"
@@ -439,13 +439,13 @@
    "description": {
     "en": "Upper house of Chile's National Congress",
     "es": "cámara alta del Congreso Nacional de Chile",
-    "zh-Hans": "智利共和国参议院 是按照《智利憲法》设立的兩院制智利国会的上議院。",
-    "ja": "元老院 は、チリ共和国の議会を構成する議院のひとつで、上院に相当する。",
+    "zh-Hans": "智利共和国参议院是按照《智利宪法》设立的两院制智利国会的上议院。",
+    "ja": "元老院は、チリ共和国の議会を構成する議院のひとつで、上院に相当する。",
     "fr": "chambre haute du Congrès national du Chili",
     "pt-BR": "câmara alta do Congresso Nacional do Chile",
     "it": "camera alta del Congresso nazionale cileno",
     "ru": "верхняя палата Национального конгресса Чили",
-    "zh-Hant": "智利共和国参议院 是按照《智利憲法》设立的兩院制智利国会的上議院。",
+    "zh-Hant": "智利共和國參議院是按照《智利憲法》設立的兩院制智利國會的上議院。",
     "tr": "Şili Cumhuriyeti Senatosu, Şili Ulusal Kongresi'nin üst meclisi olan yasama organıdır.",
     "nl": "De Senado de Chile is het hogerhuis van het Congreso Nacional de Chile.",
     "pl": "Senat – izba wyższa chilijskiego Kongresu Narodowego z siedzibą w Valparaíso.",
@@ -485,13 +485,13 @@
    "description": {
     "en": "Lower house of Chile's National Congress",
     "es": "cámara baja del Congreso Nacional de Chile",
-    "zh-Hans": "智利众议院是智利国会两院中的下议院，自2017年開始通过汉狄法開放名單比例代表制选举产生。",
-    "ja": "代議院 は、チリ共和国の議会を構成する議院のひとつで、下院に相当する。",
+    "zh-Hans": "智利众议院是智利国会两院中的下议院，自2017年开始通过汉狄法开放名单比例代表制选举产生。",
+    "ja": "代議院は、チリ共和国の議会を構成する議院のひとつで、下院に相当する。",
     "fr": "chambre basse du Congrès national du Chili",
     "pt-BR": "A Câmara dos Deputados do Chile é uma das dos câmaras que integram o Congresso Nacional.",
     "it": "camera bassa del Congresso nazionale cileno",
     "ru": "нижняя палата Национального Конгресса Чили",
-    "zh-Hant": "智利众议院是智利国会两院中的下议院，自2017年開始通过汉狄法開放名單比例代表制选举产生。",
+    "zh-Hant": "智利眾議院是智利國會兩院中的下議院，自2017年開始通過漢狄法開放名單比例代表制選舉產生。",
     "ar": "الهيئة التشريعية في دولة تشيلي",
     "tr": "Temsilciler Meclisi, Şili Ulusal Kongresi'nin alt meclisi olan yasama organıdır.",
     "nl": "De Cámara de Diputados de Chile is het lagerhuis van het Congreso Nacional de Chile.",
@@ -528,7 +528,7 @@
    "youtubeChannelId": "UCczkrFICr0xEgDsk51zZojA",
    "youtubeVideoId": "0UH46eRA66k",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5653556",
    "description": {
     "en": "radio station in Chile",
@@ -553,9 +553,9 @@
     "es"
    ],
    "youtubeChannelId": "UCQcmb3lvx7hZCoOXvcCvgBg",
-   "youtubeVideoId": "hJl1iQriktM",
+   "youtubeVideoId": "LL4mM2bRoFM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

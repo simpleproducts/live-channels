@@ -1,9 +1,10 @@
 {
  "schema": 2,
  "code": "MA",
- "version": 2026122417,
+ "version": 2026122419,
  "defaultTiles": [
   "ma.m24tv",
+  "ma.medradioofficiel",
   "ma.radiomars"
  ],
  "channels": [
@@ -37,9 +38,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCgEL_zmaQl_8FzOLscGIA-g",
-   "youtubeVideoId": "DImmUunM6RY",
+   "youtubeVideoId": "hAmZJev1hGs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q25451081",
    "description": {
     "en": "radio station in Morocco",
@@ -99,7 +100,7 @@
    "description": {
     "en": "Moroccan sports radio station",
     "fr": "radio sportive privée marocaine",
-    "ar": "إذاعة مغربية متخصصة  في مجال كرة القدم",
+    "ar": "إذاعة مغربية متخصصة في مجال كرة القدم",
     "id": "stasiun radio",
     "de": "marokkanischer Hörfunksender"
    },
