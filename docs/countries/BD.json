@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "BD",
- "version": 2026122417,
+ "version": 2026122418,
  "defaultTiles": [
   "bd.independenttelevision",
   "bd.jamunatv",
@@ -9,7 +9,7 @@
   "bd.ekhontv",
   "bd.somoytv",
   "bd.banglavisionnews",
-  "bd.944jagofm"
+  "bd.bangladeshtelevision"
  ],
  "channels": [
   {
@@ -473,9 +473,9 @@
     "bn"
    ],
    "youtubeChannelId": "UClzwimpLoZu9us9MwalLbtA",
-   "youtubeVideoId": "oM_VWB9KRQc",
+   "youtubeVideoId": "EpJqCUmhPX0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3348663",
    "description": {
     "en": "National Television channel of Bangladesh",
@@ -563,7 +563,7 @@
    "youtubeChannelId": "UCUyT1ZfnUldi1GK2uN27Qew",
    "youtubeVideoId": "sRTA7BR4fR8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q63153130",
    "description": {
     "en": "radio station in Dhaka"

@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026122417,
+ "version": 2026122418,
  "defaultTiles": [
   "gb.skynews",
   "gb.bbcnews",
   "gb.gbnews",
   "gb.talktv",
   "gb.thesun",
+  "gb.reuters",
   "gb.independent",
   "gb.mirror",
-  "gb.manchestereveningnews",
-  "gb.bbcnewsarabic"
+  "gb.manchestereveningnews"
  ],
  "channels": [
   {
@@ -172,9 +172,9 @@
     "en"
    ],
    "youtubeChannelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-   "youtubeVideoId": "SwcsQvdONYs",
+   "youtubeVideoId": "P4FsqdmC_50",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q130879",
    "description": {
     "en": "international news agency",
@@ -597,9 +597,9 @@
     "uk"
    ],
    "youtubeChannelId": "UCZctsW8Tpx8Tz9Ln4KUmR3g",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "KrynYqtpoT0",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q3631725",
    "description": {
     "en": "Ukrainian service of the BBC",

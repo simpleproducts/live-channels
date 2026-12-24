@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026122417,
+ "version": 2026122418,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
   "mx.adnnoticias",
+  "mx.heraldo",
   "mx.multimedios",
   "mx.canalonce",
   "mx.imagenradio",
   "mx.distritocomedia",
-  "mx.imagentv",
-  "mx.radioformula"
+  "mx.imagentv"
  ],
  "channels": [
   {
@@ -139,9 +139,9 @@
     "es"
    ],
    "youtubeChannelId": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
-   "youtubeVideoId": "lPH-3J7dyUE",
+   "youtubeVideoId": "IMlX0JCdQBQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q65047709",
    "description": {
     "en": "Mexican daily newspaper",

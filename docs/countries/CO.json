@@ -1,16 +1,16 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2026122417,
+ "version": 2026122418,
  "defaultTiles": [
   "co.ntn24",
   "co.noticiascaracol",
   "co.noticiasrcn",
   "co.eltiempo",
-  "co.canal1",
   "co.caracoltv",
   "co.citytv",
   "co.rcnradio",
+  "co.teleantioquianoticias",
   "co.bluradio"
  ],
  "channels": [
@@ -130,7 +130,7 @@
    "youtubeChannelId": "UCFL53cSDsmpEinezLSleHBA",
    "youtubeVideoId": "BXJja2iP8Hw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -363,9 +363,9 @@
     "es"
    ],
    "youtubeChannelId": "UC6bwdK-GgRTE1C4Sc9Pe3kg",
-   "youtubeVideoId": "3Cd0M8MAVAc",
+   "youtubeVideoId": "Bqus1NQLEq8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -449,9 +449,9 @@
     "es"
    ],
    "youtubeChannelId": "UC34ir-riqZUiCOy90X5AFjg",
-   "youtubeVideoId": "4nq1Xy7-jKs",
+   "youtubeVideoId": "9VQfsp8dCZE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7697153",
    "description": {
     "en": "television channel",
@@ -550,7 +550,7 @@
     "es"
    ],
    "youtubeChannelId": "UCNAJlRrXYFi8jo889TbxPiw",
-   "youtubeVideoId": "uaQbnzO7zQQ",
+   "youtubeVideoId": "GcphPzwc8Z8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4382447",
@@ -581,7 +581,7 @@
    "youtubeChannelId": "UC6GkkHjigCzoVgvtYg8UB9g",
    "youtubeVideoId": "4ydJuzSKNNw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2840179",
    "description": {
     "en": "radio station",
