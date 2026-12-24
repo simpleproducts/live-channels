@@ -1,10 +1,9 @@
 {
  "schema": 2,
  "code": "RO",
- "version": 2026122410,
+ "version": 2026122417,
  "defaultTiles": [
-  "ro.romaniatv",
-  "ro.trinitastv"
+  "ro.romaniatv"
  ],
  "channels": [
   {
@@ -225,7 +224,7 @@
    "youtubeChannelId": "UCcqFHIDYfKsaJ5KXZjzW7ZQ",
    "youtubeVideoId": "W3OEty_o2AU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q12742552",
    "description": {
     "en": "TV Channel of the Romanian Orthodox Church",

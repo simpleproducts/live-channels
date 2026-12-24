@@ -1,10 +1,11 @@
 {
  "schema": 2,
  "code": "CA",
- "version": 2026122323,
+ "version": 2026122417,
  "defaultTiles": [
   "ca.theweathernetwork",
-  "ca.lovenature"
+  "ca.lovenature",
+  "ca.cp24"
  ],
  "channels": [
   {
@@ -342,9 +343,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCs3o4RhBiP2wcwqkZR2QVLw",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "yHWku6ql12c",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q660276",
    "description": {
     "en": "Canadian television channel",

@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "CL",
- "version": 2026122410,
+ "version": 2026122417,
  "defaultTiles": [
   "cl.24horas",
   "cl.chvnoticias",
   "cl.t13",
   "cl.meganoticias",
-  "cl.cnnchile",
   "cl.biobio",
   "cl.chilevision",
   "cl.cooperativa",
-  "cl.tvn"
+  "cl.tvn",
+  "cl.mega"
  ],
  "channels": [
   {
@@ -105,7 +105,7 @@
    "youtubeChannelId": "UCpOAcjJNAp0Y0fhznRrXIJQ",
    "youtubeVideoId": "5A-hSUZROto",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2931771",
    "description": {
     "en": "Chilean television news channel",
@@ -266,7 +266,7 @@
     "es"
    ],
    "youtubeChannelId": "UCEpId-jtRABuZyX6D2z6FZQ",
-   "youtubeVideoId": "TgNK62ujqP4",
+   "youtubeVideoId": "EienFLJOBNQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q597946",
@@ -410,9 +410,9 @@
     "es"
    ],
    "youtubeChannelId": "UCdrMBPlRp8mzz1YWO1revxA",
-   "youtubeVideoId": "_Yx33u2XGic",
+   "youtubeVideoId": "r63y_Wm9mBA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5979248",
    "description": {
     "es": "cadena de radio musical privada chilena"
@@ -432,9 +432,9 @@
     "es"
    ],
    "youtubeChannelId": "UC4GJ43VNn4AYfiYa0RBCHQg",
-   "youtubeVideoId": "Fxsd4UYqFAU",
+   "youtubeVideoId": "61FeH6xJTV0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2119458",
    "description": {
     "en": "Upper house of Chile's National Congress",
@@ -526,7 +526,7 @@
     "es"
    ],
    "youtubeChannelId": "UCczkrFICr0xEgDsk51zZojA",
-   "youtubeVideoId": "wNp1-6AW6OY",
+   "youtubeVideoId": "0UH46eRA66k",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5653556",
@@ -555,7 +555,7 @@
    "youtubeChannelId": "UCQcmb3lvx7hZCoOXvcCvgBg",
    "youtubeVideoId": "hJl1iQriktM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -589,7 +589,7 @@
     "es"
    ],
    "youtubeChannelId": "UCBkkqRIsRTbio4W7MwAZiEw",
-   "youtubeVideoId": "wuHUeLR_c3I",
+   "youtubeVideoId": "qolkFdu06a0",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -663,7 +663,7 @@
    "youtubeChannelId": "UCnN6wrS3nloRl0xB6Qglb0g",
    "youtubeVideoId": "WjFvBmC_2To",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
