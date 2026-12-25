@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "ES",
- "version": 2026122422,
+ "version": 2026122503,
  "defaultTiles": [
   "es.rtve24h",
   "es.euronewses",
   "es.libertaddigital",
   "es.elmundo",
-  "es.eltorotv",
   "es.3cat324",
   "es.canalsur",
   "es.eitb",
-  "es.rtvcanarias"
+  "es.rtvcanarias",
+  "es.telemadrid"
  ],
  "channels": [
   {
@@ -328,7 +328,7 @@
    "youtubeChannelId": "UC2T6NU6-JLWzAzaGdqvNyzA",
    "youtubeVideoId": "W3hJcgzu4VI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3064786",
    "description": {
     "en": "Spanish television network",

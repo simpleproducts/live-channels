@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "code": "TH",
- "version": 2026122422,
+ "version": 2026122503,
  "defaultTiles": [
   "th.thaipbs",
   "th.thairath",
-  "th.ch7news",
-  "th.workpoint"
+  "th.pptv",
+  "th.thaipbsnews"
  ],
  "channels": [
   {
@@ -17,7 +17,7 @@
     "th"
    ],
    "youtubeChannelId": "UC5TOFhyb_LxL2VG_Zenhpzw",
-   "youtubeVideoId": "9XZ4bJ9o6Q4",
+   "youtubeVideoId": "QNLCSzoG22Y",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2603792",
@@ -49,9 +49,9 @@
     "th"
    ],
    "youtubeChannelId": "UCOFvLl4bKwCIZg0r4EBQLug",
-   "youtubeVideoId": "Vl5FR6--af4",
+   "youtubeVideoId": "iV-PCXr-Vls",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -67,7 +67,7 @@
     "th"
    ],
    "youtubeChannelId": "UCrFDdD-EE05N7gjwZho2wqw",
-   "youtubeVideoId": "SeWWzpAyUWY",
+   "youtubeVideoId": "OgLXGz8jBPw",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -105,7 +105,7 @@
    "youtubeChannelId": "UC2OtDM92rLjt4mm43ED1Q-w",
    "youtubeVideoId": "atH2-SQGYXI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -139,9 +139,9 @@
     "th"
    ],
    "youtubeChannelId": "UC7FCQJFK1sfwD_uobB45Xng",
-   "youtubeVideoId": "3avPvwlf240",
+   "youtubeVideoId": "Yfn4HDu1iWU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q16306127",
    "description": {
     "en": "Thai television station",
@@ -203,7 +203,7 @@
    "youtubeChannelId": "UC3WyfUir0HD8sFI4AVAl6SQ",
    "youtubeVideoId": "g2ALNK2JiTQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

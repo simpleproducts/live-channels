@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "UA",
- "version": 2026122422,
+ "version": 2026122503,
  "defaultTiles": [
   "ua.suspilne",
   "ua.espreso",
@@ -9,9 +9,9 @@
   "ua.tv",
   "ua.tsn",
   "ua.faktyictv",
-  "ua.5kanal",
   "ua.freedom",
-  "ua.tv2"
+  "ua.tv2",
+  "ua.11"
  ],
  "channels": [
   {
@@ -219,7 +219,7 @@
    "youtubeChannelId": "UCkyrSWEcjZKpIwMxiPfOcgg",
    "youtubeVideoId": "D3egF1pwyrE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2987894",
    "description": {
     "en": "Ukrainian television network",

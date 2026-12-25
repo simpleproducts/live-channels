@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026122422,
+ "version": 2026122503,
  "defaultTiles": [
   "ph.untv",
-  "ph.abscbn",
   "ph.gma",
   "ph.news5",
-  "ph.net25",
-  "ph.anc",
   "ph.dzrh",
-  "ph.ptv",
-  "ph.teleradyo"
+  "ph.teleradyo",
+  "ph.loveradio",
+  "ph.dyvlaksyonradyo819khz",
+  "ph.yesfmmanila",
+  "ph.easyrockmanila"
  ],
  "channels": [
   {
@@ -25,7 +25,7 @@
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
    "youtubeVideoId": "iBzq0CI8NXo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4261635",
    "description": {
     "en": "cable news TV channel of ABS-CBN Corporation",
@@ -60,7 +60,7 @@
     "en"
    ],
    "youtubeChannelId": "UCqYw-CTd1dU2yGI71sEyqNw",
-   "youtubeVideoId": "RcXj_wjQ7B0",
+   "youtubeVideoId": "N3fq33FKg7I",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5513725",
@@ -90,7 +90,7 @@
    "youtubeChannelId": "UCvi6hEzLM-Z_unKPSuuzKvg",
    "youtubeVideoId": "Fg2-1Ehsw3s",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -176,7 +176,7 @@
    "youtubeChannelId": "UCnYlMfpbCIg54cEyUiE42vw",
    "youtubeVideoId": "7KQf1lCasWM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -314,7 +314,7 @@
    "youtubeChannelId": "UCJCUbMaY593_4SN1QPG7NFQ",
    "youtubeVideoId": "nQ72nOav1wQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3550660",
    "description": {
     "en": "state television network in the Philippines",
@@ -665,7 +665,7 @@
     "en"
    ],
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
-   "youtubeVideoId": "5B5R5Ymh4fE",
+   "youtubeVideoId": "NFTaJMKlZvo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q85755437",
@@ -714,7 +714,7 @@
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
    "youtubeVideoId": "8lkzVrOp0Lg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5206882",
    "description": {
     "en": "radio station in Iloilo City, Philippines",
