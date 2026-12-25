@@ -1,9 +1,10 @@
 {
  "schema": 2,
  "code": "VN",
- "version": 2026122517,
+ "version": 2026122522,
  "defaultTiles": [
   "vn.antv",
+  "vn.thanhnien",
   "vn.baotienphongnews"
  ],
  "channels": [
@@ -51,9 +52,9 @@
     "vi"
    ],
    "youtubeChannelId": "UCIW9cGgoRuGJnky3K3tbzNg",
-   "youtubeVideoId": "2LVDWXxrbBA",
+   "youtubeVideoId": "K8Zb_GZu84A",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7710368",
    "description": {
     "en": "Vietnamese newspaper",

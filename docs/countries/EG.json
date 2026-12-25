@@ -1,14 +1,15 @@
 {
  "schema": 2,
  "code": "EG",
- "version": 2026122517,
+ "version": 2026122522,
  "defaultTiles": [
-  "eg.alghad",
   "eg.extranews",
+  "eg.alghad",
   "eg.alkaherawalnas",
   "eg.masperozaman",
-  "eg.sadaelbalad",
-  "eg.alnahar"
+  "eg.alnahar",
+  "eg.aghapytv",
+  "eg.ctvegypt"
  ],
  "channels": [
   {
@@ -110,7 +111,7 @@
    "youtubeChannelId": "UCJWuV-EkLmRrGZ4afwUBenw",
    "youtubeVideoId": "cRtwCXexlpg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q63121712",
    "description": {
     "en": "Egyptian news website and satellite television channel",
@@ -132,7 +133,7 @@
     "ar"
    ],
    "youtubeChannelId": "UCtpL6HyBK-z16GbJguHf3JQ",
-   "youtubeVideoId": "esLa5uVJc9M",
+   "youtubeVideoId": "dtQ6uMMip1E",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3547019",
@@ -249,9 +250,9 @@
     "ar"
    ],
    "youtubeChannelId": "UC97YtaFaO3lUTcG4dCmgr5Q",
-   "youtubeVideoId": "1rP5Cv8Mm-4",
+   "youtubeVideoId": "ScdvPmKvNro",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q390496",
    "description": {
     "en": "Coptic Christian TV channel",
@@ -275,9 +276,9 @@
     "ar"
    ],
    "youtubeChannelId": "UCYohbAToXhhGvZONgZ1xAGw",
-   "youtubeVideoId": "l0pLFiKUS2g",
+   "youtubeVideoId": "huskr5hqgLQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q847733",
    "description": {
     "en": "Egyptian TV channel",
