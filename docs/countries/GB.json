@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026122422,
+ "version": 2026122510,
  "defaultTiles": [
   "gb.skynews",
   "gb.bbcnews",
   "gb.gbnews",
   "gb.talktv",
-  "gb.thesun",
-  "gb.reuters",
   "gb.independent",
   "gb.mirror",
-  "gb.manchestereveningnews"
+  "gb.manchestereveningnews",
+  "gb.reuters",
+  "gb.thesun"
  ],
  "channels": [
   {
@@ -172,7 +172,7 @@
     "en"
    ],
    "youtubeChannelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-   "youtubeVideoId": "prlMmN_7aIo",
+   "youtubeVideoId": "1ebG5KOXXPI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q130879",
@@ -502,7 +502,7 @@
     "en"
    ],
    "youtubeChannelId": "UCIzXayRP7-P0ANpq-nD-h5g",
-   "youtubeVideoId": "nMJ67Ruf3pU",
+   "youtubeVideoId": "wgaVF6H37Zw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q208875",
@@ -574,9 +574,9 @@
     "ta"
    ],
    "youtubeChannelId": "UCZinho9wu3iAeRpUXvAMzBQ",
-   "youtubeVideoId": "MYdkpiJKJmU",
+   "youtubeVideoId": "9HBrqy7X3-s",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q12978896",
    "description": {
     "en": "London-based multimedia company",
@@ -779,7 +779,7 @@
    "youtubeChannelId": "UCGxnmQJquvQwlV_ICDfAKNA",
    "youtubeVideoId": "1pGfNWkeHMU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2014847",
    "description": {
     "en": "Television channel for babies, toddlers, and parents",
@@ -910,9 +910,9 @@
     "en"
    ],
    "youtubeChannelId": "UCAPHc46G6sf7l7iVnSfuWLA",
-   "youtubeVideoId": "C-RWeah9PO4",
+   "youtubeVideoId": "PoFjzDYCB1c",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4695180",
    "description": {
     "en": "British Shia Muslim TV channel"

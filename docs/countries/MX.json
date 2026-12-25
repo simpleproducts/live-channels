@@ -1,17 +1,15 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026122503,
+ "version": 2026122510,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
   "mx.adnnoticias",
-  "mx.heraldo",
   "mx.multimedios",
   "mx.canalonce",
   "mx.imagenradio",
-  "mx.distritocomedia",
-  "mx.radioformula"
+  "mx.distritocomedia"
  ],
  "channels": [
   {
@@ -141,7 +139,7 @@
    "youtubeChannelId": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
    "youtubeVideoId": "p33X8ZCRY3o",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q65047709",
    "description": {
     "en": "Mexican daily newspaper",
@@ -622,7 +620,7 @@
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
    "youtubeVideoId": "Ukautm5af7c",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q20847624",
    "description": {
     "en": "Mexican news/talk radio network",

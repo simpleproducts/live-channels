@@ -1,14 +1,15 @@
 {
  "schema": 2,
  "code": "ID",
- "version": 2026122422,
+ "version": 2026122510,
  "defaultTiles": [
   "id.kompastv",
   "id.cnnid",
   "id.metrotv",
   "id.tvone",
   "id.inews",
-  "id.tvri"
+  "id.beritasatu",
+  "id.kompastvjambi"
  ],
  "channels": [
   {
@@ -59,7 +60,7 @@
    "wikidata": "Q18148009",
    "description": {
     "en": "Indonesian television news network",
-    "es": "CNN Indonesia es un canal de televisión por suscripción indonesio de origen estadounidense propiedad de Trans Media en una empresa conjunta con Warner Bros.",
+    "es": "CNN Indonesia es un canal de televisión por suscripción indonesio de origen estadounidense propiedad de Trans Media en una empresa conjunta con Skydance Corporation.",
     "fr": "chaîne de télévision indonésienne",
     "pt-BR": "CNN Indonesia é um canal de televisão aberto e por assinatura indonésio.",
     "it": "rete televisiva indonesiana",
@@ -193,9 +194,9 @@
     "id"
    ],
    "youtubeChannelId": "UCqLsfkQSM0yfyGvONAGWd3Q",
-   "youtubeVideoId": "-o5I1qwXLZE",
+   "youtubeVideoId": "eqI_0wbPL24",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q317541",
    "description": {
     "en": "Indonesian television network",
@@ -317,7 +318,7 @@
    "youtubeChannelId": "UCyIMsCzDRm8_y_6wM26_PWQ",
    "youtubeVideoId": "5LXGH4zCRhU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1973495",
    "description": {
     "en": "Indonesian public television network",
@@ -439,9 +440,9 @@
     "id"
    ],
    "youtubeChannelId": "UCKaq83ZVkCk5g2Kqdr4aLeA",
-   "youtubeVideoId": "cKyfJLZluLw",
+   "youtubeVideoId": "ASAzht8pJls",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q115114658",
    "description": {
     "en": "Indonesian television station",

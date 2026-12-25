@@ -1,13 +1,11 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026122503,
+ "version": 2026122510,
  "defaultTiles": [
   "pe.latina",
-  "pe.willax",
-  "pe.larepublica",
   "pe.congreso",
-  "pe.panamericana"
+  "pe.exitosa"
  ],
  "channels": [
   {
@@ -38,7 +36,7 @@
    "youtubeChannelId": "UC-B7Xv56uNRDkj0vC3QW8Cg",
    "youtubeVideoId": "TrlEXaS-Yfc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1330217",
    "description": {
     "en": "Peruvian newspaper",
@@ -121,9 +119,9 @@
    "youtubeChannelId": "UCort3mldTtMErPqprSlSfng",
    "youtubeVideoId": "K1Croxi4FeU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "dailymotionId": "xa63dow",
-   "dailymotionLive": false,
+   "dailymotionLive": true,
    "wikidata": "Q24038962",
    "description": {
     "en": "Peruvian free-to-air television channel",
@@ -330,7 +328,7 @@
    "youtubeChannelId": "UCOyD-kV3zB8Cm4LI4qtd9tA",
    "youtubeVideoId": "Tmpintdrqbk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "dailymotionId": "xa50i1c",
    "dailymotionLive": true,
    "wikidata": "Q586523",
@@ -467,9 +465,9 @@
     "es"
    ],
    "youtubeChannelId": "UCxgO_rak_BKZP8VNVmYqbWg",
-   "youtubeVideoId": "U5zFAjjiV7s",
+   "youtubeVideoId": "SnQOiy-7sjY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q24035627",
    "description": {
     "en": "Peruvian radio station",

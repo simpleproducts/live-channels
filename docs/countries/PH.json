@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026122503,
+ "version": 2026122510,
  "defaultTiles": [
   "ph.untv",
+  "ph.abscbn",
   "ph.gma",
-  "ph.news5",
+  "ph.net25",
+  "ph.onenewsph",
+  "ph.anc",
   "ph.dzrh",
-  "ph.teleradyo",
-  "ph.loveradio",
-  "ph.dyvlaksyonradyo819khz",
-  "ph.yesfmmanila",
-  "ph.easyrockmanila"
+  "ph.ptv",
+  "ph.onesports"
  ],
  "channels": [
   {
@@ -23,9 +23,9 @@
     "en"
    ],
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
-   "youtubeVideoId": "iBzq0CI8NXo",
+   "youtubeVideoId": "1q9zGP7h7b4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4261635",
    "description": {
     "en": "cable news TV channel of ABS-CBN Corporation",
@@ -60,7 +60,7 @@
     "en"
    ],
    "youtubeChannelId": "UCqYw-CTd1dU2yGI71sEyqNw",
-   "youtubeVideoId": "N3fq33FKg7I",
+   "youtubeVideoId": "SxyoE_TH-9w",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5513725",
@@ -88,9 +88,9 @@
     "en"
    ],
    "youtubeChannelId": "UCvi6hEzLM-Z_unKPSuuzKvg",
-   "youtubeVideoId": "Fg2-1Ehsw3s",
+   "youtubeVideoId": "OzCi3Ylh_zI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -134,7 +134,7 @@
    "youtubeChannelId": "UCN7ChsGhcFqyhGVKoG1uaQg",
    "youtubeVideoId": "19fJ2UVB9sk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -174,9 +174,9 @@
     "en"
    ],
    "youtubeChannelId": "UCnYlMfpbCIg54cEyUiE42vw",
-   "youtubeVideoId": "7KQf1lCasWM",
+   "youtubeVideoId": "7XulFePqbs4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -262,9 +262,9 @@
     "en"
    ],
    "youtubeChannelId": "UCzEAC4xGrhpShopTYgBhGJA",
-   "youtubeVideoId": "dPVJQZxWOq4",
+   "youtubeVideoId": "EclhGha1fw8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q55627576",
    "description": {
     "en": "news channel in the Philippines",
@@ -312,9 +312,9 @@
     "en"
    ],
    "youtubeChannelId": "UCJCUbMaY593_4SN1QPG7NFQ",
-   "youtubeVideoId": "nQ72nOav1wQ",
+   "youtubeVideoId": "94GGo-9BDSA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3550660",
    "description": {
     "en": "state television network in the Philippines",
@@ -559,9 +559,9 @@
     "en"
    ],
    "youtubeChannelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
-   "youtubeVideoId": "RsfNiXD3Vjs",
+   "youtubeVideoId": "_2eHuGPl_jA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q60769590",
    "description": {
     "en": "Philippine sports television network",
@@ -605,7 +605,7 @@
    "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
    "youtubeVideoId": "ocz1HznnZFc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -622,9 +622,9 @@
     "en"
    ],
    "youtubeChannelId": "UCVVw9u0pZ3nnWxx7WyE8YkQ",
-   "youtubeVideoId": "GsK8m1EV24A",
+   "youtubeVideoId": "wsHhEhfMdFw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -665,7 +665,7 @@
     "en"
    ],
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
-   "youtubeVideoId": "NFTaJMKlZvo",
+   "youtubeVideoId": "vOFSZhQkGHs",
    "embeddable": true,
    "live": true,
    "wikidata": "Q85755437",
@@ -688,9 +688,9 @@
     "en"
    ],
    "youtubeChannelId": "UC1f5yN0Hdibzm3JqqUswKvA",
-   "youtubeVideoId": "3dc7kZofRZk",
+   "youtubeVideoId": "cNqezTi3tqY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3545756",
    "description": {
     "en": "radio station in the Philippines",
@@ -712,9 +712,9 @@
     "en"
    ],
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
-   "youtubeVideoId": "8lkzVrOp0Lg",
+   "youtubeVideoId": "oKsOuc_Ovmo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5206882",
    "description": {
     "en": "radio station in Iloilo City, Philippines",

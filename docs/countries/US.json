@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026122503,
+ "version": 2026122510,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
+  "us.livenow",
   "us.newsmax",
   "us.foxweather",
   "us.foxnews",
+  "us.ntd",
   "us.salemnewschannel",
-  "us.realamerica39svoice",
-  "us.nbcnews",
-  "us.livenow"
+  "us.realamerica39svoice"
  ],
  "channels": [
   {
@@ -491,7 +491,7 @@
     "en"
    ],
    "youtubeChannelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-   "youtubeVideoId": "U8La1qv4UOk",
+   "youtubeVideoId": "BUjWq63U01Y",
    "embeddable": true,
    "live": true,
    "wikidata": "Q40469",
@@ -765,7 +765,7 @@
    "youtubeChannelId": "UCg40OxZ1GYh3u3jBntB6DLg",
    "youtubeVideoId": "ZWhuBKUgwO4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -965,7 +965,7 @@
    "youtubeChannelId": "UCrvhNP_lWuPIP6QZzJmM-bw",
    "youtubeVideoId": "QWZqgSCHfHQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q211374",
    "description": {
     "en": "daily tabloid newspaper (1801-)",
@@ -1666,7 +1666,7 @@
    "youtubeChannelId": "UCIul30v9pU1JxKx6jlI7wBA",
    "youtubeVideoId": "9EJIgwt8rWg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3564624",
    "description": {
     "en": "ABC television affiliate in Birmingham, Alabama, United States",
@@ -2246,7 +2246,7 @@
    "youtubeChannelId": "UCHyFuvaP40uvL0RE48NbsMw",
    "youtubeVideoId": "BGh7631v4ng",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7954042",
    "description": {
     "en": "NBC television affiliate in Omaha, Nebraska, United States",
@@ -2807,7 +2807,7 @@
    "youtubeChannelId": "UCKk6TkLfOoXs2T4vfvdGlnw",
    "youtubeVideoId": "WxLR0PM-shQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3632498",
    "description": {
     "en": "newspaper published in Las Vegas, Nevada",

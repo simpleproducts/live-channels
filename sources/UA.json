@@ -4,13 +4,13 @@
  "defaultTiles": [],
  "channels": [
   {"id": "suspilne", "name": "Суспільне Новини", "category": "news", "youtubeChannelId": "UCPY6gj8G7dqwPxg9KwHrj5Q", "youtubeVideoId": "6W2wymEbpf4", "embeddable": true, "live": true, "liveSince": "2026-12-17T11:47:51Z"},
-  {"id": "tsn", "name": "ТСН", "category": "news", "youtubeChannelId": "UCXoJ8kY9zpLBEz-8saaT3ew", "youtubeVideoId": "GFStRi7ML-c", "embeddable": true, "live": true, "liveSince": "2026-12-24T20:01:13Z"},
-  {"id": "faktyictv", "name": "Факти ICTV", "category": "news", "youtubeChannelId": "UCG26bSkEjJc7SqGsxoHNnbA", "youtubeVideoId": "JAibvK0_Ryg", "embeddable": true, "live": true, "liveSince": "2026-12-24T19:41:31Z"},
+  {"id": "tsn", "name": "ТСН", "category": "news", "youtubeChannelId": "UCXoJ8kY9zpLBEz-8saaT3ew", "youtubeVideoId": "GEgujKcwI7U", "embeddable": true, "live": true, "liveSince": "2026-12-25T10:00:31Z"},
+  {"id": "faktyictv", "name": "Факти ICTV", "category": "news", "youtubeChannelId": "UCG26bSkEjJc7SqGsxoHNnbA", "youtubeVideoId": "Cxr01snD9C0", "embeddable": true, "live": true, "liveSince": "2026-12-25T05:01:12Z"},
   {"id": "espreso", "name": "Еспресо", "category": "news", "youtubeChannelId": "UCMEiyV8N2J93GdPNltPYM6w", "youtubeVideoId": "ScdUZNkwcYc", "embeddable": true, "live": true, "liveSince": "2024-02-27T18:12:49Z"},
-  {"id": "kyiv24", "name": "Київ24", "category": "news", "youtubeChannelId": "UCT8m5Ltxs5tkhRzvHeAPrtA", "youtubeVideoId": "BF6HdCZgkJY", "embeddable": true, "live": false},
-  {"id": "freedom", "name": "FREEДOM", "category": "news", "youtubeChannelId": "UCt3igz3aIXfS108KV_jZsMA", "youtubeVideoId": "UsdgZo9ELTo", "embeddable": true, "live": true, "liveSince": "2026-12-24T20:40:33Z", "languages": ["ru"]},
+  {"id": "kyiv24", "name": "Київ24", "category": "news", "youtubeChannelId": "UCT8m5Ltxs5tkhRzvHeAPrtA", "youtubeVideoId": "KMEqFBCrkMk", "embeddable": true, "live": true, "liveSince": "2026-12-25T05:33:11Z"},
+  {"id": "freedom", "name": "FREEДOM", "category": "news", "youtubeChannelId": "UCt3igz3aIXfS108KV_jZsMA", "youtubeVideoId": "ipvPAolrKio", "embeddable": true, "live": true, "liveSince": "2026-12-25T06:00:01Z", "languages": ["ru"]},
   {"id": "pryamiy", "name": "Прямий", "category": "news", "youtubeChannelId": "UCH9H_b9oJtSHBovh94yB5HA", "youtubeVideoId": "yvZrcdXmv-E", "embeddable": true, "live": false},
-  {"id": "5kanal", "name": "5 канал", "category": "news", "youtubeChannelId": "UCkyrSWEcjZKpIwMxiPfOcgg", "youtubeVideoId": "D3egF1pwyrE", "embeddable": true, "live": false},
+  {"id": "5kanal", "name": "5 канал", "category": "news", "youtubeChannelId": "UCkyrSWEcjZKpIwMxiPfOcgg", "youtubeVideoId": "3bbPiEAYPi0", "embeddable": true, "live": true, "liveSince": "2026-12-25T06:59:19Z"},
   {"id": "24kanal", "name": "24 Канал", "category": "news", "youtubeChannelId": "UCEC4D0dTTJr_EEnEJz15hnQ", "youtubeVideoId": "Sw1tdIAXl3k", "embeddable": true, "live": false},
   {"id": "united24", "name": "UNITED24", "category": "news", "youtubeChannelId": "UCX-xHRN9CnoXto5gcPskANA", "youtubeVideoId": "bJwV0rbdI3I", "embeddable": true, "live": true, "liveSince": "2026-12-21T09:40:30Z", "languages": ["en", "uk"]},
   {"id": "tv", "name": "Апостроф TV", "category": "news", "youtubeChannelId": "UC0lnIB2qcArjFJPtq79WGZA", "youtubeVideoId": "OC3J4OECA8A", "embeddable": true, "live": true, "liveSince": "2026-12-16T22:22:22Z", "wikidata": "Q107710688"},
@@ -18,8 +18,8 @@
   {"id": "armytvukrainianmilitaryc", "name": "Army TV", "category": "news", "youtubeChannelId": "UCWRZ7gEgbry5FI2-46EX3jA", "youtubeVideoId": "S2kdPVknNI0", "embeddable": true, "live": false, "wikidata": "Q117831704"},
   {"id": "radiosvobodaukraine", "name": "Радіо Свобода", "category": "news", "youtubeChannelId": "UC7qnYpVcuFbURi3E2E6_f6Q", "live": false, "wikidata": "Q85999798"},
   {"id": "ukrinform", "name": "Ukrinform", "category": "news", "youtubeChannelId": "UCaDkCK6iFHPE0lmpaYL-WxQ", "youtubeVideoId": "DixrCX8UE6Y", "embeddable": true, "live": false, "wikidata": "Q987030"},
-  {"id": "tv2", "name": "Главред TV", "category": "news", "youtubeChannelId": "UC1sx9fpIKKs780MrgWH41JQ", "youtubeVideoId": "Si3nWzvGbGU", "embeddable": true, "live": true, "liveSince": "2026-12-24T07:33:29Z", "languages": ["ru"], "wikidata": "Q12096008"},
-  {"id": "obozua", "name": "OBOZ UA", "category": "news", "youtubeChannelId": "UC97O_ce8Rm7rE0hjE82joaA", "youtubeVideoId": "YWx_opkeW7k", "embeddable": true, "live": false, "wikidata": "Q4329488"},
+  {"id": "tv2", "name": "Главред TV", "category": "news", "youtubeChannelId": "UC1sx9fpIKKs780MrgWH41JQ", "youtubeVideoId": "TSysJXbDepM", "embeddable": true, "live": true, "liveSince": "2026-12-25T06:44:12Z", "languages": ["ru"], "wikidata": "Q12096008"},
+  {"id": "obozua", "name": "OBOZ UA", "category": "news", "youtubeChannelId": "UC97O_ce8Rm7rE0hjE82joaA", "youtubeVideoId": "fJrUU-0h9Us", "embeddable": true, "live": true, "liveSince": "2026-12-25T04:00:10Z", "wikidata": "Q4329488"},
   {"id": "ukrainianindependentinfo", "name": "УНІАН", "category": "news", "youtubeChannelId": "UCKCVeAihEfJr-pGH7B73Wyg", "youtubeVideoId": "-fftq63sBrc", "embeddable": true, "live": false, "wikidata": "Q2095222"},
   {"id": "interfaxukraine", "name": "Інтерфакс-Україна", "category": "news", "youtubeChannelId": "UC0jDU9VRITdZQsFP0q5FPrg", "youtubeVideoId": "RFxqAyGa4Jo", "embeddable": true, "live": false, "wikidata": "Q2448686"},
   {"id": "11", "name": "Телеканал 1+1", "category": "broadcast", "youtubeChannelId": "UCVEaAWKfv7fE1c-ZuBs7TKQ", "youtubeVideoId": "lnrp2S2L6qk", "embeddable": true, "live": true, "liveSince": "2025-06-26T18:32:51Z", "wikidata": "Q161257"},
@@ -29,10 +29,10 @@
   {"id": "stb", "name": "Телеканал СТБ", "category": "broadcast", "youtubeChannelId": "UCrb7XNZEwPheovXjgbkH5vg", "youtubeVideoId": "iTNmkCONvQI", "embeddable": true, "live": true, "liveSince": "2026-12-04T19:36:57Z", "wikidata": "Q2032137"},
   {"id": "1podilskiy", "name": "Перший Подільський", "category": "regional", "youtubeChannelId": "UC-HlSzVsIkTw7mcH6rzxgsA", "live": false, "wikidata": "Q111369459"},
   {"id": "ntatvchannel", "name": "NTA TV channel", "category": "regional", "youtubeChannelId": "UCQdSS9GSBbtSqW3oNB39KTw", "youtubeVideoId": "F4ZG1s318BY", "embeddable": true, "live": false, "wikidata": "Q12131878"},
-  {"id": "112", "name": "11 канал", "category": "regional", "youtubeChannelId": "UCwALNfmBX8f2XKt2xe4PMBA", "youtubeVideoId": "Ui79n7hWoFs", "embeddable": true, "live": true, "liveSince": "2026-12-24T04:55:39Z", "wikidata": "Q65155990"},
+  {"id": "112", "name": "11 канал", "category": "regional", "youtubeChannelId": "UCwALNfmBX8f2XKt2xe4PMBA", "youtubeVideoId": "bhfdXkOJkLM", "embeddable": true, "live": true, "liveSince": "2026-12-25T04:06:10Z", "wikidata": "Q65155990"},
   {"id": "tv7plus", "name": "TV7plus", "category": "regional", "youtubeChannelId": "UCxAljB9DmPsN10Me6YYHDww", "youtubeVideoId": "J6ce5NsHTSo", "embeddable": true, "live": false, "wikidata": "Q116871524"},
   {"id": "rada", "name": "Телеканал Рада", "category": "government", "youtubeChannelId": "UC5V8mErVFOpcQXEb3y9IMZw", "youtubeVideoId": "ApdD9Z5m2g0", "embeddable": true, "live": true, "liveSince": "2026-11-25T10:42:17Z"},
   {"id": "megogosport", "name": "MEGOGO SPORT", "category": "sports", "youtubeChannelId": "UCCKMcQ8NpxeEN0h8LLe-y6Q", "youtubeVideoId": "nHp86iSXs5o", "embeddable": true, "live": false, "wikidata": "Q128911972"},
-  {"id": "radionv", "name": "Radio NV", "category": "radio", "youtubeChannelId": "UCVoPOHZYyNUr1GiVnRVm2ig", "youtubeVideoId": "wD0YpXokW0A", "embeddable": true, "live": false, "wikidata": "Q50398001"}
+  {"id": "radionv", "name": "Radio NV", "category": "radio", "youtubeChannelId": "UCVoPOHZYyNUr1GiVnRVm2ig", "youtubeVideoId": "PTeBvLuoXfQ", "embeddable": true, "live": true, "liveSince": "2026-12-25T09:35:04Z", "wikidata": "Q50398001"}
  ]
 }
