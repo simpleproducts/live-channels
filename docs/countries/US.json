@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026122510,
+ "version": 2026122517,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
-  "us.livenow",
   "us.newsmax",
   "us.foxweather",
   "us.foxnews",
-  "us.ntd",
   "us.salemnewschannel",
-  "us.realamerica39svoice"
+  "us.realamerica39svoice",
+  "us.nbcnews",
+  "us.livenow"
  ],
  "channels": [
   {
@@ -189,7 +189,7 @@
     "en"
    ],
    "youtubeChannelId": "UCeY0bbntWzzVIaj2z3QigXg",
-   "youtubeVideoId": "UPEbQPRHpOs",
+   "youtubeVideoId": "2u1tIBwoSN0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2877626",
@@ -239,7 +239,7 @@
     "en"
    ],
    "youtubeChannelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
-   "youtubeVideoId": "OjJpz9yA_58",
+   "youtubeVideoId": "udP-1ymodfI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q121917610",
@@ -493,7 +493,7 @@
    "youtubeChannelId": "UC52X5wxOL_s5yw0dQk7NtgA",
    "youtubeVideoId": "BUjWq63U01Y",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q40469",
    "description": {
     "en": "American not-for-profit news agency",
@@ -781,7 +781,7 @@
     "en"
    ],
    "youtubeChannelId": "UC8Ioh4atNDO5a0Vy2qFmauQ",
-   "youtubeVideoId": "DAesYK3hapw",
+   "youtubeVideoId": "Fhx72AjV6io",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1334450",

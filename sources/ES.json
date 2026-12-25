@@ -5,9 +5,9 @@
  "channels": [
   {"id": "rtve24h", "name": "RTVE Noticias (24h)", "category": "news", "youtubeChannelId": "UC7QZIf0dta-XPXsp9Hv4dTw", "youtubeVideoId": "b4tE5aKhtlg", "embeddable": true, "live": true, "liveSince": "2026-03-16T19:01:38Z"},
   {"id": "euronewses", "name": "Euronews en español", "category": "news", "youtubeChannelId": "UCyoGb3SMlTlB8CLGVH4c8Rw", "youtubeVideoId": "O9mOtdZ-nSk", "embeddable": true, "live": true, "liveSince": "2022-11-17T08:47:07Z", "dailymotionId": "xar7r9y", "dailymotionLive": true},
-  {"id": "elpais", "name": "EL PAÍS", "category": "news", "youtubeChannelId": "UCnsvJeZO4RigQ898WdDNoBw", "youtubeVideoId": "CLu9NwKM3eI", "embeddable": true, "live": true, "liveSince": "2026-12-25T09:41:02Z"},
+  {"id": "elpais", "name": "EL PAÍS", "category": "news", "youtubeChannelId": "UCnsvJeZO4RigQ898WdDNoBw", "youtubeVideoId": "CLu9NwKM3eI", "embeddable": true, "live": false},
   {"id": "3cat324", "name": "3Cat Notícies (324)", "category": "news", "youtubeChannelId": "UCKseJ43xWvnywQzl6kYbf0g", "youtubeVideoId": "499wgS85QKQ", "embeddable": true, "live": true, "liveSince": "2026-10-08T08:32:31Z", "languages": ["ca"]},
-  {"id": "elmundo", "name": "EL MUNDO", "category": "news", "youtubeChannelId": "UCGXbLrVe8vnkiFv7q2vYv3w", "youtubeVideoId": "lSq8YOUqzr4", "embeddable": true, "live": true, "liveSince": "2026-12-25T10:14:29Z", "wikidata": "Q921217"},
+  {"id": "elmundo", "name": "EL MUNDO", "category": "news", "youtubeChannelId": "UCGXbLrVe8vnkiFv7q2vYv3w", "youtubeVideoId": "lSq8YOUqzr4", "embeddable": true, "live": false, "wikidata": "Q921217"},
   {"id": "lasexta", "name": "laSexta", "category": "news", "youtubeChannelId": "UCh1OgMIWOlDBhFEYL3DHWjQ", "youtubeVideoId": "hTEOm75SXqo", "embeddable": true, "live": false},
   {"id": "europapress", "name": "Europa Press", "category": "news", "youtubeChannelId": "UCh_chnQ7OJPQ8mZ7vbXFpIQ", "youtubeVideoId": "AEJ1BwGA7NQ", "embeddable": true, "live": false, "wikidata": "Q3060712"},
   {"id": "libertaddigital", "name": "Libertad Digital", "category": "news", "youtubeChannelId": "UCUS73_bjTYwBFAfXbvIjM8Q", "youtubeVideoId": "lnGAjJK8Vqw", "embeddable": true, "live": true, "liveSince": "2025-12-17T11:34:16Z", "wikidata": "Q3101925"},
@@ -15,7 +15,7 @@
   {"id": "vilaweb", "name": "VilaWeb", "category": "news", "youtubeChannelId": "UCaYXWVFYirJdDmprjozHdmA", "live": false, "languages": ["ca"], "wikidata": "Q3312518"},
   {"id": "cronicaglobal", "name": "Crónica Global", "category": "news", "youtubeChannelId": "UCasoYl00U85F9QW4j5xgMNQ", "live": false, "wikidata": "Q20105526"},
   {"id": "theobjective", "name": "The Objective", "category": "news", "youtubeChannelId": "UCkCYv06O4w0GOfdW2Ey8jvg", "youtubeVideoId": "dy0ikp6MQwQ", "embeddable": true, "live": false, "wikidata": "Q30034736"},
-  {"id": "eldebate", "name": "El Debate", "category": "news", "youtubeChannelId": "UC8FOhz3iXhF1iqqzAFfBjmA", "youtubeVideoId": "6IvDbzhqhPc", "embeddable": true, "live": true, "liveSince": "2026-12-25T08:56:50Z", "wikidata": "Q114050859"},
+  {"id": "eldebate", "name": "El Debate", "category": "news", "youtubeChannelId": "UC8FOhz3iXhF1iqqzAFfBjmA", "youtubeVideoId": "6IvDbzhqhPc", "embeddable": true, "live": false, "wikidata": "Q114050859"},
   {"id": "canalred", "name": "Canal Red", "category": "news", "youtubeChannelId": "UC3PhLH0Rj2e_-0hNvwTLxGA", "youtubeVideoId": "3ujuhG_Ecgo", "embeddable": true, "live": false, "wikidata": "Q119628658"},
   {"id": "ten", "name": "TEN", "category": "broadcast", "youtubeChannelId": "UCX_GBaJP8CtYdI8-lH2VrJA", "youtubeVideoId": "bDYuZKWLxtU", "embeddable": true, "live": false, "wikidata": "Q21834504"},
   {"id": "canalsur", "name": "Canal Sur", "category": "regional", "youtubeChannelId": "UChtLgH7ZJLqLGWJpBnzy9Lg", "youtubeVideoId": "_zSE_krSHIY", "embeddable": true, "live": true, "liveSince": "2026-12-23T17:20:36Z"},
@@ -36,6 +36,6 @@
   {"id": "ondacero", "name": "Onda Cero", "category": "radio", "youtubeChannelId": "UCPd-Lf5gQkAJD5XdTmT_GGA", "youtubeVideoId": "--Lud5aSy8c", "embeddable": true, "live": false, "wikidata": "Q2748448"},
   {"id": "cope", "name": "COPE", "category": "radio", "youtubeChannelId": "UC-9V-k1ugOGSePgIw3UevTQ", "youtubeVideoId": "5usZwwNGTkA", "embeddable": true, "live": false, "wikidata": "Q2748488"},
   {"id": "esradio", "name": "esRadio", "category": "radio", "youtubeChannelId": "UC1IYhBFQbBWIxirTRbcfIUw", "youtubeVideoId": "wHCOFm5R8YE", "embeddable": true, "live": false, "wikidata": "Q3390195"},
-  {"id": "ewtnespana", "name": "EWTN ESPAÑA", "category": "religious", "youtubeChannelId": "UCP-G5PtNEjL257XFBGqsy-w", "youtubeVideoId": "T_h9aM55OLQ", "embeddable": true, "live": true, "liveSince": "2026-12-25T10:32:17Z", "wikidata": "Q126057755"}
+  {"id": "ewtnespana", "name": "EWTN ESPAÑA", "category": "religious", "youtubeChannelId": "UCP-G5PtNEjL257XFBGqsy-w", "youtubeVideoId": "T_h9aM55OLQ", "embeddable": true, "live": false, "wikidata": "Q126057755"}
  ]
 }

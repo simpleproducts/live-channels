@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "ES",
- "version": 2026122510,
+ "version": 2026122517,
  "defaultTiles": [
   "es.rtve24h",
   "es.euronewses",
   "es.libertaddigital",
-  "es.elpais",
-  "es.elmundo",
-  "es.eldebate",
   "es.3cat324",
   "es.canalsur",
-  "es.eitb"
+  "es.eitb",
+  "es.rtvcanarias",
+  "es.telemadrid",
+  "es.laseptima"
  ],
  "channels": [
   {
@@ -101,7 +101,7 @@
    "youtubeChannelId": "UCnsvJeZO4RigQ898WdDNoBw",
    "youtubeVideoId": "CLu9NwKM3eI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q50009",
    "description": {
     "en": "Spanish newspaper",
@@ -173,7 +173,7 @@
    "youtubeChannelId": "UCGXbLrVe8vnkiFv7q2vYv3w",
    "youtubeVideoId": "lSq8YOUqzr4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q921217",
    "description": {
     "en": "Spanish daily newspaper",
@@ -429,7 +429,7 @@
    "youtubeChannelId": "UC8FOhz3iXhF1iqqzAFfBjmA",
    "youtubeVideoId": "6IvDbzhqhPc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q114050859",
    "description": {
     "en": "Spanish online newspaper since 2021",
@@ -1156,7 +1156,7 @@
    "youtubeChannelId": "UCP-G5PtNEjL257XFBGqsy-w",
    "youtubeVideoId": "T_h9aM55OLQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q126057755",
    "description": {
     "en": "television channel in Spain"

@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026122510,
+ "version": 2026122517,
  "defaultTiles": [
   "gb.skynews",
   "gb.bbcnews",
   "gb.gbnews",
   "gb.talktv",
-  "gb.independent",
-  "gb.mirror",
-  "gb.manchestereveningnews",
   "gb.reuters",
-  "gb.thesun"
+  "gb.bbcnewsarabic",
+  "gb.alhiwartv",
+  "gb.timesradio",
+  "gb.talksport"
  ],
  "channels": [
   {
@@ -430,7 +430,7 @@
    "youtubeChannelId": "UCshwRhftzkiov5wKR7M_LsQ",
    "youtubeVideoId": "qDFuAnKa6J0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q11149",
    "description": {
     "en": "British national daily newspaper",
@@ -486,7 +486,7 @@
    "youtubeChannelId": "UC3EmxrWVl7K8xBH_UVIWY4Q",
    "youtubeVideoId": "5Y0JHMISRIU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -504,7 +504,7 @@
    "youtubeChannelId": "UCIzXayRP7-P0ANpq-nD-h5g",
    "youtubeVideoId": "wgaVF6H37Zw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q208875",
    "description": {
     "en": "British tabloid newspaper",
@@ -576,7 +576,7 @@
    "youtubeChannelId": "UCZinho9wu3iAeRpUXvAMzBQ",
    "youtubeVideoId": "9HBrqy7X3-s",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q12978896",
    "description": {
     "en": "London-based multimedia company",
@@ -664,7 +664,7 @@
    "youtubeChannelId": "UCPFSLlkwCqpy23jwYDwAPrg",
    "youtubeVideoId": "StBEe6-NDoI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3070672",
    "description": {
     "en": "newspaper covering the Manchester area of the United Kingdom",
@@ -777,9 +777,9 @@
     "en"
    ],
    "youtubeChannelId": "UCGxnmQJquvQwlV_ICDfAKNA",
-   "youtubeVideoId": "1pGfNWkeHMU",
+   "youtubeVideoId": "Nt3_N1c51tI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2014847",
    "description": {
     "en": "Television channel for babies, toddlers, and parents",
@@ -912,7 +912,7 @@
    "youtubeChannelId": "UCAPHc46G6sf7l7iVnSfuWLA",
    "youtubeVideoId": "PoFjzDYCB1c",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4695180",
    "description": {
     "en": "British Shia Muslim TV channel"

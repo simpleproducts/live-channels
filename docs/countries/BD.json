@@ -1,15 +1,16 @@
 {
  "schema": 2,
  "code": "BD",
- "version": 2026122510,
+ "version": 2026122517,
  "defaultTiles": [
   "bd.independenttelevision",
   "bd.jamunatv",
   "bd.channel24",
   "bd.somoytv",
-  "bd.ntvnews",
+  "bd.banglavisionnews",
+  "bd.atnnews",
   "bd.ekhontv",
-  "bd.mytvbangladesh",
+  "bd.ekusheytelevisionetv",
   "bd.bangladeshtelevision"
  ],
  "channels": [
@@ -21,9 +22,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCA4y9g_GRdNrZLH_u5LLSdw",
-   "youtubeVideoId": "tgCszakuPK0",
+   "youtubeVideoId": "0deaCwgVVp4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3346898",
    "description": {
     "en": "Bangladeshi TV channel",
@@ -47,9 +48,9 @@
     "bn"
    ],
    "youtubeChannelId": "UC9Rgo0CrNyd7OWliLekqqGA",
-   "youtubeVideoId": "Fj-q1uPj3XQ",
+   "youtubeVideoId": "co2j1UwxTmM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4654772",
    "description": {
     "en": "Bangladeshi television channel",
@@ -158,7 +159,7 @@
    "youtubeChannelId": "UCUDQdVsKssximyFwg4IxnOQ",
    "youtubeVideoId": "53-KUSpmqkE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7025410",
    "description": {
     "en": "Bangladeshi television channel",
@@ -382,9 +383,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCBQxpxkI2qLRAFR_6PNdwIA",
-   "youtubeVideoId": "za_ullty4m0",
+   "youtubeVideoId": "Pu2H5lloY4E",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3350409",
    "description": {
     "en": "Bangladeshi TV channel",
@@ -432,7 +433,7 @@
    "youtubeChannelId": "UC9zgYOQB6zkleAQjW53DLeQ",
    "youtubeVideoId": "TjpS7iOHktg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q192284",
    "description": {
     "en": "Bangladeshi Television channel"
@@ -474,7 +475,7 @@
     "bn"
    ],
    "youtubeChannelId": "UClzwimpLoZu9us9MwalLbtA",
-   "youtubeVideoId": "eco3ou_N1f0",
+   "youtubeVideoId": "pgU5GHGf8So",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3348663",

@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "UA",
- "version": 2026122510,
+ "version": 2026122517,
  "defaultTiles": [
   "ua.suspilne",
   "ua.espreso",
@@ -11,7 +11,7 @@
   "ua.faktyictv",
   "ua.kyiv24",
   "ua.5kanal",
-  "ua.obozua"
+  "ua.24kanal"
  ],
  "channels": [
   {
@@ -45,7 +45,7 @@
     "uk"
    ],
    "youtubeChannelId": "UCXoJ8kY9zpLBEz-8saaT3ew",
-   "youtubeVideoId": "GEgujKcwI7U",
+   "youtubeVideoId": "Yiwp28--hEY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4449066",
@@ -163,7 +163,7 @@
     "ru"
    ],
    "youtubeChannelId": "UCt3igz3aIXfS108KV_jZsMA",
-   "youtubeVideoId": "ipvPAolrKio",
+   "youtubeVideoId": "lb28qzRFXY8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q27638992",
@@ -251,9 +251,9 @@
     "uk"
    ],
    "youtubeChannelId": "UCEC4D0dTTJr_EEnEJz15hnQ",
-   "youtubeVideoId": "Sw1tdIAXl3k",
+   "youtubeVideoId": "I1GF8nh-t4E",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4030314",
    "description": {
     "en": "Ukrainian 24-hour news TV channel",
@@ -364,9 +364,9 @@
     "uk"
    ],
    "youtubeChannelId": "UCWRZ7gEgbry5FI2-46EX3jA",
-   "youtubeVideoId": "S2kdPVknNI0",
+   "youtubeVideoId": "Ws-4TrO6UCM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q117831704",
    "description": {},
    "wikipedia": {},
@@ -877,7 +877,7 @@
    "youtubeChannelId": "UCVoPOHZYyNUr1GiVnRVm2ig",
    "youtubeVideoId": "PTeBvLuoXfQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q50398001",
    "description": {
     "en": "radio station in Ukraine",
