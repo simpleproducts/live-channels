@@ -90,7 +90,7 @@ docs/live.json             what is live right now and since when (a few KB), for
    `"wikidata": null` disables it (for example when Wikidata attaches the YouTube id to the parent
    company). A Dailymotion-only channel is enriched only through an explicit `"wikidata"`. For matched
    items it pulls:
-   - labels and descriptions in the 18 app locales, with the first sentence of the Wikipedia
+   - labels and descriptions in the 33 app locales, with the first sentence of the Wikipedia
      summary when an article exists but Wikidata has no description
      (Chinese goes through Chinese Wikipedia's own converter, so zh-Hans and zh-Hant each keep to their script;
      the space Wikipedia leaves where it cut a bracket goes too)
@@ -185,7 +185,8 @@ One channel per line keeps diffs readable. The scripts rewrite the files in this
 channel with both, `live` is YouTube's (older apps read only `live` and play only YouTube).
 
 The `description` and `wikipedia` maps only contain the locales that exist. Locales: en, es,
-zh-Hans, ja, fr, pt-BR, ko, it, ru, zh-Hant, ar, tr, nl, pl, sv, id, de, ms.
+zh-Hans, ja, fr, pt-BR, ko, it, ru, zh-Hant, ar, tr, nl, pl, sv, id, de, ms, vi, th, cs, hi, he, el,
+ro, hu, uk, da, fi, nb, ca, sk, hr.
 
 `docs/index.json`:
 
@@ -205,7 +206,7 @@ The app offers them next to the country lists. Source format:
 ```json
 { "walls": [ {
   "id": "us-midterms-2026",
-  "title": { "en": "US midterm election night 2026", "es": "...", "...": "all 18 app locales" },
+  "title": { "en": "US midterm election night 2026", "es": "...", "...": "all 33 app locales" },
   "tiles": ["us.abcnews", "us.cbsnews", "us.nbcnews"],
   "countries": ["US"],
   "start": "2026-11-03T22:00:00Z",
@@ -217,7 +218,7 @@ The app offers them next to the country lists. Source format:
 | field | required | notes |
 |---|---|---|
 | `id` | yes | `[a-z0-9-]+`, unique |
-| `title` | yes | one string for each of the 18 locales: en, es, zh-Hans, ja, fr, pt-BR, ko, it, ru, zh-Hant, ar, tr, nl, pl, sv, id, de, ms |
+| `title` | yes | one string for each of the 33 locales: en, es, zh-Hans, ja, fr, pt-BR, ko, it, ru, zh-Hant, ar, tr, nl, pl, sv, id, de, ms, vi, th, cs, hi, he, el, ro, hu, uk, da, fi, nb, ca, sk, hr |
 | `tiles` | yes | 1-9 global channel ids (`<cc>.<id>`) in display order; each must exist in the catalog and have a `youtubeChannelId` |
 | `countries` | no | ISO codes where the wall is offered; omitted or `[]` means everywhere |
 | `start`, `end` | no | ISO 8601 UTC (`Z`); the app shows the wall in that window |
@@ -264,7 +265,7 @@ broadcasters that stream daily shows) stay as long as they streamed within 30 da
 ## Adding a country
 
 1. Create `sources/<CC>.json` with `code`, `languages`, `defaultTiles` and `channels`.
-2. Run the build. The country name (18 locales) comes from Wikidata (P297 lookup), and the flag is
+2. Run the build. The country name (33 locales) comes from Wikidata (P297 lookup), and the flag is
    derived from the code. The country appears in `index.json` automatically.
 
 ## GitHub setup

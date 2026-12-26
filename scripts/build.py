@@ -65,6 +65,9 @@ LOCALES = {
     "en": ["en"], "es": ["es"], "zh-Hans": ["zh-hans", "zh-cn", "zh"], "ja": ["ja"], "fr": ["fr"],
     "pt-BR": ["pt-br", "pt"], "ko": ["ko"], "it": ["it"], "ru": ["ru"], "zh-Hant": ["zh-hant", "zh-tw", "zh-hk", "zh"],
     "ar": ["ar"], "tr": ["tr"], "nl": ["nl"], "pl": ["pl"], "sv": ["sv"], "id": ["id"], "de": ["de"], "ms": ["ms"],
+    # Since Skywall 1.8 (2026-12-26)
+    "vi": ["vi"], "th": ["th"], "cs": ["cs"], "hi": ["hi"], "he": ["he"], "el": ["el"], "ro": ["ro"], "hu": ["hu"],
+    "uk": ["uk"], "da": ["da"], "fi": ["fi"], "nb": ["nb", "no"], "ca": ["ca"], "sk": ["sk"], "hr": ["hr"],
 }
 WD_LANGS = sorted({c for chain in LOCALES.values() for c in chain})
 # App locale -> (wiki site id, URL host, optional variant path)
@@ -75,6 +78,10 @@ WIKIS = {
     "zh-Hant": ("zhwiki", "zh", "zh-hant"), "ar": ("arwiki", "ar", None), "tr": ("trwiki", "tr", None),
     "nl": ("nlwiki", "nl", None), "pl": ("plwiki", "pl", None), "sv": ("svwiki", "sv", None),
     "id": ("idwiki", "id", None), "de": ("dewiki", "de", None), "ms": ("mswiki", "ms", None),
+    "vi": ("viwiki", "vi", None), "th": ("thwiki", "th", None), "cs": ("cswiki", "cs", None), "hi": ("hiwiki", "hi", None),
+    "he": ("hewiki", "he", None), "el": ("elwiki", "el", None), "ro": ("rowiki", "ro", None), "hu": ("huwiki", "hu", None),
+    "uk": ("ukwiki", "uk", None), "da": ("dawiki", "da", None), "fi": ("fiwiki", "fi", None), "nb": ("nowiki", "no", None),
+    "ca": ("cawiki", "ca", None), "sk": ("skwiki", "sk", None), "hr": ("hrwiki", "hr", None),
 }
 
 
@@ -214,17 +221,30 @@ def commons_png(filename):
     return "https://commons.wikimedia.org/wiki/Special:FilePath/%s?width=256" % urllib.parse.quote(name)
 
 
-def first_sentence(text):
+# Wikipedias where a full stop also follows a day or an abbreviation ("1. května 1953", "s. r. o."): there a sentence ends
+# only before a capital letter (or a script without them), and never after a one- or two-digit number or a single letter ("č. 483").
+ORDINAL_DOTS = {"cs", "sk", "hr", "hu", "da", "no", "fi", "ro", "uk", "ca", "el", "vi", "he"}
+
+
+def first_sentence(text, host=None):
     text = re.sub(r"\s+", " ", text or "").strip()
-    m = re.match(r"^(.+?[.!?。！？])(\s|$)", text)
-    s = m.group(1) if m else text
+    if host == "th":  # Thai writes no full stops: whole phrases, which a space separates
+        return text if len(text) <= 160 else text[:160].rsplit(" ", 1)[0] + "…"
+    if host in ORDINAL_DOTS:
+        ends = (m.end(1) for m in re.finditer(r"([.!?])(?=\s|$)", text)
+                if not re.search(r"(?:(?:^|\D)\d{1,2}|(?:^|[\s(])[^\W\d_])\.$", text[:m.end(1)])
+                and re.match(r"\s*(?:$|[\"„“«(‘’']?[^\W\d_])", text[m.end(1):]) and not text[m.end(1):].lstrip()[:1].islower())
+        s = text[:next(ends, len(text))]
+    else:
+        m = re.match(r"^(.+?[.!?。！？।])(\s|$)", text)
+        s = m.group(1) if m else text
     return s if len(s) <= 300 else s[:297].rstrip() + "…"
 
 
 def wikipedia_summary(host, title):
     url = "https://%s.wikipedia.org/api/rest_v1/page/summary/%s" % (host, urllib.parse.quote(title.replace(" ", "_"), safe=""))
     res = http_json(url)
-    return first_sentence(res.get("extract")) if res and res.get("extract") else None
+    return first_sentence(res.get("extract"), host) if res and res.get("extract") else None
 
 
 # Han and kana, where a space between two characters is a slip (Korean writes spaces, so not Hangul)
