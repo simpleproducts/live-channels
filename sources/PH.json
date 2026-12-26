@@ -3,17 +3,17 @@
  "languages": ["tl", "en"],
  "defaultTiles": ["abscbn", "gma", "anc", "oneph", "news5", "untv", "net25", "rappler", "inquirer"],
  "channels": [
-  {"id": "abscbn", "name": "ABS-CBN News", "category": "news", "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA", "youtubeVideoId": "FIDZ3muHn-0", "embeddable": true, "live": true, "liveSince": "2026-12-25T22:30:08Z"},
-  {"id": "gma", "name": "GMA Integrated News", "category": "news", "youtubeChannelId": "UCqYw-CTd1dU2yGI71sEyqNw", "youtubeVideoId": "Zv7AmdZ_k9s", "embeddable": true, "live": true, "liveSince": "2026-12-25T21:25:15Z"},
+  {"id": "abscbn", "name": "ABS-CBN News", "category": "news", "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA", "youtubeVideoId": "FIDZ3muHn-0", "embeddable": true, "live": false},
+  {"id": "gma", "name": "GMA Integrated News", "category": "news", "youtubeChannelId": "UCqYw-CTd1dU2yGI71sEyqNw", "youtubeVideoId": "Zv7AmdZ_k9s", "embeddable": true, "live": false},
   {"id": "anc", "name": "ANC 24/7", "category": "news", "youtubeChannelId": "UCvi6hEzLM-Z_unKPSuuzKvg", "youtubeVideoId": "OzCi3Ylh_zI", "embeddable": true, "live": false, "languages": ["en"]},
-  {"id": "oneph", "name": "One PH", "category": "news", "youtubeChannelId": "UCi-D5IxBR2HahDyfJfqy7jA", "youtubeVideoId": "Ia1BO0g20mQ", "embeddable": true, "live": false},
+  {"id": "oneph", "name": "One PH", "category": "news", "youtubeChannelId": "UCi-D5IxBR2HahDyfJfqy7jA", "youtubeVideoId": "509yilxFO70", "embeddable": true, "live": true, "liveSince": "2026-12-26T01:59:29Z"},
   {"id": "news5", "name": "News5", "category": "news", "youtubeChannelId": "UCN7ChsGhcFqyhGVKoG1uaQg", "youtubeVideoId": "_8fMex-Jyg4", "embeddable": true, "live": true, "liveSince": "2026-12-25T21:51:56Z"},
   {"id": "untv", "name": "UNTV News and Rescue", "category": "news", "youtubeChannelId": "UC3XaG-7UVi2vD8ZZEMNnnpw", "youtubeVideoId": "UxQZ1yOqbQE", "embeddable": true, "live": true, "liveSince": "2026-07-12T12:35:57Z"},
   {"id": "net25", "name": "NET25 News", "category": "news", "youtubeChannelId": "UCnYlMfpbCIg54cEyUiE42vw", "youtubeVideoId": "7XulFePqbs4", "embeddable": true, "live": false},
   {"id": "rappler", "name": "Rappler", "category": "news", "youtubeChannelId": "UCdnZdQxYXnbN4uWJg96oGxw", "youtubeVideoId": "KW4eaX8gmMs", "embeddable": true, "live": false},
   {"id": "inquirer", "name": "INQUIRER.net", "category": "news", "youtubeChannelId": "UCvRAX-ujvZ0eTMLGG2vki9w", "youtubeVideoId": "XrkkgW7TpuQ", "embeddable": true, "live": false},
   {"id": "onenewsph", "name": "One News PH", "category": "news", "youtubeChannelId": "UCzEAC4xGrhpShopTYgBhGJA", "youtubeVideoId": "EclhGha1fw8", "embeddable": true, "live": false, "wikidata": "Q55627576"},
-  {"id": "dzxlnews", "name": "DZXL News", "category": "news", "youtubeChannelId": "UC0x58b8W1OdhFcr3RJmJbmg", "youtubeVideoId": "7H3IO0UTK_I", "embeddable": true, "live": true, "liveSince": "2026-12-25T22:02:58Z", "wikidata": "Q3551666"},
+  {"id": "dzxlnews", "name": "DZXL News", "category": "news", "youtubeChannelId": "UC0x58b8W1OdhFcr3RJmJbmg", "youtubeVideoId": "kEKQnqZfYjs", "embeddable": true, "live": true, "liveSince": "2026-12-26T03:01:15Z", "wikidata": "Q3551666"},
   {"id": "ptv", "name": "PTV", "category": "broadcast", "youtubeChannelId": "UCJCUbMaY593_4SN1QPG7NFQ", "youtubeVideoId": "94GGo-9BDSA", "embeddable": true, "live": false},
   {"id": "rx931", "name": "RX931", "category": "broadcast", "youtubeChannelId": "UCMgKa-bzBoj40sQUqvX7kag", "live": false, "wikidata": "Q3545769"},
   {"id": "easyrockmanila", "name": "Easy Rock Manila", "category": "broadcast", "youtubeChannelId": "UCZTlGPEnQ66TFG0m6Wa3KFQ", "youtubeVideoId": "Ao3NBYaD1-o", "embeddable": true, "live": false, "wikidata": "Q3547823"},
@@ -25,9 +25,9 @@
   {"id": "teleradyo", "name": "DZMM TeleRadyo", "category": "radio", "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w", "youtubeVideoId": "lkmb-M8GDFs", "embeddable": true, "live": true, "liveSince": "2026-12-25T19:48:57Z"},
   {"id": "bombo", "name": "Bombo Radyo", "category": "radio", "youtubeChannelId": "UCVVw9u0pZ3nnWxx7WyE8YkQ", "youtubeVideoId": "wsHhEhfMdFw", "embeddable": true, "live": false},
   {"id": "loveradio", "name": "Love Radio Manila", "category": "radio", "youtubeChannelId": "UC934DvzBQQnB5qBJpc50obg", "youtubeVideoId": "z2rPcgv3Svk", "embeddable": true, "live": false},
-  {"id": "dyvlaksyonradyo819khz", "name": "DYVL Aksyon Radyo", "category": "radio", "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw", "youtubeVideoId": "zR-jKbsDivo", "embeddable": true, "live": true, "liveSince": "2026-12-25T21:00:07Z", "wikidata": "Q85755437"},
+  {"id": "dyvlaksyonradyo819khz", "name": "DYVL Aksyon Radyo", "category": "radio", "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw", "youtubeVideoId": "3wYxlf2pnYg", "embeddable": true, "live": true, "liveSince": "2026-12-26T02:36:38Z", "wikidata": "Q85755437"},
   {"id": "dzrj810amradyobandido", "name": "DZRJ Radyo Bandido", "category": "radio", "youtubeChannelId": "UC1f5yN0Hdibzm3JqqUswKvA", "youtubeVideoId": "cNqezTi3tqY", "embeddable": true, "live": false, "wikidata": "Q3545756"},
-  {"id": "aksyonradyoiloilo", "name": "Aksyon Radyo Iloilo", "category": "radio", "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw", "youtubeVideoId": "pKL8VMFNX5k", "embeddable": true, "live": true, "liveSince": "2026-12-25T20:15:18Z", "wikidata": "Q5206882"},
+  {"id": "aksyonradyoiloilo", "name": "Aksyon Radyo Iloilo", "category": "radio", "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw", "youtubeVideoId": "pKL8VMFNX5k", "embeddable": true, "live": false, "wikidata": "Q5206882"},
   {"id": "yesfmmanila", "name": "Yes FM Manila", "category": "radio", "youtubeChannelId": "UCBb8SMaygsCq8Mo0cJA0b9g", "youtubeVideoId": "ZvJPtAvCezE", "embeddable": true, "live": false, "wikidata": "Q141126212"}
  ]
 }

@@ -1,17 +1,15 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026122522,
+ "version": 2026122603,
  "defaultTiles": [
   "ph.untv",
-  "ph.abscbn",
-  "ph.gma",
+  "ph.oneph",
   "ph.news5",
   "ph.dzxlnews",
   "ph.dzrh",
   "ph.teleradyo",
-  "ph.dyvlaksyonradyo819khz",
-  "ph.aksyonradyoiloilo"
+  "ph.dyvlaksyonradyo819khz"
  ],
  "channels": [
   {
@@ -25,7 +23,7 @@
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
    "youtubeVideoId": "FIDZ3muHn-0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4261635",
    "description": {
     "en": "cable news TV channel of ABS-CBN Corporation",
@@ -62,7 +60,7 @@
    "youtubeChannelId": "UCqYw-CTd1dU2yGI71sEyqNw",
    "youtubeVideoId": "Zv7AmdZ_k9s",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5513725",
    "description": {
     "en": "news division of GMA Network Inc.",
@@ -107,9 +105,9 @@
     "en"
    ],
    "youtubeChannelId": "UCi-D5IxBR2HahDyfJfqy7jA",
-   "youtubeVideoId": "Ia1BO0g20mQ",
+   "youtubeVideoId": "509yilxFO70",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q65074302",
    "description": {
     "en": "Philippine television channel",
@@ -287,7 +285,7 @@
     "en"
    ],
    "youtubeChannelId": "UC0x58b8W1OdhFcr3RJmJbmg",
-   "youtubeVideoId": "7H3IO0UTK_I",
+   "youtubeVideoId": "kEKQnqZfYjs",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3551666",
@@ -665,7 +663,7 @@
     "en"
    ],
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
-   "youtubeVideoId": "zR-jKbsDivo",
+   "youtubeVideoId": "3wYxlf2pnYg",
    "embeddable": true,
    "live": true,
    "wikidata": "Q85755437",
@@ -714,7 +712,7 @@
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
    "youtubeVideoId": "pKL8VMFNX5k",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5206882",
    "description": {
     "en": "radio station in Iloilo City, Philippines",
