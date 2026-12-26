@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "RO",
- "version": 2026122510,
+ "version": 2026122603,
  "defaultTiles": [
   "ro.romaniatv",
   "ro.trinitastv"
@@ -24,17 +24,21 @@
     "es": "România TV es un canal de televisión privado de Rumanía, perteneciente a Ridzone Computers.",
     "ja": "România TVはルーマニアのテレビチャンネル。実業家・政治家のセバスティアン・ギツァによって立ち上げられ、当時経営危機に陥っていたRealitatea TVから一部の資産を借用・分裂する形で2011年10月23日に開局した。",
     "fr": "chaîne de télévision roumaine d'information en continu",
-    "de": "rumänischer Fernsehsender"
+    "de": "rumänischer Fernsehsender",
+    "vi": "Kênh truyền hình tư nhân tại România",
+    "ro": "canal de televiziune românesc de știri 24 de ore din 24"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Rom%C3%A2nia_TV",
     "es": "https://es.wikipedia.org/wiki/Rom%C3%A2nia_TV",
     "ja": "https://ja.wikipedia.org/wiki/Rom%C3%A2nia_TV",
-    "de": "https://de.wikipedia.org/wiki/Rom%C3%A2nia_TV"
+    "de": "https://de.wikipedia.org/wiki/Rom%C3%A2nia_TV",
+    "vi": "https://vi.wikipedia.org/wiki/Rom%C3%A2nia_TV",
+    "ro": "https://ro.wikipedia.org/wiki/Rom%C3%A2nia_TV"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rom%C3%A2nia_TV_logo_nou.png?width=256",
    "website": "https://www.romaniatv.net/",
-   "city": "Bucharest"
+   "city": "București"
   },
   {
    "id": "ro.alephnews",
@@ -50,14 +54,15 @@
    "wikidata": "Q131442430",
    "description": {
     "en": "Romanian news television channel",
-    "fr": "télévision d'information de Roumanie"
+    "fr": "télévision d'information de Roumanie",
+    "ro": "Televiziune de știri din România"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Aleph_News"
    },
    "logo": null,
    "website": "https://alephnews.ro/",
-   "city": "Bucharest"
+   "city": "București"
   },
   {
    "id": "ro.primanews",
@@ -72,12 +77,15 @@
    "live": false,
    "wikidata": "Q118949488",
    "description": {
-    "en": "television channel"
+    "en": "television channel",
+    "ro": "canal de televiziune"
    },
-   "wikipedia": {},
+   "wikipedia": {
+    "ro": "https://ro.wikipedia.org/wiki/Prima_News"
+   },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Prima_News_logo_2022.svg?width=256",
    "website": "https://www.primanews.ro/",
-   "city": "Sector 2"
+   "city": "Sectorul 2"
   },
   {
    "id": "ro.gandul",
@@ -96,12 +104,15 @@
     "fr": "journal en ligne roumain",
     "it": "Gândul è un quotidiano romeno.",
     "nl": "krant uit Roemenië",
-    "pl": "Gândul – rumuński dziennik wydawany w Bukareszcie."
+    "pl": "Gândul – rumuński dziennik wydawany w Bukareszcie.",
+    "hi": "रोमानियाई ऑनलाइन समाचार पत्र",
+    "ro": "ziar online românesc"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/G%C3%A2ndul",
     "it": "https://it.wikipedia.org/wiki/G%C3%A2ndul",
-    "pl": "https://pl.wikipedia.org/wiki/G%C3%A2ndul"
+    "pl": "https://pl.wikipedia.org/wiki/G%C3%A2ndul",
+    "ro": "https://ro.wikipedia.org/wiki/G%C3%A2ndul"
    },
    "logo": null,
    "website": "https://www.gandul.ro/",
@@ -127,7 +138,13 @@
     "it": "quotidiano romeno",
     "nl": "krant uit Roemenië",
     "pl": "Adevărul – rumuński dziennik wydawany w Bukareszcie.",
-    "de": "rumänische Zeitung"
+    "de": "rumänische Zeitung",
+    "hi": "रोमानियाई समाचार पत्र",
+    "he": "אדֶוֶורוּל הוא יומון רומני, שהוקם בבוקרשט בשנת 1888 על ידי אלכסנדרו בלדימן (1832–1898).",
+    "ro": "ziar românesc",
+    "hu": "romániai újság",
+    "fi": "Adevărul on romanialainen vuonna 1989 perustettu sanomalehti.",
+    "ca": "Adevărul és un diari en romanès d'informació general de pagament i de distribució matinal publicat a Bucarest (Romania)."
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Adev%C4%83rul",
@@ -135,11 +152,15 @@
     "fr": "https://fr.wikipedia.org/wiki/Adev%C4%83rul",
     "it": "https://it.wikipedia.org/wiki/Adev%C4%83rul",
     "pl": "https://pl.wikipedia.org/wiki/Adev%C4%83rul",
-    "de": "https://de.wikipedia.org/wiki/Adev%C4%83rul"
+    "de": "https://de.wikipedia.org/wiki/Adev%C4%83rul",
+    "he": "https://he.wikipedia.org/wiki/%D7%90%D7%93%D7%95%D7%95%D7%A8%D7%95%D7%9C",
+    "ro": "https://ro.wikipedia.org/wiki/Adev%C4%83rul",
+    "fi": "https://fi.wikipedia.org/wiki/Adev%C4%83rul",
+    "ca": "https://ca.wikipedia.org/wiki/Adev%C4%83rul"
    },
    "logo": null,
    "website": "https://adevarul.ro",
-   "city": "Bucharest"
+   "city": "București"
   },
   {
    "id": "ro.dcnewsro",
@@ -154,7 +175,8 @@
    "live": false,
    "wikidata": "Q18539605",
    "description": {
-    "en": "Romanian online newspaper"
+    "en": "Romanian online newspaper",
+    "nb": "rumensk nettavis"
    },
    "wikipedia": {},
    "logo": null,
@@ -179,7 +201,10 @@
     "fr": "chaîne de télévision roumaine",
     "it": "rete televisiva romena",
     "pl": "rumuńska stacja telewizyjna",
-    "de": "rumänischer Fernsehsender"
+    "de": "rumänischer Fernsehsender",
+    "cs": "rumunská televizní stanice",
+    "ro": "canal TV din România",
+    "hu": "romániai kereskedelmi tévécsatorna"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Antena_1_(Romania)",
@@ -187,11 +212,13 @@
     "fr": "https://fr.wikipedia.org/wiki/Antena_1_(Roumanie)",
     "it": "https://it.wikipedia.org/wiki/Antena_1",
     "pl": "https://pl.wikipedia.org/wiki/Antena_1_(Rumunia)",
-    "de": "https://de.wikipedia.org/wiki/Antena_1_(Rum%C3%A4nien)"
+    "de": "https://de.wikipedia.org/wiki/Antena_1_(Rum%C3%A4nien)",
+    "ro": "https://ro.wikipedia.org/wiki/Antena_1",
+    "hu": "https://hu.wikipedia.org/wiki/Antena_1"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Antena_1_%282010%29.svg?width=256",
    "website": "https://a1.ro/",
-   "city": "Bucharest"
+   "city": "București"
   },
   {
    "id": "ro.digifmnewsicradio",
@@ -206,10 +233,12 @@
    "live": false,
    "wikidata": "Q25462988",
    "description": {
-    "en": "Romanian radio station"
+    "en": "Romanian radio station",
+    "ro": "post de radio din România"
    },
    "wikipedia": {
-    "en": "https://en.wikipedia.org/wiki/Digi_FM"
+    "en": "https://en.wikipedia.org/wiki/Digi_FM",
+    "ro": "https://ro.wikipedia.org/wiki/Digi_FM"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Digi_FM_%282021%29.svg?width=256",
    "website": "https://www.digifm.ro",
@@ -231,10 +260,12 @@
     "en": "TV Channel of the Romanian Orthodox Church",
     "ja": "Trinitas TVはルーマニアの.",
     "fr": "chaîne de télévision du Patriarcat Orthodoxe de Roumanie",
-    "de": "Fernsehsender des Patriarchen von Rumänien"
+    "de": "Fernsehsender des Patriarchen von Rumänien",
+    "ro": "canal de televiziune religios al Patriarhiei Române"
    },
    "wikipedia": {
-    "ja": "https://ja.wikipedia.org/wiki/Trinitas_TV"
+    "ja": "https://ja.wikipedia.org/wiki/Trinitas_TV",
+    "ro": "https://ro.wikipedia.org/wiki/Trinitas_TV"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Trinitas_TV_%282018%29.svg?width=256",
    "website": "https://www.trinitas.tv/",
@@ -253,9 +284,14 @@
    "live": false,
    "wikidata": "Q18538556",
    "description": {
-    "en": "newspaper"
+    "en": "newspaper",
+    "hi": "समाचार पत्र",
+    "ro": "ziar din România",
+    "uk": "газета"
    },
-   "wikipedia": {},
+   "wikipedia": {
+    "ro": "https://ro.wikipedia.org/wiki/Cancan_(ziar)"
+   },
    "logo": null,
    "website": "https://www.cancan.ro/",
    "city": null

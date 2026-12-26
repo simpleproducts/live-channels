@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "GR",
- "version": 2026122503,
+ "version": 2026122603,
  "defaultTiles": [
   "gr.open",
   "gr.enachannelgreece",
@@ -41,7 +41,20 @@
     "sv": "Euronews är en paneuropeisk nyhetskanal som sänds i flera olika språkversioner.",
     "id": "Saluran televisi berita Pan-Eropa",
     "de": "paneuropäischer Fernsehsender",
-    "ms": "Euronews merupakan sebuah saluran televisyen berita yang dilancarkan pada 1 Januari 1993."
+    "ms": "Euronews merupakan sebuah saluran televisyen berita yang dilancarkan pada 1 Januari 1993.",
+    "vi": "Mạng truyền hình lớn nhất tại châu Âu",
+    "cs": "televizní stanice",
+    "hi": "सम्पूर्ण यूरोपियाई समाचार चैनल",
+    "he": "שירות חדשות רב לשוני",
+    "el": "ευρωπαϊκό, πολυγλωσσικό τηλεοπτικό κανάλι ειδήσεων",
+    "ro": "canal de televiziune european",
+    "hu": "Hírcsatorna",
+    "uk": "телеканал",
+    "da": "Euronews er en paneuropæisk TV-sender med hovedsæde i Lyon.",
+    "fi": "kansainvälinen televisiokanava",
+    "nb": "europeisk nyhets-tv-kanal",
+    "ca": "Euronews és un canal de televisió europeu dedicat a les notícies.",
+    "hr": "EuroNews je višejezični europski 24-satni televizijski, odnosno medijski kanal koji donosi vijesti iz Europe i svijeta."
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Euronews",
@@ -61,11 +74,24 @@
     "sv": "https://sv.wikipedia.org/wiki/Euronews",
     "id": "https://id.wikipedia.org/wiki/Euronews",
     "de": "https://de.wikipedia.org/wiki/Euronews",
-    "ms": "https://ms.wikipedia.org/wiki/Euronews"
+    "ms": "https://ms.wikipedia.org/wiki/Euronews",
+    "vi": "https://vi.wikipedia.org/wiki/Euronews",
+    "cs": "https://cs.wikipedia.org/wiki/Euronews",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%AF%E0%A5%82%E0%A4%B0%E0%A5%8B%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A5%82%E0%A4%9C%E0%A4%BC",
+    "he": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A8%D7%95%D7%A0%D7%99%D7%95%D7%96",
+    "el": "https://el.wikipedia.org/wiki/Euronews",
+    "ro": "https://ro.wikipedia.org/wiki/Euronews",
+    "hu": "https://hu.wikipedia.org/wiki/Euronews",
+    "uk": "https://uk.wikipedia.org/wiki/Euronews",
+    "da": "https://da.wikipedia.org/wiki/Euronews",
+    "fi": "https://fi.wikipedia.org/wiki/Euronews",
+    "nb": "https://no.wikipedia.org/wiki/Euronews",
+    "ca": "https://ca.wikipedia.org/wiki/Euronews",
+    "hr": "https://hr.wikipedia.org/wiki/Euronews"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Euronews_2022.svg?width=256",
    "website": "http://www.euronews.com/",
-   "city": "Lyon"
+   "city": "Λυών"
   },
   {
    "id": "gr.open",
@@ -80,14 +106,18 @@
    "live": false,
    "wikidata": "Q19571549",
    "description": {
-    "en": "Greek television channel"
+    "en": "Greek television channel",
+    "el": "πανελλαδικός τηλεοπτικός σταθμός",
+    "fi": "Open TV on kreikkalainen kaupallinen televisiokanava."
    },
    "wikipedia": {
-    "en": "https://en.wikipedia.org/wiki/Open_TV"
+    "en": "https://en.wikipedia.org/wiki/Open_TV",
+    "el": "https://el.wikipedia.org/wiki/Open_Beyond",
+    "fi": "https://fi.wikipedia.org/wiki/Open_TV"
    },
    "logo": null,
    "website": "https://www.tvopen.gr",
-   "city": "Athens"
+   "city": "Αθήνα"
   },
   {
    "id": "gr.enachannelgreece",
@@ -129,7 +159,7 @@
    "wikipedia": {},
    "logo": null,
    "website": "https://best-tv.gr/",
-   "city": "Kalamata"
+   "city": "Καλαμάτα"
   },
   {
    "id": "gr.4etv",
@@ -145,10 +175,12 @@
    "wikidata": "Q4638896",
    "description": {
     "en": "Greek orthodox television",
-    "de": "griechischer Fernsehsender"
+    "de": "griechischer Fernsehsender",
+    "el": "Εκκλησιαστός τηλεοπτικός σταθμός"
    },
    "wikipedia": {
-    "en": "https://en.wikipedia.org/wiki/4E_TV"
+    "en": "https://en.wikipedia.org/wiki/4E_TV",
+    "el": "https://el.wikipedia.org/wiki/4%CE%95"
    },
    "logo": null,
    "website": "http://www.tv4e.gr",

@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "QA",
- "version": 2026122522,
+ "version": 2026122603,
  "defaultTiles": [
   "qa.aja",
   "qa.alaraby",
@@ -35,7 +35,14 @@
     "pl": "anglojęzyczna telewizja informacyjna (siedziba: Katar)",
     "id": "Stasiun televisi",
     "de": "internationaler englischsprachiger Fernseh-Nachrichtensender",
-    "ms": "Al Jazeera English (AJE) ialah saluran berita dan ehwal semasa bahasa Inggeris 24 jam yang beribu pejabat di Doha, Qatar, saluran pertama dan seumpamanya di dunia yang berpangkalan di Timur Tengah."
+    "ms": "Al Jazeera English (AJE) ialah saluran berita dan ehwal semasa bahasa Inggeris 24 jam yang beribu pejabat di Doha, Qatar, saluran pertama dan seumpamanya di dunia yang berpangkalan di Timur Tengah.",
+    "th": "อัลญะซีเราะฮ์อิงกลิช คือ สถานีโทรทัศน์ที่ให้บริการข่าวภาคภาษาอังกฤษตลอด 24 ชั่วโมง เป็นสถานีโทรทัศน์ภาคภาษาอังกฤษแห่งแรกที่มีสำนักงานใหญ่ตั้งอยู่ในตะวันออกกลาง…",
+    "cs": "Al Jazeera English je zpravodajský kanál v anglickém jazyce, vysílající 24 hodin denně s centrálou v katarském hlavním městě Dauhá.",
+    "hi": "अंतरराष्ट्रीय समाचार चैनल",
+    "ro": "canal internațional de știri qatarez în limba engleză",
+    "hu": "angol nyelvű katari hírcsatorna",
+    "uk": "міжнародний канал новин",
+    "nb": "Al Jazeera English er en engelskspråklig døgnkontinuerlig nyhetskanal på fjernsyn, med hovedkvarter i Doha i Qatar."
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Al_Jazeera_English",
@@ -50,7 +57,13 @@
     "pl": "https://pl.wikipedia.org/wiki/Al_Jazeera_English",
     "id": "https://id.wikipedia.org/wiki/Al_Jazeera_English",
     "de": "https://de.wikipedia.org/wiki/Al_Jazeera_English",
-    "ms": "https://ms.wikipedia.org/wiki/Al_Jazeera_English"
+    "ms": "https://ms.wikipedia.org/wiki/Al_Jazeera_English",
+    "th": "https://th.wikipedia.org/wiki/%E0%B8%AD%E0%B8%B1%E0%B8%A5%E0%B8%8D%E0%B8%B0%E0%B8%8B%E0%B8%B5%E0%B9%80%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AE%E0%B9%8C%E0%B8%AD%E0%B8%B4%E0%B8%87%E0%B8%81%E0%B8%A5%E0%B8%B4%E0%B8%8A",
+    "cs": "https://cs.wikipedia.org/wiki/Al_Jazeera_English",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%B2_%E0%A4%9C%E0%A4%9C%E0%A4%BC%E0%A5%80%E0%A4%B0%E0%A4%BE_%E0%A4%87%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B2%E0%A4%BF%E0%A4%B6",
+    "hu": "https://hu.wikipedia.org/wiki/Al_Jazeera_English",
+    "uk": "https://uk.wikipedia.org/wiki/Al_Jazeera_English",
+    "nb": "https://no.wikipedia.org/wiki/Al_Jazeera_English"
    },
    "logo": null,
    "website": null,
@@ -86,7 +99,20 @@
     "sv": "tv-kanal",
     "id": "Stasiun televisi",
     "de": "arabischer Nachrichtensender auf Arabisch und Englisch mit Sitz in Doha, Katar",
-    "ms": "Al Jazeera, yang bermaksud \"Semenanjung\" dalam bahasa Arab, ialah saluran berita dan ehwal semasa 24 jam bahasa Arab yang beribu pejabat di Doha, Qatar."
+    "ms": "Al Jazeera, yang bermaksud \"Semenanjung\" dalam bahasa Arab, ialah saluran berita dan ehwal semasa 24 jam bahasa Arab yang beribu pejabat di Doha, Qatar.",
+    "th": "อัลญะซีเราะฮ์ หรือ อัลจาซีรา แปลว่า \"คาบสมุทร\" หมายถึง \"คาบสมุทรอาหรับ\" มาจาก شبه الجزيرة العربية šibh al-ğazīra al-‘arabīya, คาบสมุทรอาหรับ, เรียกอย่างย่อว่า…",
+    "cs": "katarská mezinárodní televizní stanice",
+    "hi": "अल जज़ीरा मध्य-पूर्व का एक इस्लामी कट्टरपन्थी समाचार-नेटवर्क है।",
+    "he": "רשת שידור טלוויזיונית לוויינת המשדרת בשפה הערבית ובשפה האנגלית, שבסיסה בדוח'ה, קטר",
+    "el": "αραβικό κανάλι δορυφορικής τηλεόρασης",
+    "ro": "canal de televiziune",
+    "hu": "katari hírcsatorna",
+    "uk": "Аль-Джазіра — телевізійна мережа зі штаб-квартирою в місті Доха, Катар.",
+    "da": "medievirksomhed i Qatar",
+    "fi": "Al Jazeera on televisioyhtiö, jonka päämaja sijaitsee Dohassa Qatarissa.",
+    "nb": "Al Jazeera er en arabisk TV-kanal og et mediehus som eies av staten Qatar gjennom Qatar Media Corporation, og har hovedsete i hovedstaden Doha.",
+    "ca": "canals de TV per satèl·lit qatarians en àrab i anglès, respectivament",
+    "hr": "Al Jazeera katarska je televizijska kuća sa sjedištem u gradu Dohi."
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Al_Jazeera_Arabic",
@@ -106,7 +132,19 @@
     "sv": "https://sv.wikipedia.org/wiki/Al-Jazira_(tv-kanal)",
     "id": "https://id.wikipedia.org/wiki/Al_Jazeera",
     "de": "https://de.wikipedia.org/wiki/Al_Jazeera",
-    "ms": "https://ms.wikipedia.org/wiki/Al_Jazeera"
+    "ms": "https://ms.wikipedia.org/wiki/Al_Jazeera",
+    "th": "https://th.wikipedia.org/wiki/%E0%B8%AD%E0%B8%B1%E0%B8%A5%E0%B8%8D%E0%B8%B0%E0%B8%8B%E0%B8%B5%E0%B9%80%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AE%E0%B9%8C",
+    "cs": "https://cs.wikipedia.org/wiki/Al-D%C5%BEaz%C3%ADra",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%B2_%E0%A4%9C%E0%A4%9C%E0%A4%BC%E0%A5%80%E0%A4%B0%E0%A4%BE",
+    "el": "https://el.wikipedia.org/wiki/Al_Jazeera",
+    "ro": "https://ro.wikipedia.org/wiki/Al_Jazeera",
+    "hu": "https://hu.wikipedia.org/wiki/Al-Dzsaz%C3%ADra",
+    "uk": "https://uk.wikipedia.org/wiki/%D0%90%D0%BB%D1%8C-%D0%94%D0%B6%D0%B0%D0%B7%D1%96%D1%80%D0%B0",
+    "da": "https://da.wikipedia.org/wiki/Al-Jazeera",
+    "fi": "https://fi.wikipedia.org/wiki/Al_Jazeera",
+    "nb": "https://no.wikipedia.org/wiki/Al_Jazeera",
+    "ca": "https://ca.wikipedia.org/wiki/Al_Jazeera",
+    "hr": "https://hr.wikipedia.org/wiki/Al_Jazeera"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Aljazeera_eng.svg?width=256",
    "website": "https://www.aljazeera.com/",
@@ -161,13 +199,15 @@
     "en": "Pan Arab general television channel headquartered in Qatar",
     "fr": "Al Araby est une chaîne de télévision généraliste en langue arabe, lancé en janvier 2015.",
     "ar": "شبكة تلفزيون قطرية",
-    "de": "privater Fernsehsender aus Katar"
+    "de": "privater Fernsehsender aus Katar",
+    "he": "רשת טלוויזיה קטרית פאן-ערבית"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Al_Araby_Television_Network",
     "fr": "https://fr.wikipedia.org/wiki/Al_Araby",
     "ar": "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%83%D8%A9_%D8%A7%D9%84%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A",
-    "de": "https://de.wikipedia.org/wiki/Alaraby_TV"
+    "de": "https://de.wikipedia.org/wiki/Alaraby_TV",
+    "he": "https://he.wikipedia.org/wiki/%D7%A8%D7%A9%D7%AA_%D7%94%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94_%D7%94%D7%A2%D7%A8%D7%91%D7%99%D7%AA"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/ALARABY_ARABIC.png?width=256",
    "website": "https://www.alaraby.com",

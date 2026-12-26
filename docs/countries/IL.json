@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "IL",
- "version": 2026122522,
+ "version": 2026122603,
  "defaultTiles": [
   "il.i24he",
   "il.c14"
@@ -30,7 +30,9 @@
     "zh-Hant": "i24news是一個報導國際與時事新聞的電視頻道，其總部設於以色列特拉維夫之雅法港，以英語，法語，阿拉伯語播出，所有人為Patrick Drahi，而執行長為Frank Melloul。",
     "ar": "قناة إخبارية",
     "id": "i24news adalah saluran televisi berita internasional 24 jam yang berkantor pusat di Jaffa Port, Tel Aviv, Israel.",
-    "de": "i24news ist ein privater internationaler TV-Nachrichtensender aus Tel Aviv, Israel."
+    "de": "i24news ist ein privater internationaler TV-Nachrichtensender aus Tel Aviv, Israel.",
+    "he": "ערוץ חדשות ואקטואליה בין-לאומי",
+    "ca": "i24news és un canal de televisió israelià de temàtica informativa d'àmbit internacional."
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/I24_News",
@@ -43,11 +45,13 @@
     "zh-Hant": "https://zh.wikipedia.org/zh-hant/I24news",
     "ar": "https://ar.wikipedia.org/wiki/%D8%A2%D9%8A_24_%D9%86%D9%8A%D9%88%D8%B2",
     "id": "https://id.wikipedia.org/wiki/I24news",
-    "de": "https://de.wikipedia.org/wiki/I24news"
+    "de": "https://de.wikipedia.org/wiki/I24news",
+    "he": "https://he.wikipedia.org/wiki/I24NEWS",
+    "ca": "https://ca.wikipedia.org/wiki/I24news"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/LOGO_i24NEWS.png?width=256",
    "website": "https://www.i24news.tv/en",
-   "city": "Tel Aviv"
+   "city": "תל אביב-יפו"
   },
   {
    "id": "il.i24ar",
@@ -72,7 +76,9 @@
     "zh-Hant": "i24news是一個報導國際與時事新聞的電視頻道，其總部設於以色列特拉維夫之雅法港，以英語，法語，阿拉伯語播出，所有人為Patrick Drahi，而執行長為Frank Melloul。",
     "ar": "قناة إخبارية",
     "id": "i24news adalah saluran televisi berita internasional 24 jam yang berkantor pusat di Jaffa Port, Tel Aviv, Israel.",
-    "de": "i24news ist ein privater internationaler TV-Nachrichtensender aus Tel Aviv, Israel."
+    "de": "i24news ist ein privater internationaler TV-Nachrichtensender aus Tel Aviv, Israel.",
+    "he": "ערוץ חדשות ואקטואליה בין-לאומי",
+    "ca": "i24news és un canal de televisió israelià de temàtica informativa d'àmbit internacional."
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/I24_News",
@@ -85,11 +91,13 @@
     "zh-Hant": "https://zh.wikipedia.org/zh-hant/I24news",
     "ar": "https://ar.wikipedia.org/wiki/%D8%A2%D9%8A_24_%D9%86%D9%8A%D9%88%D8%B2",
     "id": "https://id.wikipedia.org/wiki/I24news",
-    "de": "https://de.wikipedia.org/wiki/I24news"
+    "de": "https://de.wikipedia.org/wiki/I24news",
+    "he": "https://he.wikipedia.org/wiki/I24NEWS",
+    "ca": "https://ca.wikipedia.org/wiki/I24news"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/LOGO_i24NEWS.png?width=256",
    "website": "https://www.i24news.tv/en",
-   "city": "Tel Aviv"
+   "city": "תל אביב-יפו"
   },
   {
    "id": "il.i24he",
@@ -103,8 +111,12 @@
    "embeddable": true,
    "live": true,
    "wikidata": "Q136932915",
-   "description": {},
-   "wikipedia": {},
+   "description": {
+    "he": "הוא ערוץ חדשות ואקטואליה בעברית"
+   },
+   "wikipedia": {
+    "he": "https://he.wikipedia.org/wiki/I24NEWS_(%D7%A2%D7%91%D7%A8%D7%99%D7%AA)"
+   },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/LOGO_i24NEWS.png?width=256",
    "website": "https://www.i24news.tv/he",
    "city": null
@@ -128,7 +140,8 @@
     "pt-BR": "Agora 14, coloquialmente conhecido como Canal 14, é um canal de televisão comercial e site de notícias israelense de direita e conservador.",
     "ru": "Израильский телеканал",
     "ar": "قناة تلفزيونية إسرائيلية",
-    "tr": "Now 14, İsrailli sağcı bir televizyon kanalıdır."
+    "tr": "Now 14, İsrailli sağcı bir televizyon kanalıdır.",
+    "he": "ערוץ טלוויזיה ישראלי"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Channel_14_(Israel)",
@@ -137,7 +150,8 @@
     "pt-BR": "https://pt.wikipedia.org/wiki/Canal_14",
     "ru": "https://ru.wikipedia.org/wiki/14_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB_(%D0%98%D0%B7%D1%80%D0%B0%D0%B8%D0%BB%D1%8C)",
     "ar": "https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_14",
-    "tr": "https://tr.wikipedia.org/wiki/Channel_14_(%C4%B0srail)"
+    "tr": "https://tr.wikipedia.org/wiki/Channel_14_(%C4%B0srail)",
+    "he": "https://he.wikipedia.org/wiki/%D7%A2%D7%A8%D7%95%D7%A5_14"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Noamperetz-now14logo.png?width=256",
    "website": "https://www.c14.co.il/",
@@ -160,17 +174,23 @@
     "es": "Canal 9 es un canal de televisión privado de Israel.",
     "ru": "телеканал",
     "ar": "منظمة إسرائيلية",
-    "de": "russischsprachiger Fernsehkanal"
+    "de": "russischsprachiger Fernsehkanal",
+    "vi": "Kênh 9 là kênh truyền hình tiếng Nga tại Israel.",
+    "he": "ערוץ טלוויזיה ישראלי לדוברי רוסית",
+    "uk": "9 канал — ізраїльський інформаційно–просвітницький телеканал, раніше відомий як «Ізраїль Плюс»."
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Channel_9_(Israel)",
     "es": "https://es.wikipedia.org/wiki/Canal_9_(Israel)",
     "ru": "https://ru.wikipedia.org/wiki/9_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB_(%D0%98%D0%B7%D1%80%D0%B0%D0%B8%D0%BB%D1%8C)",
-    "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A9_9_(%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84)"
+    "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A9_9_(%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84)",
+    "vi": "https://vi.wikipedia.org/wiki/K%C3%AAnh_9_(Israel)",
+    "he": "https://he.wikipedia.org/wiki/%D7%A2%D7%A8%D7%95%D7%A5_9",
+    "uk": "https://uk.wikipedia.org/wiki/9_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB_(%D0%86%D0%B7%D1%80%D0%B0%D1%97%D0%BB%D1%8C)"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Arutz_9_logo.png?width=256",
    "website": "https://www.9tv.co.il/",
-   "city": "Neve Ilan"
+   "city": "נווה אילן"
   },
   {
    "id": "il.israelhayom",
@@ -199,7 +219,13 @@
     "tr": "Israil Hayom İsrail'in İbranice yayınlanan milli gazetelerden biridir.",
     "sv": "israelisk dagstidning",
     "id": "Israel HaYom adalah sebuah surat kabar harian bebas berbahasa Ibrani di negara Israel yang pertama kali diterbitkan pada 30 Juli 2007 dan saat ini diterbitkan dalam format tabloid.",
-    "de": "Israelische Tageszeitung"
+    "de": "Israelische Tageszeitung",
+    "th": "อิสราเอลฮาโยม เป็นหนังสือพิมพ์รายวันแจกฟรีในภาษาฮีบรูที่ประเทศอิสราเอล หนังสือพิมพ์ฉบับนี้แจกจ่ายฟรีทั่วประเทศอิสราเอล…",
+    "cs": "izraelský deník",
+    "he": "עיתון ישראלי יומי",
+    "uk": "щоденна безплатна (крім суботи) ізраїльська газета",
+    "fi": "Israel HaYom on israelilainen hepreankielinen, tabloid-kokoinen päivittäinen ilmaisjakelulehti, joka aloitti ilmestymisensä 30. heinäkuuta 2007.",
+    "ca": "Israel Hayom és un diari nacional israelià de franc, escrit en hebreu, va ser publicat per primera vegada el 2007."
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Israel_Hayom",
@@ -216,11 +242,17 @@
     "tr": "https://tr.wikipedia.org/wiki/%C4%B0srail_Hayom",
     "sv": "https://sv.wikipedia.org/wiki/Israel_Hayom",
     "id": "https://id.wikipedia.org/wiki/Israel_HaYom",
-    "de": "https://de.wikipedia.org/wiki/Israel_HaYom"
+    "de": "https://de.wikipedia.org/wiki/Israel_HaYom",
+    "th": "https://th.wikipedia.org/wiki/%E0%B8%AD%E0%B8%B4%E0%B8%AA%E0%B8%A3%E0%B8%B2%E0%B9%80%E0%B8%AD%E0%B8%A5%E0%B8%AE%E0%B8%B2%E0%B9%82%E0%B8%A2%E0%B8%A1",
+    "cs": "https://cs.wikipedia.org/wiki/Jisra'el_ha-jom",
+    "he": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%94%D7%99%D7%95%D7%9D",
+    "uk": "https://uk.wikipedia.org/wiki/%D0%86%D1%81%D1%80%D0%B0%D0%B5%D0%BB%D1%8C_%D0%B3%D0%B0%D0%B9%D0%BE%D0%BC",
+    "fi": "https://fi.wikipedia.org/wiki/Israel_HaYom",
+    "ca": "https://ca.wikipedia.org/wiki/Israel_Hayom"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Israel_Hayom.svg?width=256",
    "website": "https://www.israelhayom.com/",
-   "city": "Tel Aviv"
+   "city": "תל אביב-יפו"
   },
   {
    "id": "il.kan11",
@@ -243,7 +275,9 @@
     "ru": "«Кан-11» — израильский общественный телеканал, начавший вещание 15 мая 2017 года.",
     "ar": "كان 11 هي قناة حكومية مجانية إسرائيلية تدار من قبل هيئة البث الإسرائيلي، تم إطلاقها في 15 مايو 2017 لتحل محل القناة الإسرائيلية الأولى.",
     "pl": "izraelska stacja telewizyjna",
-    "de": "israelischer Fernsehsender"
+    "de": "israelischer Fernsehsender",
+    "he": "ערוץ טלוויזיה ציבורי בישראל",
+    "nb": "israelsk tv-kanal"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Kan_11",
@@ -254,7 +288,9 @@
     "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BD_11",
     "ar": "https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D9%86_11",
     "pl": "https://pl.wikipedia.org/wiki/Kan_11",
-    "de": "https://de.wikipedia.org/wiki/Kan_11"
+    "de": "https://de.wikipedia.org/wiki/Kan_11",
+    "he": "https://he.wikipedia.org/wiki/%D7%9B%D7%90%D7%9F_11",
+    "nb": "https://no.wikipedia.org/wiki/Kan_11"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Kan11Logo.svg?width=256",
    "website": "https://www.kan.org.il/",
@@ -274,15 +310,17 @@
    "wikidata": "Q279320",
    "description": {
     "en": "Israeli television channel",
-    "ru": "Общественный израильский наземный канал"
+    "ru": "Общественный израильский наземный канал",
+    "he": "ערוץ טלוויזיה ישראלי"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Knesset_Channel",
-    "ru": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB_%D0%9A%D0%BD%D0%B5%D1%81%D1%81%D0%B5%D1%82%D0%B0"
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB_%D0%9A%D0%BD%D0%B5%D1%81%D1%81%D0%B5%D1%82%D0%B0",
+    "he": "https://he.wikipedia.org/wiki/%D7%A2%D7%A8%D7%95%D7%A5_%D7%9B%D7%A0%D7%A1%D7%AA"
    },
    "logo": null,
    "website": "https://knesset.tv",
-   "city": "Jerusalem"
+   "city": "ירושלים"
   },
   {
    "id": "il.pervoeradio",
@@ -300,14 +338,16 @@
     "en": "Russian-language radio station in Israel broadcasting on 89.1 FM since 2001",
     "ru": "«Первое радио 89.1FM»(ивр פרוויה רדיו) — первая русскоязычная, официальная музыкальная, коммерческая радиостанция в Израиле.",
     "id": "stasiun radio di Israel",
-    "de": "israelitischer Hörfunksender"
+    "de": "israelitischer Hörfunksender",
+    "he": "תחנת רדיו אזורית לדוברי רוסית"
    },
    "wikipedia": {
-    "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B2%D0%BE%D0%B5_%D1%80%D0%B0%D0%B4%D0%B8%D0%BE_89.1FM"
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B2%D0%BE%D0%B5_%D1%80%D0%B0%D0%B4%D0%B8%D0%BE_89.1FM",
+    "he": "https://he.wikipedia.org/wiki/%D7%A4%D7%A8%D7%95%D7%95%D7%99%D7%94_%D7%A8%D7%93%D7%99%D7%95"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_fool.png?width=256",
    "website": "https://www.891fm.co.il/",
-   "city": "Rishon LeZion"
+   "city": "ראשון לציון"
   },
   {
    "id": "il.hidabroot",
@@ -322,12 +362,15 @@
    "live": false,
    "wikidata": "Q6691090",
    "description": {
-    "en": "Jewish organization"
+    "en": "Jewish organization",
+    "he": "ארגון להפצת יהדות"
    },
-   "wikipedia": {},
+   "wikipedia": {
+    "he": "https://he.wikipedia.org/wiki/%D7%94%D7%99%D7%93%D7%91%D7%A8%D7%95%D7%AA_(%D7%90%D7%A8%D7%92%D7%95%D7%9F)"
+   },
    "logo": null,
    "website": "https://www.hidabroot.org/",
-   "city": "Petah Tikva"
+   "city": "פתח תקווה"
   }
  ]
 }

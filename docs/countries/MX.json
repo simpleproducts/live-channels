@@ -7,11 +7,11 @@
   "mx.aztecanoticias",
   "mx.adnnoticias",
   "mx.heraldo",
-  "mx.sinembargoalaire",
   "mx.multimedios",
   "mx.canalonce",
   "mx.imagenradio",
-  "mx.distritocomedia"
+  "mx.distritocomedia",
+  "mx.radioformula"
  ],
  "channels": [
   {
@@ -149,7 +149,9 @@
     "zh-Hans": "墨西哥报纸",
     "fr": "quotidien mexicain",
     "zh-Hant": "墨西哥報紙",
-    "nl": "krant uit Mexico"
+    "nl": "krant uit Mexico",
+    "hi": "मेक्सिकन दैनिक समाचार पत्र",
+    "ro": "ziar mexican"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/El_Heraldo_de_M%C3%A9xico",
@@ -256,7 +258,7 @@
    "youtubeChannelId": "UCt7k7y_xTkkc1Jeh7cdAjDQ",
    "youtubeVideoId": "jcJqFf8RH54",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q111978975",
    "description": {
     "en": "Mexican news publisher",
@@ -286,7 +288,8 @@
     "es": "periódico mexicano especializado en economía y finanzas",
     "ja": "『エル・フィナンシエロ』は、ビジネスや金融市場について扱っている、メキシコの日刊全国紙。Grupo Multimedia Lauman, S.A.P.I.",
     "fr": "périodique mexicain",
-    "nl": "Mexicaanse krant"
+    "nl": "Mexicaanse krant",
+    "hi": "मेक्सिकन दैनिक समाचार पत्र"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/El_Financiero",
@@ -453,7 +456,13 @@
     "sv": "Las Estrellas, tidigare Galavisión, är en spanskspråkig TV-kanal tillhörande Televisa i Mexiko.",
     "id": "Las Estrellas (Bintang-bintang) adalah salah satu jaringan televisi utama dari Televisa yang memiliki stasiun-stasiun afiliasi di seluruh Meksiko, dengan stasiun televisi utamanya, XEW-TV di Mexico City.",
     "de": "Lateinamerikanischer Fernsehsender",
-    "ms": "Las Estrellas adalah salah satu rangkaian landasan Televisa, dengan stesen gabungan di seluruh Mexico, yang menjadi tumpuan utama di XEW-TDT di Bandar Raya Mexico."
+    "ms": "Las Estrellas adalah salah satu rangkaian landasan Televisa, dengan stesen gabungan di seluruh Mexico, yang menjadi tumpuan utama di XEW-TDT di Bandar Raya Mexico.",
+    "vi": "Las Estrellas là một trong những mạng lưới nền tảng của Televisa, với các trạm liên kết trên khắp México, là trọng tâm chính của XEW-TDT ở Thành phố México.",
+    "th": "ลัสเอสเตรยัส เดิมชื่อ กานัลเดอลัสเอสเตรยัส เป็นสถานีโทรทัศน์ที่เตเลบิซาเป็นเจ้าของ ก่อตั้งขึ้นเมื่อวันที่ 21 มีนาคม พ.ศ. 2494 ในชื่อ XEW-TV",
+    "cs": "Las Estrellas je mexická pozemní televizní stanice vlastněná společností Televisa.",
+    "hu": "A XEW-TDT a Televisa családi műsora.",
+    "uk": "Лас Естрельяс — мексиканський телеканал, що належить і керується телекомпанією Televisa, заснований 21 березня 1951 року.",
+    "da": "Las Estrellas er en mexicansk tv-kanal, der ejes af Televisa, med tilknyttede stationer overalt i Mexico, flagskibet på XEW-TV i Mexico City."
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Las_Estrellas",
@@ -472,7 +481,13 @@
     "sv": "https://sv.wikipedia.org/wiki/Las_Estrellas",
     "id": "https://id.wikipedia.org/wiki/Las_Estrellas",
     "de": "https://de.wikipedia.org/wiki/Las_Estrellas",
-    "ms": "https://ms.wikipedia.org/wiki/Las_Estrellas"
+    "ms": "https://ms.wikipedia.org/wiki/Las_Estrellas",
+    "vi": "https://vi.wikipedia.org/wiki/Las_Estrellas",
+    "th": "https://th.wikipedia.org/wiki/%E0%B8%A5%E0%B8%B1%E0%B8%AA%E0%B9%80%E0%B8%AD%E0%B8%AA%E0%B9%80%E0%B8%95%E0%B8%A3%E0%B8%A2%E0%B8%B1%E0%B8%AA",
+    "cs": "https://cs.wikipedia.org/wiki/Las_Estrellas",
+    "hu": "https://hu.wikipedia.org/wiki/XEW-TV",
+    "uk": "https://uk.wikipedia.org/wiki/Las_Estrellas",
+    "da": "https://da.wikipedia.org/wiki/Las_Estrellas"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Estrellas_logo_%282016%29.svg?width=256",
    "website": "https://www.lasestrellas.tv",
@@ -532,7 +547,8 @@
    "wikidata": "Q58979980",
    "description": {
     "en": "Cancún, Mexico newspaper",
-    "nl": "krant uit Mexico"
+    "nl": "krant uit Mexico",
+    "hi": "कैनकन, मेक्सिको का समाचार पत्र"
    },
    "wikipedia": {},
    "logo": null,
@@ -723,7 +739,8 @@
    "wikidata": "Q42908534",
    "description": {
     "en": "Mexican public TV network",
-    "es": "canal de televisión abierta y pública en México"
+    "es": "canal de televisión abierta y pública en México",
+    "ca": "televisió cultural mexicana"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Canal_Veintid%C3%B3s",

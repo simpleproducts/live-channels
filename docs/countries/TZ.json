@@ -3,7 +3,9 @@
  "code": "TZ",
  "version": 2026122603,
  "defaultTiles": [
-  "tz.itvtanzania"
+  "tz.itvtanzania",
+  "tz.hopechanneltanzania",
+  "tz.ariseandshinetanzania"
  ],
  "channels": [
   {
@@ -17,7 +19,7 @@
    "youtubeChannelId": "UCRmReUqNqc-GSZeD48QKjhQ",
    "youtubeVideoId": "rDbSVYvVec8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q124391607",
    "description": {
     "en": "Tanzanian commercial TV network",

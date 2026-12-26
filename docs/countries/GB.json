@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026122522,
+ "version": 2026122603,
  "defaultTiles": [
   "gb.skynews",
   "gb.bbcnews",
@@ -44,7 +44,15 @@
     "sv": "brittisk nyhetskanal från 1989",
     "id": "Sky News adalah saluran berita 24 jam dari Britania Raya yang menyiarkan programme berita secara terus menerus selama 24 jam nonstop.",
     "de": "britischer Fernsehsender",
-    "ms": "Sky News adalah saluran berita 24 jam dari United Kingdom yang menyiarkan program berita secara terus menerus selama 24 jam tanpa henti."
+    "ms": "Sky News adalah saluran berita 24 jam dari United Kingdom yang menyiarkan program berita secara terus menerus selama 24 jam tanpa henti.",
+    "hi": "स्काई न्यूज स्टार समूह का एक भूतपूर्व टीवी चैनल है।",
+    "he": "ערוץ טלוויזיה בריטי",
+    "hu": "A Sky News egy brit, szabadon fogható televíziós hírcsatorna.",
+    "uk": "британський телеканал",
+    "da": "Sky News er en 24-timers britisk og international nyhedskanal.",
+    "fi": "brittiläinen uutiskanava",
+    "nb": "Sky News er en nyhetskanal som eies av Sky plc som igjen kontrolleres til 39 % av Rupert Murdoch.",
+    "ca": "Sky News és un canal de televisió de 24 hores d'informació llançat, el 5 de febrer de 1989 per l'empresa British Sky Broadcasting."
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Sky_News",
@@ -64,7 +72,14 @@
     "sv": "https://sv.wikipedia.org/wiki/Sky_News",
     "id": "https://id.wikipedia.org/wiki/Sky_News",
     "de": "https://de.wikipedia.org/wiki/Sky_News",
-    "ms": "https://ms.wikipedia.org/wiki/Sky_News"
+    "ms": "https://ms.wikipedia.org/wiki/Sky_News",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%88_%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A5%82%E0%A4%9C",
+    "he": "https://he.wikipedia.org/wiki/%D7%A1%D7%A7%D7%99%D7%99_%D7%A0%D7%99%D7%95%D7%96",
+    "hu": "https://hu.wikipedia.org/wiki/Sky_News",
+    "da": "https://da.wikipedia.org/wiki/Sky_News",
+    "fi": "https://fi.wikipedia.org/wiki/Sky_News",
+    "nb": "https://no.wikipedia.org/wiki/Sky_News",
+    "ca": "https://ca.wikipedia.org/wiki/Sky_News"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sky_News_2026.svg?width=256",
    "website": "https://news.sky.com",
@@ -100,7 +115,18 @@
     "sv": "nyhetsredaktion hos public-servicebolaget BBC",
     "id": "divisi berita dari British Broadcasting Corporation yang didanai publik",
     "de": "Nachrichtenredaktion der BBC",
-    "ms": "BBC News, dulu BBC News and Current Affairs adalah jabatan berita di BBC yang diketuai Helen Boaden."
+    "ms": "BBC News, dulu BBC News and Current Affairs adalah jabatan berita di BBC yang diketuai Helen Boaden.",
+    "vi": "BBC News là một bộ phận kinh doanh hoạt động của British Broadcasting Corporation (BBC), chịu trách nhiệm thu thập và phát sóng tin tức và các chương trình thời sự.",
+    "cs": "zpravodajství BBC",
+    "hi": "सार्वजनिक धन से चलने वाले ब्रिटिश ब्रॉडकास्टिंग कॉर्पोरेशन का समाचार प्रभाग",
+    "he": "מחלקה ברשות השידור הבריטית העוסקת בחדשות",
+    "el": "ειδησεογραφική υπηρεσία του BBC",
+    "ro": "departamentul de știri al radioteleviziunii publice britanice BBC",
+    "uk": "BBC News — оперативний бізнес-підрозділ Британської телерадіомовної корпорації (Бі-бі-сі), відповідальний за збір та трансляцію новин і поточних подій.",
+    "da": "BBC News and Current Affairs er en afdeling af BBC som har ansvaret for selskabets produktion af nyheder til radio, tv og Internettet, som henvender sig til Storbritannien såvel som andre BBC-regioner og BBC's internationale kanaler.",
+    "fi": "Britannian yleisradioyhtiön uutisyksikkö",
+    "ca": "serveis informatius de la cadena pública britànica BBC",
+    "sk": "prevádzkové oddelenie BBC"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/BBC_News",
@@ -119,7 +145,17 @@
     "pl": "https://pl.wikipedia.org/wiki/BBC_News_(korporacja)",
     "sv": "https://sv.wikipedia.org/wiki/BBC_News",
     "id": "https://id.wikipedia.org/wiki/BBC_News",
-    "ms": "https://ms.wikipedia.org/wiki/BBC_News"
+    "ms": "https://ms.wikipedia.org/wiki/BBC_News",
+    "vi": "https://vi.wikipedia.org/wiki/BBC_News",
+    "cs": "https://cs.wikipedia.org/wiki/BBC_News",
+    "he": "https://he.wikipedia.org/wiki/BBC_News",
+    "el": "https://el.wikipedia.org/wiki/BBC_News",
+    "ro": "https://ro.wikipedia.org/wiki/BBC_News",
+    "uk": "https://uk.wikipedia.org/wiki/BBC_News",
+    "da": "https://da.wikipedia.org/wiki/BBC_News",
+    "fi": "https://fi.wikipedia.org/wiki/BBC_News",
+    "ca": "https://ca.wikipedia.org/wiki/BBC_News",
+    "sk": "https://sk.wikipedia.org/wiki/BBC_News"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/BBC_News_2022_%28Alt_2%29.svg?width=256",
    "website": "https://www.bbc.co.uk/news",
@@ -148,7 +184,9 @@
     "zh-Hant": "英國的一家免費電視和廣播頻道",
     "nl": "GB News is een Britse nieuwszender die op 13 juni 2021 werd gelanceerd.",
     "pl": "brytyjska telewizja informacyjna, talk radio i internetowy portal informacyjny",
-    "de": "britischer Nachrichtensender"
+    "de": "britischer Nachrichtensender",
+    "he": "GB News היא ערוץ חדשות טלוויזיה ורדיו בריטי.",
+    "nb": "britisk nyhets-tv-kanal"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/GB_News",
@@ -158,7 +196,9 @@
     "zh-Hant": "https://zh.wikipedia.org/zh-hant/GB_News",
     "nl": "https://nl.wikipedia.org/wiki/GB_News",
     "pl": "https://pl.wikipedia.org/wiki/GB_News",
-    "de": "https://de.wikipedia.org/wiki/GB_News"
+    "de": "https://de.wikipedia.org/wiki/GB_News",
+    "he": "https://he.wikipedia.org/wiki/GB_News",
+    "nb": "https://no.wikipedia.org/wiki/GB_News"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/GB-News-Logo.png?width=256",
    "website": "https://www.gbnews.com/",
@@ -194,7 +234,22 @@
     "sv": "Londonbaserad nyhetsbyrå",
     "id": "Organisasi berita internasional di London dan dimiliki oleh Thomson Reuters",
     "de": "internationale Nachrichtenagentur mit Sitz in London",
-    "ms": "Reuters ialah sebuah agensi berita yang bertapak di United Kingdom, dan menyalurkan laporan berita dari merata dunia kepada media berita."
+    "ms": "Reuters ialah sebuah agensi berita yang bertapak di United Kingdom, dan menyalurkan laporan berita dari merata dunia kepada media berita.",
+    "vi": "hãng thông tấn quốc tế",
+    "th": "สำนักข่าวรอยเตอร์ส คือผู้ให้บริการข้อมูลทางการเงินและรายงานข่าวต่าง ๆ ให้แก่สำนักข่าวต่าง ๆ ของโลก สำนักงานใหญ่ตั้งอยู่ที่กรุงลอนดอน ประเทศอังกฤษ…",
+    "cs": "zpravodajská agentura",
+    "hi": "रॉयटर्स ग्रुप लिमिटेड एक विश्वव्यापी समाचार संस्था है जिसका मुख्यालय यूनाइटेड किंगडम के लंदन शहर में है और जिसके मालिक थॉमसन रॉयटर्स हैं।",
+    "he": "סוכנות ידיעות בינלאומית",
+    "el": "To Reuters είναι παγκόσμιο ειδησεογραφικό πρακτορείο, το οποίο εδρεύει στο Λονδίνο του Ηνωμένου Βασιλείου, και ανήκει στην εταιρία Τόμσον Ρόιτερς.",
+    "ro": "agenție internațională de știri",
+    "hu": "Ez a cikk elsősorban a 2008 előtti Reutersszel foglalkozik – ebben az évben egyesült a Thomson céggel.",
+    "uk": "британське новинне агенство",
+    "da": "internationalt nyhedsbureau med hovedsæde i London",
+    "fi": "brittiläinen uutistoimisto",
+    "nb": "internasjonalt nyhetsbyrå",
+    "ca": "agència de notícies internacional",
+    "sk": "spravodajská agentúra",
+    "hr": "Reuters je međunarodna novinska agencija sa sjedištem u Londonu."
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Reuters",
@@ -214,7 +269,22 @@
     "sv": "https://sv.wikipedia.org/wiki/Reuters",
     "id": "https://id.wikipedia.org/wiki/Reuters",
     "de": "https://de.wikipedia.org/wiki/Reuters",
-    "ms": "https://ms.wikipedia.org/wiki/Reuters"
+    "ms": "https://ms.wikipedia.org/wiki/Reuters",
+    "vi": "https://vi.wikipedia.org/wiki/Reuters",
+    "th": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%AD%E0%B8%A2%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%AA",
+    "cs": "https://cs.wikipedia.org/wiki/Reuters",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%B0%E0%A5%89%E0%A4%AF%E0%A4%9F%E0%A4%B0%E0%A5%8D%E0%A4%B8",
+    "he": "https://he.wikipedia.org/wiki/%D7%A8%D7%95%D7%99%D7%98%D7%A8%D7%A1",
+    "el": "https://el.wikipedia.org/wiki/Reuters",
+    "ro": "https://ro.wikipedia.org/wiki/Reuters",
+    "hu": "https://hu.wikipedia.org/wiki/Reuters",
+    "uk": "https://uk.wikipedia.org/wiki/Reuters",
+    "da": "https://da.wikipedia.org/wiki/Reuters",
+    "fi": "https://fi.wikipedia.org/wiki/Reuters",
+    "nb": "https://no.wikipedia.org/wiki/Reuters",
+    "ca": "https://ca.wikipedia.org/wiki/Reuters",
+    "sk": "https://sk.wikipedia.org/wiki/Reuters",
+    "hr": "https://hr.wikipedia.org/wiki/Reuters"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Reuters_logo_2024.svg?width=256",
    "website": "https://www.reuters.com/",
@@ -269,7 +339,10 @@
     "pl": "BBC Arabic – brytyjski kanał telewizyjny o profilu informacyjnym, nadający w języku arabskim i należący do BBC.",
     "id": "BBC Arabic Television adalah stasiun televisi Internasional BBC yang berbahasa arab.",
     "de": "arabischsprachiger Fernsehsender der BBC",
-    "ms": "BBC Arabic Television adalah stesen televisyen antarabangsa BBC yang berbahasa arab."
+    "ms": "BBC Arabic Television adalah stesen televisyen antarabangsa BBC yang berbahasa arab.",
+    "el": "Αραβικός τηλεοπτικός σταθμός",
+    "uk": "телеканал",
+    "nb": "BBC Arabic Television er en TV-kanal eid av BBC."
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/BBC_News_Arabic",
@@ -284,7 +357,10 @@
     "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86_%D8%A8%D9%8A_%D8%A8%D9%8A_%D8%B3%D9%8A_%D8%B9%D8%B1%D8%A8%D9%8A",
     "pl": "https://pl.wikipedia.org/wiki/BBC_Arabic",
     "id": "https://id.wikipedia.org/wiki/BBC_Arabic_Television",
-    "ms": "https://ms.wikipedia.org/wiki/BBC_Arabic_Television"
+    "ms": "https://ms.wikipedia.org/wiki/BBC_Arabic_Television",
+    "el": "https://el.wikipedia.org/wiki/BBC_Arabic_Television",
+    "uk": "https://uk.wikipedia.org/wiki/BBC_Arabic_Television",
+    "nb": "https://no.wikipedia.org/wiki/BBC_Arabic_Television"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_BBC_Arabic.png?width=256",
    "website": "http://www.bbc.co.uk/arabic",
@@ -320,7 +396,22 @@
     "sv": "brittisk dagstidning",
     "id": "sebuah surat kabar yang beredar luas di Inggris Raya, yang didirikan pada tahun 1855.",
     "de": "britische Tageszeitung",
-    "ms": "The Daily Telegraph ialah sebuah akhbar lebar sehelai harian yang diterbitkan di London oleh Telegraph Media Group dan diedarkan di seluruh United Kingdom dan antarabangsa."
+    "ms": "The Daily Telegraph ialah sebuah akhbar lebar sehelai harian yang diterbitkan di London oleh Telegraph Media Group dan diedarkan di seluruh United Kingdom dan antarabangsa.",
+    "vi": "Daily Telegraph, được biết đến trực tuyến và ở những nơi khác là The Telegraph, là một nhật báo khổ lớn của Anh, được xuất bản tại Luân Đôn bởi Telegraph Media Group và phân phối trên khắp Vương quốc Liên hiệp Anh và Bắc Ireland và quốc tế.",
+    "th": "หนังสือพิมพ์รายวันขนาดบรอดชีตของสหราชอาณาจักร",
+    "cs": "britský deník",
+    "hi": "द डेली टेलीग्राफ, जिसे ऑनलाइन और अन्य स्थानों पर द टेलीग्राफ के रूप में जाना जाता है, एक ब्रिटिश दैनिक ब्रॉडशीट समाचारपत्र है जिसे लंदन में टेलीग्राफ मीडिया ग्रुप द्वारा प्रकाशित किया जाता है और यह यूनाइटेड किंगडम और अंतरराष्ट्रीय स्तर पर वितरित होता है।",
+    "he": "עיתון בריטי",
+    "el": "βρετανική εφημερίδα",
+    "ro": "cotidian britanic",
+    "hu": "brit konzervatív napilap (1855–)",
+    "uk": "щоденна британська газета",
+    "da": "The Daily Telegraph er en britisk avis grundlagt I 1855 med et oplag på 882.413.",
+    "fi": "brittiläinen sanomalehti",
+    "nb": "The Daily Telegraph ble opprettet i 1855 og er en av de to siste britiske avisene i storformat, ved siden av The Financial Times.",
+    "ca": "diari britànic",
+    "sk": "The Daily Telegraph je britský denník, ktorý bol založený v júni 1855.",
+    "hr": "The Daily Telegraph, često nazivan i jednostavno The Telegraph, vodeće su britanske dnevne novine."
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/The_Daily_Telegraph",
@@ -340,7 +431,22 @@
     "sv": "https://sv.wikipedia.org/wiki/The_Daily_Telegraph",
     "id": "https://id.wikipedia.org/wiki/The_Daily_Telegraph",
     "de": "https://de.wikipedia.org/wiki/The_Daily_Telegraph",
-    "ms": "https://ms.wikipedia.org/wiki/The_Daily_Telegraph"
+    "ms": "https://ms.wikipedia.org/wiki/The_Daily_Telegraph",
+    "vi": "https://vi.wikipedia.org/wiki/The_Daily_Telegraph",
+    "th": "https://th.wikipedia.org/wiki/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B9%80%E0%B8%94%E0%B8%A5%E0%B8%B5%E0%B9%80%E0%B8%97%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%9F",
+    "cs": "https://cs.wikipedia.org/wiki/The_Daily_Telegraph",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%A1%E0%A5%87%E0%A4%B2%E0%A5%80_%E0%A4%9F%E0%A5%87%E0%A4%B2%E0%A5%80%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AB",
+    "he": "https://he.wikipedia.org/wiki/%D7%93%D7%99%D7%99%D7%9C%D7%99_%D7%98%D7%9C%D7%92%D7%A8%D7%A3",
+    "el": "https://el.wikipedia.org/wiki/The_Telegraph",
+    "ro": "https://ro.wikipedia.org/wiki/The_Daily_Telegraph",
+    "hu": "https://hu.wikipedia.org/wiki/The_Daily_Telegraph",
+    "uk": "https://uk.wikipedia.org/wiki/The_Daily_Telegraph",
+    "da": "https://da.wikipedia.org/wiki/The_Daily_Telegraph",
+    "fi": "https://fi.wikipedia.org/wiki/The_Daily_Telegraph",
+    "nb": "https://no.wikipedia.org/wiki/The_Daily_Telegraph",
+    "ca": "https://ca.wikipedia.org/wiki/The_Daily_Telegraph",
+    "sk": "https://sk.wikipedia.org/wiki/The_Daily_Telegraph",
+    "hr": "https://hr.wikipedia.org/wiki/The_Daily_Telegraph"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Daily_Telegraph.svg?width=256",
    "website": "https://telegraph.co.uk",
@@ -369,14 +475,18 @@
     "ar": "موقع ويب اخباري",
     "nl": "website",
     "sv": "nyhetswebbplats",
-    "de": "Nachrichtenwebsite"
+    "de": "Nachrichtenwebsite",
+    "vi": "TheGuardian.com, trước đây gọi là Guardian.co.uk và Guardian Unlimited, là một trang web tin tức và phương tiện truyền thông của Anh thuộc sở hữu của Tập đoàn truyền thông Guardian.",
+    "he": "אתר חדשות בריטי בבעלות קבוצת הגרדיאן"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/TheGuardian.com",
     "fr": "https://fr.wikipedia.org/wiki/TheGuardian.com",
     "pt-BR": "https://pt.wikipedia.org/wiki/Theguardian.com",
     "it": "https://it.wikipedia.org/wiki/TheGuardian.com",
-    "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D8%B1%D8%AF%D9%8A%D8%A7%D9%86_%D8%AF%D9%88%D8%AA_%D9%83%D9%88%D9%85"
+    "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D8%B1%D8%AF%D9%8A%D8%A7%D9%86_%D8%AF%D9%88%D8%AA_%D9%83%D9%88%D9%85",
+    "vi": "https://vi.wikipedia.org/wiki/TheGuardian.com",
+    "he": "https://he.wikipedia.org/wiki/TheGuardian.com"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Guardian_2018.svg?width=256",
    "website": "https://www.theguardian.com/uk",
@@ -450,7 +560,21 @@
     "sv": "brittisk dagstidning",
     "id": "The Independent adalah harian surat kabar yang beredar di Inggris Raya dalam bentuk compact surat kabar, diterbitkan oleh Tony O'Reilly's Independent News & Media.",
     "de": "britische Zeitung",
-    "ms": "The Independent adalah sebuah akhbar dalam talian British."
+    "ms": "The Independent adalah sebuah akhbar dalam talian British.",
+    "vi": "The Independent là một nhật báo Anh quốc, xuất bản bởi nhà xuất bản Independent Print Limited thuộc sở hữu của tỉ phú Alexander Lebedev.",
+    "th": "ดิอินดีเพนเดนต์ เป็นหนังสือพิมพ์ออนไลน์สัญชาติอังกฤษ เริ่มตีพิมพ์ใน ค.ศ. 1986 แรกเริ่มเป็นบรอดชีตแล้วเปลี่ยนไปเป็นแท็บลอยด์ใน ค.ศ. 2003…",
+    "cs": "The Independent je britský deník, který v roce 1986 založili tři dřívější členové redakce deníku The Daily Telegraph.",
+    "he": "עיתון בוקר בריטי",
+    "el": "Η The Independent είναι μια βρετανική διαδικτυακή εφημερίδα.",
+    "ro": "cotidian britanic",
+    "hu": "brit hírportál (1986–2016 között nyomtatott lap)",
+    "uk": "британська щоденна газета",
+    "da": "britisk avis",
+    "fi": "brittiläinen sanomalehti",
+    "nb": "britisk, riksdekkende dagsavis",
+    "ca": "diari britànic",
+    "sk": "The Independent je britský denník, ktorý v roku 1986 založili traja bývalí členovia redakcie denníka The Daily Telegraph.",
+    "hr": "The Independent britanski je dnevni list koji izlazi u Londonu te predstavlja jedan od poznatijih liberalnih novina države."
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/The_Independent",
@@ -470,7 +594,21 @@
     "sv": "https://sv.wikipedia.org/wiki/The_Independent",
     "id": "https://id.wikipedia.org/wiki/The_Independent",
     "de": "https://de.wikipedia.org/wiki/The_Independent",
-    "ms": "https://ms.wikipedia.org/wiki/The_Independent"
+    "ms": "https://ms.wikipedia.org/wiki/The_Independent",
+    "vi": "https://vi.wikipedia.org/wiki/The_Independent",
+    "th": "https://th.wikipedia.org/wiki/%E0%B8%94%E0%B8%B4%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B8%94%E0%B8%B5%E0%B9%80%E0%B8%9E%E0%B8%99%E0%B9%80%E0%B8%94%E0%B8%99%E0%B8%95%E0%B9%8C",
+    "cs": "https://cs.wikipedia.org/wiki/The_Independent",
+    "he": "https://he.wikipedia.org/wiki/%D7%90%D7%99%D7%A0%D7%93%D7%A4%D7%A0%D7%93%D7%A0%D7%98",
+    "el": "https://el.wikipedia.org/wiki/The_Independent",
+    "ro": "https://ro.wikipedia.org/wiki/The_Independent",
+    "hu": "https://hu.wikipedia.org/wiki/The_Independent",
+    "uk": "https://uk.wikipedia.org/wiki/The_Independent",
+    "da": "https://da.wikipedia.org/wiki/The_Independent",
+    "fi": "https://fi.wikipedia.org/wiki/The_Independent",
+    "nb": "https://no.wikipedia.org/wiki/The_Independent",
+    "ca": "https://ca.wikipedia.org/wiki/The_Independent",
+    "sk": "https://sk.wikipedia.org/wiki/The_Independent",
+    "hr": "https://hr.wikipedia.org/wiki/The_Independent"
    },
    "logo": null,
    "website": "https://independent.co.uk",
@@ -523,7 +661,19 @@
     "pl": "brytyjski dziennik bulwarowy",
     "sv": "The Sun är en tidning (tabloid) med en upplaga på omkring 2 600 000 exemplar som beräknas läsas av drygt 7 miljoner personer per dag.",
     "id": "koran tabloid Britania Raya",
-    "de": "täglich erscheinende britische Boulevardzeitung"
+    "de": "täglich erscheinende britische Boulevardzeitung",
+    "vi": "The Sun là một tờ báo khổ nhỏ, nhật báo xuất bản tại Vương quốc Liên hiệp Anh và Bắc Ireland và Cộng hoà Ireland với một lưu hành bình quân 2.904.180 bản một ngày, là tờ báo bán chạy nhất ở Anh.",
+    "th": "เดอะซัน เป็นหนังสือพิมพ์แท็บลอยด์ของอังกฤษ ตีพิมพ์โดยนิวส์ ยูเค ซึ่งเป็นบริษัทในเครือของนิวส์คอร์ปของรูเพิร์ต เมอร์ด็อค ก่อตั้งขึ้นในรูปแบบบรอดชีท ในปี ค.ศ.…",
+    "cs": "britské bulvární noviny",
+    "hi": "द सन, यूनाइटेड किंगडम में प्रकाशित होने वाला एक लघु समाचारपत्र है, जिसका स्वामित्व अमेरिकी बहुराष्ट्रीय मीडिया कंपनी संगठन न्यूज़ कॉर्पोरेशन के अधीन है।",
+    "he": "הסאן הוא צהובון יומי בריטי בבעלות תאגיד התקשורת ניוז קורפ, הנמצא בבעלות איל התקשורת רופרט מרדוק.",
+    "ro": "The Sun este un ziar tabloid din Marea Britanie înființat în anul 1964.",
+    "hu": "az Egyesült Királyságban és Írországban megjelenő napilap",
+    "uk": "The Sun — британський таблоїд, заснований в 1963 році.",
+    "da": "The Sun er en engelsksproget tabloidavis, der udgives i England, Skotland og Irland, hvor den kendes som The Irish Sun.",
+    "fi": "brittiläinen sanomalehti",
+    "nb": "Britisk tabloidavis",
+    "ca": "diari publicat al Regne Unit"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/The_Sun_(United_Kingdom)",
@@ -542,7 +692,19 @@
     "pl": "https://pl.wikipedia.org/wiki/The_Sun",
     "sv": "https://sv.wikipedia.org/wiki/The_Sun",
     "id": "https://id.wikipedia.org/wiki/The_Sun_(Britania_Raya)",
-    "de": "https://de.wikipedia.org/wiki/The_Sun"
+    "de": "https://de.wikipedia.org/wiki/The_Sun",
+    "vi": "https://vi.wikipedia.org/wiki/The_Sun",
+    "th": "https://th.wikipedia.org/wiki/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%8B%E0%B8%B1%E0%B8%99_(%E0%B8%AA%E0%B8%AB%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%AD%E0%B8%B2%E0%B8%93%E0%B8%B2%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3)",
+    "cs": "https://cs.wikipedia.org/wiki/The_Sun",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%A6_%E0%A4%B8%E0%A4%A8",
+    "he": "https://he.wikipedia.org/wiki/%D7%A1%D7%90%D7%9F_(%D7%A2%D7%99%D7%AA%D7%95%D7%9F_%D7%91%D7%A8%D7%99%D7%98%D7%99)",
+    "ro": "https://ro.wikipedia.org/wiki/The_Sun",
+    "hu": "https://hu.wikipedia.org/wiki/The_Sun_(napilap,_Egyes%C3%BClt_Kir%C3%A1lys%C3%A1g)",
+    "uk": "https://uk.wikipedia.org/wiki/The_Sun",
+    "da": "https://da.wikipedia.org/wiki/The_Sun",
+    "fi": "https://fi.wikipedia.org/wiki/The_Sun",
+    "nb": "https://no.wikipedia.org/wiki/The_Sun",
+    "ca": "https://ca.wikipedia.org/wiki/The_Sun"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Sun.svg?width=256",
    "website": "https://thesun.co.uk",
@@ -605,12 +767,16 @@
     "en": "Ukrainian service of the BBC",
     "it": "stazione radiofonica britannica",
     "ru": "Украинская служба Би-би-си — подразделение Би-би-си на территории Украины, занимающееся освещением последних политических, социальных, экономических и спортивных событий, актуальных для Украины и связанных с ней в остальном мире.",
-    "de": "ukrainisches Nachrichtenangebot der BBC"
+    "de": "ukrainisches Nachrichtenangebot der BBC",
+    "el": "Ραδιοφωνικός σταθμός του BBC στην Ουκρανία",
+    "uk": "BBC News — оперативний бізнес-підрозділ Британської телерадіомовної корпорації (Бі-бі-сі), відповідальний за збір та трансляцію новин і поточних подій."
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/BBC_News_Ukrainian",
     "it": "https://it.wikipedia.org/wiki/BBC_Ukrainian",
-    "ru": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%BB%D1%83%D0%B6%D0%B1%D0%B0_%D0%91%D0%B8-%D0%B1%D0%B8-%D1%81%D0%B8"
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%BB%D1%83%D0%B6%D0%B1%D0%B0_%D0%91%D0%B8-%D0%B1%D0%B8-%D1%81%D0%B8",
+    "el": "https://el.wikipedia.org/wiki/%CE%9F%CF%85%CE%BA%CF%81%CE%B1%CE%BD%CE%B9%CE%BA%CE%AE_%CE%A5%CF%80%CE%B7%CF%81%CE%B5%CF%83%CE%AF%CE%B1_%CF%84%CE%BF%CF%85_BBC",
+    "uk": "https://uk.wikipedia.org/wiki/BBC_News_Ukrainian"
    },
    "logo": null,
    "website": "http://www.bbc.co.uk/ukrainian",
@@ -638,7 +804,9 @@
     "zh-Hant": "總部位於倫敦的泛阿拉伯出版物",
     "ar": "صحيفة يومية وموقع إلكتروني",
     "id": "crystal code",
-    "de": "englisch-arabisches Onlinemedium"
+    "de": "englisch-arabisches Onlinemedium",
+    "hi": "लंदन में मुख्यालय वाला एक पैन-अरब मीडिया संस्थान",
+    "he": "חברת חדשות פאן-ערבית"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/The_New_Arab",
@@ -648,7 +816,8 @@
     "zh-Hant": "https://zh.wikipedia.org/zh-hant/%E6%96%B0%E9%98%BF%E6%8B%89%E4%BC%AF%E4%BA%BA%E6%8A%A5",
     "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A_%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF",
     "id": "https://id.wikipedia.org/wiki/The_New_Arab",
-    "de": "https://de.wikipedia.org/wiki/The_New_Arab"
+    "de": "https://de.wikipedia.org/wiki/The_New_Arab",
+    "he": "https://he.wikipedia.org/wiki/%D7%90%D7%9C-%D7%A2%D7%A8%D7%91%D7%99_%D7%90%D7%9C-%D7%92'%D7%93%D7%99%D7%93"
    },
    "logo": null,
    "website": "http://www.alaraby.co.uk",
@@ -674,7 +843,8 @@
     "ru": "Manchester Evening News — английская газета, которая издаётся в графстве Большой Манчестер, Северо-Западная Англия.",
     "ar": "صحيفة يومية بريطانية",
     "tr": "Manchester Evening News, Greater Manchester'da yayımlanan günlük bir gazetedir.",
-    "sv": "Manchester Evening News är en engelsk dagstidning."
+    "sv": "Manchester Evening News är en engelsk dagstidning.",
+    "nb": "Manchester Evening News er en britisk avis som dekker storbyområdet Manchester."
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Manchester_Evening_News",
@@ -683,7 +853,8 @@
     "it": "https://it.wikipedia.org/wiki/Manchester_Evening_News",
     "ru": "https://ru.wikipedia.org/wiki/Manchester_Evening_News",
     "tr": "https://tr.wikipedia.org/wiki/Manchester_Evening_News",
-    "sv": "https://sv.wikipedia.org/wiki/Manchester_Evening_News"
+    "sv": "https://sv.wikipedia.org/wiki/Manchester_Evening_News",
+    "nb": "https://no.wikipedia.org/wiki/Manchester_Evening_News"
    },
    "logo": null,
    "website": "https://www.manchestereveningnews.co.uk/",
@@ -743,7 +914,22 @@
     "sv": "Storbritanniens lagstiftande församling",
     "id": "lembaga legislatif tertinggi di Britania Raya",
     "de": "oberstes gesetzgebendes Organ des Vereinigten Königreichs",
-    "ms": "Parlimen Kerajaan Bersatu Britain Besar dan Ireland Utara adalah badan perundangan di United Kingdom dan wilayah luar negara British."
+    "ms": "Parlimen Kerajaan Bersatu Britain Besar dan Ireland Utara adalah badan perundangan di United Kingdom dan wilayah luar negara British.",
+    "vi": "cơ quan lập pháp cao nhất của nước Anh",
+    "th": "องค์กรนิติบัญญัติสูงสุดของสหราชอาณาจักร",
+    "cs": "nejvyšší zákonodárný orgán Spojeného království",
+    "hi": "यूनाइटेड किंगडम का सर्वोच्च विधायी निकाय",
+    "he": "הפרלמנט הבריטי",
+    "el": "Ανώτατο νομοθετικό σώμα του Ηνωμένου Βασιλείου",
+    "ro": "parlament bicameral al Regatului Unit",
+    "hu": "Az Egyesült Királyság törvényhozó hatalmának letéteményese Nagy-Britannia és Észak-Írország Egyesült Királyságának Parlamentje (Parliament of the United Kingdom of Great Britain and Northern Ireland), nem hivatalos néven brit parlament (British Parliament) vagy egyesült királysági parlament (UK p…",
+    "uk": "вищий законодавчий орган Великої Британії",
+    "da": "Det britiske parlament er den højeste lovgivende myndighed i Det forenede kongerige og de britiske oversøiske territorier.",
+    "fi": "Yhdistyneen kuningaskunnan kaksikamarinen korkein hallintoelin",
+    "nb": "Det britiske parlamentet er den høyeste lovgivende myndigheten i Det forente kongerike Storbritannia og Nord-Irland og de britiske oversjøiske territorier.",
+    "ca": "màxima institució legislativa del Regne Unit",
+    "sk": "Parlament Spojeného kráľovstva Veľkej Británie a Severného Írska je najvyšší orgán zákonodárnej moci Spojeného kráľovstva a Britských zámorských teritórií.",
+    "hr": "Parlament Ujedinjenog Kraljevstva, puni naziv Parlament Ujedinjenog Kraljevstva Velike Britanije i Sjeverne Irske je vrhovno zakonodavno tijelo Ujedinjenog Kraljevstva."
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Parliament_of_the_United_Kingdom",
@@ -763,7 +949,22 @@
     "sv": "https://sv.wikipedia.org/wiki/Storbritanniens_parlament",
     "id": "https://id.wikipedia.org/wiki/Parlemen_Britania_Raya",
     "de": "https://de.wikipedia.org/wiki/Parlament_des_Vereinigten_K%C3%B6nigreichs",
-    "ms": "https://ms.wikipedia.org/wiki/Parlimen_United_Kingdom"
+    "ms": "https://ms.wikipedia.org/wiki/Parlimen_United_Kingdom",
+    "vi": "https://vi.wikipedia.org/wiki/Qu%E1%BB%91c_h%E1%BB%99i_V%C6%B0%C6%A1ng_qu%E1%BB%91c_Li%C3%AAn_hi%E1%BB%87p_Anh_v%C3%A0_B%E1%BA%AFc_Ireland",
+    "th": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%AA%E0%B8%AB%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%AD%E0%B8%B2%E0%B8%93%E0%B8%B2%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3",
+    "cs": "https://cs.wikipedia.org/wiki/Parlament_Spojen%C3%A9ho_kr%C3%A1lovstv%C3%AD",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%AF%E0%A5%82%E0%A4%A8%E0%A4%BE%E0%A4%87%E0%A4%9F%E0%A5%87%E0%A4%A1_%E0%A4%95%E0%A4%BF%E0%A4%82%E0%A4%97%E0%A4%A1%E0%A4%AE_%E0%A4%95%E0%A5%80_%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A4%A6",
+    "he": "https://he.wikipedia.org/wiki/%D7%94%D7%A4%D7%A8%D7%9C%D7%9E%D7%A0%D7%98_%D7%A9%D7%9C_%D7%94%D7%9E%D7%9E%D7%9C%D7%9B%D7%94_%D7%94%D7%9E%D7%90%D7%95%D7%97%D7%93%D7%AA",
+    "el": "https://el.wikipedia.org/wiki/%CE%9A%CE%BF%CE%B9%CE%BD%CE%BF%CE%B2%CE%BF%CF%8D%CE%BB%CE%B9%CE%BF_%CF%84%CE%BF%CF%85_%CE%97%CE%BD%CF%89%CE%BC%CE%AD%CE%BD%CE%BF%CF%85_%CE%92%CE%B1%CF%83%CE%B9%CE%BB%CE%B5%CE%AF%CE%BF%CF%85",
+    "ro": "https://ro.wikipedia.org/wiki/Parlamentul_Regatului_Unit",
+    "hu": "https://hu.wikipedia.org/wiki/Az_Egyes%C3%BClt_Kir%C3%A1lys%C3%A1g_parlamentje",
+    "uk": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D1%82_%D0%A1%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE_%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D1%96%D0%B2%D1%81%D1%82%D0%B2%D0%B0",
+    "da": "https://da.wikipedia.org/wiki/Det_britiske_parlament",
+    "fi": "https://fi.wikipedia.org/wiki/Yhdistyneen_kuningaskunnan_parlamentti",
+    "nb": "https://no.wikipedia.org/wiki/Det_britiske_parlamentet",
+    "ca": "https://ca.wikipedia.org/wiki/Parlament_del_Regne_Unit",
+    "sk": "https://sk.wikipedia.org/wiki/Parlament_Spojen%C3%A9ho_kr%C3%A1%C4%BEovstva",
+    "hr": "https://hr.wikipedia.org/wiki/Parlament_Ujedinjenog_Kraljevstva"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Crowned_Portcullis_redesign_2018.svg?width=256",
    "website": "https://www.parliament.uk/",
@@ -793,7 +994,11 @@
     "nl": "Britse televisiezender",
     "pl": "kanał telewizyjny dla dzieci",
     "id": "saluran televisi bayi, balita, dan anak-anak prasekolah berusia 4 tahun ke bawah",
-    "ms": "Baby TV adalah saluran khusus bagi kanak-kanak berumur 2-6 tahun."
+    "ms": "Baby TV adalah saluran khusus bagi kanak-kanak berumur 2-6 tahun.",
+    "hi": "बेबी टीवी स्टार समूह का एक भूतपूर्व टीवी चैनल है।",
+    "he": "ערוץ טלוויזיה בישראל",
+    "ro": "canal de televiziune pentru copii",
+    "uk": "BabyTV — багатомовний міжнародний телеканал для немовлят, малюків та дошкільнят віком до 4 років."
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/BabyTV",
@@ -807,7 +1012,11 @@
     "nl": "https://nl.wikipedia.org/wiki/BabyTV",
     "pl": "https://pl.wikipedia.org/wiki/Baby_TV",
     "id": "https://id.wikipedia.org/wiki/BabyTV",
-    "ms": "https://ms.wikipedia.org/wiki/Baby_TV"
+    "ms": "https://ms.wikipedia.org/wiki/Baby_TV",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%AC%E0%A5%87%E0%A4%AC%E0%A5%80_%E0%A4%9F%E0%A5%80%E0%A4%B5%E0%A5%80",
+    "he": "https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%99%D7%91%D7%99_(%D7%A2%D7%A8%D7%95%D7%A5)",
+    "ro": "https://ro.wikipedia.org/wiki/Baby_TV",
+    "uk": "https://uk.wikipedia.org/wiki/BabyTV"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/BabyTV_text_logo.svg?width=256",
    "website": "https://www.babytv.com",
@@ -851,7 +1060,9 @@
     "ar": "LBC هي محطة إذاعية بريطانية تملكها وتديرها شركة جلوبال، ومقرها الرئيسي في لندن وكانت أول محطة إذاعية تجارية مرخصة في المملكة المتحدة، إذ بدأت البث يوم الاثنين 8 أكتوبر 1973، قبل أسبوع من راديو كابيتال.",
     "pl": "ogólnobrytyjska stacja radia mówionego z siedzibą w Londynie",
     "id": "stasiun radio di Britania Raya",
-    "de": "britischer Hörfunksender"
+    "de": "britischer Hörfunksender",
+    "uk": "Британське радіомовлення",
+    "nb": "LBC er en britisk radiostasjon som eies av Global og har kontor i London."
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/LBC",
@@ -860,7 +1071,9 @@
     "zh-Hant": "https://zh.wikipedia.org/zh-hant/%E4%BC%A6%E6%95%A6%E5%B9%BF%E6%92%AD%E5%85%AC%E5%8F%B8",
     "ar": "https://ar.wikipedia.org/wiki/%D8%A5%D9%84_%D8%A8%D9%8A_%D8%B3%D9%8A_(%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9_%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A9)",
     "pl": "https://pl.wikipedia.org/wiki/Radio_LBC",
-    "de": "https://de.wikipedia.org/wiki/LBC_Radio"
+    "de": "https://de.wikipedia.org/wiki/LBC_Radio",
+    "uk": "https://uk.wikipedia.org/wiki/LBC",
+    "nb": "https://no.wikipedia.org/wiki/LBC"
    },
    "logo": null,
    "website": "https://www.lbc.co.uk/",
@@ -887,7 +1100,8 @@
     "ru": "Talksport — британская и ирландская спортивная радиостанция, принадлежащая Wireless Group и запущенная в 1995 году.",
     "zh-Hant": "talkSPORT是英國的一家體育廣播電台，也是是英超聯賽全球官方音頻合作夥伴，目前為Wireless Group 旗下電台。",
     "id": "stasiun radio di Britania Raya",
-    "de": "britischer Hörfunksender"
+    "de": "britischer Hörfunksender",
+    "uk": "радіомовна станція"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Talksport",

@@ -5,9 +5,7 @@
  "defaultTiles": [
   "eg.alghad",
   "eg.alkaherawalnas",
-  "eg.masperozaman",
-  "eg.aghapytv",
-  "eg.ctvegypt"
+  "eg.masperozaman"
  ],
  "channels": [
   {
@@ -24,11 +22,13 @@
    "wikidata": "Q114785261",
    "description": {
     "en": "Egyptian news television channel",
-    "ar": "قناة تلفزيونية إخبارية مصرية"
+    "ar": "قناة تلفزيونية إخبارية مصرية",
+    "he": "ערוץ החדשות המצרי בטלוויזיה"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Al-Qahera_News",
-    "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9_%D8%A7%D9%84%D8%A5%D8%AE%D8%A8%D8%A7%D8%B1%D9%8A%D8%A9"
+    "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9_%D8%A7%D9%84%D8%A5%D8%AE%D8%A8%D8%A7%D8%B1%D9%8A%D8%A9",
+    "he": "https://he.wikipedia.org/wiki/%D7%A2%D7%A8%D7%95%D7%A5_%D7%94%D7%97%D7%93%D7%A9%D7%95%D7%AA_%D7%90%D7%9C-%D7%A7%D7%90%D7%94%D7%99%D7%A8%D7%94"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Al_Qahera_News_Logo.svg?width=256",
    "website": "https://alqaheranews.net/",
@@ -89,7 +89,8 @@
    "wikidata": "Q12205286",
    "description": {
     "en": "Egyptian Newspaper",
-    "ar": "صحيفة مصرية"
+    "ar": "صحيفة مصرية",
+    "hi": "मिस्री समाचार पत्र"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/El_Watan_News",
@@ -207,7 +208,8 @@
    "wikidata": "Q132058274",
    "description": {
     "en": "Electronic sports newspaper and Digital TV platform",
-    "ar": "صحيفة رياضية إلكترونية ومنصة تلفزيونية ديجيتال"
+    "ar": "صحيفة رياضية إلكترونية ومنصة تلفزيونية ديجيتال",
+    "hi": "इलेक्ट्रॉनिक खेल समाचार पत्र और डिजिटल टीवी मंच"
    },
    "wikipedia": {
     "ar": "https://ar.wikipedia.org/wiki/%D9%83%D9%88%D8%B1%D8%A9_%D8%A8%D9%84%D8%B3"
@@ -250,7 +252,7 @@
    "youtubeChannelId": "UC97YtaFaO3lUTcG4dCmgr5Q",
    "youtubeVideoId": "ScdvPmKvNro",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q390496",
    "description": {
     "en": "Coptic Christian TV channel",
@@ -276,12 +278,13 @@
    "youtubeChannelId": "UCYohbAToXhhGvZONgZ1xAGw",
    "youtubeVideoId": "huskr5hqgLQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q847733",
    "description": {
     "en": "Egyptian TV channel",
     "ar": "قناة تلفزيونية مصرية",
-    "de": "koptisch-orthodoxer Fernsehkanal"
+    "de": "koptisch-orthodoxer Fernsehkanal",
+    "hi": "मिस्र का एक टीवी चैनल"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/CTV_(Egyptian_TV_channel)",

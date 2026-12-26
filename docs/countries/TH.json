@@ -3,9 +3,7 @@
  "code": "TH",
  "version": 2026122603,
  "defaultTiles": [
-  "th.thaipbs",
   "th.thairath",
-  "th.pptv",
   "th.topnews"
  ],
  "channels": [
@@ -19,7 +17,7 @@
    "youtubeChannelId": "UC5TOFhyb_LxL2VG_Zenhpzw",
    "youtubeVideoId": "4g8OBP3WSlU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2603792",
    "description": {
     "en": "Thai public service broadcaster",
@@ -27,7 +25,10 @@
     "ko": "타이의 방송국",
     "zh-Hant": "泰國公共電視台，是泰國的公共廣播機構，2008年根據相關法案成立，同年1月15日正式開播。其前身為私營電視台iTV及TITV。旗下擁有ALTV4頻道，用於播放教育節目及紀錄片。",
     "de": "thailändische Rundfunkanstalt",
-    "ms": "Perkhidmatan Penyiaran Awam Thai, atau Thai PBS,Templat:EFN ialah perkhidmatan penyiaran awam di Thailand."
+    "ms": "Perkhidmatan Penyiaran Awam Thai, atau Thai PBS,Templat:EFN ialah perkhidmatan penyiaran awam di Thailand.",
+    "vi": "Đài Phát thanh - Truyền hình Công cộng Thái Lan hoặc TPBS, Thai PBS, là một dịch vụ phát sóng công cộng ở Thái Lan.",
+    "th": "รัฐวิสาหกิจประกอบธุรกิจสื่อสารมวลชนในประเทศไทย",
+    "da": "Thai PBS, Thai Public Broadcasting Service er en offentlig radio- og tv-tjeneste med nyhedsdækning i Thailand."
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Thai_Public_Broadcasting_Service",
@@ -35,11 +36,14 @@
     "ko": "https://ko.wikipedia.org/wiki/%ED%83%9C%EA%B5%AD_%EA%B3%B5%EC%98%81%EB%B0%A9%EC%86%A1%EC%82%AC",
     "zh-Hant": "https://zh.wikipedia.org/zh-hant/%E6%B3%B0%E5%9B%BD%E5%85%AC%E5%85%B1%E7%94%B5%E8%A7%86%E5%8F%B0",
     "de": "https://de.wikipedia.org/wiki/Thai_PBS",
-    "ms": "https://ms.wikipedia.org/wiki/Perkhidmatan_Penyiaran_Awam_Thailand"
+    "ms": "https://ms.wikipedia.org/wiki/Perkhidmatan_Penyiaran_Awam_Thailand",
+    "vi": "https://vi.wikipedia.org/wiki/%C4%90%C3%A0i_Ph%C3%A1t_thanh_-_Truy%E1%BB%81n_h%C3%ACnh_C%C3%B4ng_c%E1%BB%99ng_Th%C3%A1i_Lan",
+    "th": "https://th.wikipedia.org/wiki/%E0%B8%AD%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%81%E0%B8%9E%E0%B8%A3%E0%B9%88%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B9%84%E0%B8%97%E0%B8%A2",
+    "da": "https://da.wikipedia.org/wiki/Thai_PBS"
    },
    "logo": null,
    "website": "https://www.thaipbs.or.th/",
-   "city": "Lak Si"
+   "city": "เขตหลักสี่"
   },
   {
    "id": "th.thaipbsnews",
@@ -67,7 +71,7 @@
     "th"
    ],
    "youtubeChannelId": "UCrFDdD-EE05N7gjwZho2wqw",
-   "youtubeVideoId": "NHqnClExjC0",
+   "youtubeVideoId": "y2yM8LXMCu8",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -141,17 +145,19 @@
    "youtubeChannelId": "UC7FCQJFK1sfwD_uobB45Xng",
    "youtubeVideoId": "qCc_6OGt2i4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q16306127",
    "description": {
     "en": "Thai television station",
     "ja": "タイのTV局",
     "id": "PPTV, dikenal sebagai PPTV HD atau PPTV HD 36 adalah salah satu saluran televisi digital yang berasal dari Thailand milik perusahaan Bangkok Media & Broadcasting Co., Ltd..",
-    "de": "thailändischer Fernsehsender"
+    "de": "thailändischer Fernsehsender",
+    "th": "ช่องโทรทัศน์ภาคพื้นดินระบบดิจิทัลของไทย"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/PPTV_HD_36",
-    "id": "https://id.wikipedia.org/wiki/PPTV_HD_36"
+    "id": "https://id.wikipedia.org/wiki/PPTV_HD_36",
+    "th": "https://th.wikipedia.org/wiki/%E0%B8%9E%E0%B8%B5%E0%B8%9E%E0%B8%B5%E0%B8%97%E0%B8%B5%E0%B8%A7%E0%B8%B5"
    },
    "logo": null,
    "website": "https://www.pptvhd36.com/",
@@ -297,10 +303,14 @@
    "live": false,
    "wikidata": "Q6579863",
    "description": {
-    "en": "Thai independent online newspaper"
+    "en": "Thai independent online newspaper",
+    "th": "หนังสือพิมพ์ออนไลน์ภาษาไทย",
+    "da": "Prachatai og Prachatai English er en uafhængig thailandsk non-profit online-avis grundlagt i 2004, der udgives på thailandsk og engelsk."
    },
    "wikipedia": {
-    "en": "https://en.wikipedia.org/wiki/Prachatai"
+    "en": "https://en.wikipedia.org/wiki/Prachatai",
+    "th": "https://th.wikipedia.org/wiki/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B9%84%E0%B8%97",
+    "da": "https://da.wikipedia.org/wiki/Prachatai"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Prachatai_Logo_%282024%29.svg?width=256",
    "website": "https://prachatai.com/",
@@ -329,7 +339,10 @@
     "ar": "إم سي أو تي إتش دي هي شبكة تلفزيونية أرضية تايلاندية تم إطلاقها في 24 يونيو 1955 وتملكها إم سي أو تي.",
     "pl": "tajski kanał telewizyjny",
     "id": "jaringan televisi siaran gratis Thailand",
-    "de": "thailändischer Fernsehsender"
+    "de": "thailändischer Fernsehsender",
+    "vi": "Channel 9 là kênh truyền hình Thái Lan, phát sóng lần đầu vào ngày 24 tháng 6 năm 1955.",
+    "th": "สถานีโทรทัศน์แห่งแรกของประเทศไทย",
+    "ca": "MCOT HD és una xarxa de televisió gratuïta tailandesa llançada el 24 de juny de 1955 i propietat de MCOT."
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/9MCOT",
@@ -343,11 +356,14 @@
     "ar": "https://ar.wikipedia.org/wiki/%D8%A5%D9%85_%D8%B3%D9%8A_%D8%A3%D9%88_%D8%AA%D9%8A_%D8%A5%D8%AA%D8%B4_%D8%AF%D9%8A",
     "pl": "https://pl.wikipedia.org/wiki/MCOT_HD",
     "id": "https://id.wikipedia.org/wiki/MCOT_HD",
-    "de": "https://de.wikipedia.org/wiki/Modernine_TV"
+    "de": "https://de.wikipedia.org/wiki/Modernine_TV",
+    "vi": "https://vi.wikipedia.org/wiki/MCOT_HD",
+    "th": "https://th.wikipedia.org/wiki/%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87_9_%E0%B9%80%E0%B8%AD%E0%B9%87%E0%B8%A1%E0%B8%84%E0%B8%AD%E0%B8%95%E0%B9%80%E0%B8%AD%E0%B8%8A%E0%B8%94%E0%B8%B5",
+    "ca": "https://ca.wikipedia.org/wiki/MCOT_HD"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_MCOT_%281977-2002%29.svg?width=256",
    "website": "https://tv.mcot.net/mcothd",
-   "city": "Bangkok"
+   "city": "กรุงเทพมหานคร"
   },
   {
    "id": "th.ch3thailand",
@@ -378,7 +394,11 @@
     "sv": "Kanal 3 är ett statligt regionalt TV- och radiobolag i Thailand.",
     "id": "Thailand Colour Television Channel 3 adalah saluran televisi Thailand diluncurkan pada tahun 1969.",
     "de": "Fernsehsender in Thailand",
-    "ms": "Thai TV Color Channel 3 ialah saluran televisyen Negara Thai yang dimilik oleh BEC-TERO yang berpusatnya di Bangkok, Thailand."
+    "ms": "Thai TV Color Channel 3 ialah saluran televisyen Negara Thai yang dimilik oleh BEC-TERO yang berpusatnya di Bangkok, Thailand.",
+    "vi": "Channel 3 HD là một đài truyền hình công cộng ở Thái Lan, được thành lập vào ngày 26 tháng 3 năm 1970 như đài truyền hình thương mại đầu tiên của Thái Lan.",
+    "th": "สถานีโทรทัศน์แห่งที่ 4 ของประเทศไทย",
+    "cs": "Kanál 3 je thajská bezplatná televizní síť, která byla zahájena 26. března 1970 jako první komerční televizní stanice v Thajsku.",
+    "ca": "Channel 3 és una cadena de televisió gratuïta tailandesa que es va llançar el 26 de març de 1970 com la primera cadena de televisió comercial de Tailàndia."
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Channel_3_(Thailand)",
@@ -397,11 +417,15 @@
     "sv": "https://sv.wikipedia.org/wiki/Kanal_3_(Thailand)",
     "id": "https://id.wikipedia.org/wiki/Channel_3",
     "de": "https://de.wikipedia.org/wiki/Kanal_3",
-    "ms": "https://ms.wikipedia.org/wiki/Channel_3_(Thailand)"
+    "ms": "https://ms.wikipedia.org/wiki/Channel_3_(Thailand)",
+    "vi": "https://vi.wikipedia.org/wiki/Channel_3_(Th%C3%A1i_Lan)",
+    "th": "https://th.wikipedia.org/wiki/%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87_3_%E0%B9%80%E0%B8%AD%E0%B8%8A%E0%B8%94%E0%B8%B5",
+    "cs": "https://cs.wikipedia.org/wiki/Kan%C3%A1l_3_(Thajsko)",
+    "ca": "https://ca.wikipedia.org/wiki/Channel_3"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ch3HDLogo.png?width=256",
    "website": "https://ch3plus.com/",
-   "city": "Bangkok"
+   "city": "กรุงเทพมหานคร"
   },
   {
    "id": "th.8thaich8",
@@ -419,16 +443,20 @@
     "en": "television channel in Thailand",
     "zh-Hans": "泰国有线电视频道",
     "zh-Hant": "泰國有線電視頻道",
-    "de": "thailändischer Fernsehsender"
+    "de": "thailändischer Fernsehsender",
+    "vi": "Channel 8 là kênh truyền hình kỹ thuật số của Thái Lan, được phát sóng lần đầu vào ngày 5/1/2011.",
+    "th": "สถานีโทรทัศน์ระบบดิจิทัลในประเทศไทย"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Channel_8_(Thailand)",
     "zh-Hans": "https://zh.wikipedia.org/zh-hans/8%E9%A2%91%E9%81%93_(%E6%B3%B0%E5%9B%BD)",
-    "zh-Hant": "https://zh.wikipedia.org/zh-hant/8%E9%A2%91%E9%81%93_(%E6%B3%B0%E5%9B%BD)"
+    "zh-Hant": "https://zh.wikipedia.org/zh-hant/8%E9%A2%91%E9%81%93_(%E6%B3%B0%E5%9B%BD)",
+    "vi": "https://vi.wikipedia.org/wiki/Channel_8_(Th%C3%A1i_Lan)",
+    "th": "https://th.wikipedia.org/wiki/%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87_8"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Channel_8_2026.svg?width=256",
    "website": "https://www.thaich8.com/",
-   "city": "Bangkok"
+   "city": "กรุงเทพมหานคร"
   },
   {
    "id": "th.gmm25thailand",
@@ -455,7 +483,11 @@
     "zh-Hant": "泰國的電視頻道",
     "id": "saluran televisi Thailand",
     "de": "thailändischer Fernsehsender",
-    "ms": "GMM 25ialah Siaran televisyen Digital Terestial Thailand kepunyaan GMM Grammy."
+    "ms": "GMM 25ialah Siaran televisyen Digital Terestial Thailand kepunyaan GMM Grammy.",
+    "vi": "GMM 25 là đài truyền hình kỹ thuật số mặt đất của Thái Lan, trực thuộc công ty GMM Grammy.",
+    "th": "สถานีโทรทัศน์ไทย บริหารงานโดย บริษัท จีเอ็มเอ็ม แชนแนล จำกัด",
+    "fi": "thaimaalainen televisiokanava",
+    "ca": "canal de televisió tailandès"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/GMM25",
@@ -469,11 +501,14 @@
     "ru": "https://ru.wikipedia.org/wiki/GMM_25",
     "zh-Hant": "https://zh.wikipedia.org/zh-hant/GMM_25",
     "id": "https://id.wikipedia.org/wiki/GMM_25",
-    "ms": "https://ms.wikipedia.org/wiki/GMM_25"
+    "ms": "https://ms.wikipedia.org/wiki/GMM_25",
+    "vi": "https://vi.wikipedia.org/wiki/GMM_25",
+    "th": "https://th.wikipedia.org/wiki/%E0%B8%88%E0%B8%B5%E0%B9%80%E0%B8%AD%E0%B9%87%E0%B8%A1%E0%B9%80%E0%B8%AD%E0%B9%87%E0%B8%A1_25",
+    "ca": "https://ca.wikipedia.org/wiki/GMM_25"
    },
    "logo": null,
    "website": "http://www.gmm25.com",
-   "city": "Bangkok"
+   "city": "กรุงเทพมหานคร"
   },
   {
    "id": "th.tpchannel",

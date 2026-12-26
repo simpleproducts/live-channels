@@ -4,9 +4,7 @@
  "version": 2026122603,
  "defaultTiles": [
   "vn.antv",
-  "vn.qpvn",
   "vn.baotienphongnews",
-  "vn.vov",
   "vn.htvthethao"
  ],
  "channels": [
@@ -38,7 +36,7 @@
    "youtubeChannelId": "UCnOk3kjev4rLlkC6_jzXUfw",
    "youtubeVideoId": "MQWTvrOfJL0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -65,7 +63,8 @@
     "pt-BR": "Thanh Nien News é um jornal em língua inglesa e vietnamita publicado na cidade de Ho Chi Minh no Vietnã.",
     "ko": "베트남의 언론 기관 신문사",
     "zh-Hant": "越南報紙",
-    "nl": "periodiek"
+    "nl": "periodiek",
+    "vi": "nhật báo Việt Nam có trụ sở tại Thành phố Hồ Chí Minh"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Thanh_Ni%C3%AAn",
@@ -73,11 +72,12 @@
     "ja": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%A4%E3%83%B3%E3%83%8B%E3%82%A8%E3%83%B3",
     "pt-BR": "https://pt.wikipedia.org/wiki/Thanh_Nien_News",
     "ko": "https://ko.wikipedia.org/wiki/%ED%83%80%EC%9D%B8%EB%8B%88%EC%97%94",
-    "zh-Hant": "https://zh.wikipedia.org/zh-hant/%E9%9D%92%E5%B9%B4%E6%8A%A5_(%E8%B6%8A%E5%8D%97)"
+    "zh-Hant": "https://zh.wikipedia.org/zh-hant/%E9%9D%92%E5%B9%B4%E6%8A%A5_(%E8%B6%8A%E5%8D%97)",
+    "vi": "https://vi.wikipedia.org/wiki/Thanh_Ni%C3%AAn_(b%C3%A1o)"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Thanh_Ni%C3%AAn_logo.svg?width=256",
    "website": "https://thanhnien.vn/",
-   "city": "Ho Chi Minh City"
+   "city": "Thành phố Hồ Chí Minh"
   },
   {
    "id": "vn.tuoitre",
@@ -100,7 +100,10 @@
     "ru": "одна из крупнейших газет Вьетнама",
     "zh-Hant": "越南報紙",
     "nl": "periodiek",
-    "pl": "wietnamska gazeta"
+    "pl": "wietnamska gazeta",
+    "vi": "nhật báo, ấn phẩm truyền thông ở Việt Nam",
+    "hi": "वियतनाम का दैनिक समाचार पत्र",
+    "uk": "в'єтнамська газета"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Tu%E1%BB%95i_Tr%E1%BA%BB",
@@ -109,7 +112,9 @@
     "fr": "https://fr.wikipedia.org/wiki/Tu%E1%BB%95i_Tr%E1%BA%BB",
     "ko": "https://ko.wikipedia.org/wiki/%EB%9A%9C%EC%98%A4%EC%9D%B4%EC%A7%B8",
     "ru": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D0%BE%D0%B9%D1%87%D0%B5",
-    "zh-Hant": "https://zh.wikipedia.org/zh-hant/%E5%B9%B4%E8%BC%95%E4%BA%BA%E5%A0%B1"
+    "zh-Hant": "https://zh.wikipedia.org/zh-hant/%E5%B9%B4%E8%BC%95%E4%BA%BA%E5%A0%B1",
+    "vi": "https://vi.wikipedia.org/wiki/Tu%E1%BB%95i_Tr%E1%BA%BB_(b%C3%A1o)",
+    "uk": "https://uk.wikipedia.org/wiki/%D0%A2%D1%83%D0%BE%D0%B9%D1%87%D0%B5"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Tu%E1%BB%95i_Tr%E1%BA%BB_Logo.svg?width=256",
    "website": "https://tuoitre.vn/",
@@ -127,8 +132,12 @@
    "embeddable": true,
    "live": false,
    "wikidata": "Q108492472",
-   "description": {},
-   "wikipedia": {},
+   "description": {
+    "vi": "VTC News là một tờ báo điện tử trực thuộc Đài Tiếng nói Việt Nam ra đời vào năm 2008."
+   },
+   "wikipedia": {
+    "vi": "https://vi.wikipedia.org/wiki/VTC_News"
+   },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/VTC_News_logo.svg?width=256",
    "website": "https://vtcnews.vn/",
    "city": null
@@ -150,11 +159,15 @@
     "zh-Hans": "越南报纸",
     "fr": "journal",
     "zh-Hant": "越南報紙",
-    "nl": "periodiek"
+    "nl": "periodiek",
+    "vi": "cơ quan ngôn luận của Việt Nam",
+    "hi": "समाचार पत्र",
+    "uk": "газета"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Ti%E1%BB%81n_Phong_(newspaper)",
-    "fr": "https://fr.wikipedia.org/wiki/Ti%E1%BB%81n_Phong_(journal)"
+    "fr": "https://fr.wikipedia.org/wiki/Ti%E1%BB%81n_Phong_(journal)",
+    "vi": "https://vi.wikipedia.org/wiki/Ti%E1%BB%81n_phong_(b%C3%A1o)"
    },
    "logo": null,
    "website": "https://tienphong.vn/",
@@ -179,7 +192,8 @@
     "ru": "Вьетнамское информационное агентство — национальное информационное агентство, находящееся в непосредственном подчинении правительства Вьетнама, и официальный печатный орган Социалистической Республики Вьетнам.",
     "zh-Hant": "越南的國家通訊社",
     "id": "Vietnam News Agency (VNA) merupakan badan pemerintah yang menyediakan berita resmi dari negara Vietnam",
-    "ms": "Vietnam News Agency (VNA) merupakan badan kerajaan yang menyediakan berita rasmi dari negara Vietnam"
+    "ms": "Vietnam News Agency (VNA) merupakan badan kerajaan yang menyediakan berita rasmi dari negara Vietnam",
+    "vi": "hãng thông tấn nhà nước chính thức của nước Cộng hòa xã hội chủ nghĩa Việt Nam"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Vietnam_News_Agency",
@@ -188,11 +202,12 @@
     "ru": "https://ru.wikipedia.org/wiki/%D0%92%D1%8C%D0%B5%D1%82%D0%BD%D0%B0%D0%BC%D1%81%D0%BA%D0%BE%D0%B5_%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%BE%D0%B5_%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2%D0%BE",
     "zh-Hant": "https://zh.wikipedia.org/zh-hant/%E8%B6%8A%E5%8D%97%E9%80%9A%E8%A8%8A%E7%A4%BE",
     "id": "https://id.wikipedia.org/wiki/Vietnam_News_Agency",
-    "ms": "https://ms.wikipedia.org/wiki/Vietnam_News_Agency"
+    "ms": "https://ms.wikipedia.org/wiki/Vietnam_News_Agency",
+    "vi": "https://vi.wikipedia.org/wiki/Th%C3%B4ng_t%E1%BA%A5n_x%C3%A3_Vi%E1%BB%87t_Nam"
    },
    "logo": null,
    "website": "https://vietnammedia.vnanet.vn/",
-   "city": "Hanoi"
+   "city": "Hà Nội"
   },
   {
    "id": "vn.vietnamthegioi",
@@ -209,12 +224,14 @@
    "description": {
     "en": "Vietnamese television network",
     "es": "VTC Digital Television, también conocida como Vietnam Digital Television, abreviada como VTC o VTC Radio, es una emisora de televisión afiliada a la Voz de Vietnam (VOV).",
-    "ar": "شبكة تلفزيونية فيتنامية"
+    "ar": "شبكة تلفزيونية فيتنامية",
+    "vi": "đài truyền hình quốc gia của Việt Nam"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/VTC_Digital_Television",
     "es": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_televisi%C3%B3n_digital_VTC",
-    "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86_%D9%81%D9%8A_%D8%AA%D9%8A_%D8%B3%D9%8A_%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A"
+    "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86_%D9%81%D9%8A_%D8%AA%D9%8A_%D8%B3%D9%8A_%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A",
+    "vi": "https://vi.wikipedia.org/wiki/%C4%90%C3%A0i_Truy%E1%BB%81n_h%C3%ACnh_K%E1%BB%B9_thu%E1%BA%ADt_s%E1%BB%91_VTC"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Vtc3.jpg?width=256",
    "website": "https://vtc.org.vn/vi",
@@ -234,10 +251,12 @@
    "wikidata": "Q10832314",
    "description": {
     "en": "Vietnamese television channel",
-    "de": "vietnamesischer Fernsehsender"
+    "de": "vietnamesischer Fernsehsender",
+    "vi": "Kênh truyền hình quốc gia khu vực Tây Nam Bộ của Đài Truyền hình Việt Nam"
    },
    "wikipedia": {
-    "en": "https://en.wikipedia.org/wiki/VTV10"
+    "en": "https://en.wikipedia.org/wiki/VTV10",
+    "vi": "https://vi.wikipedia.org/wiki/VTV10"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/VTV10_logo_2026.png?width=256",
    "website": null,
@@ -262,18 +281,22 @@
     "ru": "телеканал",
     "id": "saluran TV Vietnam",
     "de": "vietnamesischer Fernsehsender",
-    "ms": "VTV3 ialah saluran sukan umum - hiburan Vietnam, dipandu pada tahun 1994 dan disiarkan secara rasmi mulai 31 Mac 1996."
+    "ms": "VTV3 ialah saluran sukan umum - hiburan Vietnam, dipandu pada tahun 1994 dan disiarkan secara rasmi mulai 31 Mac 1996.",
+    "vi": "Kênh Thể thao - Văn hóa - Giải trí của Đài Truyền hình Việt Nam",
+    "th": "วีทีวี3 หรือ VTV3 เป็นสถานีโทรทัศน์ประเทศเวียดนาม และดำเนินการโดยเครือข่ายโทรทัศน์ VTV ออกอากาศครั้งแรกในปี 1996 และ ออกอากาศ 24 ชั่วโมง ในปี 2006"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/VTV3",
     "fr": "https://fr.wikipedia.org/wiki/VTV_3",
     "ru": "https://ru.wikipedia.org/wiki/VTV3",
     "id": "https://id.wikipedia.org/wiki/VTV3",
-    "ms": "https://ms.wikipedia.org/wiki/VTV3"
+    "ms": "https://ms.wikipedia.org/wiki/VTV3",
+    "vi": "https://vi.wikipedia.org/wiki/VTV3",
+    "th": "https://th.wikipedia.org/wiki/%E0%B8%A7%E0%B8%B5%E0%B8%97%E0%B8%B5%E0%B8%A7%E0%B8%B53"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/VTV3_logo_2026.png?width=256",
    "website": "https://vtv.vn/truyen-hinh-truc-tuyen/vtv3.htm",
-   "city": "Hanoi"
+   "city": "Hà Nội"
   },
   {
    "id": "vn.htvnews",
@@ -311,7 +334,8 @@
     "zh-Hant": "河內廣播電視台，是一家位於越南河內市的國營廣播電視播出機構，以河內市為主要播出地區。",
     "ar": "إذاعة وتلفزيون هانوي ، هي شبكة الإذاعة والتلفزيون الرسمية في هانوي ، فيتنام.",
     "id": "Hanoi Radio Television adalah jaringan televisi dan radio resmi Hanoi, Vietnam.",
-    "ms": "Hanoi Radio Television, secara rasmi Penyiaran Radio & Televisyen Hanoi, adalah rangkaian radio dan televisyen rasmi Hanoi, Vietnam."
+    "ms": "Hanoi Radio Television, secara rasmi Penyiaran Radio & Televisyen Hanoi, adalah rangkaian radio dan televisyen rasmi Hanoi, Vietnam.",
+    "vi": "Đơn vị sự nghiệp thuộc Thủ đô Hà Nội"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Hanoi_Radio_Television",
@@ -319,7 +343,8 @@
     "zh-Hant": "https://zh.wikipedia.org/zh-hant/%E6%B2%B3%E5%86%85%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%8F%B0",
     "ar": "https://ar.wikipedia.org/wiki/%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9_%D9%88%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86_%D9%87%D8%A7%D9%86%D9%88%D9%8A",
     "id": "https://id.wikipedia.org/wiki/Hanoi_Radio_Television",
-    "ms": "https://ms.wikipedia.org/wiki/Hanoi_Radio_Television"
+    "ms": "https://ms.wikipedia.org/wiki/Hanoi_Radio_Television",
+    "vi": "https://vi.wikipedia.org/wiki/%C4%90%C3%A0i_Ph%C3%A1t_thanh_%E2%80%93_Truy%E1%BB%81n_h%C3%ACnh_H%C3%A0_N%E1%BB%99i"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_H%C3%A0_N%E1%BB%99i_-_HTV.svg?width=256",
    "website": "https://hanoionline.vn/",
@@ -339,10 +364,12 @@
    "wikidata": "Q24958410",
    "description": {
     "en": "Vietnamese television channel",
-    "de": "vietnamesischer Fernsehsender"
+    "de": "vietnamesischer Fernsehsender",
+    "vi": "Kênh truyền hình quốc gia văn hóa - lịch sử - di sản và du lịch của Đài Truyền hình Việt Nam"
    },
    "wikipedia": {
-    "en": "https://en.wikipedia.org/wiki/VTV8"
+    "en": "https://en.wikipedia.org/wiki/VTV8",
+    "vi": "https://vi.wikipedia.org/wiki/VTV8"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/VTV8_logo_2026.png?width=256",
    "website": null,
@@ -361,9 +388,12 @@
    "live": false,
    "wikidata": "Q30921140",
    "description": {
-    "en": "Vietnamese television channel"
+    "en": "Vietnamese television channel",
+    "vi": "Kênh truyền hình Việt Nam"
    },
-   "wikipedia": {},
+   "wikipedia": {
+    "vi": "https://vi.wikipedia.org/wiki/B%C3%A1o_v%C3%A0_ph%C3%A1t_thanh,_truy%E1%BB%81n_h%C3%ACnh_%C4%90%C3%A0_N%E1%BA%B5ng"
+   },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_DaNangtv_2018.png?width=256",
    "website": null,
    "city": null
@@ -376,15 +406,18 @@
     "vi"
    ],
    "youtubeChannelId": "UC_OBG47Y3PswSHnMWSlrgZA",
-   "youtubeVideoId": "olHBnDlAeYo",
+   "youtubeVideoId": "Zfy9PoFVEi0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16480856",
    "description": {
     "en": "Vietnamese television channel",
-    "de": "vietnamesischer Fernsehsender"
+    "de": "vietnamesischer Fernsehsender",
+    "vi": "Kênh Thể thao tổng hợp của Đài Phát thanh và Truyền hình Thành phố Hồ Chí Minh thuộc cơ quan Báo và phát thanh, truyền hình Thành phố Hồ Chí Minh"
    },
-   "wikipedia": {},
+   "wikipedia": {
+    "vi": "https://vi.wikipedia.org/wiki/HTV_Th%E1%BB%83_Thao"
+   },
    "logo": null,
    "website": null,
    "city": null
@@ -402,10 +435,12 @@
    "live": false,
    "wikidata": "Q10832301",
    "description": {
-    "en": "Vietnamese television channel"
+    "en": "Vietnamese television channel",
+    "vi": "Kênh truyền hình chuyên biệt về thể thao của Đài Truyền hình Việt Nam"
    },
    "wikipedia": {
-    "en": "https://en.wikipedia.org/wiki/VTV6"
+    "en": "https://en.wikipedia.org/wiki/VTV6",
+    "vi": "https://vi.wikipedia.org/wiki/VTV6"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/VTV6_logo_2026_final.svg?width=256",
    "website": "https://vtv6.vtv.vn/",
@@ -421,7 +456,7 @@
    "youtubeChannelId": "UCHCos7l5Nol2OZfFFkDXckg",
    "youtubeVideoId": "17e-7YC3B08",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1141479",
    "description": {
     "en": "national radio broadcaster of Vietnam",
@@ -436,7 +471,9 @@
     "tr": "Vietnam'ın Sesi Vietnam'ın ulusal radyo yayın servisidir.",
     "id": "stasiun radio di Vietnam",
     "de": "Auslandshörfunk der Sozialistichen Republik Vietnam",
-    "ms": "Voice of Vietnam Radio, merupakan sebuah stesen radio nasional di bawah pemerintahan Vietnam, dengan misi \"mempromosikan garis panduan dan dasar Parti serta undang-undang Negara dan Negara, dalam upaya untuk berkontribusi pada peningkatan pengetahuan masyarakat dan melayani kehidupan rohani rakyat.\""
+    "ms": "Voice of Vietnam Radio, merupakan sebuah stesen radio nasional di bawah pemerintahan Vietnam, dengan misi \"mempromosikan garis panduan dan dasar Parti serta undang-undang Negara dan Negara, dalam upaya untuk berkontribusi pada peningkatan pengetahuan masyarakat dan melayani kehidupan rohani rakyat.\"",
+    "vi": "đài phát thanh quốc gia của Việt Nam",
+    "ca": "servei de radiodifusió internacional de Vietnam"
    },
    "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Voice_of_Vietnam",
@@ -451,11 +488,13 @@
     "tr": "https://tr.wikipedia.org/wiki/Vietnam'%C4%B1n_Sesi",
     "id": "https://id.wikipedia.org/wiki/Voice_of_Vietnam",
     "de": "https://de.wikipedia.org/wiki/Stimme_Vietnams",
-    "ms": "https://ms.wikipedia.org/wiki/Stesen_Suara_Vietnam"
+    "ms": "https://ms.wikipedia.org/wiki/Stesen_Suara_Vietnam",
+    "vi": "https://vi.wikipedia.org/wiki/%C4%90%C3%A0i_Ti%E1%BA%BFng_n%C3%B3i_Vi%E1%BB%87t_Nam",
+    "ca": "https://ca.wikipedia.org/wiki/Voice_of_Vietnam"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_VOV.svg?width=256",
    "website": "https://vov.vn/",
-   "city": "Hanoi"
+   "city": "Hà Nội"
   }
  ]
 }
