@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "DE",
- "version": 2026122616,
+ "version": 2026122620,
  "defaultTiles": [
   "de.euronewsde",
   "de.welt",
@@ -9,8 +9,7 @@
   "de.dwespanol",
   "de.dw",
   "de.tvberlin",
-  "de.sat1",
-  "de.radioeins"
+  "de.sat1"
  ],
  "channels": [
   {
@@ -699,7 +698,7 @@
    "youtubeChannelId": "UC-ZMxS-psFAo2NahWdE3I5g",
    "youtubeVideoId": "dbOptQ5ZqbI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1308457",
    "description": {
     "en": "German radio station",
