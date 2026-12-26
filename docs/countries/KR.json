@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "KR",
- "version": 2026122609,
+ "version": 2026122616,
  "defaultTiles": [
   "kr.ytn",
   "kr.yonhap",
@@ -10,8 +10,8 @@
   "kr.sbs",
   "kr.jtbc",
   "kr.channela",
-  "kr.tvchosun",
-  "kr.wowtv"
+  "kr.wowtv",
+  "kr.mbn_economy"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "ko"
    ],
    "youtubeChannelId": "UChlgI3UHCOnwUGzWzbJ3H5w",
-   "youtubeVideoId": "N6zDsYYVSXA",
+   "youtubeVideoId": "CLFoFzNphjo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q487590",
@@ -67,7 +67,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCTHCOPwqNfZ0uiKOvFyhGwg",
-   "youtubeVideoId": "q46IrwrYAw8",
+   "youtubeVideoId": "CpyQ47m-xcM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16162835",
@@ -97,7 +97,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCF4Wxdo3inmxP-Y59wXDsFw",
-   "youtubeVideoId": "WxDgaaCroc4",
+   "youtubeVideoId": "vNa1FCMYVEI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q6495373",
@@ -137,7 +137,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCcQTRi69dsVYHN3exePtZ1A",
-   "youtubeVideoId": "1WsY3hRIysc",
+   "youtubeVideoId": "efAzGT04550",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -173,7 +173,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCsU-I-vHLiaMfV_ceaYz5rQ",
-   "youtubeVideoId": "LG_CergiVfI",
+   "youtubeVideoId": "BPDsuuea6tw",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -191,7 +191,7 @@
     "ko"
    ],
    "youtubeChannelId": "UCfq4V1DAuaojnr2ryvWNysw",
-   "youtubeVideoId": "CST9Qu5A2ng",
+   "youtubeVideoId": "vkFQNbxR_rE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q492438",
@@ -246,7 +246,7 @@
    "youtubeChannelId": "UCWlV3Lz_55UaX4JsMj-z__Q",
    "youtubeVideoId": "7zy0sLJ_og0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -473,7 +473,7 @@
    "youtubeChannelId": "UCz2tPcPyYNpTHHd3FdRduVA",
    "youtubeVideoId": "-ykAzlHvr_8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q11664010",
    "description": {
     "ja": "韓国・道路交通公団が運営するラジオ放送ネットワーク",
@@ -1132,7 +1132,7 @@
    "youtubeChannelId": "UC_kyhuCGhgbur6g7NJ_Nrqw",
    "youtubeVideoId": "iHvlCCxX5-4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q12596397",
    "description": {
     "en": "South Korean TV station",

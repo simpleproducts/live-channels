@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2026122609,
+ "version": 2026122616,
  "defaultTiles": [
   "co.ntn24",
   "co.noticiascaracol",
@@ -9,8 +9,9 @@
   "co.eltiempo",
   "co.caracoltv",
   "co.citytv",
+  "co.rcnradio",
   "co.bluradio",
-  "co.rcnradio"
+  "co.canaltro"
  ],
  "channels": [
   {
@@ -487,9 +488,9 @@
     "es"
    ],
    "youtubeChannelId": "UC34ir-riqZUiCOy90X5AFjg",
-   "youtubeVideoId": "9VQfsp8dCZE",
+   "youtubeVideoId": "npW9UIbOPvc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7697153",
    "description": {
     "en": "television channel",
@@ -560,7 +561,7 @@
     "es"
    ],
    "youtubeChannelId": "UCUYokk2dJxFZf7NgxTL-ROg",
-   "youtubeVideoId": "7YU3yPWohi4",
+   "youtubeVideoId": "DPKomlv61Ic",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4672090",
@@ -742,9 +743,9 @@
     "es"
    ],
    "youtubeChannelId": "UCQvBn9c3suKF626FtUljQ-A",
-   "youtubeVideoId": "9E70EcGgEXw",
+   "youtubeVideoId": "Ar-eCpnNyXQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

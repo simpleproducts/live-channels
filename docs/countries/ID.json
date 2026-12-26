@@ -1,15 +1,14 @@
 {
  "schema": 2,
  "code": "ID",
- "version": 2026122603,
+ "version": 2026122616,
  "defaultTiles": [
   "id.kompastv",
   "id.cnnid",
   "id.metrotv",
   "id.tvone",
   "id.inews",
-  "id.kompastvjambi",
-  "id.tvri"
+  "id.kompastvjambi"
  ],
  "channels": [
   {
@@ -322,7 +321,7 @@
    "youtubeChannelId": "UCyIMsCzDRm8_y_6wM26_PWQ",
    "youtubeVideoId": "tSqZCm7id4c",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1973495",
    "description": {
     "en": "Indonesian public television network",

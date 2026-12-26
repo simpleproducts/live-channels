@@ -1,10 +1,9 @@
 {
  "schema": 2,
  "code": "RO",
- "version": 2026122609,
+ "version": 2026122616,
  "defaultTiles": [
   "ro.romaniatv",
-  "ro.dcnewsro",
   "ro.trinitastv"
  ],
  "channels": [
@@ -173,7 +172,7 @@
    "youtubeChannelId": "UCM0GcCS1HPUhVxRVOvxg2ag",
    "youtubeVideoId": "laDaHltSMAI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q18539605",
    "description": {
     "en": "Romanian online newspaper",

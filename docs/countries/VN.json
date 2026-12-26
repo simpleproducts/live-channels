@@ -1,10 +1,9 @@
 {
  "schema": 2,
  "code": "VN",
- "version": 2026122609,
+ "version": 2026122616,
  "defaultTiles": [
-  "vn.baotienphongnews",
-  "vn.htvthethao"
+  "vn.baotienphongnews"
  ],
  "channels": [
   {
@@ -407,7 +406,7 @@
    "youtubeChannelId": "UC_OBG47Y3PswSHnMWSlrgZA",
    "youtubeVideoId": "Zfy9PoFVEi0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q16480856",
    "description": {
     "en": "Vietnamese television channel",

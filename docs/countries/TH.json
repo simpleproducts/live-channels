@@ -1,9 +1,11 @@
 {
  "schema": 2,
  "code": "TH",
- "version": 2026122609,
+ "version": 2026122616,
  "defaultTiles": [
-  "th.ch7news",
+  "th.thaipbs",
+  "th.thairath",
+  "th.tnn",
   "th.topnews"
  ],
  "channels": [
@@ -15,9 +17,9 @@
     "th"
    ],
    "youtubeChannelId": "UC5TOFhyb_LxL2VG_Zenhpzw",
-   "youtubeVideoId": "4g8OBP3WSlU",
+   "youtubeVideoId": "ilYH4sYw6js",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2603792",
    "description": {
     "en": "Thai public service broadcaster",
@@ -71,9 +73,9 @@
     "th"
    ],
    "youtubeChannelId": "UCrFDdD-EE05N7gjwZho2wqw",
-   "youtubeVideoId": "y2yM8LXMCu8",
+   "youtubeVideoId": "6Xhz0BAW30o",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -109,7 +111,7 @@
    "youtubeChannelId": "UC2OtDM92rLjt4mm43ED1Q-w",
    "youtubeVideoId": "OLR3Sfw6hIc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -125,9 +127,9 @@
     "th"
    ],
    "youtubeChannelId": "UCqUBA96OsqMgSFvTwLXY9yw",
-   "youtubeVideoId": "H9JZ8sykrqQ",
+   "youtubeVideoId": "P5dBEzKwb0c",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -225,7 +227,7 @@
     "th"
    ],
    "youtubeChannelId": "UCeF5sxjXSdWq80n3RA9gBpw",
-   "youtubeVideoId": "Nvv3RmO1_kU",
+   "youtubeVideoId": "bPpzBWsnXBg",
    "embeddable": true,
    "live": true,
    "wikidata": null,

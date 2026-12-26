@@ -1,14 +1,13 @@
 {
  "schema": 2,
  "code": "QA",
- "version": 2026122609,
+ "version": 2026122616,
  "defaultTiles": [
   "qa.aja",
   "qa.alaraby",
   "qa.aje",
   "qa.qatartv",
-  "qa.alkass",
-  "qa.alrayyan"
+  "qa.alkass"
  ],
  "channels": [
   {
@@ -254,7 +253,7 @@
    "youtubeChannelId": "UCK8LcweIXy4BGzTqjoj01DA",
    "youtubeVideoId": "d9hq3If-qHQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
