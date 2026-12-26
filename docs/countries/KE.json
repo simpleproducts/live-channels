@@ -1,35 +1,16 @@
 {
  "schema": 2,
  "code": "KE",
- "version": 2026122618,
+ "version": 2026122619,
  "defaultTiles": [
-  "ke.ntv",
-  "ke.ktn",
   "ke.k24",
+  "ke.ktn",
+  "ke.ntv",
   "ke.tv47",
   "ke.kbc",
   "ke.radiocitizen"
  ],
  "channels": [
-  {
-   "id": "ke.citizentv",
-   "name": "Citizen TV",
-   "category": "news",
-   "languages": [
-    "en",
-    "sw"
-   ],
-   "youtubeChannelId": "UChBQgieUidXV1CmDxSdRm3g",
-   "youtubeVideoId": "l558xYkPo9w",
-   "embeddable": true,
-   "live": false,
-   "wikidata": null,
-   "description": {},
-   "wikipedia": {},
-   "logo": null,
-   "website": null,
-   "city": null
-  },
   {
    "id": "ke.ntv",
    "name": "NTV Kenya",
@@ -99,6 +80,25 @@
    "youtubeVideoId": "TeIUCShsUVw",
    "embeddable": true,
    "live": true,
+   "wikidata": null,
+   "description": {},
+   "wikipedia": {},
+   "logo": null,
+   "website": null,
+   "city": null
+  },
+  {
+   "id": "ke.citizentv",
+   "name": "Citizen TV",
+   "category": "news",
+   "languages": [
+    "en",
+    "sw"
+   ],
+   "youtubeChannelId": "UChBQgieUidXV1CmDxSdRm3g",
+   "youtubeVideoId": "l558xYkPo9w",
+   "embeddable": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

@@ -1,15 +1,15 @@
 {
  "schema": 2,
  "code": "IN",
- "version": 2026122618,
+ "version": 2026122619,
  "defaultTiles": [
   "in.indiatv",
   "in.ddnews",
+  "in.news18india",
   "in.aajtak",
   "in.ndtvindia",
   "in.abpnews",
   "in.zeenews",
-  "in.news18india",
   "in.tv9bharatvarsh",
   "in.republicworld"
  ],
@@ -549,7 +549,7 @@
    "youtubeChannelId": "UCtFQDgA8J8_iiwc5-KoAQlg",
    "youtubeVideoId": "oQ1MYoqVKwg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2613165",
    "description": {
     "en": "Indian news agency",
@@ -641,7 +641,7 @@
    "youtubeChannelId": "UCQLEbraENUGWh6p1Rv664rQ",
    "youtubeVideoId": "m0pnR4CJxFg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q24905913",
    "description": {
     "en": "Indian Punjabi-language TV news channel"
@@ -1280,7 +1280,7 @@
    "youtubeChannelId": "UC-JFyL0zDFOsPMpuWu39rPA",
    "youtubeVideoId": "rT_m_NuOImA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7710631",
    "description": {
     "en": "Indian Tamil-language television news channel",

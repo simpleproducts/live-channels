@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-26T18:51:56Z",
+ "updated": "2026-12-26T19:53:33Z",
  "countries": [
   {
    "code": "AE",
@@ -134,7 +134,7 @@
     "es"
    ],
    "channelCount": 69,
-   "version": 2026122618,
+   "version": 2026122619,
    "file": "countries/AR.json"
   },
   {
@@ -224,7 +224,7 @@
     "az"
    ],
    "channelCount": 4,
-   "version": 2026122618,
+   "version": 2026122619,
    "file": "countries/AZ.json"
   },
   {
@@ -314,7 +314,7 @@
     "pt"
    ],
    "channelCount": 78,
-   "version": 2026122618,
+   "version": 2026122619,
    "file": "countries/BR.json"
   },
   {
@@ -452,7 +452,7 @@
     "es"
    ],
    "channelCount": 24,
-   "version": 2026122618,
+   "version": 2026122619,
    "file": "countries/CL.json"
   },
   {
@@ -542,7 +542,7 @@
     "es"
    ],
    "channelCount": 30,
-   "version": 2026122618,
+   "version": 2026122619,
    "file": "countries/CO.json"
   },
   {
@@ -632,7 +632,7 @@
     "ar"
    ],
    "channelCount": 12,
-   "version": 2026122618,
+   "version": 2026122619,
    "file": "countries/EG.json"
   },
   {
@@ -722,7 +722,7 @@
     "fr"
    ],
    "channelCount": 41,
-   "version": 2026122618,
+   "version": 2026122619,
    "file": "countries/FR.json"
   },
   {
@@ -812,7 +812,7 @@
     "el"
    ],
    "channelCount": 5,
-   "version": 2026122618,
+   "version": 2026122619,
    "file": "countries/GR.json"
   },
   {
@@ -947,7 +947,7 @@
     "he"
    ],
    "channelCount": 9,
-   "version": 2026122618,
+   "version": 2026122619,
    "file": "countries/IL.json"
   },
   {
@@ -993,7 +993,7 @@
     "en"
    ],
    "channelCount": 69,
-   "version": 2026122618,
+   "version": 2026122619,
    "file": "countries/IN.json"
   },
   {
@@ -1083,7 +1083,7 @@
     "ja"
    ],
    "channelCount": 37,
-   "version": 2026122616,
+   "version": 2026122619,
    "file": "countries/JP.json"
   },
   {
@@ -1129,7 +1129,7 @@
     "sw"
    ],
    "channelCount": 12,
-   "version": 2026122618,
+   "version": 2026122619,
    "file": "countries/KE.json"
   },
   {
@@ -1311,7 +1311,7 @@
     "es"
    ],
    "channelCount": 33,
-   "version": 2026122618,
+   "version": 2026122619,
    "file": "countries/MX.json"
   },
   {
@@ -1401,7 +1401,7 @@
     "en"
    ],
    "channelCount": 11,
-   "version": 2026122618,
+   "version": 2026122619,
    "file": "countries/NG.json"
   },
   {
@@ -1446,7 +1446,7 @@
     "es"
    ],
    "channelCount": 5,
-   "version": 2026122618,
+   "version": 2026122619,
    "file": "countries/NI.json"
   },
   {
@@ -1536,7 +1536,7 @@
     "es"
    ],
    "channelCount": 19,
-   "version": 2026122618,
+   "version": 2026122619,
    "file": "countries/PE.json"
   },
   {
@@ -1627,7 +1627,7 @@
     "ur"
    ],
    "channelCount": 13,
-   "version": 2026122618,
+   "version": 2026122619,
    "file": "countries/PK.json"
   },
   {
@@ -1762,7 +1762,7 @@
     "es"
    ],
    "channelCount": 11,
-   "version": 2026122618,
+   "version": 2026122619,
    "file": "countries/PY.json"
   },
   {
@@ -1942,7 +1942,7 @@
     "ar"
    ],
    "channelCount": 8,
-   "version": 2026122618,
+   "version": 2026122619,
    "file": "countries/SA.json"
   },
   {
@@ -2167,7 +2167,7 @@
     "tr"
    ],
    "channelCount": 47,
-   "version": 2026122618,
+   "version": 2026122619,
    "file": "countries/TR.json"
   },
   {
@@ -2258,7 +2258,7 @@
     "en"
    ],
    "channelCount": 3,
-   "version": 2026122618,
+   "version": 2026122619,
    "file": "countries/TZ.json"
   },
   {
@@ -2348,7 +2348,7 @@
     "en"
    ],
    "channelCount": 138,
-   "version": 2026122616,
+   "version": 2026122619,
    "file": "countries/US.json"
   },
   {
@@ -3057,6 +3057,7 @@
     "ng.arisenews",
     "ng.tvcnews",
     "ng.ntalive",
+    "ng.ait",
     "ng.trusttvnews"
    ],
    "featured": true
@@ -3264,14 +3265,11 @@
     "hr": "Opći izbori u Keniji 2027."
    },
    "tiles": [
-    "ke.citizentv",
-    "ke.ntv",
-    "ke.ktn",
     "ke.k24",
+    "ke.ktn",
+    "ke.ntv",
     "ke.tv47",
     "ke.kbc",
-    "ke.inooro",
-    "ke.ramogi",
     "qa.aje"
    ],
    "countries": [

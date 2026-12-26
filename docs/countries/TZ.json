@@ -1,8 +1,10 @@
 {
  "schema": 2,
  "code": "TZ",
- "version": 2026122618,
+ "version": 2026122619,
  "defaultTiles": [
+  "tz.itvtanzania",
+  "tz.hopechanneltanzania",
   "tz.ariseandshinetanzania"
  ],
  "channels": [
@@ -60,7 +62,7 @@
    "youtubeChannelId": "UC7WineEJjDvj7K1bbYNXYww",
    "youtubeVideoId": "J2au9ELpmIk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q125343715",
    "description": {
     "de": "tansanianischer Fernsehsender"
