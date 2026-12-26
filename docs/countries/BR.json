@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "BR",
- "version": 2026122616,
+ "version": 2026122618,
  "defaultTiles": [
   "br.jovempan",
   "br.recordnews",
   "br.cnnbrasil",
   "br.sbtnews",
-  "br.tv247",
   "br.tvthsbtvale",
   "br.canalgov",
   "br.riotvcamara",
-  "br.gaucha"
+  "br.gaucha",
+  "br.cbn"
  ],
  "channels": [
   {
@@ -53,7 +53,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCvdwhh_fDyWccR42-rReZLw",
-   "youtubeVideoId": "ND-3Opi-wD4",
+   "youtubeVideoId": "GWgf7CW42ZM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q61037218",
@@ -273,7 +273,7 @@
    "youtubeChannelId": "UCRuy5PigeeBuecKnwqhM4yg",
    "youtubeVideoId": "UWzx4HxZhGg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q9663951",
    "description": {
     "en": "digital newspaper",
@@ -786,7 +786,7 @@
    "youtubeChannelId": "UCCRuzLAGWPYIb54swA8kgvg",
    "youtubeVideoId": "u0TAQCkNigQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10376854",
    "description": {
     "en": "Brazilian television station in Juiz de Fora, Minas Gerais",
@@ -809,7 +809,7 @@
    "youtubeChannelId": "UCX_Nxpcz-9EXhRIlaoo2c-w",
    "youtubeVideoId": "F42DCQiIgcU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10376895",
    "description": {
     "en": "Brazilian television station of Salvador, BA",
@@ -1050,7 +1050,7 @@
    "youtubeChannelId": "UCOFMoDHG-vKXs-f5vcG7JaQ",
    "youtubeVideoId": "lZZ-L65Im1s",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10377072",
    "description": {
     "en": "television station in Pernambuco, Brazil",
@@ -1100,7 +1100,7 @@
    "youtubeChannelId": "UCoK3R5BtoYTmVblO_3wpGGg",
    "youtubeVideoId": "geVRwksnt7A",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7672349",
    "description": {
     "en": "television station in Salvador, Bahia",
@@ -1405,7 +1405,7 @@
    "youtubeChannelId": "UC4WNZYa1d0HVzdVWlfJEGjw",
    "youtubeVideoId": "MmhPlMNme9A",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q132181341",
    "description": {
     "pt-BR": "Rede de televisão regional brasileira"
@@ -1634,7 +1634,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCbiGwU0-W1XCDUrt3BTVrag",
-   "youtubeVideoId": "TOgR_HSohy0",
+   "youtubeVideoId": "TqiULEZoyAc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7385857",
@@ -1666,7 +1666,7 @@
    "youtubeChannelId": "UCWijW6tW0iI5ghsAbWDFtTg",
    "youtubeVideoId": "5jKeYS4b2p8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4854200",
    "description": {
     "en": "Brazilian all news radio network",
@@ -1691,7 +1691,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC9T0ZAarQHL4cJGFzORVsFg",
-   "youtubeVideoId": "sL-3__C_ew4",
+   "youtubeVideoId": "9Z8YbSvMjBs",
    "embeddable": true,
    "live": true,
    "wikidata": "Q10365899",

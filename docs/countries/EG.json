@@ -1,12 +1,11 @@
 {
  "schema": 2,
  "code": "EG",
- "version": 2026122616,
+ "version": 2026122618,
  "defaultTiles": [
   "eg.alghad",
   "eg.alkaherawalnas",
-  "eg.masperozaman",
-  "eg.alnahar"
+  "eg.masperozaman"
  ],
  "channels": [
   {
@@ -135,7 +134,7 @@
    "youtubeChannelId": "UCtpL6HyBK-z16GbJguHf3JQ",
    "youtubeVideoId": "LAmsk7exkHY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3547019",
    "description": {
     "en": "Egyptian television channel",
