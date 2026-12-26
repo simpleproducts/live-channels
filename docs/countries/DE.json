@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "DE",
- "version": 2026122603,
+ "version": 2026122609,
  "defaultTiles": [
   "de.euronewsde",
   "de.welt",
@@ -9,7 +9,8 @@
   "de.dwespanol",
   "de.dw",
   "de.tvberlin",
-  "de.sat1"
+  "de.sat1",
+  "de.radioeins"
  ],
  "channels": [
   {
@@ -20,7 +21,7 @@
     "de"
    ],
    "youtubeChannelId": "UCZMsvbAhhRblVGXmEXW8TSA",
-   "youtubeVideoId": "lIgEhSyEWt4",
+   "youtubeVideoId": "mNAN0PUSBcU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1959672",
@@ -696,9 +697,9 @@
     "de"
    ],
    "youtubeChannelId": "UC-ZMxS-psFAo2NahWdE3I5g",
-   "youtubeVideoId": "wxWtNfGVpPU",
+   "youtubeVideoId": "dbOptQ5ZqbI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1308457",
    "description": {
     "en": "German radio station",

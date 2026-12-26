@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026122603,
+ "version": 2026122609,
  "defaultTiles": [
   "gb.skynews",
   "gb.bbcnews",
   "gb.gbnews",
   "gb.talktv",
-  "gb.reuters",
   "gb.bbcnewsarabic",
   "gb.alhiwartv",
   "gb.timesradio",
-  "gb.talksport"
+  "gb.talksport",
+  "gb.mtaonline1"
  ],
  "channels": [
   {
@@ -214,7 +214,7 @@
    "youtubeChannelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
    "youtubeVideoId": "1ebG5KOXXPI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q130879",
    "description": {
     "en": "international news agency",

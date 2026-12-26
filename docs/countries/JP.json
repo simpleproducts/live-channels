@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "JP",
- "version": 2026122603,
+ "version": 2026122609,
  "defaultTiles": [
   "jp.fnn",
   "jp.ann",
@@ -9,9 +9,9 @@
   "jp.ntvnews",
   "jp.weathernews",
   "jp.nhkworld",
+  "jp.tvtokyobiz",
   "jp.mbs",
-  "jp.satv",
-  "jp.ytv"
+  "jp.satv"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCGCZAYq5Xxojl_tSXcVJhiQ",
-   "youtubeVideoId": "bq5sJ89V6BY",
+   "youtubeVideoId": "0pEmNWpYIBY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q843772",
@@ -64,7 +64,7 @@
     "ja"
    ],
    "youtubeChannelId": "UC6AG81pAkf6Lbi_1VC5NmPA",
-   "youtubeVideoId": "q8N94XgQb8s",
+   "youtubeVideoId": "GsPdRdJqXk8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16143608",
@@ -93,7 +93,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCuTAXTexrhetbOe3zgskJBQ",
-   "youtubeVideoId": "9WnnGIvc4ZY",
+   "youtubeVideoId": "le8K-gdqEj4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q11504671",
@@ -501,7 +501,7 @@
    "youtubeChannelId": "UCSWOnDD1KIriGmyQ7SgNA4A",
    "youtubeVideoId": "JfshyZwc7wY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q11222889",
    "description": {
     "ja": "北海道テレビ放送（HTB）で放送されているニュース番組",
@@ -673,7 +673,7 @@
     "ja"
    ],
    "youtubeChannelId": "UCCTpf5c_9HDo_OSu3aX8uFQ",
-   "youtubeVideoId": "E_x_Mn1VAyk",
+   "youtubeVideoId": "4PaId8khce8",
    "embeddable": true,
    "live": true,
    "wikidata": null,
