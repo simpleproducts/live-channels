@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2026122718,
+ "version": 2026122719,
  "defaultTiles": [
   "co.noticiascaracol",
   "co.noticiasrcn",
@@ -10,8 +10,8 @@
   "co.citytv",
   "co.rcnradio",
   "co.bluradio",
-  "co.telepacifico",
-  "co.canaltro"
+  "co.caracolradio",
+  "co.ntn24"
  ],
  "channels": [
   {
@@ -472,7 +472,7 @@
    "youtubeChannelId": "UC_AZE6OOfsr7CxzPfkjnM9A",
    "youtubeVideoId": "9sgVWy2v9q4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -490,7 +490,7 @@
    "youtubeChannelId": "UC34ir-riqZUiCOy90X5AFjg",
    "youtubeVideoId": "_ELhKDBEqVI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7697153",
    "description": {
     "en": "television channel",
@@ -514,7 +514,7 @@
    "youtubeChannelId": "UCoIrkYZ161GtRP9yl_F-YRA",
    "youtubeVideoId": "j3IMUKU9X20",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6140430",
    "description": {
     "en": "Colombian public television channel",

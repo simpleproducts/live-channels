@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "code": "NI",
- "version": 2026122718,
+ "version": 2026122719,
  "defaultTiles": [
-  "ni.laprensanicaragua",
-  "ni.canal4nicaragua"
+  "ni.confidencialnicaragua",
+  "ni.laprensanicaragua"
  ],
  "channels": [
   {
@@ -45,7 +45,7 @@
    "youtubeChannelId": "UCc3cBMPnUvyP4-pz_nYuXGg",
    "youtubeVideoId": "3BfGZ9esQTw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3211909",
    "description": {
     "en": "Nicaraguan newspaper founded in 1926; online-only since 2021",
@@ -104,7 +104,7 @@
    "youtubeChannelId": "UCWIsW6Kqu-swX6xH9jSQXow",
    "youtubeVideoId": "KHRoTWY5MYM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2935898",
    "description": {
     "en": "National TV channel in Nicaragua",
