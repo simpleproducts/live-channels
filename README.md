@@ -59,7 +59,7 @@ docs/live.json             what is live right now and since when (a few KB), for
    - Offline or upcoming channels keep their previous id but are marked `"live": false`. The app
      falls back to `live_stream?channel=`.
    - **defaultTiles** in docs/ are recomputed on every build. They hold up to 9 channels that were
-     live at the last check, ordered news first, then 24/7 streams (live for 20h or more), then the
+     live at the last check, ordered news first (a channel marked `blockedAtHome` last), then 24/7 streams (live for 20h or more), then the
      source's `defaultTiles` (a preference order only), then source order. When nothing in a country
      was live at the last check (night there, or broadcasters that only stream events), the list falls
      back to the source's `defaultTiles`, then its news channels, so it is never empty.
@@ -161,6 +161,7 @@ One channel per line keeps diffs readable. The scripts rewrite the files in this
 | `dailymotionId` | no | the broadcaster's **official** Dailymotion live video id (`^x[a-z0-9]{4,10}$`), unique in the catalog |
 | `dailymotionLive` | managed | live on Dailymotion at the last check (live, on air, no access error) |
 | `languages` (channel) | no | overrides Wikidata/country languages (for example DW Español → `["es"]`) |
+| `blockedAtHome` | no | `true`: YouTube doesn't play its live stream in its own country (the watch page's `availableCountries` lacks it). It stays in the list, last in the published defaultTiles: most who open on them are in that country |
 | `wikidata` | no | QID override; `null` disables the P2397 match |
 
 ## Published schema (`docs/countries/<CC>.json`)

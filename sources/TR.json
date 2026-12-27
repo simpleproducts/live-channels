@@ -3,7 +3,7 @@
  "languages": ["tr"],
  "defaultTiles": ["cnnturk", "trthaber", "haberturk", "ntv", "halktv", "sozcu", "trtworld", "ahaber", "tgrthaber"],
  "channels": [
-  {"id": "cnnturk", "name": "CNN Türk", "category": "news", "youtubeChannelId": "UCV6zcRug6Hqp1UX_FdyUeBg", "youtubeVideoId": "ogMaukPITDE", "embeddable": true, "live": true, "liveSince": "2026-08-16T12:26:16Z"},
+  {"id": "cnnturk", "name": "CNN Türk", "category": "news", "youtubeChannelId": "UCV6zcRug6Hqp1UX_FdyUeBg", "youtubeVideoId": "ogMaukPITDE", "embeddable": true, "live": true, "liveSince": "2026-08-16T12:26:16Z", "blockedAtHome": true},
   {"id": "trthaber", "name": "TRT Haber", "category": "news", "youtubeChannelId": "UCBgTP2LOFVPmq15W-RH-WXA", "youtubeVideoId": "wQyRme4Sans", "embeddable": true, "live": true, "liveSince": "2026-11-25T21:30:56Z", "wikidata": "Q535725"},
   {"id": "haberturk", "name": "Habertürk", "category": "news", "youtubeChannelId": "UCn6dNfiRE_Xunu7iMyvD7AA", "youtubeVideoId": "s4KIyYkwiM0", "embeddable": true, "live": true, "liveSince": "2026-04-02T07:45:24Z"},
   {"id": "ntv", "name": "NTV", "category": "news", "youtubeChannelId": "UC9TDTjbOjFB9jADmPhSAPsw", "youtubeVideoId": "pqq5c6k70kk", "embeddable": true, "live": true, "liveSince": "2025-10-02T05:37:22Z"},

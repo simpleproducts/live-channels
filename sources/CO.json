@@ -3,7 +3,7 @@
  "languages": ["es"],
  "defaultTiles": ["ntn24", "noticiascaracol", "noticiasrcn", "eltiempo", "caracoltv", "citytv", "canalcapital", "teleantioquianoticias", "bluradio"],
  "channels": [
-  {"id": "ntn24", "name": "NTN24", "category": "news", "youtubeChannelId": "UCEJs1fTF3KszRJGxJY14VrA", "youtubeVideoId": "jwPDuxta-p0", "embeddable": true, "live": true, "liveSince": "2026-11-12T21:20:36Z", "languages": ["es"], "wikidata": "Q7068596"},
+  {"id": "ntn24", "name": "NTN24", "category": "news", "youtubeChannelId": "UCEJs1fTF3KszRJGxJY14VrA", "youtubeVideoId": "jwPDuxta-p0", "embeddable": true, "live": true, "liveSince": "2026-11-12T21:20:36Z", "languages": ["es"], "wikidata": "Q7068596", "blockedAtHome": true},
   {"id": "noticiascaracol", "name": "Noticias Caracol", "category": "news", "youtubeChannelId": "UC2Xq2PK-got3Rtz9ZJ32hLQ", "youtubeVideoId": "MYZi0THS3B0", "embeddable": true, "live": true, "liveSince": "2026-10-27T15:09:51Z"},
   {"id": "noticiasrcn", "name": "Noticias RCN", "category": "news", "youtubeChannelId": "UCnr6pbeXJmkNQJ9PSYle7QQ", "youtubeVideoId": "27K7y7Ejw1o", "embeddable": true, "live": true, "liveSince": "2026-11-01T17:08:26Z"},
   {"id": "eltiempo", "name": "El Tiempo", "category": "news", "youtubeChannelId": "UCe5-b0fCK3eQCpwS6MT0aNw", "youtubeVideoId": "MVZp9ptxvCQ", "embeddable": true, "live": true, "liveSince": "2026-12-14T11:02:33Z", "wikidata": "Q1324658"},
