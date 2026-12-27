@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026122707,
+ "version": 2026122714,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
@@ -9,9 +9,9 @@
   "us.newsmax",
   "us.foxweather",
   "us.foxnews",
+  "us.salemnewschannel",
   "us.realamerica39svoice",
-  "us.livenow",
-  "us.nmasunivision"
+  "us.livenow"
  ],
  "channels": [
   {
@@ -306,7 +306,7 @@
     "en"
    ],
    "youtubeChannelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
-   "youtubeVideoId": "wD1SgNMa0I4",
+   "youtubeVideoId": "shzHk3RKDpg",
    "embeddable": true,
    "live": true,
    "wikidata": "Q121917610",
@@ -1019,6 +1019,26 @@
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/NTD_Logo_with_symbol.svg?width=256",
    "website": "https://www.ntd.com/",
    "city": "New York City"
+  },
+  {
+   "id": "us.salemnewschannel",
+   "name": "Salem News Channel",
+   "category": "news",
+   "languages": [
+    "en"
+   ],
+   "youtubeChannelId": "UCgV4zjmG_mUuCl_VwcXoRgg",
+   "youtubeVideoId": "Il0Qu5gZG_8",
+   "embeddable": true,
+   "live": true,
+   "wikidata": "Q123485538",
+   "description": {
+    "en": "American conservative streaming channel"
+   },
+   "wikipedia": {},
+   "logo": null,
+   "website": "https://salemnewschannel.com/",
+   "city": null
   },
   {
    "id": "us.martinoticias",

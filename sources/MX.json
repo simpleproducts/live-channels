@@ -4,7 +4,7 @@
  "defaultTiles": ["milenio", "nmas", "imagennoticias", "excelsior", "aztecanoticias", "latinus", "heraldo", "unotv", "adnnoticias"],
  "channels": [
   {"id": "milenio", "name": "Milenio", "category": "news", "youtubeChannelId": "UCFxHplbcoJK9m70c4VyTIxg", "youtubeVideoId": "oPy8a-TCjzA", "embeddable": true, "live": true, "liveSince": "2026-07-10T12:43:48Z"},
-  {"id": "nmas", "name": "N+", "category": "news", "youtubeChannelId": "UCUsm-fannqOY02PNN67C0KA", "youtubeVideoId": "oXqqYIUvHeA", "embeddable": true, "live": false, "wikidata": null},
+  {"id": "nmas", "name": "N+", "category": "news", "youtubeChannelId": "UCUsm-fannqOY02PNN67C0KA", "youtubeVideoId": "HnyTGw36iXc", "embeddable": true, "live": true, "liveSince": "2026-12-27T14:00:10Z", "wikidata": null},
   {"id": "imagennoticias", "name": "Imagen Noticias", "category": "news", "youtubeChannelId": "UCcHtke0raf8vNYLM1Hbq3Jw", "youtubeVideoId": "fAlvdGyR3d8", "embeddable": true, "live": false},
   {"id": "excelsior", "name": "Excélsior TV", "category": "news", "youtubeChannelId": "UClqo4ZAAZ01HQdCTlovCgkA", "youtubeVideoId": "O7cb8s1MqtE", "embeddable": true, "live": false},
   {"id": "aztecanoticias", "name": "Azteca Noticias", "category": "news", "youtubeChannelId": "UCUP6qv-_EIL0hwTsJaKYnvw", "youtubeVideoId": "0j-UwUPyJO4", "embeddable": true, "live": true, "liveSince": "2026-05-11T21:08:06Z"},
@@ -27,7 +27,7 @@
   {"id": "gobmx", "name": "Gobierno de México", "category": "government", "youtubeChannelId": "UCvzHrtf9by1-UY67SfZse8w", "youtubeVideoId": "jZ36ExJIOVo", "embeddable": true, "live": false, "wikidata": "Q5440529"},
   {"id": "canalcongreso", "name": "Canal del Congreso", "category": "government", "youtubeChannelId": "UC0qf7R7Vq3H8JSNYfIs3uKg", "youtubeVideoId": "ksU9xgfnMOk", "embeddable": true, "live": false, "wikidata": "Q5746883"},
   {"id": "tvaztecadeportes", "name": "TV Azteca Deportes", "category": "sports", "youtubeChannelId": "UCe3Ev4a4Sm9L5aO9sJJ_WXw", "youtubeVideoId": "PH_tPaGPVc0", "embeddable": true, "live": false, "wikidata": "Q5715132"},
-  {"id": "radioformula", "name": "Radio Fórmula", "category": "radio", "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q", "youtubeVideoId": "eLYE50gEtlU", "embeddable": true, "live": false},
+  {"id": "radioformula", "name": "Radio Fórmula", "category": "radio", "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q", "youtubeVideoId": "3lpKxDZ_ynI", "embeddable": true, "live": true, "liveSince": "2026-12-27T13:00:01Z"},
   {"id": "wradio", "name": "W Radio México", "category": "radio", "youtubeChannelId": "UCvBOzeIHYAxyucUBGxGlYWw", "youtubeVideoId": "edrnPMPhCpw", "embeddable": true, "live": false, "languages": ["es"]},
   {"id": "imagenradio", "name": "Imagen Radio", "category": "radio", "youtubeChannelId": "UCB0BUmdBOrH9mYU2ebs1eWA", "youtubeVideoId": "qHKR7fqqlTw", "embeddable": true, "live": true, "liveSince": "2026-12-21T18:17:32Z", "languages": ["es"]},
   {"id": "mvsnoticias", "name": "MVS Noticias", "category": "radio", "youtubeChannelId": "UCckBTKevnC_JOB_q0OO9dgg", "youtubeVideoId": "64CnJB9VS6E", "embeddable": true, "live": false, "languages": ["es"]},

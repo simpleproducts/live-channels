@@ -1,14 +1,13 @@
 {
  "schema": 2,
  "code": "PL",
- "version": 2026122707,
+ "version": 2026122714,
  "defaultTiles": [
   "pl.tvpinfo",
   "pl.republika",
   "pl.wpolsce24",
   "pl.tvpworld",
-  "pl.radiozet",
-  "pl.life"
+  "pl.radiozet"
  ],
  "channels": [
   {
@@ -285,7 +284,7 @@
    "youtubeChannelId": "UCa1QVip2HeQwoXENc98QTFQ",
    "youtubeVideoId": "y4fxbD97tjI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q187409",
    "description": {
     "en": "Polish television station for Belarus",

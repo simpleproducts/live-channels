@@ -1,12 +1,11 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026122707,
+ "version": 2026122714,
  "defaultTiles": [
   "ph.untv",
-  "ph.abscbn",
   "ph.dzrh",
-  "ph.teleradyo"
+  "ph.tv5philippines"
  ],
  "channels": [
   {
@@ -20,7 +19,7 @@
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
    "youtubeVideoId": "b4PdGSV-jG4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4261635",
    "description": {
     "en": "cable news TV channel of ABS-CBN Corporation",
@@ -407,9 +406,9 @@
     "en"
    ],
    "youtubeChannelId": "UCiFx0kZFjR29u0uJxTSq5MQ",
-   "youtubeVideoId": "v056-r9yphM",
+   "youtubeVideoId": "8jHx2Iwn9RQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4015057",
    "description": {
     "en": "commercial television network in the Philippines",
@@ -654,7 +653,7 @@
    "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
    "youtubeVideoId": "TNbpO1_EJuo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

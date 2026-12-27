@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "BD",
- "version": 2026122707,
+ "version": 2026122714,
  "defaultTiles": [
+  "bd.atnnews",
   "bd.independenttelevision",
   "bd.jamunatv",
   "bd.channel24",
   "bd.ekhontv",
   "bd.somoytv",
-  "bd.atnnews",
-  "bd.ntvnews",
   "bd.dailyjugantor",
-  "bd.mytvbangladesh"
+  "bd.jagonews",
+  "bd.ekusheytelevisionetv"
  ],
  "channels": [
   {
@@ -163,7 +163,7 @@
    "youtubeChannelId": "UCUDQdVsKssximyFwg4IxnOQ",
    "youtubeVideoId": "rBIqllWaE6U",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7025410",
    "description": {
     "en": "Bangladeshi television channel",
@@ -277,7 +277,7 @@
     "bn"
    ],
    "youtubeChannelId": "UCKbhCXpZwAmFN4UHeT8HTjA",
-   "youtubeVideoId": "nO-adwH5tTU",
+   "youtubeVideoId": "Ks6Bqg-cf2o",
    "embeddable": true,
    "live": true,
    "wikidata": "Q6304791",
@@ -373,9 +373,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCWJkfdG6J2HUxOHrORuHZ2g",
-   "youtubeVideoId": "Au3fdx2zYaQ",
+   "youtubeVideoId": "d-L3AQbHbb4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q61362171",
    "description": {
     "en": "Bangladeshi online news portal",
@@ -397,9 +397,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCBQxpxkI2qLRAFR_6PNdwIA",
-   "youtubeVideoId": "1ru0w4J5F2g",
+   "youtubeVideoId": "utnk66RdH74",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3350409",
    "description": {
     "en": "Bangladeshi TV channel",
@@ -447,7 +447,7 @@
     "bn"
    ],
    "youtubeChannelId": "UC9zgYOQB6zkleAQjW53DLeQ",
-   "youtubeVideoId": "CvT65dvua4c",
+   "youtubeVideoId": "kUX9IuJnuj4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q192284",
@@ -491,9 +491,9 @@
     "bn"
    ],
    "youtubeChannelId": "UClzwimpLoZu9us9MwalLbtA",
-   "youtubeVideoId": "Do2MpaC_t8A",
+   "youtubeVideoId": "20GmgaVTrLU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3348663",
    "description": {
     "en": "National Television channel of Bangladesh",
