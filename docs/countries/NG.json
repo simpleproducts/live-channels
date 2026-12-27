@@ -1,12 +1,11 @@
 {
  "schema": 2,
  "code": "NG",
- "version": 2026122620,
+ "version": 2026122700,
  "defaultTiles": [
   "ng.channelstv",
   "ng.arisenews",
   "ng.tvcnews",
-  "ng.trusttvnews",
   "ng.ntalive",
   "ng.ait",
   "ng.nta",
@@ -100,7 +99,7 @@
    "youtubeChannelId": "UCTlqstA2Wrt4fimd_VWKr8g",
    "youtubeVideoId": "VFk7WzxN2t4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q109578701",
    "description": {
     "de": "Fernsehsender aus Nigeria"

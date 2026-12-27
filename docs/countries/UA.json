@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "UA",
- "version": 2026122620,
+ "version": 2026122700,
  "defaultTiles": [
   "ua.suspilne",
   "ua.espreso",
@@ -10,8 +10,8 @@
   "ua.tv",
   "ua.tsn",
   "ua.faktyictv",
-  "ua.kyiv24",
-  "ua.myukraina"
+  "ua.myukraina",
+  "ua.ukrainianindependentinfo"
  ],
  "channels": [
   {
@@ -159,7 +159,7 @@
    "youtubeChannelId": "UCT8m5Ltxs5tkhRzvHeAPrtA",
    "youtubeVideoId": "5BDEXlFs-Dc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -373,7 +373,7 @@
     "uk"
    ],
    "youtubeChannelId": "UCEduOt4TK8TtOaznB45TrhA",
-   "youtubeVideoId": "f21wU0PhCeA",
+   "youtubeVideoId": "AvcFIpIO0R8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q115118046",

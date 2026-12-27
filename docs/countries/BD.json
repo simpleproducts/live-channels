@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "BD",
- "version": 2026122618,
+ "version": 2026122700,
  "defaultTiles": [
   "bd.independenttelevision",
   "bd.jamunatv",
@@ -9,8 +9,7 @@
   "bd.ekhontv",
   "bd.somoytv",
   "bd.atnnews",
-  "bd.ntvnews",
-  "bd.jagonews"
+  "bd.ntvnews"
  ],
  "channels": [
   {
@@ -374,7 +373,7 @@
    "youtubeChannelId": "UCWJkfdG6J2HUxOHrORuHZ2g",
    "youtubeVideoId": "Au3fdx2zYaQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q61362171",
    "description": {
     "en": "Bangladeshi online news portal",

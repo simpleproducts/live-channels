@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "FR",
- "version": 2026122620,
+ "version": 2026122700,
  "defaultTiles": [
   "fr.france24",
   "fr.franceinfo",
   "fr.bfmtv",
   "fr.euronewsfr",
-  "fr.tv5monde",
   "fr.france24en",
   "fr.euronews",
   "fr.france24es",
-  "fr.france24ar"
+  "fr.france24ar",
+  "fr.rfi"
  ],
  "channels": [
   {
@@ -667,7 +667,7 @@
    "youtubeChannelId": "UCzKH70qfN_yuXq3s91fdwmg",
    "youtubeVideoId": "LgjdPELbwoM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2138163",
    "description": {
     "en": "French-speaking television network",
@@ -982,9 +982,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCafjyDNKyp3_gpiFgU42Slg",
-   "youtubeVideoId": "JBDX6QPYew8",
+   "youtubeVideoId": "y0U4lpzFdFE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2935872",
    "description": {
     "fr": "chaîne de télévision généraliste française"

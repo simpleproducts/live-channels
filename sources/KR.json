@@ -4,7 +4,7 @@
  "defaultTiles": ["ytn", "yonhap", "mbc", "kbs", "sbs", "jtbc", "channela", "tvchosun", "mbn"],
  "channels": [
   {"id": "ytn", "name": "YTN", "category": "news", "youtubeChannelId": "UChlgI3UHCOnwUGzWzbJ3H5w", "youtubeVideoId": "CLFoFzNphjo", "embeddable": true, "live": true, "liveSince": "2026-12-26T14:00:28Z"},
-  {"id": "yonhap", "name": "연합뉴스TV", "category": "news", "youtubeChannelId": "UCTHCOPwqNfZ0uiKOvFyhGwg", "youtubeVideoId": "CpyQ47m-xcM", "embeddable": true, "live": true, "liveSince": "2026-12-26T11:48:13Z"},
+  {"id": "yonhap", "name": "연합뉴스TV", "category": "news", "youtubeChannelId": "UCTHCOPwqNfZ0uiKOvFyhGwg", "youtubeVideoId": "xefRUBATVJk", "embeddable": true, "live": true, "liveSince": "2026-12-27T00:33:21Z"},
   {"id": "mbc", "name": "MBCNEWS", "category": "news", "youtubeChannelId": "UCF4Wxdo3inmxP-Y59wXDsFw", "youtubeVideoId": "vNa1FCMYVEI", "embeddable": true, "live": true, "liveSince": "2026-12-26T11:51:32Z"},
   {"id": "kbs", "name": "KBS News", "category": "news", "youtubeChannelId": "UCcQTRi69dsVYHN3exePtZ1A", "youtubeVideoId": "efAzGT04550", "embeddable": true, "live": true, "liveSince": "2026-12-26T13:10:12Z"},
   {"id": "sbs", "name": "SBS 뉴스", "category": "news", "youtubeChannelId": "UCkinYTS9IHqOEwR1Sze2JTw", "youtubeVideoId": "C-wEVY-CxqI", "embeddable": true, "live": true, "liveSince": "2026-12-26T08:50:58Z"},
@@ -16,7 +16,7 @@
   {"id": "yonhapnews", "name": "연합뉴스 Yonhapnews", "category": "news", "youtubeChannelId": "UCj3_t5p4L4aFsvdW3uHjnnw", "live": false},
   {"id": "tv", "name": "경향TV", "category": "news", "youtubeChannelId": "UCHXvjavEtkPFJCfGlm0wTXw", "youtubeVideoId": "9P945lbw8zk", "embeddable": true, "live": false, "wikidata": "Q497170"},
   {"id": "thechosunilbo", "name": "조선일보", "category": "news", "youtubeChannelId": "UCdp4_yTBhQmB8E339Lafzow", "youtubeVideoId": "yTHXDs-4oo8", "embeddable": true, "live": false, "wikidata": "Q483924"},
-  {"id": "tbn", "name": "한국도로교통공단tbn교통방송", "category": "broadcast", "youtubeChannelId": "UCz2tPcPyYNpTHHd3FdRduVA", "youtubeVideoId": "-ykAzlHvr_8", "embeddable": true, "live": false, "wikidata": "Q11664010"},
+  {"id": "tbn", "name": "한국도로교통공단tbn교통방송", "category": "broadcast", "youtubeChannelId": "UCz2tPcPyYNpTHHd3FdRduVA", "youtubeVideoId": "dgeWXpUbUlY", "embeddable": true, "live": true, "liveSince": "2026-12-26T22:56:10Z", "wikidata": "Q11664010"},
   {"id": "sbsbiz", "name": "SBS Biz", "category": "economy", "youtubeChannelId": "UCbMjg2EvXs_RUGW-KrdM3pw", "youtubeVideoId": "A8JeXiqAC78", "embeddable": true, "live": false, "wikidata": "Q7388983"},
   {"id": "yonhapeconomy", "name": "Yonhap News Economy TV", "category": "economy", "youtubeChannelId": "UC6kZpTl39-_SqfBrF1-N2oQ", "youtubeVideoId": "dg7grM2xogQ", "embeddable": true, "live": false},
   {"id": "wowtv", "name": "Korea Economic TV", "category": "economy", "youtubeChannelId": "UCF8AeLlUbEpKju6v1H6p8Eg", "youtubeVideoId": "VlaCnp1fxI8", "embeddable": true, "live": true, "liveSince": "2026-06-11T08:03:36Z"},
@@ -53,6 +53,6 @@
   {"id": "bbs", "name": "BBS 불교방송", "category": "religious", "youtubeChannelId": "UC3d8VqSnGnMofo35EM_fIVQ", "live": false, "wikidata": "Q11246661"},
   {"id": "arirangtv", "name": "Arirang TV", "category": "culture", "youtubeChannelId": "UC-PHIZjV-oX8H7zD1cCN2NQ", "youtubeVideoId": "hvVlyZ5GiE8", "embeddable": true, "live": true, "liveSince": "2026-07-10T02:56:12Z", "languages": ["en"]},
   {"id": "kbsworld", "name": "KBS WORLD TV", "category": "entertainment", "youtubeChannelId": "UC5BMQOsAB8hKUyHu9KI6yig", "youtubeVideoId": "OxQQsIvJTTU", "embeddable": true, "live": true, "liveSince": "2023-06-21T01:49:09Z"},
-  {"id": "ytnscience", "name": "YTN Science", "category": "culture", "youtubeChannelId": "UCZdBJIbJz0P9xyFipgOj1fA", "youtubeVideoId": "6rWJNVDqLNU", "embeddable": true, "live": true, "liveSince": "2026-12-26T07:27:48Z"}
+  {"id": "ytnscience", "name": "YTN Science", "category": "culture", "youtubeChannelId": "UCZdBJIbJz0P9xyFipgOj1fA", "youtubeVideoId": "8JwyPWsEXHE", "embeddable": true, "live": true, "liveSince": "2026-12-27T00:25:15Z"}
  ]
 }
