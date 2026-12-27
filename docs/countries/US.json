@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026122700,
+ "version": 2026122707,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
@@ -9,9 +9,9 @@
   "us.newsmax",
   "us.foxweather",
   "us.foxnews",
-  "us.salemnewschannel",
   "us.realamerica39svoice",
-  "us.livenow"
+  "us.livenow",
+  "us.nmasunivision"
  ],
  "channels": [
   {
@@ -1019,26 +1019,6 @@
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/NTD_Logo_with_symbol.svg?width=256",
    "website": "https://www.ntd.com/",
    "city": "New York City"
-  },
-  {
-   "id": "us.salemnewschannel",
-   "name": "Salem News Channel",
-   "category": "news",
-   "languages": [
-    "en"
-   ],
-   "youtubeChannelId": "UCgV4zjmG_mUuCl_VwcXoRgg",
-   "youtubeVideoId": "Il0Qu5gZG_8",
-   "embeddable": true,
-   "live": true,
-   "wikidata": "Q123485538",
-   "description": {
-    "en": "American conservative streaming channel"
-   },
-   "wikipedia": {},
-   "logo": null,
-   "website": "https://salemnewschannel.com/",
-   "city": null
   },
   {
    "id": "us.martinoticias",
@@ -3805,7 +3785,7 @@
    "youtubeChannelId": "UC57YZqlPU8c3wQWLvncjzqQ",
    "youtubeVideoId": "hOm8q9jqh-A",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7310975",
    "description": {
     "en": "Catholic talk radio network in the United States"
@@ -4597,7 +4577,7 @@
     "en"
    ],
    "youtubeChannelId": "UCCBtzQdyjuJci9uqDF3lpZQ",
-   "youtubeVideoId": "zOnbqMaxVZ0",
+   "youtubeVideoId": "vX1diL-A5-w",
    "embeddable": true,
    "live": true,
    "wikidata": null,

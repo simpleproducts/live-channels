@@ -1,12 +1,11 @@
 {
  "schema": 2,
  "code": "MY",
- "version": 2026122700,
+ "version": 2026122707,
  "defaultTiles": [
   "my.awani",
   "my.beritartm",
-  "my.suriamalaysia",
-  "my.aifm"
+  "my.suriamalaysia"
  ],
  "channels": [
   {
@@ -326,7 +325,7 @@
    "youtubeChannelId": "UCywk3jQt1NzS4iSdyCYa45g",
    "youtubeVideoId": "FdZvT9oOm8Q",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1705610",
    "description": {
     "en": "Malaysian radio station",

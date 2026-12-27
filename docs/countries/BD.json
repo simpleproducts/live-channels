@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "BD",
- "version": 2026122700,
+ "version": 2026122707,
  "defaultTiles": [
   "bd.independenttelevision",
   "bd.jamunatv",
@@ -9,7 +9,9 @@
   "bd.ekhontv",
   "bd.somoytv",
   "bd.atnnews",
-  "bd.ntvnews"
+  "bd.ntvnews",
+  "bd.dailyjugantor",
+  "bd.mytvbangladesh"
  ],
  "channels": [
   {
@@ -159,7 +161,7 @@
     "bn"
    ],
    "youtubeChannelId": "UCUDQdVsKssximyFwg4IxnOQ",
-   "youtubeVideoId": "bCQFdpQrK5M",
+   "youtubeVideoId": "rBIqllWaE6U",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7025410",
@@ -275,9 +277,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCKbhCXpZwAmFN4UHeT8HTjA",
-   "youtubeVideoId": "xADlLBtsfu0",
+   "youtubeVideoId": "nO-adwH5tTU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6304791",
    "description": {
     "en": "Bangladeshi daily newspaper",
@@ -445,9 +447,9 @@
     "bn"
    ],
    "youtubeChannelId": "UC9zgYOQB6zkleAQjW53DLeQ",
-   "youtubeVideoId": "TjpS7iOHktg",
+   "youtubeVideoId": "CvT65dvua4c",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q192284",
    "description": {
     "en": "Bangladeshi Television channel"

@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2026122700,
+ "version": 2026122707,
  "defaultTiles": [
   "co.ntn24",
   "co.noticiascaracol",
@@ -9,9 +9,8 @@
   "co.eltiempo",
   "co.caracoltv",
   "co.citytv",
-  "co.rcnradio",
   "co.bluradio",
-  "co.senalcolombia"
+  "co.rcnradio"
  ],
  "channels": [
   {
@@ -324,7 +323,7 @@
    "youtubeChannelId": "UCwZjVanaSg019RVQea9V1kw",
    "youtubeVideoId": "l9C2YPwuBDI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2753712",
    "description": {
     "en": "Colombian TV channel",
