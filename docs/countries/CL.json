@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "CL",
- "version": 2026122714,
+ "version": 2026122718,
  "defaultTiles": [
   "cl.24horas",
   "cl.chvnoticias",
   "cl.t13",
-  "cl.cnnchile",
   "cl.meganoticias",
   "cl.tvn",
   "cl.chilevision",
   "cl.senado",
-  "cl.cooperativa"
+  "cl.cooperativa",
+  "cl.camara"
  ],
  "channels": [
   {
@@ -105,7 +105,7 @@
    "youtubeChannelId": "UCpOAcjJNAp0Y0fhznRrXIJQ",
    "youtubeVideoId": "ckIIk50TaHU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2931771",
    "description": {
     "en": "Chilean television news channel",

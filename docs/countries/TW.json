@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "TW",
- "version": 2026122714,
+ "version": 2026122718,
  "defaultTiles": [
   "tw.chungtientelevision",
   "tw.formosatvnewsnetwork",
@@ -10,8 +10,8 @@
   "tw.inews",
   "tw.globlenewschannel",
   "tw.mnews",
-  "tw.ch50",
-  "tw.ustv"
+  "tw.ustv",
+  "tw.57"
  ],
  "channels": [
   {
@@ -350,7 +350,7 @@
    "youtubeChannelId": "UCHBv5vSp3pETSLq8oWTsmqA",
    "youtubeVideoId": "g5Ub3ljgMS0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5384778",
    "description": {
     "en": "Taiwanese television channel",
@@ -748,7 +748,7 @@
    "youtubeChannelId": "UCS5EoJjZ3vZzjoPCezowCdA",
    "youtubeVideoId": "BzW9QCBuls4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10956162",
    "description": {
     "en": "Taiwanese radio station",

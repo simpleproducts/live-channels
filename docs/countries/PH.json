@@ -1,11 +1,10 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026122714,
+ "version": 2026122718,
  "defaultTiles": [
   "ph.untv",
-  "ph.dzrh",
-  "ph.tv5philippines"
+  "ph.dzrh"
  ],
  "channels": [
   {
@@ -408,7 +407,7 @@
    "youtubeChannelId": "UCiFx0kZFjR29u0uJxTSq5MQ",
    "youtubeVideoId": "8jHx2Iwn9RQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4015057",
    "description": {
     "en": "commercial television network in the Philippines",
