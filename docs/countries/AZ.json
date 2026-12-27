@@ -1,8 +1,9 @@
 {
  "schema": 2,
  "code": "AZ",
- "version": 2026122719,
+ "version": 2026122723,
  "defaultTiles": [
+  "az.aztv",
   "az.bakutv"
  ],
  "channels": [
@@ -102,9 +103,9 @@
     "az"
    ],
    "youtubeChannelId": "UCVf7OL0jKiO1OMHN_qaNf0w",
-   "youtubeVideoId": "TeW_-xMVdWk",
+   "youtubeVideoId": "cJK2t5YVRL0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q616799",
    "description": {
     "en": "state-controlled national television station in Azerbaijan",

@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026122719,
+ "version": 2026122723,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
@@ -9,8 +9,7 @@
   "mx.multimedios",
   "mx.imagenradio",
   "mx.distritocomedia",
-  "mx.canalonce",
-  "mx.radioformula"
+  "mx.canalcongreso"
  ],
  "channels": [
   {
@@ -339,7 +338,7 @@
    "youtubeChannelId": "UCqaOSuXiGdnuoqXBda-XD2A",
    "youtubeVideoId": "qEC5ZmiZO3E",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -588,9 +587,9 @@
     "es"
    ],
    "youtubeChannelId": "UC0qf7R7Vq3H8JSNYfIs3uKg",
-   "youtubeVideoId": "ksU9xgfnMOk",
+   "youtubeVideoId": "hwokw5wjzTM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5746883",
    "description": {
     "en": "Mexican television channel covering congressional proceedings",
@@ -637,7 +636,7 @@
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
    "youtubeVideoId": "1gH7Py9aXx4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q20847624",
    "description": {
     "en": "Mexican news/talk radio network",
