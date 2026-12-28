@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "UA",
- "version": 2026122806,
+ "version": 2026122817,
  "defaultTiles": [
   "ua.suspilne",
+  "ua.tsn",
   "ua.espreso",
-  "ua.pryamiy",
   "ua.5kanal",
-  "ua.united24",
   "ua.tv",
   "ua.myukraina",
-  "ua.tsn",
-  "ua.faktyictv"
+  "ua.faktyictv",
+  "ua.kyiv24",
+  "ua.pryamiy"
  ],
  "channels": [
   {
@@ -157,9 +157,9 @@
     "uk"
    ],
    "youtubeChannelId": "UCT8m5Ltxs5tkhRzvHeAPrtA",
-   "youtubeVideoId": "CtBPWj26N-8",
+   "youtubeVideoId": "VwMzIB7K9e0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -175,7 +175,7 @@
     "ru"
    ],
    "youtubeChannelId": "UCt3igz3aIXfS108KV_jZsMA",
-   "youtubeVideoId": "Uh2XrCpK2VI",
+   "youtubeVideoId": "wVU9HXxjCOY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q27638992",
@@ -205,7 +205,7 @@
     "uk"
    ],
    "youtubeChannelId": "UCH9H_b9oJtSHBovh94yB5HA",
-   "youtubeVideoId": "mwQiY1RKYyw",
+   "youtubeVideoId": "wAhiW4yGCYA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q38633974",
@@ -306,7 +306,7 @@
     "uk"
    ],
    "youtubeChannelId": "UCX-xHRN9CnoXto5gcPskANA",
-   "youtubeVideoId": "bJwV0rbdI3I",
+   "youtubeVideoId": "n95KNzXMVyU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q111841082",
@@ -401,9 +401,9 @@
     "uk"
    ],
    "youtubeChannelId": "UCWRZ7gEgbry5FI2-46EX3jA",
-   "youtubeVideoId": "Ws-4TrO6UCM",
+   "youtubeVideoId": "QLT9zNkyAvI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q117831704",
    "description": {
     "uk": "український державний телеканал Міністерства оборони України"
@@ -558,7 +558,7 @@
    "youtubeChannelId": "UCKCVeAihEfJr-pGH7B73Wyg",
    "youtubeVideoId": "trZlZ9Ht4ho",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2095222",
    "description": {
     "en": "Ukrainian news agency",

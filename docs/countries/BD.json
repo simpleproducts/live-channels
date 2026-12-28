@@ -1,15 +1,17 @@
 {
  "schema": 2,
  "code": "BD",
- "version": 2026122806,
+ "version": 2026122817,
  "defaultTiles": [
   "bd.independenttelevision",
   "bd.jamunatv",
   "bd.channel24",
   "bd.ekhontv",
   "bd.somoytv",
+  "bd.banglavisionnews",
   "bd.dailyjugantor",
-  "bd.jagonews"
+  "bd.jagonews",
+  "bd.ekusheytelevisionetv"
  ],
  "channels": [
   {
@@ -20,9 +22,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCA4y9g_GRdNrZLH_u5LLSdw",
-   "youtubeVideoId": "ah-mTSVUbYg",
+   "youtubeVideoId": "5NmY-vO_-OU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3346898",
    "description": {
     "en": "Bangladeshi TV channel",
@@ -275,7 +277,7 @@
     "bn"
    ],
    "youtubeChannelId": "UCKbhCXpZwAmFN4UHeT8HTjA",
-   "youtubeVideoId": "VWMvZHCQKnI",
+   "youtubeVideoId": "-2QhNBAmDvs",
    "embeddable": true,
    "live": true,
    "wikidata": "Q6304791",
@@ -371,7 +373,7 @@
     "bn"
    ],
    "youtubeChannelId": "UCWJkfdG6J2HUxOHrORuHZ2g",
-   "youtubeVideoId": "MkVf07WYzD8",
+   "youtubeVideoId": "vkthNuENF_E",
    "embeddable": true,
    "live": true,
    "wikidata": "Q61362171",
@@ -395,9 +397,9 @@
     "bn"
    ],
    "youtubeChannelId": "UCBQxpxkI2qLRAFR_6PNdwIA",
-   "youtubeVideoId": "utnk66RdH74",
+   "youtubeVideoId": "sp6rPAh0p34",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3350409",
    "description": {
     "en": "Bangladeshi TV channel",

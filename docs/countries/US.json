@@ -1,16 +1,16 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026122806,
+ "version": 2026122817,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
-  "us.nbcnews",
   "us.newsmax",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
   "us.realamerica39svoice",
+  "us.nbcnews",
   "us.livenow"
  ],
  "channels": [
@@ -242,7 +242,7 @@
     "en"
    ],
    "youtubeChannelId": "UCeY0bbntWzzVIaj2z3QigXg",
-   "youtubeVideoId": "NgpfFUWr7Z0",
+   "youtubeVideoId": "EwXNAwQ4c6k",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2877626",
@@ -306,7 +306,7 @@
     "en"
    ],
    "youtubeChannelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
-   "youtubeVideoId": "shzHk3RKDpg",
+   "youtubeVideoId": "cnHkblaYb48",
    "embeddable": true,
    "live": true,
    "wikidata": "Q121917610",
@@ -978,9 +978,9 @@
     "en"
    ],
    "youtubeChannelId": "UC8Ioh4atNDO5a0Vy2qFmauQ",
-   "youtubeVideoId": "Fhx72AjV6io",
+   "youtubeVideoId": "DWLuGN8XCVQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1334450",
    "description": {
     "en": "television station",
@@ -1048,9 +1048,9 @@
     "es"
    ],
    "youtubeChannelId": "UCT6G68lD2FQvHwIJ5FEZgcg",
-   "youtubeVideoId": "QEDIMfLCLhA",
+   "youtubeVideoId": "j6ud6nfsXZU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1621355",
    "description": {
     "en": "international broadcaster based in Miami, Florida, financed by the federal government of the United States through the U.S. Agency for Global Media",
@@ -2250,7 +2250,7 @@
    "youtubeChannelId": "UCT350j4u6alUKyF9eu2bGug",
    "youtubeVideoId": "TCKQvfuzB-o",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6341618",
    "description": {
     "en": "channel 10 television station in Sacramento",
@@ -2393,9 +2393,9 @@
     "en"
    ],
    "youtubeChannelId": "UCNXjJ4Igw2Ir8774eBNb4yA",
-   "youtubeVideoId": "Z74DnxJnnho",
+   "youtubeVideoId": "7cN52lCntGc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6336552",
    "description": {
     "en": "CBS television affiliate in Jefferson City, Missouri, United States",
@@ -2956,9 +2956,9 @@
     "en"
    ],
    "youtubeChannelId": "UCXMzgZiNJF4GUi8E7aat1Ew",
-   "youtubeVideoId": null,
-   "embeddable": null,
-   "live": false,
+   "youtubeVideoId": "DVO8tjDCHHM",
+   "embeddable": true,
+   "live": true,
    "wikidata": "Q6330510",
    "description": {
     "en": "CW television affiliate in Houston"
