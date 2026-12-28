@@ -1,16 +1,16 @@
 {
  "schema": 2,
  "code": "CL",
- "version": 2026122723,
+ "version": 2026122806,
  "defaultTiles": [
   "cl.24horas",
   "cl.chvnoticias",
   "cl.t13",
   "cl.meganoticias",
-  "cl.cnnchile",
   "cl.tvn",
   "cl.chilevision",
   "cl.senado",
+  "cl.camara",
   "cl.cooperativa"
  ],
  "channels": [
@@ -22,7 +22,7 @@
     "es"
    ],
    "youtubeChannelId": "UCkccyEbqhhM3uKOI6Shm-4Q",
-   "youtubeVideoId": "CjBR_egO2k4",
+   "youtubeVideoId": "oKtvMgeaS3M",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -105,7 +105,7 @@
    "youtubeChannelId": "UCpOAcjJNAp0Y0fhznRrXIJQ",
    "youtubeVideoId": "JQgm_1vLFG8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2931771",
    "description": {
     "en": "Chilean television news channel",
@@ -168,7 +168,7 @@
     "es"
    ],
    "youtubeChannelId": "UCaVaCaiG6qRzDiJDuEGKOhQ",
-   "youtubeVideoId": "OBMJ_JVjMpA",
+   "youtubeVideoId": "71D28tOwxoE",
    "embeddable": true,
    "live": true,
    "wikidata": "Q597933",
@@ -298,7 +298,7 @@
    "youtubeChannelId": "UCEpId-jtRABuZyX6D2z6FZQ",
    "youtubeVideoId": "GJSn-EhsLQ4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q597946",
    "description": {
     "en": "Chilean private television network",

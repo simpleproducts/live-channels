@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "BR",
- "version": 2026122723,
+ "version": 2026122806,
  "defaultTiles": [
   "br.recordnews",
   "br.jovempan",
   "br.cnnbrasil",
-  "br.bandjornalismo",
   "br.sbtnews",
-  "br.tv247",
   "br.tvthsbtvale",
   "br.canalgov",
-  "br.riotvcamara"
+  "br.riotvcamara",
+  "br.gaucha",
+  "br.bandnewsfm"
  ],
  "channels": [
   {
@@ -53,7 +53,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCvdwhh_fDyWccR42-rReZLw",
-   "youtubeVideoId": "ltKWMsNBcgA",
+   "youtubeVideoId": "YVW3vgwkdko",
    "embeddable": true,
    "live": true,
    "wikidata": "Q61037218",
@@ -123,7 +123,7 @@
    "youtubeChannelId": "UCoa-D_VfMkFrCYodrOC9-mA",
    "youtubeVideoId": "33yuQGRWz8Q",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q137910166",
    "description": {
     "en": "Official Band Journalism channel with exclusive live streams, full news programs, expert commentary, special reports, and on-demand content from Band TV."
@@ -141,7 +141,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC376n347Ob5Lwzq2WGzF1AA",
-   "youtubeVideoId": "uXWA3uUbMBs",
+   "youtubeVideoId": "JJ4GTB1jHNQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q135520615",
@@ -273,7 +273,7 @@
    "youtubeChannelId": "UCRuy5PigeeBuecKnwqhM4yg",
    "youtubeVideoId": "xpTcVhZBGgw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q9663951",
    "description": {
     "en": "digital newspaper",
@@ -1636,7 +1636,7 @@
    "youtubeChannelId": "UCbiGwU0-W1XCDUrt3BTVrag",
    "youtubeVideoId": "UmZ1wKjCSR0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7385857",
    "description": {
     "en": "Brazilian news radio network",
@@ -1664,7 +1664,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCWijW6tW0iI5ghsAbWDFtTg",
-   "youtubeVideoId": "nzT6hg3bnrc",
+   "youtubeVideoId": "_11q5XDZQcQ",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4854200",
@@ -1693,7 +1693,7 @@
    "youtubeChannelId": "UC9T0ZAarQHL4cJGFzORVsFg",
    "youtubeVideoId": "117ad3XYDfE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10365899",
    "description": {
     "en": "Brazilian radio station in Minas Gerais",
@@ -1961,7 +1961,7 @@
    "youtubeChannelId": "UCEmUHwR_7CXNttDPGJuujpA",
    "youtubeVideoId": "t_3iv775KBA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10377200",
    "description": {
     "en": "television station in Pará, Brazil",

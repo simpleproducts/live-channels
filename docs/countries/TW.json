@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "TW",
- "version": 2026122723,
+ "version": 2026122806,
  "defaultTiles": [
   "tw.chungtientelevision",
   "tw.formosatvnewsnetwork",
@@ -10,8 +10,8 @@
   "tw.inews",
   "tw.globlenewschannel",
   "tw.mnews",
-  "tw.ctitvnews",
-  "tw.ustv"
+  "tw.ustv",
+  "tw.57"
  ],
  "channels": [
   {
@@ -57,7 +57,7 @@
    "youtubeChannelId": "UCpu3bemTQwAU8PqM4kJdoEQ",
    "youtubeVideoId": "dvEEebpDLKs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5014664",
    "description": {
     "en": "Pro-People's Republic of China online news channels in the Republic of China (Taiwan)",
@@ -621,7 +621,7 @@
     "zh"
    ],
    "youtubeChannelId": "UCCKuLtumYbtQsSRASl9H_iw",
-   "youtubeVideoId": "XveuBjrapA4",
+   "youtubeVideoId": "S1dvITZW0dA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q698965",
@@ -660,7 +660,7 @@
    "youtubeChannelId": "UCJ5rBA0z4WFGtUTS83sAb_A",
    "youtubeVideoId": "EYIP0yKuaWY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3247910",
    "description": {
     "en": "radio station based in Taipei, Taiwan",
@@ -687,7 +687,7 @@
    "youtubeChannelId": "UCTTq-Hhcb_eUq0-dWpdlvpg",
    "youtubeVideoId": "s6HQqL3vel4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5871347",
    "description": {
     "en": "pop music radio station",
@@ -748,7 +748,7 @@
    "youtubeChannelId": "UCS5EoJjZ3vZzjoPCezowCdA",
    "youtubeVideoId": "t36LOF_mGvI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10956162",
    "description": {
     "en": "Taiwanese radio station",

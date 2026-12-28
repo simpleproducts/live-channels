@@ -1,15 +1,14 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026122723,
+ "version": 2026122806,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
   "mx.adnnoticias",
   "mx.multimedios",
   "mx.imagenradio",
-  "mx.distritocomedia",
-  "mx.canalcongreso"
+  "mx.distritocomedia"
  ],
  "channels": [
   {
@@ -589,7 +588,7 @@
    "youtubeChannelId": "UC0qf7R7Vq3H8JSNYfIs3uKg",
    "youtubeVideoId": "hwokw5wjzTM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5746883",
    "description": {
     "en": "Mexican television channel covering congressional proceedings",
