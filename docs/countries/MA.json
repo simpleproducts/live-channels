@@ -1,10 +1,9 @@
 {
  "schema": 2,
  "code": "MA",
- "version": 2026122817,
+ "version": 2026122901,
  "defaultTiles": [
-  "ma.m24tv",
-  "ma.radiomars"
+  "ma.m24tv"
  ],
  "channels": [
   {
@@ -94,7 +93,7 @@
    "youtubeChannelId": "UCGBuA7vzbaAzrImRWmI8Iwg",
    "youtubeVideoId": "U0XWW9HgBH8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3416731",
    "description": {
     "en": "Moroccan sports radio station",

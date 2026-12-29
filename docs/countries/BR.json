@@ -1,13 +1,13 @@
 {
  "schema": 2,
  "code": "BR",
- "version": 2026122817,
+ "version": 2026122901,
  "defaultTiles": [
   "br.jovempan",
   "br.recordnews",
   "br.cnnbrasil",
   "br.sbtnews",
-  "br.tv247",
+  "br.metropoles",
   "br.tvthsbtvale",
   "br.canalgov",
   "br.riotvcamara",
@@ -22,7 +22,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCuiLR4p6wQ3xLEm15pEn1Xw",
-   "youtubeVideoId": "_gNijrA0ehE",
+   "youtubeVideoId": "mu_JppzGMwk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3056409",
@@ -53,7 +53,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCvdwhh_fDyWccR42-rReZLw",
-   "youtubeVideoId": "bkGFmFwZK7A",
+   "youtubeVideoId": "VVIu0rC5QAY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q61037218",
@@ -141,7 +141,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC376n347Ob5Lwzq2WGzF1AA",
-   "youtubeVideoId": "h9qXkfNAaFE",
+   "youtubeVideoId": "7AQSfVmlAB4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q135520615",
@@ -204,9 +204,9 @@
     "pt"
    ],
    "youtubeChannelId": "UC9mdw2mmn49ZuqGOpSri7Fw",
-   "youtubeVideoId": "jxl6dVQk94s",
+   "youtubeVideoId": "SMHqQBdFl5g",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q56350071",
    "description": {
     "en": "Brazilian news portal",
@@ -273,7 +273,7 @@
    "youtubeChannelId": "UCRuy5PigeeBuecKnwqhM4yg",
    "youtubeVideoId": "I4dkzwRg_cI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q9663951",
    "description": {
     "en": "digital newspaper",
@@ -906,7 +906,7 @@
    "youtubeChannelId": "UCsO2cCvQPPDl7MC_nsfnnwg",
    "youtubeVideoId": "INCqVjKtztU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10376928",
    "description": {
     "en": "television station in Curitiba, Brazil",
@@ -930,7 +930,7 @@
    "youtubeChannelId": "UC8PdrO-xSiQm7L_PJpDqbrA",
    "youtubeVideoId": "rgCTBkPx-xI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10376934",
    "description": {
     "en": "television station in Rio Grande do Sul, Brazil",
@@ -976,9 +976,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCzQxHUiLa5prpJoyOxS0GSA",
-   "youtubeVideoId": "Iim8IMnMDtI",
+   "youtubeVideoId": "G5h2SZrIYBQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q10376936",
    "description": {
     "en": "television station in Rio de Janeiro, Brazil",
@@ -1050,7 +1050,7 @@
    "youtubeChannelId": "UCOFMoDHG-vKXs-f5vcG7JaQ",
    "youtubeVideoId": "jXX4JCVTCHM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10377072",
    "description": {
     "en": "television station in Pernambuco, Brazil",
@@ -1100,7 +1100,7 @@
    "youtubeChannelId": "UCoK3R5BtoYTmVblO_3wpGGg",
    "youtubeVideoId": "TJCmFzozgYA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7672349",
    "description": {
     "en": "television station in Salvador, Bahia",
@@ -1125,7 +1125,7 @@
    "youtubeChannelId": "UC5R9fUkH1iru752mgABqpGw",
    "youtubeVideoId": "euYgafXohws",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q18275293",
    "description": {
     "en": "television station in Acre, Brazil",
@@ -1217,7 +1217,7 @@
    "youtubeChannelId": "UC9GobOkoAvmuw3pXSjwQnIg",
    "youtubeVideoId": "N1FpzgA_uB4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10356621",
    "description": {
     "pt-BR": "emissora de televisão brasileira de Cornélio Procópio, PR"
@@ -1261,7 +1261,7 @@
    "youtubeChannelId": "UClG5ECaZCBQCzCpSqI7hWUA",
    "youtubeVideoId": "rDpBjACR1w8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10356628",
    "description": {
     "pt-BR": "emissora de televisão brasileira de Maringá, PR"
@@ -1353,7 +1353,7 @@
    "youtubeChannelId": "UCBiZg7ojHPU8ShY7s8xQ6bg",
    "youtubeVideoId": "F1B9HGn7RaI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7276770",
    "description": {
     "en": "Brazilian regional television network based in Paraná",
@@ -1427,7 +1427,7 @@
    "youtubeChannelId": "UCy_naU-R1MwrRNXkVXcUiIw",
    "youtubeVideoId": "Zj9k35WSMt4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q9669650",
    "description": {
     "pt-BR": "estação de rádio brasileira de Campinas, SP",
@@ -1634,7 +1634,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCbiGwU0-W1XCDUrt3BTVrag",
-   "youtubeVideoId": "4mA31bKfU-I",
+   "youtubeVideoId": "wZ2kOMv2R2E",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7385857",
@@ -1664,7 +1664,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCWijW6tW0iI5ghsAbWDFtTg",
-   "youtubeVideoId": "xGupT5-p8mQ",
+   "youtubeVideoId": "c_p-1ZJP4Bw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4854200",
@@ -1691,7 +1691,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC9T0ZAarQHL4cJGFzORVsFg",
-   "youtubeVideoId": "9hEtyICzTCA",
+   "youtubeVideoId": "xYI7oQPiPhM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q10365899",
@@ -1717,7 +1717,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCF453hXTROcm9CfCERYUjtQ",
-   "youtubeVideoId": "PclpwFVtRYk",
+   "youtubeVideoId": "m6HC1AY7YA8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7385855",
@@ -1764,7 +1764,7 @@
    "youtubeChannelId": "UCcrwxZP-L12EFr150HTFk3w",
    "youtubeVideoId": "4LECKu0ZE8E",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1886,7 +1886,7 @@
    "youtubeChannelId": "UC1utYBZoJk4zUN3KsTbAIKQ",
    "youtubeVideoId": "yxivKJyJr38",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10365620",
    "description": {
     "en": "Brazilian radio station in São Paulo city",

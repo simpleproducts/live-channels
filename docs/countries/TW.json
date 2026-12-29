@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "TW",
- "version": 2026122817,
+ "version": 2026122901,
  "defaultTiles": [
   "tw.chungtientelevision",
   "tw.formosatvnewsnetwork",
@@ -10,8 +10,8 @@
   "tw.inews",
   "tw.globlenewschannel",
   "tw.mnews",
-  "tw.ustv",
-  "tw.57"
+  "tw.ctitvnews",
+  "tw.ustv"
  ],
  "channels": [
   {
@@ -55,9 +55,9 @@
     "zh"
    ],
    "youtubeChannelId": "UCpu3bemTQwAU8PqM4kJdoEQ",
-   "youtubeVideoId": "dvEEebpDLKs",
+   "youtubeVideoId": "cdrj2WN3sEQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5014664",
    "description": {
     "en": "Pro-People's Republic of China online news channels in the Republic of China (Taiwan)",
@@ -621,9 +621,9 @@
     "zh"
    ],
    "youtubeChannelId": "UCCKuLtumYbtQsSRASl9H_iw",
-   "youtubeVideoId": "S1dvITZW0dA",
+   "youtubeVideoId": "9yQzW9QfQPw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q698965",
    "description": {
     "en": "radio broadcasting company of the Republic of China",
@@ -716,9 +716,9 @@
     "zh"
    ],
    "youtubeChannelId": "UCUaf4I5TYCExf9mWzv1cB_A",
-   "youtubeVideoId": "Bb0OtppfqcY",
+   "youtubeVideoId": "0zpSVh54wsc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5969604",
    "description": {
     "en": "radio station in Taiwan",

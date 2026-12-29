@@ -4,12 +4,12 @@
  "defaultTiles": ["vpitv", "unionradio"],
  "channels": [
   {"id": "vpitv", "name": "VPItv", "category": "news", "youtubeChannelId": "UCVFiIRuxJ2GmJLUkHmlmj4w", "youtubeVideoId": "vIP4__7NUHo", "embeddable": true, "live": true, "liveSince": "2026-12-10T17:29:15Z"},
-  {"id": "evtv", "name": "EVTV", "category": "news", "youtubeChannelId": "UCshe7-1A5MN_ArHsG_3V41g", "youtubeVideoId": "ncNCZafmkTY", "embeddable": true, "live": true, "liveSince": "2026-12-28T16:16:45Z", "languages": ["es"]},
+  {"id": "evtv", "name": "EVTV", "category": "news", "youtubeChannelId": "UCshe7-1A5MN_ArHsG_3V41g", "youtubeVideoId": "ncNCZafmkTY", "embeddable": true, "live": false, "languages": ["es"]},
   {"id": "elpitazo", "name": "El Pitazo", "category": "news", "youtubeChannelId": "UCehmligXGWQbJGQF12cK9UA", "youtubeVideoId": "-ZZa0mO1eJY", "embeddable": true, "live": false},
   {"id": "noticiasvenevision", "name": "Noticias Venevisión", "category": "news", "youtubeChannelId": "UCR1tLg8fy9dklmhZPf0qCWQ", "youtubeVideoId": "kMU4TgGUu8k", "embeddable": true, "live": false, "languages": ["es"]},
   {"id": "globovision", "name": "Globovisión", "category": "news", "embeddable": true, "dailymotionId": "xio7e2", "dailymotionLive": true, "languages": ["es"], "wikidata": "Q5571087"},
   {"id": "telesurenglish", "name": "teleSUR English", "category": "news", "youtubeChannelId": "UCmuTmpLY35O3csvhyA6vrkg", "youtubeVideoId": "bp3Rg7kkBKw", "embeddable": true, "live": true, "liveSince": "2026-11-13T00:18:30Z", "languages": ["en"]},
-  {"id": "laiguanatv", "name": "La Iguana TV", "category": "news", "youtubeChannelId": "UCCc2H9_eNnU7ucq2n7Sh3Rg", "youtubeVideoId": "HzSU-WL0gnY", "embeddable": true, "live": true, "liveSince": "2026-12-28T12:51:42Z", "wikidata": "Q141914802"},
+  {"id": "laiguanatv", "name": "La Iguana TV", "category": "news", "youtubeChannelId": "UCCc2H9_eNnU7ucq2n7Sh3Rg", "youtubeVideoId": "hmiBDf72U80", "embeddable": true, "live": true, "liveSince": "2026-12-29T00:00:42Z", "wikidata": "Q141914802"},
   {"id": "vtv", "name": "VTV", "category": "broadcast", "youtubeChannelId": "UC_8sCVycu3FXidPNoZwOHqA", "youtubeVideoId": "FCv4fZeJXeM", "embeddable": true, "live": true, "liveSince": "2026-12-25T23:57:02Z", "languages": ["es"]},
   {"id": "latele", "name": "La Tele Tuya", "category": "broadcast", "embeddable": true, "dailymotionId": "x9n8qwq", "dailymotionLive": true, "languages": ["es"], "wikidata": "Q25513835"},
   {"id": "unionradio", "name": "Unión Radio", "category": "radio", "youtubeChannelId": "UC9LrWd-4NU7NJYhBvwIgFkQ", "youtubeVideoId": "r2_8jkkZWKA", "embeddable": true, "live": false, "wikidata": "Q5770016"}

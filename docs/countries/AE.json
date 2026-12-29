@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "AE",
- "version": 2026122817,
+ "version": 2026122901,
  "defaultTiles": [
   "ae.alarabiya",
   "ae.skynewsarabia",
@@ -9,7 +9,6 @@
   "ae.almashhad",
   "ae.cnbcarabia",
   "ae.alarabiyabusiness",
-  "ae.spacetoon",
   "ae.alarabiyafm"
  ],
  "channels": [
@@ -275,7 +274,7 @@
    "youtubeChannelId": "UCuQKih3Ac3NABADQKQdeV6A",
    "youtubeVideoId": "zBfCBd2kxyA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q497465",
    "description": {
     "en": "Arabic-language children's television channel",
