@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "CL",
- "version": 2026122918,
+ "version": 2026122923,
  "defaultTiles": [
   "cl.24horas",
   "cl.chvnoticias",
@@ -10,8 +10,8 @@
   "cl.biobio",
   "cl.chilevision",
   "cl.senado",
-  "cl.camara",
-  "cl.cooperativa"
+  "cl.cooperativa",
+  "cl.tvn"
  ],
  "channels": [
   {
@@ -296,7 +296,7 @@
     "es"
    ],
    "youtubeChannelId": "UCEpId-jtRABuZyX6D2z6FZQ",
-   "youtubeVideoId": "r79qxhzf6gM",
+   "youtubeVideoId": "IQj_h0Sxq04",
    "embeddable": true,
    "live": true,
    "wikidata": "Q597946",
@@ -364,7 +364,7 @@
    "youtubeChannelId": "UCd4D3LfXC_9MY2zSv_3gMgw",
    "youtubeVideoId": "eWhbMCQ9lqE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q600805",
    "description": {
     "en": "Chilean media network",
@@ -430,7 +430,7 @@
    "youtubeChannelId": "UCZnboDa_k5jxFCGp6jVhpUQ",
    "youtubeVideoId": "jioID7mCKMo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3547157",
    "description": {
     "en": "Chilean television channel, formerly known as UCV Televisión",
@@ -542,7 +542,7 @@
    "youtubeChannelId": "UCYd5k2TyOyOmUJNx0SH17KA",
    "youtubeVideoId": "kKOIKP35-3c",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2119518",
    "description": {
     "en": "Lower house of Chile's National Congress",
@@ -596,7 +596,7 @@
     "es"
    ],
    "youtubeChannelId": "UCczkrFICr0xEgDsk51zZojA",
-   "youtubeVideoId": "8b2p9_ZJumU",
+   "youtubeVideoId": "Hxb8nu9GlH0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5653556",
@@ -717,7 +717,7 @@
    "youtubeChannelId": "UCoWsL-wFoohh78hRo_eZARA",
    "youtubeVideoId": "p5wmCL0dkCU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

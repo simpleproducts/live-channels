@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026122918,
+ "version": 2026122923,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
   "mx.adnnoticias",
   "mx.heraldo",
-  "mx.aristegui",
   "mx.multimedios",
-  "mx.imagenradio",
   "mx.distritocomedia",
-  "mx.imagentv"
+  "mx.radioformula",
+  "mx.wradio",
+  "mx.imagenradio"
  ],
  "channels": [
   {
@@ -139,7 +139,7 @@
     "es"
    ],
    "youtubeChannelId": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
-   "youtubeVideoId": "WOty0-y64pY",
+   "youtubeVideoId": "OdykweC6Tx4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q65047709",
@@ -213,7 +213,7 @@
    "youtubeChannelId": "UCafNntv_qTQB26AvbEQNHPw",
    "youtubeVideoId": "R7rg-icykDQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q61998946",
    "description": {
     "en": "Mexico online newspaper",
@@ -383,7 +383,7 @@
    "youtubeChannelId": "UCl5JKSQsl-_WSU1rz7_BCJA",
    "youtubeVideoId": "2XeSa0uVDd4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "dailymotionId": "x96n7we",
    "dailymotionLive": false,
    "wikidata": "Q27031787",
@@ -636,7 +636,7 @@
     "es"
    ],
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
-   "youtubeVideoId": "ixXG-ycoMzQ",
+   "youtubeVideoId": "Clq261_2VX0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q20847624",
@@ -661,7 +661,7 @@
     "es"
    ],
    "youtubeChannelId": "UCvBOzeIHYAxyucUBGxGlYWw",
-   "youtubeVideoId": "vpW8x_fjNhw",
+   "youtubeVideoId": "Ojhfza5BC_8",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -679,7 +679,7 @@
     "es"
    ],
    "youtubeChannelId": "UCB0BUmdBOrH9mYU2ebs1eWA",
-   "youtubeVideoId": "qHKR7fqqlTw",
+   "youtubeVideoId": "egHVeuGPeWo",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -717,7 +717,7 @@
    "youtubeChannelId": "UC2Rzh4jFfYnk2VkUSDwCpyA",
    "youtubeVideoId": "zdLkKkMTPKk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

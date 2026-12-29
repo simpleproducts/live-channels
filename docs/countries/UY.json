@@ -1,9 +1,11 @@
 {
  "schema": 2,
  "code": "UY",
- "version": 2026122909,
+ "version": 2026122923,
  "defaultTiles": [
-  "uy.sarandi"
+  "uy.elobservadoruy",
+  "uy.tnu",
+  "uy.carve"
  ],
  "channels": [
   {
@@ -14,9 +16,9 @@
     "es"
    ],
    "youtubeChannelId": "UCLvbVJDsVX4-qoyladIiVaQ",
-   "youtubeVideoId": "YKvEHFxoeRo",
+   "youtubeVideoId": "TqrMv7cT8nw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q892935",
    "description": {
     "en": "Uruguayan newspaper",
@@ -102,9 +104,9 @@
     "es"
    ],
    "youtubeChannelId": "UCMHQqhtbpxfcnPPYpryapHA",
-   "youtubeVideoId": "KC-Lb1zQpPo",
+   "youtubeVideoId": "lxXMAnAML1E",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1775667",
    "description": {
     "en": "national public television network of Uruguay",
@@ -326,9 +328,9 @@
     "es"
    ],
    "youtubeChannelId": "UC8Ax1knAw4A1Gbwfg4chaKQ",
-   "youtubeVideoId": "VyOt8vZYN04",
+   "youtubeVideoId": "Xhx6Euf2Dh8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q16953379",
    "description": {
     "en": "radio station in Uruguay",
@@ -373,7 +375,7 @@
    "youtubeChannelId": "UC0HcjuycMRw7SbZ7s4CnaGQ",
    "youtubeVideoId": "7AzL1hcpWRY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

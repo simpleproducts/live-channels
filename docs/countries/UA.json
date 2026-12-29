@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "UA",
- "version": 2026122918,
+ "version": 2026122923,
  "defaultTiles": [
   "ua.suspilne",
-  "ua.tsn",
   "ua.espreso",
   "ua.5kanal",
   "ua.united24",
   "ua.tv",
   "ua.myukraina",
+  "ua.tsn",
   "ua.faktyictv",
-  "ua.kyiv24"
+  "ua.freedom"
  ],
  "channels": [
   {
@@ -47,7 +47,7 @@
     "uk"
    ],
    "youtubeChannelId": "UCXoJ8kY9zpLBEz-8saaT3ew",
-   "youtubeVideoId": "PKt2aegHKbo",
+   "youtubeVideoId": "k8m1NXiJY5k",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4449066",
@@ -83,7 +83,7 @@
     "uk"
    ],
    "youtubeChannelId": "UCG26bSkEjJc7SqGsxoHNnbA",
-   "youtubeVideoId": "jKzy_VmXaTs",
+   "youtubeVideoId": "F5SbY8bNQ7A",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4041002",
@@ -159,7 +159,7 @@
    "youtubeChannelId": "UCT8m5Ltxs5tkhRzvHeAPrtA",
    "youtubeVideoId": "ZpjFGvsaEXc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -175,7 +175,7 @@
     "ru"
    ],
    "youtubeChannelId": "UCt3igz3aIXfS108KV_jZsMA",
-   "youtubeVideoId": "pAbXEOE4-rU",
+   "youtubeVideoId": "BsewkoP4NWM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q27638992",
@@ -274,7 +274,7 @@
    "youtubeChannelId": "UCEC4D0dTTJr_EEnEJz15hnQ",
    "youtubeVideoId": "cDplWXTJF8c",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4030314",
    "description": {
     "en": "Ukrainian 24-hour news TV channel",

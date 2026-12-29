@@ -1,13 +1,11 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026122918,
+ "version": 2026122923,
  "defaultTiles": [
   "pe.latina",
+  "pe.pbo",
   "pe.rpp",
-  "pe.tvperunoticias",
-  "pe.elcomercio",
-  "pe.panamericana",
   "pe.congreso"
  ],
  "channels": [
@@ -19,9 +17,9 @@
     "es"
    ],
    "youtubeChannelId": "UCgR0st4ZLABi-LQcWNu3wnQ",
-   "youtubeVideoId": "upXV-_J3bWI",
+   "youtubeVideoId": "uH2oGbJFmFc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -75,7 +73,7 @@
     "es"
    ],
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
-   "youtubeVideoId": "9-VgY67RIvI",
+   "youtubeVideoId": "esLjXmcPnNA",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3090686",
@@ -153,7 +151,7 @@
    "youtubeChannelId": "UCkZCoc42IipR1ucqJmIehsA",
    "youtubeVideoId": "c1NlL4VCpwA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q17630941",
    "description": {
     "en": "Peruvian news television channel",
@@ -220,7 +218,7 @@
    "youtubeChannelId": "UCLtGUPjKLqa3zgdmhKCZONg",
    "youtubeVideoId": "eeyz01kAx9I",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1324020",
    "description": {
     "en": "newspaper from Peru",
@@ -338,7 +336,7 @@
    "youtubeChannelId": "UCOyD-kV3zB8Cm4LI4qtd9tA",
    "youtubeVideoId": "mNRR3Nikyuc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "dailymotionId": "xa50i1c",
    "dailymotionLive": true,
    "wikidata": "Q586523",
