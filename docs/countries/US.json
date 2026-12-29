@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026122901,
+ "version": 2026122909,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
+  "us.livenow",
   "us.newsmax",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
   "us.realamerica39svoice",
-  "us.nbcnews",
-  "us.livenow"
+  "us.nbcnews"
  ],
  "channels": [
   {
@@ -980,7 +980,7 @@
    "youtubeChannelId": "UC8Ioh4atNDO5a0Vy2qFmauQ",
    "youtubeVideoId": "BLtN149FP_A",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1334450",
    "description": {
     "en": "television station",
@@ -1734,7 +1734,7 @@
     "en"
    ],
    "youtubeChannelId": "UCF8HUTbUwPKh2Q-KpGOCVGw",
-   "youtubeVideoId": "A3b3igz8ADo",
+   "youtubeVideoId": "WVIsERSKo54",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -3091,7 +3091,7 @@
    "youtubeChannelId": "UCBnLE14tUHTDyDc8Xij9rAg",
    "youtubeVideoId": "-AzXCQobRH0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q16842281",
    "description": {
     "en": "television series",

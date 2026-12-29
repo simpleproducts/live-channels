@@ -1,9 +1,10 @@
 {
  "schema": 2,
  "code": "MA",
- "version": 2026122901,
+ "version": 2026122909,
  "defaultTiles": [
-  "ma.m24tv"
+  "ma.m24tv",
+  "ma.medradioofficiel"
  ],
  "channels": [
   {
@@ -36,9 +37,9 @@
     "fr"
    ],
    "youtubeChannelId": "UCgEL_zmaQl_8FzOLscGIA-g",
-   "youtubeVideoId": "3CRGrWfHGpI",
+   "youtubeVideoId": "SgeHPsN3wUg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q25451081",
    "description": {
     "en": "radio station in Morocco",

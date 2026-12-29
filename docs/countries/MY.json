@@ -1,14 +1,13 @@
 {
  "schema": 2,
  "code": "MY",
- "version": 2026122901,
+ "version": 2026122909,
  "defaultTiles": [
   "my.awani",
   "my.beritartm",
-  "my.buletintv3",
   "my.sinarharian",
-  "my.beritaharian",
-  "my.suriamalaysia"
+  "my.suriamalaysia",
+  "my.aifm"
  ],
  "channels": [
   {
@@ -86,7 +85,7 @@
    "youtubeChannelId": "UC2p8wkJVSjsMsRv0MjTikgA",
    "youtubeVideoId": "6ddTPd9xNZM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1087303",
    "description": {
     "en": "Malaysian private television station",
@@ -137,7 +136,7 @@
     "ms"
    ],
    "youtubeChannelId": "UCY4WxCgJjIJghSQifLSs3yg",
-   "youtubeVideoId": "QAzQ-pRVmhA",
+   "youtubeVideoId": "nlKGE38mNXc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7521805",
@@ -211,7 +210,7 @@
    "youtubeChannelId": "UCoV8oT-GyqYSJkxzuAKG3Jw",
    "youtubeVideoId": "jMCzOKnFBQw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2211269",
    "description": {
     "en": "Malaysian newspaper",
@@ -326,9 +325,9 @@
     "zh"
    ],
    "youtubeChannelId": "UCywk3jQt1NzS4iSdyCYa45g",
-   "youtubeVideoId": "6N1j3_sdTrc",
+   "youtubeVideoId": "MLcM-VBVQEs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1705610",
    "description": {
     "en": "Malaysian radio station",

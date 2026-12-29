@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026122901,
+ "version": 2026122909,
  "defaultTiles": [
   "ph.untv",
   "ph.abscbn",
+  "ph.gma",
+  "ph.news5",
   "ph.net25",
   "ph.onenewsph",
-  "ph.dzxlnews",
+  "ph.anc",
   "ph.dzrh",
-  "ph.loveradio",
-  "ph.dyvlaksyonradyo819khz",
-  "ph.dzrj810amradyobandido"
+  "ph.loveradio"
  ],
  "channels": [
   {
@@ -23,7 +23,7 @@
     "en"
    ],
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
-   "youtubeVideoId": "q9rhf-6qKXk",
+   "youtubeVideoId": "JYofkly8D2g",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4261635",
@@ -62,9 +62,9 @@
     "en"
    ],
    "youtubeChannelId": "UCqYw-CTd1dU2yGI71sEyqNw",
-   "youtubeVideoId": "hrfx7yKMdfk",
+   "youtubeVideoId": "8mL34C6Uwg4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5513725",
    "description": {
     "en": "news division of GMA Network Inc.",
@@ -90,9 +90,9 @@
     "en"
    ],
    "youtubeChannelId": "UCvi6hEzLM-Z_unKPSuuzKvg",
-   "youtubeVideoId": "9agNolh5Gpg",
+   "youtubeVideoId": "tHAf1-1-4pc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -134,9 +134,9 @@
     "en"
    ],
    "youtubeChannelId": "UCGEbMwiX774cseKvJqF9R2g",
-   "youtubeVideoId": "4MeR6xeTul4",
+   "youtubeVideoId": "X9YGjnw5Giw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -176,7 +176,7 @@
     "en"
    ],
    "youtubeChannelId": "UCnYlMfpbCIg54cEyUiE42vw",
-   "youtubeVideoId": "UcXrey7D-E8",
+   "youtubeVideoId": "PDjHgzA1W40",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -270,7 +270,7 @@
     "en"
    ],
    "youtubeChannelId": "UCzEAC4xGrhpShopTYgBhGJA",
-   "youtubeVideoId": "x6XlUF5z_ts",
+   "youtubeVideoId": "f886UFz5Lfg",
    "embeddable": true,
    "live": true,
    "wikidata": "Q55627576",
@@ -297,7 +297,7 @@
    "youtubeChannelId": "UC0x58b8W1OdhFcr3RJmJbmg",
    "youtubeVideoId": "bLUDNSypfTQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3551666",
    "description": {
     "en": "radio station in Mega Manila",
@@ -390,7 +390,7 @@
    "youtubeChannelId": "UCZTlGPEnQ66TFG0m6Wa3KFQ",
    "youtubeVideoId": "jX5hX7me_Vc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3547823",
    "description": {
     "en": "radio station in Mega Manila",
@@ -695,7 +695,7 @@
     "en"
    ],
    "youtubeChannelId": "UC934DvzBQQnB5qBJpc50obg",
-   "youtubeVideoId": "lH7KUnItcB4",
+   "youtubeVideoId": "bB1DPAIuEUU",
    "embeddable": true,
    "live": true,
    "wikidata": "Q6691186",
@@ -719,7 +719,7 @@
     "en"
    ],
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
-   "youtubeVideoId": "ZAzg1R_BhCc",
+   "youtubeVideoId": "C4HEttT_R08",
    "embeddable": true,
    "live": true,
    "wikidata": "Q85755437",
@@ -742,7 +742,7 @@
     "en"
    ],
    "youtubeChannelId": "UC1f5yN0Hdibzm3JqqUswKvA",
-   "youtubeVideoId": "CKVHIzIfZQI",
+   "youtubeVideoId": "aEPsyPbvev0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3545756",
@@ -766,9 +766,9 @@
     "en"
    ],
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
-   "youtubeVideoId": "HIsSjcF3ldU",
+   "youtubeVideoId": "DGUgQNgOduk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5206882",
    "description": {
     "en": "radio station in Iloilo City, Philippines",
@@ -790,7 +790,7 @@
     "en"
    ],
    "youtubeChannelId": "UCBb8SMaygsCq8Mo0cJA0b9g",
-   "youtubeVideoId": "bEm4Cd6S0yY",
+   "youtubeVideoId": "HA817WZ7Mmo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q141126212",
