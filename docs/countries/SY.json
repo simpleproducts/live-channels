@@ -1,11 +1,10 @@
 {
  "schema": 2,
  "code": "SY",
- "version": 2026122909,
+ "version": 2026122918,
  "defaultTiles": [
   "sy.syriannewschannel",
-  "sy.syriatv",
-  "sy.radiodamascus"
+  "sy.syriatv"
  ],
  "channels": [
   {
@@ -110,7 +109,7 @@
    "youtubeChannelId": "UCuRhKxUq_3-NP1D8aKfIHLw",
    "youtubeVideoId": "F9oRwNFwh-Q",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q20393961",
    "description": {
     "en": "radio station in Syria",

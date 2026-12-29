@@ -1,10 +1,11 @@
 {
  "schema": 2,
  "code": "CA",
- "version": 2026122609,
+ "version": 2026122918,
  "defaultTiles": [
   "ca.cbcnews",
   "ca.theweathernetwork",
+  "ca.globalnews",
   "ca.lovenature"
  ],
  "channels": [
@@ -105,9 +106,9 @@
     "fr"
    ],
    "youtubeChannelId": "UChLtXXpo4Ge1ReTEboVvTDg",
-   "youtubeVideoId": "3kKvz08lS90",
+   "youtubeVideoId": "IXwzGGq8QyI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5570514",
    "description": {
     "en": "Canadian news network, division of Global Television Network",

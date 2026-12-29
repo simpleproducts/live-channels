@@ -1,12 +1,9 @@
 {
  "schema": 2,
  "code": "HK",
- "version": 2026122909,
+ "version": 2026122918,
  "defaultTiles": [
-  "hk.phoenixtv",
-  "hk.passiontimeshk",
-  "hk.01",
-  "hk.rthk"
+  "hk.phoenixtv"
  ],
  "channels": [
   {
@@ -100,7 +97,7 @@
    "youtubeChannelId": "UCoAf_IAZKhnUb0AajE5VSyA",
    "youtubeVideoId": "Yctr9wUkInI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q15904208",
    "description": {
     "en": "Hong Kong news company",
@@ -199,7 +196,7 @@
    "youtubeChannelId": "UCTxyBu9VWUq5LXezXwy_SGg",
    "youtubeVideoId": "sP1KcRq-iws",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q22774484",
    "description": {
     "en": "Hong Kong online news organization",
@@ -257,7 +254,7 @@
    "youtubeChannelId": "UC6of7UYhctnYmqABjUqzuxw",
    "youtubeVideoId": "-2Z1a-mxZE4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1153480",
    "description": {
     "en": "Hong Kong public broadcaster",

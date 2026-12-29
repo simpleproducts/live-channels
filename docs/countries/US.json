@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026122909,
+ "version": 2026122918,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
-  "us.livenow",
   "us.newsmax",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
   "us.realamerica39svoice",
-  "us.nbcnews"
+  "us.nbcnews",
+  "us.livenow"
  ],
  "channels": [
   {
@@ -242,7 +242,7 @@
     "en"
    ],
    "youtubeChannelId": "UCeY0bbntWzzVIaj2z3QigXg",
-   "youtubeVideoId": "HSplYUJSUqg",
+   "youtubeVideoId": "VfsWlxA6zs0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2877626",
@@ -306,7 +306,7 @@
     "en"
    ],
    "youtubeChannelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
-   "youtubeVideoId": "cnHkblaYb48",
+   "youtubeVideoId": "YbWyC2BHti0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q121917610",
@@ -362,9 +362,9 @@
     "en"
    ],
    "youtubeChannelId": "UCTln5ss6h6L_xNfMeujfPbg",
-   "youtubeVideoId": "fhbvu6drIIw",
+   "youtubeVideoId": "VKTXhSKArqo",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q16957649",
    "description": {
     "en": "United States news network",
@@ -505,9 +505,9 @@
     "en"
    ],
    "youtubeChannelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-   "youtubeVideoId": "IAZNuuaLTy4",
+   "youtubeVideoId": "h8cRzDp_0r4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7118447",
    "description": {
     "en": "daily public television news program in the United States",
@@ -572,9 +572,9 @@
     "en"
    ],
    "youtubeChannelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-   "youtubeVideoId": "BUjWq63U01Y",
+   "youtubeVideoId": "EvaANx7ok1w",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q40469",
    "description": {
     "en": "American not-for-profit news agency",
@@ -821,9 +821,9 @@
     "en"
    ],
    "youtubeChannelId": "UCPWXiRWZ29zrxPFIQT7eHSA",
-   "youtubeVideoId": "1q7vXLVCcCs",
+   "youtubeVideoId": "Uj4k3696lr0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7739683",
    "description": {
     "en": "newspaper in Washington, D.C.",
@@ -878,9 +878,9 @@
     "en"
    ],
    "youtubeChannelId": "UCP6HGa63sBC7-KHtkme-p-g",
-   "youtubeVideoId": "_FhUXQd2xck",
+   "youtubeVideoId": "Shd2jpqOQ3w",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q39681",
    "description": {
     "en": "American national daily newspaper",
@@ -978,9 +978,9 @@
     "en"
    ],
    "youtubeChannelId": "UC8Ioh4atNDO5a0Vy2qFmauQ",
-   "youtubeVideoId": "BLtN149FP_A",
+   "youtubeVideoId": "07uekUhiHlE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1334450",
    "description": {
     "en": "television station",
@@ -1276,9 +1276,9 @@
     "en"
    ],
    "youtubeChannelId": "UC8BxSGcBKriJvoeyKOnJ6tA",
-   "youtubeVideoId": "yW_lmJ6exZ8",
+   "youtubeVideoId": "dLAERIxoMu4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q255700",
    "description": {
     "en": "American newspaper",
@@ -1736,7 +1736,7 @@
    "youtubeChannelId": "UCF8HUTbUwPKh2Q-KpGOCVGw",
    "youtubeVideoId": "WVIsERSKo54",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -2395,7 +2395,7 @@
    "youtubeChannelId": "UCNXjJ4Igw2Ir8774eBNb4yA",
    "youtubeVideoId": "7cN52lCntGc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6336552",
    "description": {
     "en": "CBS television affiliate in Jefferson City, Missouri, United States",
@@ -3803,9 +3803,9 @@
     "en"
    ],
    "youtubeChannelId": "UC57YZqlPU8c3wQWLvncjzqQ",
-   "youtubeVideoId": "0jZXPv5VHwg",
+   "youtubeVideoId": "r91Z9cSTuVI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7310975",
    "description": {
     "en": "Catholic talk radio network in the United States"
