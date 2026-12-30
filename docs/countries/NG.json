@@ -1,15 +1,14 @@
 {
  "schema": 2,
  "code": "NG",
- "version": 2026122923,
+ "version": 2026123006,
  "defaultTiles": [
   "ng.channelstv",
   "ng.arisenews",
   "ng.tvcnews",
   "ng.trusttvnews",
   "ng.ntalive",
-  "ng.ait",
-  "ng.dovetelevision"
+  "ng.ait"
  ],
  "channels": [
   {
@@ -186,7 +185,7 @@
    "youtubeChannelId": "UCbgM7xAXYYB6eX_CipYlTQw",
    "youtubeVideoId": "QJcg_g4Knek",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q99519020",
    "description": {
     "en": "television station of The Redeemed Christian Church of God",

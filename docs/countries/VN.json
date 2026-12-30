@@ -1,11 +1,9 @@
 {
  "schema": 2,
  "code": "VN",
- "version": 2026122923,
+ "version": 2026123006,
  "defaultTiles": [
-  "vn.antv",
-  "vn.baotienphongnews",
-  "vn.vtv8aitruyenhinhvietnam"
+  "vn.baotienphongnews"
  ],
  "channels": [
   {
@@ -18,7 +16,7 @@
    "youtubeChannelId": "UCIg56SgvoZF8Qg0Jx_gh6Pg",
    "youtubeVideoId": "wX3HjLxnjzA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -150,7 +148,7 @@
     "vi"
    ],
    "youtubeChannelId": "UCotkNLf_Y3jfbLWuSFUCSBQ",
-   "youtubeVideoId": "aPWKUCAto3s",
+   "youtubeVideoId": "7_xKDvae8jg",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7801032",
@@ -360,7 +358,7 @@
    "youtubeChannelId": "UCKSzIR-Eb4gol3Zj0kAjHNw",
    "youtubeVideoId": "5egr3mpB2dY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q24958410",
    "description": {
     "en": "Vietnamese television channel",
