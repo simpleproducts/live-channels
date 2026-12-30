@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026122923,
+ "version": 2026123015,
  "defaultTiles": [
   "gb.skynews",
   "gb.bbcnews",
   "gb.gbnews",
   "gb.talktv",
+  "gb.reuters",
+  "gb.independent",
+  "gb.thesun",
   "gb.bbcnewsarabic",
-  "gb.alhiwartv",
-  "gb.timesradio",
-  "gb.babytvnurseryrhymescarto",
-  "gb.talksport"
+  "gb.alhiwartv"
  ],
  "channels": [
   {
@@ -212,9 +212,9 @@
     "en"
    ],
    "youtubeChannelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-   "youtubeVideoId": "BF6u0RRNG-4",
+   "youtubeVideoId": "0ahuWjIoFVc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q130879",
    "description": {
     "en": "international news agency",
@@ -538,9 +538,9 @@
     "en"
    ],
    "youtubeChannelId": "UCshwRhftzkiov5wKR7M_LsQ",
-   "youtubeVideoId": "UhOcU4MBRWY",
+   "youtubeVideoId": "J71UQYhflZQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q11149",
    "description": {
     "en": "British national daily newspaper",
@@ -640,9 +640,9 @@
     "en"
    ],
    "youtubeChannelId": "UCIzXayRP7-P0ANpq-nD-h5g",
-   "youtubeVideoId": "LAovyq1rvqM",
+   "youtubeVideoId": "16mnwag87vU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q208875",
    "description": {
     "en": "British tabloid newspaper",
@@ -736,9 +736,9 @@
     "ta"
    ],
    "youtubeChannelId": "UCZinho9wu3iAeRpUXvAMzBQ",
-   "youtubeVideoId": "eNiXyRzOif0",
+   "youtubeVideoId": "BdhNMx5RTPM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q12978896",
    "description": {
     "en": "London-based multimedia company",

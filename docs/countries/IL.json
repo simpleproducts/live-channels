@@ -1,10 +1,14 @@
 {
  "schema": 2,
  "code": "IL",
- "version": 2026123006,
+ "version": 2026123015,
  "defaultTiles": [
   "il.i24he",
-  "il.c14"
+  "il.c14",
+  "il.i24en",
+  "il.i24ar",
+  "il.9",
+  "il.knesset"
  ],
  "channels": [
   {
@@ -15,9 +19,9 @@
     "en"
    ],
    "youtubeChannelId": "UCvHDpsWKADrDia0c99X37vg",
-   "youtubeVideoId": "KmF6YzhJfvk",
+   "youtubeVideoId": "2vHbeDNtbU0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q13612085",
    "description": {
     "en": "International television news channel",
@@ -61,9 +65,9 @@
     "ar"
    ],
    "youtubeChannelId": "UC4LYR3v6kOIgEjrVARODP3w",
-   "youtubeVideoId": "mdECYk5bwac",
+   "youtubeVideoId": "2fS2HFWceoY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q13612085",
    "description": {
     "en": "International television news channel",
@@ -107,7 +111,7 @@
     "he"
    ],
    "youtubeChannelId": "UCisowXt5wZkp2sR3rFh9lnQ",
-   "youtubeVideoId": "BxEOFXUMeKA",
+   "youtubeVideoId": "48I1amEU0CY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q136932915",
@@ -165,9 +169,9 @@
     "ru"
    ],
    "youtubeChannelId": "UCixtbfonx_QIjS1DB96zcFg",
-   "youtubeVideoId": "OOmxuy2ETao",
+   "youtubeVideoId": "29cWBTKnxzg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2910200",
    "description": {
     "en": "Russian-speaking Israeli television channel",
@@ -304,9 +308,9 @@
     "he"
    ],
    "youtubeChannelId": "UCpjNXONNE-JUz7QACB1Cgcw",
-   "youtubeVideoId": "QhPXypyEEMI",
+   "youtubeVideoId": "mcl7BX-QXP8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q279320",
    "description": {
     "en": "Israeli television channel",

@@ -1,13 +1,15 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026123006,
+ "version": 2026123015,
  "defaultTiles": [
   "ph.untv",
+  "ph.gma",
+  "ph.news5",
   "ph.dzrh",
-  "ph.teleradyo",
   "ph.loveradio",
   "ph.yesfmmanila",
+  "ph.aksyonradyoiloilo",
   "ph.easyrockmanila",
   "ph.tv5philippines"
  ],
@@ -60,9 +62,9 @@
     "en"
    ],
    "youtubeChannelId": "UCqYw-CTd1dU2yGI71sEyqNw",
-   "youtubeVideoId": "ZIUkuuPUNbQ",
+   "youtubeVideoId": "RFIw1Kn-79Y",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5513725",
    "description": {
     "en": "news division of GMA Network Inc.",
@@ -132,9 +134,9 @@
     "en"
    ],
    "youtubeChannelId": "UCGEbMwiX774cseKvJqF9R2g",
-   "youtubeVideoId": "Jo5dwkiUZIs",
+   "youtubeVideoId": "QLS4VRYwAVA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -657,7 +659,7 @@
    "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
    "youtubeVideoId": "p-iAwYhWtKg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -764,9 +766,9 @@
     "en"
    ],
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
-   "youtubeVideoId": "VCZwR-XYoCo",
+   "youtubeVideoId": "k7xU-AIcDrE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5206882",
    "description": {
     "en": "radio station in Iloilo City, Philippines",

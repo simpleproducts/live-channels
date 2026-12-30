@@ -1,12 +1,13 @@
 {
  "schema": 2,
  "code": "EG",
- "version": 2026123006,
+ "version": 2026123015,
  "defaultTiles": [
   "eg.alqahera",
   "eg.alghad",
   "eg.extranews",
-  "eg.alkaherawalnas"
+  "eg.alkaherawalnas",
+  "eg.ctvegypt"
  ],
  "channels": [
   {
@@ -277,9 +278,9 @@
     "ar"
    ],
    "youtubeChannelId": "UCYohbAToXhhGvZONgZ1xAGw",
-   "youtubeVideoId": "xgqo_BswsQY",
+   "youtubeVideoId": "xxWswuMb3_Y",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q847733",
    "description": {
     "en": "Egyptian TV channel",
