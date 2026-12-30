@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "BR",
- "version": 2026123015,
+ "version": 2026123021,
  "defaultTiles": [
   "br.jovempan",
   "br.recordnews",
   "br.cnnbrasil",
   "br.sbtnews",
-  "br.canalrural",
-  "br.uol",
-  "br.metropoles",
   "br.tv247",
-  "br.tvthsbtvale"
+  "br.tvthsbtvale",
+  "br.canalgov",
+  "br.riotvcamara",
+  "br.gaucha"
  ],
  "channels": [
   {
@@ -53,7 +53,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCvdwhh_fDyWccR42-rReZLw",
-   "youtubeVideoId": "90Y1XrcwDVw",
+   "youtubeVideoId": "vKQt9vBwdz0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q61037218",
@@ -141,7 +141,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC376n347Ob5Lwzq2WGzF1AA",
-   "youtubeVideoId": "5FHLp45iXGs",
+   "youtubeVideoId": "8fztANZDyo0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q135520615",
@@ -166,7 +166,7 @@
    "youtubeChannelId": "UCcmbSgSpK0dQhw3IBaBGo-g",
    "youtubeVideoId": "tvKr7mCKuCI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q9693797",
    "description": {
     "pt-BR": "emissora de televisão brasileira"
@@ -188,7 +188,7 @@
    "youtubeChannelId": "UCVFbXI6Gu8U2f9Gjtxw4A-Q",
    "youtubeVideoId": "M5UQbE7WT3A",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -206,7 +206,7 @@
    "youtubeChannelId": "UC9mdw2mmn49ZuqGOpSri7Fw",
    "youtubeVideoId": "JDM8bHnMrSU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q56350071",
    "description": {
     "en": "Brazilian news portal",
@@ -271,7 +271,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCRuy5PigeeBuecKnwqhM4yg",
-   "youtubeVideoId": "XwpTrcGFr5w",
+   "youtubeVideoId": "8_jYVReZz8A",
    "embeddable": true,
    "live": true,
    "wikidata": "Q9663951",
@@ -510,9 +510,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCd7VVhgnd2eCv9JEghvR_1w",
-   "youtubeVideoId": "CzRz0ED2-js",
+   "youtubeVideoId": "CYVveeByaTY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1090363",
    "description": {
     "en": "Brazilian broadcast television network",
@@ -611,7 +611,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCumKvcgpO2MCQ45pi-fXf_g",
-   "youtubeVideoId": "ui_JaTuLGuA",
+   "youtubeVideoId": "59LP3d58F24",
    "embeddable": true,
    "live": true,
    "wikidata": "Q18242204",
@@ -715,7 +715,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC4HvOqEHSll8ieikr6ffvqQ",
-   "youtubeVideoId": "IDzQXUFYUl4",
+   "youtubeVideoId": "cKAJHXQqsCI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16496650",
@@ -762,7 +762,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC0BRJ5CnbHAvdOx2sv9XNnA",
-   "youtubeVideoId": "ATom042yrUI",
+   "youtubeVideoId": "yNFHAQOdf4c",
    "embeddable": true,
    "live": true,
    "wikidata": "Q10358163",
@@ -807,7 +807,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCX_Nxpcz-9EXhRIlaoo2c-w",
-   "youtubeVideoId": "bC11kb1ldXA",
+   "youtubeVideoId": "U253gIkwKFw",
    "embeddable": true,
    "live": true,
    "wikidata": "Q10376895",
@@ -832,7 +832,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC7nLWNgxf_v0dVzU8RnQYiA",
-   "youtubeVideoId": "gYaIu-U8G9Q",
+   "youtubeVideoId": "QoGHz6IK1po",
    "embeddable": true,
    "live": true,
    "wikidata": "Q10376926",
@@ -858,7 +858,7 @@
    "youtubeChannelId": "UCgIkaEvC4jBudVhxoZx9pGA",
    "youtubeVideoId": "MIAkiVn570Y",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10376925",
    "description": {
     "en": "television station in São Paulo, Brazil",
@@ -880,9 +880,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCi0ftpk_k9UhC2oNrnxatNA",
-   "youtubeVideoId": "xVvRo_9k6II",
+   "youtubeVideoId": "4xyWe4fHXVw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q10376930",
    "description": {
     "en": "television station in Manaus, Brazil",
@@ -904,7 +904,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCsO2cCvQPPDl7MC_nsfnnwg",
-   "youtubeVideoId": "upfXieOY0ZE",
+   "youtubeVideoId": "Lwr0MVnQk-o",
    "embeddable": true,
    "live": true,
    "wikidata": "Q10376928",
@@ -952,7 +952,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCGLsX_hLUxuqRkA-T1E0IuA",
-   "youtubeVideoId": "X_Dh3KixYEE",
+   "youtubeVideoId": "zxaMq099rCM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q10376933",
@@ -976,7 +976,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCzQxHUiLa5prpJoyOxS0GSA",
-   "youtubeVideoId": "S4MQNF3Irtw",
+   "youtubeVideoId": "6dVE79k7mT4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q10376936",
@@ -1000,7 +1000,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCfMTd6CM_6K0PAmhdfHv9Ag",
-   "youtubeVideoId": "ItEMmuUl1eI",
+   "youtubeVideoId": "03z6fHZkUTs",
    "embeddable": true,
    "live": true,
    "wikidata": "Q10376942",
@@ -1026,7 +1026,7 @@
    "youtubeChannelId": "UC2v6ld0iLyzDJBlyh3HC-Bw",
    "youtubeVideoId": "bDoqSZ6J7Bc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10376941",
    "description": {
     "en": "television station in Minas Gerais, Brazil",
@@ -1048,7 +1048,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCOFMoDHG-vKXs-f5vcG7JaQ",
-   "youtubeVideoId": "psXFjru6KFg",
+   "youtubeVideoId": "E5NQKFLwKYo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q10377072",
@@ -1098,7 +1098,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCoK3R5BtoYTmVblO_3wpGGg",
-   "youtubeVideoId": "rskE03kRNyQ",
+   "youtubeVideoId": "D0r38EsyOkg",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7672349",
@@ -1194,7 +1194,7 @@
    "youtubeChannelId": "UC-lgd682nAX962k_DxllU1g",
    "youtubeVideoId": "IwpALAnX1QA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q110920533",
    "description": {
     "en": "Record-affiliated TV station in Bacabal, Maranhão, Brazil",
@@ -1215,7 +1215,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC9GobOkoAvmuw3pXSjwQnIg",
-   "youtubeVideoId": "u65i4KJ99Qc",
+   "youtubeVideoId": "2wh8_INQ9cM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q10356621",
@@ -1237,7 +1237,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCDes47D0_xrzOm_r7b9RQAQ",
-   "youtubeVideoId": "tDSZURNYYqE",
+   "youtubeVideoId": "VkoA4ZJa_fc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q10356627",
@@ -1259,7 +1259,7 @@
     "pt"
    ],
    "youtubeChannelId": "UClG5ECaZCBQCzCpSqI7hWUA",
-   "youtubeVideoId": "09FBUU-ESUY",
+   "youtubeVideoId": "nauGqgsucFo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q10356628",
@@ -1281,7 +1281,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCfgLINec5p8KFyWVnogp1BA",
-   "youtubeVideoId": "8lT4AL1eSqk",
+   "youtubeVideoId": "lnMPUk5Kh0k",
    "embeddable": true,
    "live": true,
    "wikidata": "Q10366361",
@@ -1327,9 +1327,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCMSrXa-KdG0C8QyujHjJVEg",
-   "youtubeVideoId": "jHaH1jspyXk",
+   "youtubeVideoId": "O0DoA7KmAds",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q97172493",
    "description": {
     "en": "television station in Ceará, Brazil",
@@ -1353,7 +1353,7 @@
    "youtubeChannelId": "UCBiZg7ojHPU8ShY7s8xQ6bg",
    "youtubeVideoId": "rd4RNkIiSIo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7276770",
    "description": {
     "en": "Brazilian regional television network based in Paraná",
@@ -1379,7 +1379,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC3croy4Mmkr_CpssQihMytw",
-   "youtubeVideoId": "kemvGd3C4jY",
+   "youtubeVideoId": "aLOxBkZCJ60",
    "embeddable": true,
    "live": true,
    "wikidata": "Q10377135",
@@ -1403,7 +1403,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC4WNZYa1d0HVzdVWlfJEGjw",
-   "youtubeVideoId": "l6kAAUYZLNo",
+   "youtubeVideoId": "0HTPvuk2-KY",
    "embeddable": true,
    "live": true,
    "wikidata": "Q132181341",
@@ -1602,7 +1602,7 @@
    "youtubeChannelId": "UC3KHYFWeB0WimMBfm3NEahQ",
    "youtubeVideoId": "2LLYL_53lVc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1783492",
    "description": {
     "en": "Brazilian web content, products and services firm",
@@ -1634,7 +1634,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCbiGwU0-W1XCDUrt3BTVrag",
-   "youtubeVideoId": "qwf-Dwd8WpU",
+   "youtubeVideoId": "hAmxQoxhhrk",
    "embeddable": true,
    "live": true,
    "wikidata": "Q7385857",
@@ -1664,7 +1664,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCWijW6tW0iI5ghsAbWDFtTg",
-   "youtubeVideoId": "La5obMdWGAs",
+   "youtubeVideoId": "A37-i92igg8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4854200",
@@ -1691,7 +1691,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC9T0ZAarQHL4cJGFzORVsFg",
-   "youtubeVideoId": "RAaMNkssOJs",
+   "youtubeVideoId": "jHxB7-TmIHM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q10365899",
@@ -1717,9 +1717,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCF453hXTROcm9CfCERYUjtQ",
-   "youtubeVideoId": "bRm4R_5SF48",
+   "youtubeVideoId": "CcgorSOOzE4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7385855",
    "description": {
     "en": "Brazilian radio network",
@@ -1912,7 +1912,7 @@
    "youtubeChannelId": "UCx5Fpaof_T0-4qpztpbjlWg",
    "youtubeVideoId": "UOZWx1AbPk8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q113018493",
    "description": {
     "en": "radio station in Piauí, Brazil",
@@ -1933,9 +1933,9 @@
     "pt"
    ],
    "youtubeChannelId": "UCIkAO7iHS6R9AtcABE9MdRQ",
-   "youtubeVideoId": "A211vBBAUUE",
+   "youtubeVideoId": "_IMfwb1P5Xw",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q10272846",
    "description": {
     "en": "radio station in São Paulo, Brazil",
@@ -1961,7 +1961,7 @@
    "youtubeChannelId": "UCEmUHwR_7CXNttDPGJuujpA",
    "youtubeVideoId": "PBG2HFrUymw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10377200",
    "description": {
     "en": "television station in Pará, Brazil",

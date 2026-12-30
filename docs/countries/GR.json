@@ -1,10 +1,12 @@
 {
  "schema": 2,
  "code": "GR",
- "version": 2026123015,
+ "version": 2026123021,
  "defaultTiles": [
   "gr.open",
-  "gr.enachannelgreece"
+  "gr.enachannelgreece",
+  "gr.besttv",
+  "gr.4etv"
  ],
  "channels": [
   {
@@ -101,7 +103,7 @@
    "youtubeChannelId": "UCllCEPTcZ_GplDaFsdq_utA",
    "youtubeVideoId": "WzUBWp8p6KM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q19571549",
    "description": {
     "en": "Greek television channel",
@@ -127,7 +129,7 @@
    "youtubeChannelId": "UC_E3ROtebnZXH708dOeBgDQ",
    "youtubeVideoId": "azFX3bc5EQY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q22026457",
    "description": {
     "en": "television station in Greece"

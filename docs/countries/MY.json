@@ -1,11 +1,10 @@
 {
  "schema": 2,
  "code": "MY",
- "version": 2026123015,
+ "version": 2026123021,
  "defaultTiles": [
   "my.awani",
   "my.beritartm",
-  "my.sinarharian",
   "my.suriamalaysia"
  ],
  "channels": [
@@ -137,7 +136,7 @@
    "youtubeChannelId": "UCY4WxCgJjIJghSQifLSs3yg",
    "youtubeVideoId": "It02My-lSuA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7521805",
    "description": {
     "en": "Malay language newspaper published in Shah Alam, Selangor, Malaysia",

@@ -1,11 +1,10 @@
 {
  "schema": 2,
  "code": "SY",
- "version": 2026123015,
+ "version": 2026123021,
  "defaultTiles": [
   "sy.syriannewschannel",
-  "sy.syriatv",
-  "sy.alsouriya"
+  "sy.syriatv"
  ],
  "channels": [
   {
@@ -74,7 +73,7 @@
    "youtubeChannelId": "UCUoKu7F5tdWfSLyfiiySKYg",
    "youtubeVideoId": "gv1liB6S_Ok",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7663132",
    "description": {
     "en": "television channel",

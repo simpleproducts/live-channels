@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "AE",
- "version": 2026123015,
+ "version": 2026123021,
  "defaultTiles": [
   "ae.alarabiya",
   "ae.skynewsarabia",
@@ -9,8 +9,7 @@
   "ae.almashhad",
   "ae.cnbcarabia",
   "ae.alarabiyabusiness",
-  "ae.alarabiyafm",
-  "ae.adsports"
+  "ae.alarabiyafm"
  ],
  "channels": [
   {
@@ -247,7 +246,7 @@
    "youtubeChannelId": "UCF8Fpc7bPHC8Jrflci-mUiQ",
    "youtubeVideoId": "9M8SWgBzVqY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2055675",
    "description": {
     "en": "Abu Dhabi Arabic language sports TV channel",

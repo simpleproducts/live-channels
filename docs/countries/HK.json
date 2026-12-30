@@ -1,10 +1,9 @@
 {
  "schema": 2,
  "code": "HK",
- "version": 2026123015,
+ "version": 2026123021,
  "defaultTiles": [
-  "hk.phoenixtv",
-  "hk.passiontimeshk"
+  "hk.phoenixtv"
  ],
  "channels": [
   {
@@ -98,7 +97,7 @@
    "youtubeChannelId": "UCoAf_IAZKhnUb0AajE5VSyA",
    "youtubeVideoId": "9crjExnZDdI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q15904208",
    "description": {
     "en": "Hong Kong news company",
