@@ -1,13 +1,11 @@
 {
  "schema": 2,
  "code": "CN",
- "version": 2026123110,
+ "version": 2026123118,
  "defaultTiles": [
   "cn.cgtneurope",
   "cn.cgtnfr",
-  "cn.cgtnru",
-  "cn.cgtn",
-  "cn.cctvvna"
+  "cn.cgtnru"
  ],
  "channels": [
   {
@@ -20,7 +18,7 @@
    "youtubeChannelId": "UCgrNz-aDmcr2uuto8_DL2jg",
    "youtubeVideoId": "jv9r39xSKjw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q28089296",
    "description": {
     "en": "Chinese international state-media organization",
@@ -289,7 +287,7 @@
    "youtubeChannelId": "UCmv5DbNpxH8X2eQxJBqEjKQ",
    "youtubeVideoId": "K2r11HqvZaM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q39048616",
    "description": {
     "en": "video news agency specializing in video on demand based in Beijing belonging to the state-owned China Central Television televised news network",

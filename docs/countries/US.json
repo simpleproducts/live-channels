@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026123110,
+ "version": 2026123118,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
-  "us.livenow",
   "us.newsmax",
-  "us.scripps",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
-  "us.realamerica39svoice"
+  "us.realamerica39svoice",
+  "us.nbcnews",
+  "us.livenow"
  ],
  "channels": [
   {
@@ -242,7 +242,7 @@
     "en"
    ],
    "youtubeChannelId": "UCeY0bbntWzzVIaj2z3QigXg",
-   "youtubeVideoId": "ql2DcH9hRqg",
+   "youtubeVideoId": "C-An91uPF3g",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2877626",
@@ -306,7 +306,7 @@
     "en"
    ],
    "youtubeChannelId": "UCJg9wBPyKMNA5sRDnvzmkdg",
-   "youtubeVideoId": "gn1axDJtUvM",
+   "youtubeVideoId": "Zp3SsUuiXf8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q121917610",
@@ -362,7 +362,7 @@
     "en"
    ],
    "youtubeChannelId": "UCTln5ss6h6L_xNfMeujfPbg",
-   "youtubeVideoId": "qrEpypk8qM4",
+   "youtubeVideoId": "eNyx8PbNepc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q16957649",
@@ -505,9 +505,9 @@
     "en"
    ],
    "youtubeChannelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-   "youtubeVideoId": "aAeIP_NJeZ0",
+   "youtubeVideoId": "PZBnnMFtrXI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7118447",
    "description": {
     "en": "daily public television news program in the United States",
@@ -572,7 +572,7 @@
     "en"
    ],
    "youtubeChannelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-   "youtubeVideoId": "RpZD4Xo0kfs",
+   "youtubeVideoId": "ssvZF1vLeLo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q40469",
@@ -878,9 +878,9 @@
     "en"
    ],
    "youtubeChannelId": "UCP6HGa63sBC7-KHtkme-p-g",
-   "youtubeVideoId": "Shd2jpqOQ3w",
+   "youtubeVideoId": "bKhrV5DjiRA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q39681",
    "description": {
     "en": "American national daily newspaper",
@@ -2393,9 +2393,9 @@
     "en"
    ],
    "youtubeChannelId": "UCNXjJ4Igw2Ir8774eBNb4yA",
-   "youtubeVideoId": "_OqAT1Wo4MQ",
+   "youtubeVideoId": "H7hDwpD2Ta8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q6336552",
    "description": {
     "en": "CBS television affiliate in Jefferson City, Missouri, United States",
@@ -2556,9 +2556,9 @@
     "en"
    ],
    "youtubeChannelId": "UCHyFuvaP40uvL0RE48NbsMw",
-   "youtubeVideoId": "BGh7631v4ng",
+   "youtubeVideoId": "OozKIuXE2is",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7954042",
    "description": {
     "en": "NBC television affiliate in Omaha, Nebraska, United States",

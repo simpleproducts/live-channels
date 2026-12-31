@@ -1,15 +1,15 @@
 {
  "schema": 2,
  "code": "UA",
- "version": 2026123110,
+ "version": 2026123118,
  "defaultTiles": [
   "ua.suspilne",
+  "ua.tsn",
   "ua.espreso",
   "ua.5kanal",
   "ua.united24",
   "ua.tv",
   "ua.myukraina",
-  "ua.tsn",
   "ua.faktyictv",
   "ua.kyiv24"
  ],
@@ -83,7 +83,7 @@
     "uk"
    ],
    "youtubeChannelId": "UCG26bSkEjJc7SqGsxoHNnbA",
-   "youtubeVideoId": "HEVcPGSy4YU",
+   "youtubeVideoId": "A0cgejcp5zo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4041002",
@@ -175,7 +175,7 @@
     "ru"
    ],
    "youtubeChannelId": "UCt3igz3aIXfS108KV_jZsMA",
-   "youtubeVideoId": "dfBOgrMgEmE",
+   "youtubeVideoId": "ULdey6dBdb8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q27638992",
@@ -207,7 +207,7 @@
    "youtubeChannelId": "UCH9H_b9oJtSHBovh94yB5HA",
    "youtubeVideoId": "lV0NJvvQImI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q38633974",
    "description": {
     "en": "Ukrainian TV channel",
@@ -274,7 +274,7 @@
    "youtubeChannelId": "UCEC4D0dTTJr_EEnEJz15hnQ",
    "youtubeVideoId": "G7-AOwG7w8A",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4030314",
    "description": {
     "en": "Ukrainian 24-hour news TV channel",
@@ -751,9 +751,9 @@
     "uk"
    ],
    "youtubeChannelId": "UCUIAYbkfw7sbpI4KwqShAnQ",
-   "youtubeVideoId": "aURqR_gYGy0",
+   "youtubeVideoId": "i_cj0w4laYI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q65206797",
    "description": {
     "de": "ukrainischer Fernsehsender",
@@ -931,9 +931,9 @@
     "uk"
    ],
    "youtubeChannelId": "UC5V8mErVFOpcQXEb3y9IMZw",
-   "youtubeVideoId": "ApdD9Z5m2g0",
+   "youtubeVideoId": "zM_51pZbxzI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7279927",
    "description": {
     "en": "official television channel of the Ukrainian parliament",
@@ -987,7 +987,7 @@
    "youtubeChannelId": "UCVoPOHZYyNUr1GiVnRVm2ig",
    "youtubeVideoId": "68bp93BTTAs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q50398001",
    "description": {
     "en": "radio station in Ukraine",

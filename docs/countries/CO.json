@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2026123110,
+ "version": 2026123118,
  "defaultTiles": [
   "co.noticiascaracol",
   "co.noticiasrcn",
@@ -10,8 +10,8 @@
   "co.rcnradio",
   "co.citytv",
   "co.bluradio",
-  "co.lafm",
-  "co.olimpica"
+  "co.caracolradio",
+  "co.ntn24"
  ],
  "channels": [
   {
@@ -85,7 +85,7 @@
     "es"
    ],
    "youtubeChannelId": "UCe5-b0fCK3eQCpwS6MT0aNw",
-   "youtubeVideoId": "9g-J6glY0Ns",
+   "youtubeVideoId": "IwrP0ucH0_A",
    "embeddable": true,
    "live": true,
    "wikidata": "Q1324658",
@@ -561,7 +561,7 @@
     "es"
    ],
    "youtubeChannelId": "UCUYokk2dJxFZf7NgxTL-ROg",
-   "youtubeVideoId": "kRKneFx8_fI",
+   "youtubeVideoId": "8I--0jHN1Z0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4672090",
@@ -589,9 +589,9 @@
     "es"
    ],
    "youtubeChannelId": "UCNAJlRrXYFi8jo889TbxPiw",
-   "youtubeVideoId": "fegcuzClCO4",
+   "youtubeVideoId": "MlrkmLES5yI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4382447",
    "description": {
     "en": "radio network in Colombia",
@@ -622,7 +622,7 @@
    "youtubeChannelId": "UC6GkkHjigCzoVgvtYg8UB9g",
    "youtubeVideoId": "oMkXDfUIf40",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2840179",
    "description": {
     "en": "radio station",
@@ -745,7 +745,7 @@
    "youtubeChannelId": "UCQvBn9c3suKF626FtUljQ-A",
    "youtubeVideoId": "cC7VeSIj6jc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

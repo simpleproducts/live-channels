@@ -5,7 +5,7 @@
  "channels": [
   {"id": "rtve24h", "name": "RTVE Noticias (24h)", "category": "news", "youtubeChannelId": "UC7QZIf0dta-XPXsp9Hv4dTw", "youtubeVideoId": "b4tE5aKhtlg", "embeddable": true, "live": true, "liveSince": "2026-03-16T19:01:38Z"},
   {"id": "euronewses", "name": "Euronews en español", "category": "news", "youtubeChannelId": "UCyoGb3SMlTlB8CLGVH4c8Rw", "youtubeVideoId": "O9mOtdZ-nSk", "embeddable": true, "live": true, "liveSince": "2022-11-17T08:47:07Z", "dailymotionId": "xar7r9y", "dailymotionLive": true},
-  {"id": "elpais", "name": "EL PAÍS", "category": "news", "youtubeChannelId": "UCnsvJeZO4RigQ898WdDNoBw", "youtubeVideoId": "WCabDaYwERY", "embeddable": true, "live": true, "liveSince": "2026-12-31T10:38:33Z"},
+  {"id": "elpais", "name": "EL PAÍS", "category": "news", "youtubeChannelId": "UCnsvJeZO4RigQ898WdDNoBw", "youtubeVideoId": "TSwzyCegPRc", "embeddable": true, "live": true, "liveSince": "2026-12-31T12:00:33Z"},
   {"id": "3cat324", "name": "3Cat Notícies (324)", "category": "news", "youtubeChannelId": "UCKseJ43xWvnywQzl6kYbf0g", "youtubeVideoId": "499wgS85QKQ", "embeddable": true, "live": true, "liveSince": "2026-10-08T08:32:31Z", "languages": ["ca"]},
   {"id": "elmundo", "name": "EL MUNDO", "category": "news", "youtubeChannelId": "UCGXbLrVe8vnkiFv7q2vYv3w", "youtubeVideoId": "jlCacMwUYZE", "embeddable": true, "live": false, "wikidata": "Q921217"},
   {"id": "lasexta", "name": "laSexta", "category": "news", "youtubeChannelId": "UCh1OgMIWOlDBhFEYL3DHWjQ", "youtubeVideoId": "hTEOm75SXqo", "embeddable": true, "live": false},
@@ -16,7 +16,7 @@
   {"id": "cronicaglobal", "name": "Crónica Global", "category": "news", "youtubeChannelId": "UCasoYl00U85F9QW4j5xgMNQ", "live": false, "wikidata": "Q20105526"},
   {"id": "theobjective", "name": "The Objective", "category": "news", "youtubeChannelId": "UCkCYv06O4w0GOfdW2Ey8jvg", "youtubeVideoId": "dy0ikp6MQwQ", "embeddable": true, "live": false, "wikidata": "Q30034736"},
   {"id": "eldebate", "name": "El Debate", "category": "news", "youtubeChannelId": "UC8FOhz3iXhF1iqqzAFfBjmA", "youtubeVideoId": "bCJmkgEJ26Y", "embeddable": true, "live": false, "wikidata": "Q114050859"},
-  {"id": "canalred", "name": "Canal Red", "category": "news", "youtubeChannelId": "UC3PhLH0Rj2e_-0hNvwTLxGA", "youtubeVideoId": "wYZTwpYZ2io", "embeddable": true, "live": true, "liveSince": "2026-12-31T10:50:12Z", "wikidata": "Q119628658"},
+  {"id": "canalred", "name": "Canal Red", "category": "news", "youtubeChannelId": "UC3PhLH0Rj2e_-0hNvwTLxGA", "youtubeVideoId": "wYZTwpYZ2io", "embeddable": true, "live": false, "wikidata": "Q119628658"},
   {"id": "ten", "name": "TEN", "category": "broadcast", "youtubeChannelId": "UCX_GBaJP8CtYdI8-lH2VrJA", "youtubeVideoId": "DQNBU9Mtijc", "embeddable": true, "live": false, "wikidata": "Q21834504"},
   {"id": "canalsur", "name": "Canal Sur", "category": "regional", "youtubeChannelId": "UChtLgH7ZJLqLGWJpBnzy9Lg", "youtubeVideoId": "_zSE_krSHIY", "embeddable": true, "live": true, "liveSince": "2026-12-23T17:20:36Z"},
   {"id": "eitb", "name": "EITB", "category": "regional", "youtubeChannelId": "UCOHCRQDAr9HC5d59XvziJFQ", "youtubeVideoId": "5nfH4RVu4fc", "embeddable": true, "live": true, "liveSince": "2026-03-18T18:49:57Z", "languages": ["eu", "es"]},
@@ -35,7 +35,7 @@
   {"id": "ser", "name": "Cadena SER", "category": "radio", "youtubeChannelId": "UCQ2Fej5pr1ipVeBWTX8Sc_Q", "youtubeVideoId": "qDboYbE41Lg", "embeddable": true, "live": true, "liveSince": "2026-12-31T04:41:59Z", "wikidata": "Q1025113"},
   {"id": "ondacero", "name": "Onda Cero", "category": "radio", "youtubeChannelId": "UCPd-Lf5gQkAJD5XdTmT_GGA", "youtubeVideoId": "pagiOBdC6Gc", "embeddable": true, "live": false, "wikidata": "Q2748448"},
   {"id": "cope", "name": "COPE", "category": "radio", "youtubeChannelId": "UC-9V-k1ugOGSePgIw3UevTQ", "youtubeVideoId": "5usZwwNGTkA", "embeddable": true, "live": false, "wikidata": "Q2748488"},
-  {"id": "esradio", "name": "esRadio", "category": "radio", "youtubeChannelId": "UC1IYhBFQbBWIxirTRbcfIUw", "youtubeVideoId": "XawBNQh7BMw", "embeddable": true, "live": true, "liveSince": "2026-12-31T05:57:18Z", "wikidata": "Q3390195"},
+  {"id": "esradio", "name": "esRadio", "category": "radio", "youtubeChannelId": "UC1IYhBFQbBWIxirTRbcfIUw", "youtubeVideoId": "XawBNQh7BMw", "embeddable": true, "live": false, "wikidata": "Q3390195"},
   {"id": "ewtnespana", "name": "EWTN ESPAÑA", "category": "religious", "youtubeChannelId": "UCP-G5PtNEjL257XFBGqsy-w", "youtubeVideoId": "T_h9aM55OLQ", "embeddable": true, "live": false, "wikidata": "Q126057755"}
  ]
 }

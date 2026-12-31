@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026123110,
+ "version": 2026123118,
  "defaultTiles": [
   "gb.skynews",
   "gb.bbcnews",
   "gb.gbnews",
   "gb.talktv",
+  "gb.independent",
   "gb.mirror",
   "gb.thesun",
   "gb.express",
-  "gb.bbcnewsarabic",
-  "gb.alhiwartv"
+  "gb.manchestereveningnews"
  ],
  "channels": [
   {
@@ -538,9 +538,9 @@
     "en"
    ],
    "youtubeChannelId": "UCshwRhftzkiov5wKR7M_LsQ",
-   "youtubeVideoId": "J71UQYhflZQ",
+   "youtubeVideoId": "EqTzJbr00wY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q11149",
    "description": {
     "en": "British national daily newspaper",
@@ -622,7 +622,7 @@
     "en"
    ],
    "youtubeChannelId": "UC3EmxrWVl7K8xBH_UVIWY4Q",
-   "youtubeVideoId": "zdxBjbKjQLI",
+   "youtubeVideoId": "JK9BNo7ub8o",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -640,7 +640,7 @@
     "en"
    ],
    "youtubeChannelId": "UCIzXayRP7-P0ANpq-nD-h5g",
-   "youtubeVideoId": "71A_TW8-x7A",
+   "youtubeVideoId": "mzeqXyrsvKM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q208875",
@@ -831,9 +831,9 @@
     "en"
    ],
    "youtubeChannelId": "UCPFSLlkwCqpy23jwYDwAPrg",
-   "youtubeVideoId": "StBEe6-NDoI",
+   "youtubeVideoId": "KmsQLjuSmh0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3070672",
    "description": {
     "en": "newspaper covering the Manchester area of the United Kingdom",
@@ -1124,9 +1124,9 @@
     "en"
    ],
    "youtubeChannelId": "UCAPHc46G6sf7l7iVnSfuWLA",
-   "youtubeVideoId": "_4LLnr-Yl4o",
+   "youtubeVideoId": "CBpvWQaODZc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4695180",
    "description": {
     "en": "British Shia Muslim TV channel"

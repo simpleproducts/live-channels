@@ -1,15 +1,13 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026123110,
+ "version": 2026123118,
  "defaultTiles": [
   "pe.latina",
-  "pe.pbo",
-  "pe.willax",
-  "pe.atv",
+  "pe.rpp",
+  "pe.tvperunoticias",
   "pe.congreso",
-  "pe.panamericana",
-  "pe.exitosa"
+  "pe.panamericana"
  ],
  "channels": [
   {
@@ -22,7 +20,7 @@
    "youtubeChannelId": "UCgR0st4ZLABi-LQcWNu3wnQ",
    "youtubeVideoId": "SvSneTaFFbs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -76,9 +74,9 @@
     "es"
    ],
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
-   "youtubeVideoId": "J8RuijNHe3o",
+   "youtubeVideoId": "ZF3d6lt6QsQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3090686",
    "description": {
     "en": "Peruvian radio network",
@@ -126,7 +124,7 @@
    "youtubeChannelId": "UCort3mldTtMErPqprSlSfng",
    "youtubeVideoId": "aAQJJPxkT3g",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "dailymotionId": "xa63dow",
    "dailymotionLive": true,
    "wikidata": "Q24038962",
@@ -152,9 +150,9 @@
     "es"
    ],
    "youtubeChannelId": "UCkZCoc42IipR1ucqJmIehsA",
-   "youtubeVideoId": "t8vzKAYZ2zE",
+   "youtubeVideoId": "UsHsxHrLHjI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q17630941",
    "description": {
     "en": "Peruvian news television channel",
@@ -178,7 +176,7 @@
    "youtubeChannelId": "UCYG5uXS3xdsoaXIxum1pAEw",
    "youtubeVideoId": "jxK_Mt5cDU0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -337,7 +335,7 @@
     "es"
    ],
    "youtubeChannelId": "UCOyD-kV3zB8Cm4LI4qtd9tA",
-   "youtubeVideoId": "d4gqjHWECuc",
+   "youtubeVideoId": "AMzwTcI5_No",
    "embeddable": true,
    "live": true,
    "dailymotionId": "xa50i1c",
@@ -487,7 +485,7 @@
    "youtubeChannelId": "UCxgO_rak_BKZP8VNVmYqbWg",
    "youtubeVideoId": "U-lN0nYrBx4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q24035627",
    "description": {
     "en": "Peruvian radio station",

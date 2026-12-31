@@ -1,16 +1,14 @@
 {
  "schema": 2,
  "code": "ID",
- "version": 2026123110,
+ "version": 2026123118,
  "defaultTiles": [
   "id.kompastv",
   "id.cnnid",
   "id.metrotv",
   "id.tvone",
   "id.inews",
-  "id.beritasatu",
-  "id.kompastvjambi",
-  "id.tvri"
+  "id.kompastvjambi"
  ],
  "channels": [
   {
@@ -199,7 +197,7 @@
    "youtubeChannelId": "UCqLsfkQSM0yfyGvONAGWd3Q",
    "youtubeVideoId": "cepN5zhxeyI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q317541",
    "description": {
     "en": "Indonesian television network",
@@ -323,7 +321,7 @@
    "youtubeChannelId": "UCyIMsCzDRm8_y_6wM26_PWQ",
    "youtubeVideoId": "ZrdMCBtGiho",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1973495",
    "description": {
     "en": "Indonesian public television network",
