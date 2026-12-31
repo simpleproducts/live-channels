@@ -1,9 +1,10 @@
 {
  "schema": 2,
  "code": "PT",
- "version": 2026122719,
+ "version": 2026123110,
  "defaultTiles": [
-  "pt.euronewspt"
+  "pt.euronewspt",
+  "pt.observador"
  ],
  "channels": [
   {
@@ -98,9 +99,9 @@
     "pt"
    ],
    "youtubeChannelId": "UC35F6ktZodINwjQZjuwLcjg",
-   "youtubeVideoId": "qPzkCAWYgmo",
+   "youtubeVideoId": "i8Rb6KCcUN8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q25442845",
    "description": {
     "en": "Portuguese electronic newspaper",
@@ -282,44 +283,6 @@
    "logo": null,
    "website": null,
    "city": null
-  },
-  {
-   "id": "pt.sporttv",
-   "name": "sport tv",
-   "category": "sports",
-   "languages": [
-    "pt"
-   ],
-   "youtubeChannelId": "UCINrlkmrXi4a-kOl6unb51A",
-   "youtubeVideoId": "26YtSqZ3YnU",
-   "embeddable": true,
-   "live": false,
-   "wikidata": "Q890729",
-   "description": {
-    "en": "television station",
-    "es": "emisora de televisión de Portugal",
-    "fr": "chaînes de télévision sportives portugaises",
-    "pt-BR": "estação televisiva portuguesa de conteúdos desportivos",
-    "it": "gruppo di canali televisivi portoghesi",
-    "ar": "شبكة تلفزيونية رياضية برتغالية",
-    "tr": "Sport TV, Portekiz merkezli olarak spor içerikli yayın yapan grup kanalların ticari adıdır.",
-    "pl": "Sport TV – portugalska sieć telewizyjna, na którą składa się osiem stacji o tematyce sportowej.",
-    "de": "Fernsehsender"
-   },
-   "wikipedia": {
-    "en": "https://en.wikipedia.org/wiki/Sport_TV",
-    "es": "https://es.wikipedia.org/wiki/Sport_TV",
-    "fr": "https://fr.wikipedia.org/wiki/Sport_TV",
-    "pt-BR": "https://pt.wikipedia.org/wiki/Sport_TV",
-    "it": "https://it.wikipedia.org/wiki/SPORT_TV",
-    "ar": "https://ar.wikipedia.org/wiki/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA_%D8%AA%D9%8A_%D9%81%D9%8A",
-    "tr": "https://tr.wikipedia.org/wiki/Sport_TV",
-    "pl": "https://pl.wikipedia.org/wiki/Sport_TV",
-    "de": "https://de.wikipedia.org/wiki/Sport_TV"
-   },
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sport_TV_2023.svg?width=256",
-   "website": "https://sportztv.shop",
-   "city": "Lisboa"
   },
   {
    "id": "pt.renascenca",

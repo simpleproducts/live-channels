@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "CA",
- "version": 2026123102,
+ "version": 2026123110,
  "defaultTiles": [
   "ca.cbcnews",
   "ca.theweathernetwork",
-  "ca.thenational",
+  "ca.globalnews",
   "ca.lovenature"
  ],
  "channels": [
@@ -106,9 +106,9 @@
     "fr"
    ],
    "youtubeChannelId": "UChLtXXpo4Ge1ReTEboVvTDg",
-   "youtubeVideoId": "IXwzGGq8QyI",
+   "youtubeVideoId": "JLNGGLCBQDM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5570514",
    "description": {
     "en": "Canadian news network, division of Global Television Network",
@@ -202,7 +202,7 @@
    "youtubeChannelId": "UCKjU3KzdbJE1EFcHVqXC3_g",
    "youtubeVideoId": "pTVubOHxTu8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2413021",
    "description": {
     "en": "flagship daily evening television news program of CBC News",

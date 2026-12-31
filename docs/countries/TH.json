@@ -1,12 +1,13 @@
 {
  "schema": 2,
  "code": "TH",
- "version": 2026123102,
+ "version": 2026123110,
  "defaultTiles": [
   "th.thairath",
+  "th.ch7news",
   "th.ch3news",
-  "th.tnn",
-  "th.pptv"
+  "th.workpoint",
+  "th.topnews"
  ],
  "channels": [
   {
@@ -73,7 +74,7 @@
     "th"
    ],
    "youtubeChannelId": "UCrFDdD-EE05N7gjwZho2wqw",
-   "youtubeVideoId": "xw8GZln9ERE",
+   "youtubeVideoId": "EX9_KnYeM4w",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -91,7 +92,7 @@
     "th"
    ],
    "youtubeChannelId": "UCirZPTc9IoKM_DsA9aKbc4g",
-   "youtubeVideoId": "nH8ghuYA2nE",
+   "youtubeVideoId": "ev3UAUYjDAA",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -109,9 +110,9 @@
     "th"
    ],
    "youtubeChannelId": "UC2OtDM92rLjt4mm43ED1Q-w",
-   "youtubeVideoId": "8mCecq7MP4M",
+   "youtubeVideoId": "w2PpXZMlah0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -129,7 +130,7 @@
    "youtubeChannelId": "UCqUBA96OsqMgSFvTwLXY9yw",
    "youtubeVideoId": "YvGiCnpR8Wg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -147,7 +148,7 @@
    "youtubeChannelId": "UC7FCQJFK1sfwD_uobB45Xng",
    "youtubeVideoId": "q2W61LwTKCE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q16306127",
    "description": {
     "en": "Thai television station",
@@ -209,9 +210,9 @@
     "th"
    ],
    "youtubeChannelId": "UC3WyfUir0HD8sFI4AVAl6SQ",
-   "youtubeVideoId": "WtMT2njpLZQ",
+   "youtubeVideoId": "byPc0IR9i2A",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -227,9 +228,9 @@
     "th"
    ],
    "youtubeChannelId": "UCeF5sxjXSdWq80n3RA9gBpw",
-   "youtubeVideoId": "IikwyMBt4RU",
+   "youtubeVideoId": "1R-e2ShHBv4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2026123102,
+ "version": 2026123110,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
+  "us.livenow",
   "us.newsmax",
+  "us.scripps",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
-  "us.realamerica39svoice",
-  "us.nbcnews",
-  "us.livenow"
+  "us.realamerica39svoice"
  ],
  "channels": [
   {
@@ -572,9 +572,9 @@
     "en"
    ],
    "youtubeChannelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-   "youtubeVideoId": "Rr-8NaRetZs",
+   "youtubeVideoId": "RpZD4Xo0kfs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q40469",
    "description": {
     "en": "American not-for-profit news agency",
@@ -2798,7 +2798,7 @@
    "youtubeChannelId": "UC-BSVXejMFhhml4V_VyoGxg",
    "youtubeVideoId": "K6K6GS8myQk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6327252",
    "description": {
     "en": "NBC television affiliate in Sacramento, California, United States",

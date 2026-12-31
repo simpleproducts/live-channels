@@ -1,10 +1,9 @@
 {
  "schema": 2,
  "code": "IL",
- "version": 2026123102,
+ "version": 2026123110,
  "defaultTiles": [
-  "il.c14",
-  "il.i24he"
+  "il.c14"
  ],
  "channels": [
   {
@@ -98,28 +97,6 @@
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/LOGO_i24NEWS.png?width=256",
    "website": "https://www.i24news.tv/en",
    "city": "תל אביב-יפו"
-  },
-  {
-   "id": "il.i24he",
-   "name": "i24NEWS עברית",
-   "category": "news",
-   "languages": [
-    "he"
-   ],
-   "youtubeChannelId": "UCisowXt5wZkp2sR3rFh9lnQ",
-   "youtubeVideoId": "FSF9Y82loIg",
-   "embeddable": true,
-   "live": true,
-   "wikidata": "Q136932915",
-   "description": {
-    "he": "הוא ערוץ חדשות ואקטואליה בעברית"
-   },
-   "wikipedia": {
-    "he": "https://he.wikipedia.org/wiki/I24NEWS_(%D7%A2%D7%91%D7%A8%D7%99%D7%AA)"
-   },
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/LOGO_i24NEWS.png?width=256",
-   "website": "https://www.i24news.tv/he",
-   "city": null
   },
   {
    "id": "il.c14",

@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026123102,
+ "version": 2026123110,
  "defaultTiles": [
   "gb.skynews",
   "gb.bbcnews",
   "gb.gbnews",
   "gb.talktv",
+  "gb.mirror",
   "gb.thesun",
+  "gb.express",
   "gb.bbcnewsarabic",
-  "gb.alhiwartv",
-  "gb.timesradio",
-  "gb.babytvnurseryrhymescarto"
+  "gb.alhiwartv"
  ],
  "channels": [
   {
@@ -622,9 +622,9 @@
     "en"
    ],
    "youtubeChannelId": "UC3EmxrWVl7K8xBH_UVIWY4Q",
-   "youtubeVideoId": "jKBroCnnQZ0",
+   "youtubeVideoId": "zdxBjbKjQLI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -640,7 +640,7 @@
     "en"
    ],
    "youtubeChannelId": "UCIzXayRP7-P0ANpq-nD-h5g",
-   "youtubeVideoId": "N4fx_yumwdY",
+   "youtubeVideoId": "71A_TW8-x7A",
    "embeddable": true,
    "live": true,
    "wikidata": "Q208875",
@@ -718,9 +718,9 @@
     "en"
    ],
    "youtubeChannelId": "UCz8omIXCPabFEgblrC_VIfA",
-   "youtubeVideoId": "UybXxFRSQpg",
+   "youtubeVideoId": "6VrHMkOvjMY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
