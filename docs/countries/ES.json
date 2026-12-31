@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "ES",
- "version": 2026123021,
+ "version": 2026123102,
  "defaultTiles": [
   "es.rtve24h",
   "es.euronewses",
   "es.libertaddigital",
   "es.elpais",
-  "es.eltorotv",
-  "es.eldebate",
-  "es.canalred",
   "es.3cat324",
-  "es.canalsur"
+  "es.canalsur",
+  "es.eitb",
+  "es.rtvcanarias",
+  "es.telemadrid"
  ],
  "channels": [
   {
@@ -414,7 +414,7 @@
    "youtubeChannelId": "UC2T6NU6-JLWzAzaGdqvNyzA",
    "youtubeVideoId": "4Eu7OfuHykg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3064786",
    "description": {
     "en": "Spanish television network",
@@ -523,7 +523,7 @@
    "youtubeChannelId": "UC8FOhz3iXhF1iqqzAFfBjmA",
    "youtubeVideoId": "bCJmkgEJ26Y",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q114050859",
    "description": {
     "en": "Spanish online newspaper since 2021",
@@ -549,7 +549,7 @@
    "youtubeChannelId": "UC3PhLH0Rj2e_-0hNvwTLxGA",
    "youtubeVideoId": "Xnyh94XBwoI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q119628658",
    "description": {
     "en": "television channel",

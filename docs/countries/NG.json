@@ -1,15 +1,14 @@
 {
  "schema": 2,
  "code": "NG",
- "version": 2026123021,
+ "version": 2026123102,
  "defaultTiles": [
   "ng.channelstv",
   "ng.arisenews",
   "ng.tvcnews",
   "ng.trusttvnews",
   "ng.ntalive",
-  "ng.nta",
-  "ng.christmercyland"
+  "ng.nta"
  ],
  "channels": [
   {
@@ -228,7 +227,7 @@
    "youtubeChannelId": "UCwdHnoBwdoccyGV1bpetYWg",
    "youtubeVideoId": "29BhxW6wIR8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q131375717",
    "description": {
     "en": "Christ Mercyland Deliverance Ministries – Arena of Solutions"

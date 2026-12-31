@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "UA",
- "version": 2026123021,
+ "version": 2026123102,
  "defaultTiles": [
   "ua.suspilne",
   "ua.espreso",
@@ -11,7 +11,7 @@
   "ua.myukraina",
   "ua.tsn",
   "ua.faktyictv",
-  "ua.kyiv24"
+  "ua.tv2"
  ],
  "channels": [
   {
@@ -159,7 +159,7 @@
    "youtubeChannelId": "UCT8m5Ltxs5tkhRzvHeAPrtA",
    "youtubeVideoId": "z-qEH8QTgNs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2026123021,
+ "version": 2026123102,
  "defaultTiles": [
   "ph.untv",
   "ph.abscbn",
   "ph.gma",
+  "ph.oneph",
+  "ph.news5",
   "ph.dzxlnews",
-  "ph.anc",
   "ph.dzrh",
   "ph.teleradyo",
-  "ph.loveradio",
-  "ph.dyvlaksyonradyo819khz"
+  "ph.loveradio"
  ],
  "channels": [
   {
@@ -23,7 +23,7 @@
     "en"
    ],
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
-   "youtubeVideoId": "lcoq8cfaRFg",
+   "youtubeVideoId": "boV_56GynYM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4261635",
@@ -62,7 +62,7 @@
     "en"
    ],
    "youtubeChannelId": "UCqYw-CTd1dU2yGI71sEyqNw",
-   "youtubeVideoId": "IfnVkwG_pPk",
+   "youtubeVideoId": "0NS6QM-gPC8",
    "embeddable": true,
    "live": true,
    "wikidata": "Q5513725",
@@ -92,7 +92,7 @@
    "youtubeChannelId": "UCvi6hEzLM-Z_unKPSuuzKvg",
    "youtubeVideoId": "P5oEiHnQNXI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -109,9 +109,9 @@
     "en"
    ],
    "youtubeChannelId": "UCi-D5IxBR2HahDyfJfqy7jA",
-   "youtubeVideoId": "YZniTjq0-O8",
+   "youtubeVideoId": "j8mz-LFUeVs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q65074302",
    "description": {
     "en": "Philippine television channel",
@@ -134,9 +134,9 @@
     "en"
    ],
    "youtubeChannelId": "UCGEbMwiX774cseKvJqF9R2g",
-   "youtubeVideoId": "QLS4VRYwAVA",
+   "youtubeVideoId": "eC9V8w4CU1g",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -295,7 +295,7 @@
     "en"
    ],
    "youtubeChannelId": "UC0x58b8W1OdhFcr3RJmJbmg",
-   "youtubeVideoId": "6v_-fmrAvoM",
+   "youtubeVideoId": "EfYYyM2b_W4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3551666",
@@ -412,9 +412,9 @@
     "en"
    ],
    "youtubeChannelId": "UCiFx0kZFjR29u0uJxTSq5MQ",
-   "youtubeVideoId": "FKX76MTRRU0",
+   "youtubeVideoId": "BFChBs1O1kk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q4015057",
    "description": {
     "en": "commercial television network in the Philippines",
@@ -719,7 +719,7 @@
     "en"
    ],
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
-   "youtubeVideoId": "UzNBwn3oeHw",
+   "youtubeVideoId": "No-MlrOb4h4",
    "embeddable": true,
    "live": true,
    "wikidata": "Q85755437",
@@ -742,9 +742,9 @@
     "en"
    ],
    "youtubeChannelId": "UC1f5yN0Hdibzm3JqqUswKvA",
-   "youtubeVideoId": "0Yaw144bS4w",
+   "youtubeVideoId": "6DNSccNqd2g",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3545756",
    "description": {
     "en": "radio station in the Philippines",
@@ -768,7 +768,7 @@
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
    "youtubeVideoId": "jYhXCS3wdaw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5206882",
    "description": {
     "en": "radio station in Iloilo City, Philippines",

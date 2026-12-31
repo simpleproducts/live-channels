@@ -1,14 +1,16 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2026123021,
+ "version": 2026123102,
  "defaultTiles": [
   "pe.latina",
   "pe.pbo",
   "pe.rpp",
   "pe.willax",
-  "pe.tvperunoticias",
-  "pe.congreso"
+  "pe.atv",
+  "pe.congreso",
+  "pe.panamericana",
+  "pe.exitosa"
  ],
  "channels": [
   {
@@ -19,7 +21,7 @@
     "es"
    ],
    "youtubeChannelId": "UCgR0st4ZLABi-LQcWNu3wnQ",
-   "youtubeVideoId": "3Yi1tDhDSFw",
+   "youtubeVideoId": "1gU69k3nr08",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -75,7 +77,7 @@
     "es"
    ],
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
-   "youtubeVideoId": "PQghAhTbTKQ",
+   "youtubeVideoId": "J8RuijNHe3o",
    "embeddable": true,
    "live": true,
    "wikidata": "Q3090686",
@@ -123,7 +125,7 @@
     "es"
    ],
    "youtubeChannelId": "UCort3mldTtMErPqprSlSfng",
-   "youtubeVideoId": "EI19L9a42Xo",
+   "youtubeVideoId": "YsbKFCoqeuk",
    "embeddable": true,
    "live": true,
    "dailymotionId": "xa63dow",
@@ -153,7 +155,7 @@
    "youtubeChannelId": "UCkZCoc42IipR1ucqJmIehsA",
    "youtubeVideoId": "t8vzKAYZ2zE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q17630941",
    "description": {
     "en": "Peruvian news television channel",
@@ -175,9 +177,9 @@
     "es"
    ],
    "youtubeChannelId": "UCYG5uXS3xdsoaXIxum1pAEw",
-   "youtubeVideoId": "etmbf3eXUu0",
+   "youtubeVideoId": "A27JQi3KpSY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -336,9 +338,9 @@
     "es"
    ],
    "youtubeChannelId": "UCOyD-kV3zB8Cm4LI4qtd9tA",
-   "youtubeVideoId": "mNRR3Nikyuc",
+   "youtubeVideoId": "gWM9sOoLsYg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "dailymotionId": "xa50i1c",
    "dailymotionLive": true,
    "wikidata": "Q586523",
@@ -484,9 +486,9 @@
     "es"
    ],
    "youtubeChannelId": "UCxgO_rak_BKZP8VNVmYqbWg",
-   "youtubeVideoId": "_E4iQRTvG_c",
+   "youtubeVideoId": "W6x6dumH_zU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q24035627",
    "description": {
     "en": "Peruvian radio station",

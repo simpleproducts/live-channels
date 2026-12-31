@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2026123021,
+ "version": 2026123102,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
   "mx.adnnoticias",
-  "mx.nmas",
-  "mx.aristegui",
+  "mx.heraldo",
+  "mx.reporteindigo",
+  "mx.sinembargoalaire",
   "mx.multimedios",
   "mx.imagenradio",
-  "mx.distritocomedia",
-  "mx.imagentv"
+  "mx.distritocomedia"
  ],
  "channels": [
   {
@@ -42,7 +42,7 @@
    "youtubeChannelId": "UCUsm-fannqOY02PNN67C0KA",
    "youtubeVideoId": "Fpk5U7cMmJ8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -139,9 +139,9 @@
     "es"
    ],
    "youtubeChannelId": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
-   "youtubeVideoId": "504zgtJYRNY",
+   "youtubeVideoId": "UKlJMGKE8iU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q65047709",
    "description": {
     "en": "Mexican daily newspaper",
@@ -213,7 +213,7 @@
    "youtubeChannelId": "UCafNntv_qTQB26AvbEQNHPw",
    "youtubeVideoId": "mK-gJ-c5uJM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q61998946",
    "description": {
     "en": "Mexico online newspaper",
@@ -235,9 +235,9 @@
     "es"
    ],
    "youtubeChannelId": "UCCCjc1piE1mIrhcE3ejENeA",
-   "youtubeVideoId": "df6HDlTSsQA",
+   "youtubeVideoId": "X0gSHdhySow",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q86493820",
    "description": {
     "en": "Mexican news website",
@@ -256,9 +256,9 @@
     "es"
    ],
    "youtubeChannelId": "UCt7k7y_xTkkc1Jeh7cdAjDQ",
-   "youtubeVideoId": "RIe0Ljzmi6Q",
+   "youtubeVideoId": "nWw3vXREIFc",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q111978975",
    "description": {
     "en": "Mexican news publisher",
@@ -338,9 +338,9 @@
     "es"
    ],
    "youtubeChannelId": "UCqaOSuXiGdnuoqXBda-XD2A",
-   "youtubeVideoId": "mf0BYpuU3V0",
+   "youtubeVideoId": "EOcnVmk_PE0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -383,7 +383,7 @@
    "youtubeChannelId": "UCl5JKSQsl-_WSU1rz7_BCJA",
    "youtubeVideoId": "aiIAEi1rDeg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "dailymotionId": "x96n7we",
    "dailymotionLive": false,
    "wikidata": "Q27031787",
@@ -636,7 +636,7 @@
     "es"
    ],
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
-   "youtubeVideoId": "P7AWi-2NgCo",
+   "youtubeVideoId": "xs-b9zg1tgc",
    "embeddable": true,
    "live": true,
    "wikidata": "Q20847624",
@@ -699,7 +699,7 @@
    "youtubeChannelId": "UCckBTKevnC_JOB_q0OO9dgg",
    "youtubeVideoId": "az7r19PMc5E",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -717,7 +717,7 @@
    "youtubeChannelId": "UC2Rzh4jFfYnk2VkUSDwCpyA",
    "youtubeVideoId": "y6KF-lpmQoo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

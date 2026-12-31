@@ -1,14 +1,16 @@
 {
  "schema": 2,
  "code": "ID",
- "version": 2026123015,
+ "version": 2026123102,
  "defaultTiles": [
   "id.kompastv",
   "id.cnnid",
   "id.metrotv",
   "id.tvone",
   "id.inews",
-  "id.kompastvjambi"
+  "id.kompastvjambi",
+  "id.tvri",
+  "id.rcti"
  ],
  "channels": [
   {
@@ -118,7 +120,7 @@
     "zh-Hant": "https://zh.wikipedia.org/zh-hant/%E7%BE%8E%E9%83%BD%E7%94%B5%E8%A7%86%E5%8F%B0",
     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D9%88_%D8%AA%D9%8A_%D9%81%D9%8A_(%D8%B4%D8%A8%D9%83%D8%A9_%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86_%D8%A5%D9%86%D8%AF%D9%88%D9%86%D9%8A%D8%B3%D9%8A%D8%A9)",
     "pl": "https://pl.wikipedia.org/wiki/Metro_TV",
-    "id": "https://id.wikipedia.org/wiki/MetroTV",
+    "id": "https://id.wikipedia.org/wiki/Metro_TV",
     "ms": "https://ms.wikipedia.org/wiki/MetroTV",
     "th": "https://th.wikipedia.org/wiki/%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%B5%E0%B9%82%E0%B8%97%E0%B8%A3%E0%B8%97%E0%B8%B1%E0%B8%A8%E0%B8%99%E0%B9%8C%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B9%82%E0%B8%94%E0%B8%99%E0%B8%B5%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2"
    },
@@ -319,9 +321,9 @@
     "id"
    ],
    "youtubeChannelId": "UCyIMsCzDRm8_y_6wM26_PWQ",
-   "youtubeVideoId": "oU8UiWDxFq0",
+   "youtubeVideoId": "ZrdMCBtGiho",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1973495",
    "description": {
     "en": "Indonesian public television network",
@@ -375,9 +377,9 @@
     "id"
    ],
    "youtubeChannelId": "UCE9-bV_MCGgLnH7v4HSApDg",
-   "youtubeVideoId": "1K0M2rrzHEk",
+   "youtubeVideoId": "B1AU83ov-_Q",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5257835",
    "description": {
     "en": "television network in Indonesia",

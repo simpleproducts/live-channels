@@ -1,10 +1,11 @@
 {
  "schema": 2,
  "code": "CA",
- "version": 2026122923,
+ "version": 2026123102,
  "defaultTiles": [
   "ca.cbcnews",
   "ca.theweathernetwork",
+  "ca.thenational",
   "ca.lovenature"
  ],
  "channels": [
@@ -126,7 +127,8 @@
     "zh-Hans": "https://zh.wikipedia.org/zh-hans/%E7%92%B0%E7%90%83%E6%96%B0%E8%81%9E_(%E5%8A%A0%E6%8B%BF%E5%A4%A7)",
     "ja": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9",
     "ko": "https://ko.wikipedia.org/wiki/%EA%B8%80%EB%A1%9C%EB%B2%8C_%EB%89%B4%EC%8A%A4",
-    "zh-Hant": "https://zh.wikipedia.org/zh-hant/%E7%92%B0%E7%90%83%E6%96%B0%E8%81%9E_(%E5%8A%A0%E6%8B%BF%E5%A4%A7)"
+    "zh-Hant": "https://zh.wikipedia.org/zh-hant/%E7%92%B0%E7%90%83%E6%96%B0%E8%81%9E_(%E5%8A%A0%E6%8B%BF%E5%A4%A7)",
+    "ar": "https://ar.wikipedia.org/wiki/%D8%BA%D9%84%D9%88%D8%A8%D8%A7%D9%84_%D9%86%D9%8A%D9%88%D8%B2"
    },
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Global_News.svg?width=256",
    "website": "https://globalnews.ca/",
@@ -198,9 +200,9 @@
     "en"
    ],
    "youtubeChannelId": "UCKjU3KzdbJE1EFcHVqXC3_g",
-   "youtubeVideoId": "mMa-_y23ZGU",
+   "youtubeVideoId": "pTVubOHxTu8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q2413021",
    "description": {
     "en": "flagship daily evening television news program of CBC News",
