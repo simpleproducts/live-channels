@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "US",
- "version": 2027010100,
+ "version": 2027010108,
  "defaultTiles": [
   "us.abcnews",
   "us.cnn",
   "us.newsmax",
+  "us.scripps",
   "us.foxweather",
   "us.foxnews",
   "us.salemnewschannel",
   "us.realamerica39svoice",
-  "us.nbcnews",
-  "us.livenow"
+  "us.cbsnews"
  ],
  "channels": [
   {
@@ -174,9 +174,9 @@
     "en"
    ],
    "youtubeChannelId": "UC8p1vwvWtl6T73JiExfWs1g",
-   "youtubeVideoId": "RJz_Fy8L36s",
+   "youtubeVideoId": "NfsfSwG8H9I",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q861764",
    "description": {
     "en": "news division of the American television and radio service CBS",
@@ -242,7 +242,7 @@
     "en"
    ],
    "youtubeChannelId": "UCeY0bbntWzzVIaj2z3QigXg",
-   "youtubeVideoId": "C-An91uPF3g",
+   "youtubeVideoId": "TrnxNAG01HI",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2877626",
@@ -574,7 +574,7 @@
    "youtubeChannelId": "UC52X5wxOL_s5yw0dQk7NtgA",
    "youtubeVideoId": "1pfJJ2zwwmg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q40469",
    "description": {
     "en": "American not-for-profit news agency",
@@ -880,7 +880,7 @@
    "youtubeChannelId": "UCP6HGa63sBC7-KHtkme-p-g",
    "youtubeVideoId": "bKhrV5DjiRA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q39681",
    "description": {
     "en": "American national daily newspaper",
@@ -1412,7 +1412,7 @@
    "youtubeChannelId": "UCNbIDJNNgaRrXOD7VllIMRQ",
    "youtubeVideoId": "PXpK6PfcAO4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q17107494",
    "description": {
     "en": "American television news channel",
@@ -1734,7 +1734,7 @@
     "en"
    ],
    "youtubeChannelId": "UCF8HUTbUwPKh2Q-KpGOCVGw",
-   "youtubeVideoId": "YRSi1qORVEo",
+   "youtubeVideoId": "49-JQno_soo",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -1839,7 +1839,7 @@
    "youtubeChannelId": "UCEkv1hU_NpLPcw4HK5Y_iYw",
    "youtubeVideoId": "l_he4SfCn4w",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3191338",
    "description": {
     "en": "ABC/NBC television affiliate in Beaumont, Texas, United States",
@@ -1863,9 +1863,9 @@
     "en"
    ],
    "youtubeChannelId": "UCp1KrVaZDZ7BOI_QBuTWWmg",
-   "youtubeVideoId": "i3YWJGmDEyY",
+   "youtubeVideoId": "SO1M4XmBlLA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3191412",
    "description": {
     "en": "television station",
@@ -2248,7 +2248,7 @@
     "en"
    ],
    "youtubeChannelId": "UCT350j4u6alUKyF9eu2bGug",
-   "youtubeVideoId": "vd3vmQ3EdkE",
+   "youtubeVideoId": "0IaNp8aJW2Y",
    "embeddable": true,
    "live": true,
    "wikidata": "Q6341618",
@@ -3805,7 +3805,7 @@
    "youtubeChannelId": "UC57YZqlPU8c3wQWLvncjzqQ",
    "youtubeVideoId": "zuAklrHgLxI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7310975",
    "description": {
     "en": "Catholic talk radio network in the United States"

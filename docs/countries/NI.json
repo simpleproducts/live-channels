@@ -1,9 +1,10 @@
 {
  "schema": 2,
  "code": "NI",
- "version": 2027010100,
+ "version": 2027010108,
  "defaultTiles": [
-  "ni.canal4nicaragua"
+  "ni.confidencialnicaragua",
+  "ni.laprensanicaragua"
  ],
  "channels": [
   {
@@ -103,7 +104,7 @@
    "youtubeChannelId": "UCWIsW6Kqu-swX6xH9jSQXow",
    "youtubeVideoId": "R8EpAR9aUdo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q2935898",
    "description": {
     "en": "National TV channel in Nicaragua",

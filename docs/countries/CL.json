@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "CL",
- "version": 2027010100,
+ "version": 2027010108,
  "defaultTiles": [
   "cl.24horas",
   "cl.chvnoticias",
   "cl.t13",
   "cl.meganoticias",
   "cl.cnnchile",
-  "cl.biobio",
   "cl.tvn",
   "cl.chilevision",
-  "cl.senado"
+  "cl.senado",
+  "cl.cooperativa"
  ],
  "channels": [
   {
@@ -22,7 +22,7 @@
     "es"
    ],
    "youtubeChannelId": "UCkccyEbqhhM3uKOI6Shm-4Q",
-   "youtubeVideoId": "ZsNaLR4xDcU",
+   "youtubeVideoId": "88TVFI85NjM",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -139,7 +139,7 @@
    "youtubeChannelId": "UCuvM3c8rmdApmk-g22shZ7w",
    "youtubeVideoId": "xs_KILfeOOs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6096198",
    "description": {
     "en": "Chilean radio station",
@@ -298,7 +298,7 @@
    "youtubeChannelId": "UCEpId-jtRABuZyX6D2z6FZQ",
    "youtubeVideoId": "-FCWEoJ0pbs",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q597946",
    "description": {
     "en": "Chilean private television network",
@@ -681,7 +681,7 @@
    "youtubeChannelId": "UCqRSHnlmSRcHEnr0TjmmKow",
    "youtubeVideoId": "4kzLVES04hc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

@@ -1,13 +1,10 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2027010100,
+ "version": 2027010108,
  "defaultTiles": [
   "pe.latina",
-  "pe.rpp",
-  "pe.tvperunoticias",
-  "pe.congreso",
-  "pe.exitosa"
+  "pe.congreso"
  ],
  "channels": [
   {
@@ -76,7 +73,7 @@
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
    "youtubeVideoId": "jpraYFe8IlU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3090686",
    "description": {
     "en": "Peruvian radio network",
@@ -152,7 +149,7 @@
    "youtubeChannelId": "UCkZCoc42IipR1ucqJmIehsA",
    "youtubeVideoId": "C5yn_EP6D5g",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q17630941",
    "description": {
     "en": "Peruvian news television channel",
@@ -485,7 +482,7 @@
    "youtubeChannelId": "UCxgO_rak_BKZP8VNVmYqbWg",
    "youtubeVideoId": "Q8w7D2xLlko",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q24035627",
    "description": {
     "en": "Peruvian radio station",

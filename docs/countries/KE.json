@@ -1,12 +1,13 @@
 {
  "schema": 2,
  "code": "KE",
- "version": 2027010100,
+ "version": 2027010108,
  "defaultTiles": [
   "ke.ktn",
   "ke.ntv",
-  "ke.radiocitizen",
-  "ke.inooro"
+  "ke.k24",
+  "ke.inooro",
+  "ke.radiocitizen"
  ],
  "channels": [
   {
@@ -56,9 +57,9 @@
     "sw"
    ],
    "youtubeChannelId": "UCt3SE-Mvs3WwP7UW-PiFdqQ",
-   "youtubeVideoId": "EEaLEQkPYAk",
+   "youtubeVideoId": "4L_wH63ZtG4",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -243,7 +244,7 @@
     "sw"
    ],
    "youtubeChannelId": "UCd5mKY1HUcDBySXgK1lYUvg",
-   "youtubeVideoId": "IoCCtp1wle4",
+   "youtubeVideoId": "7njUpwBrkpg",
    "embeddable": true,
    "live": true,
    "wikidata": null,

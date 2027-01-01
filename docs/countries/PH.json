@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2027010100,
+ "version": 2027010108,
  "defaultTiles": [
   "ph.untv",
   "ph.abscbn",
-  "ph.news5",
-  "ph.net25",
+  "ph.gma",
   "ph.onenewsph",
   "ph.anc",
   "ph.dzrh",
   "ph.loveradio",
-  "ph.dyvlaksyonradyo819khz"
+  "ph.dyvlaksyonradyo819khz",
+  "ph.yesfmmanila"
  ],
  "channels": [
   {
@@ -23,7 +23,7 @@
     "en"
    ],
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
-   "youtubeVideoId": "w-46VpQIV8U",
+   "youtubeVideoId": "V-a-cVqzZNM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q4261635",
@@ -62,9 +62,9 @@
     "en"
    ],
    "youtubeChannelId": "UCqYw-CTd1dU2yGI71sEyqNw",
-   "youtubeVideoId": "2BxtUWC8NkY",
+   "youtubeVideoId": "VmO--PONdwg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5513725",
    "description": {
     "en": "news division of GMA Network Inc.",
@@ -90,7 +90,7 @@
     "en"
    ],
    "youtubeChannelId": "UCvi6hEzLM-Z_unKPSuuzKvg",
-   "youtubeVideoId": "-hSvX4YGikM",
+   "youtubeVideoId": "Wi46W7qdST0",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -136,7 +136,7 @@
    "youtubeChannelId": "UCGEbMwiX774cseKvJqF9R2g",
    "youtubeVideoId": "MDZcmuob8e4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -178,7 +178,7 @@
    "youtubeChannelId": "UCnYlMfpbCIg54cEyUiE42vw",
    "youtubeVideoId": "T_sDufS6XNE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -270,7 +270,7 @@
     "en"
    ],
    "youtubeChannelId": "UCzEAC4xGrhpShopTYgBhGJA",
-   "youtubeVideoId": "jrzRgKAxe24",
+   "youtubeVideoId": "Fa1sPQbJ2X0",
    "embeddable": true,
    "live": true,
    "wikidata": "Q55627576",
@@ -719,7 +719,7 @@
     "en"
    ],
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
-   "youtubeVideoId": "dklAa_X-0hU",
+   "youtubeVideoId": "4zllDi4j9sM",
    "embeddable": true,
    "live": true,
    "wikidata": "Q85755437",
@@ -744,7 +744,7 @@
    "youtubeChannelId": "UC1f5yN0Hdibzm3JqqUswKvA",
    "youtubeVideoId": "pacyDa8x7XQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3545756",
    "description": {
     "en": "radio station in the Philippines",
@@ -768,7 +768,7 @@
    "youtubeChannelId": "UCOUVnDQoatGEuN35FrAV0Aw",
    "youtubeVideoId": "XB25H9_PJAE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5206882",
    "description": {
     "en": "radio station in Iloilo City, Philippines",

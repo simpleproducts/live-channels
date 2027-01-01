@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2027010100,
+ "version": 2027010108,
  "defaultTiles": [
   "gb.skynews",
   "gb.bbcnews",
   "gb.gbnews",
   "gb.talktv",
-  "gb.reuters",
+  "gb.express",
   "gb.independent",
   "gb.mirror",
-  "gb.express",
-  "gb.manchestereveningnews"
+  "gb.manchestereveningnews",
+  "gb.bbcnewsarabic"
  ],
  "channels": [
   {
@@ -214,7 +214,7 @@
    "youtubeChannelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
    "youtubeVideoId": "HE_PqF9egwk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q130879",
    "description": {
     "en": "international news agency",
@@ -736,9 +736,9 @@
     "ta"
    ],
    "youtubeChannelId": "UCZinho9wu3iAeRpUXvAMzBQ",
-   "youtubeVideoId": "BdhNMx5RTPM",
+   "youtubeVideoId": "Av-iIU_9nuM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q12978896",
    "description": {
     "en": "London-based multimedia company",

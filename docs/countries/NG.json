@@ -1,16 +1,14 @@
 {
  "schema": 2,
  "code": "NG",
- "version": 2027010100,
+ "version": 2027010108,
  "defaultTiles": [
   "ng.channelstv",
   "ng.arisenews",
   "ng.tvcnews",
-  "ng.trusttvnews",
   "ng.ntalive",
-  "ng.nta",
-  "ng.dovetelevision",
-  "ng.christmercyland"
+  "ng.trusttvnews",
+  "ng.thelord39schosencharisma"
  ],
  "channels": [
   {
@@ -144,7 +142,7 @@
    "youtubeChannelId": "UCLLWAXn5F415g2kNAcE_T1g",
    "youtubeVideoId": "pLIMgDxhlWo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -187,7 +185,7 @@
    "youtubeChannelId": "UCbgM7xAXYYB6eX_CipYlTQw",
    "youtubeVideoId": "GGwzks_mYI4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q99519020",
    "description": {
     "en": "television station of The Redeemed Christian Church of God",
@@ -206,9 +204,9 @@
     "en"
    ],
    "youtubeChannelId": "UCTpSz18J4PkEN6a2_HsZsSw",
-   "youtubeVideoId": "RH0ZZIYvXJk",
+   "youtubeVideoId": "BimvD03viGY",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q131274225",
    "description": {
     "en": "The Lord's Chosen Charismatic Revival Church, founded by Pastor Lazarus Muoka, is a Christian Ministry. The channel is based in Lagos, Nigeria.",
@@ -229,7 +227,7 @@
    "youtubeChannelId": "UCwdHnoBwdoccyGV1bpetYWg",
    "youtubeVideoId": "2qvd9E7m1AA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q131375717",
    "description": {
     "en": "Christ Mercyland Deliverance Ministries – Arena of Solutions"

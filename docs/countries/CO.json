@@ -1,17 +1,17 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2027010100,
+ "version": 2027010108,
  "defaultTiles": [
   "co.noticiascaracol",
   "co.noticiasrcn",
   "co.eltiempo",
-  "co.canal1",
   "co.caracoltv",
-  "co.rcnradio",
   "co.citytv",
-  "co.canalcapital",
-  "co.bluradio"
+  "co.rcnradio",
+  "co.bluradio",
+  "co.olimpica",
+  "co.ntn24"
  ],
  "channels": [
   {
@@ -139,7 +139,7 @@
    "youtubeChannelId": "UCFL53cSDsmpEinezLSleHBA",
    "youtubeVideoId": "BIVNVV6O43A",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -378,7 +378,7 @@
    "youtubeChannelId": "UCeSx6aU8UGIIHxGCQPbYY_A",
    "youtubeVideoId": "WXg4KFCbPMU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5030992",
    "description": {
     "en": "Colombian channel television",
@@ -514,7 +514,7 @@
    "youtubeChannelId": "UCoIrkYZ161GtRP9yl_F-YRA",
    "youtubeVideoId": "nzjiQPfbPVg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6140430",
    "description": {
     "en": "Colombian public television channel",
@@ -743,9 +743,9 @@
     "es"
    ],
    "youtubeChannelId": "UCQvBn9c3suKF626FtUljQ-A",
-   "youtubeVideoId": "cC7VeSIj6jc",
+   "youtubeVideoId": "dKJtoIKapKI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
