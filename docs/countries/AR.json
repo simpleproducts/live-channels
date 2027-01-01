@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "AR",
- "version": 2026123118,
+ "version": 2027010100,
  "defaultTiles": [
   "ar.tn",
   "ar.c5n",
@@ -11,7 +11,7 @@
   "ar.cronica",
   "ar.canalrural",
   "ar.argentina12",
-  "ar.infobae"
+  "ar.tvpublica"
  ],
  "channels": [
   {
@@ -197,7 +197,7 @@
    "youtubeChannelId": "UCvsU0EGXN7Su7MfNqcTGNHg",
    "youtubeVideoId": "PcOqiOJnLy4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5915760",
    "description": {
     "en": "Argentine newspaper",
@@ -327,7 +327,7 @@
    "youtubeChannelId": "UCHc3el42hXKKhjs_1vzWk9A",
    "youtubeVideoId": "hYm-biDFjzI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1143518",
    "description": {
     "en": "Argentine television network",
@@ -457,9 +457,9 @@
     "es"
    ],
    "youtubeChannelId": "UCs231K71Bnu5295_x0MB5Pg",
-   "youtubeVideoId": "YV-ZMCeicNQ",
+   "youtubeVideoId": "t_NoQWZlCCA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q1032483",
    "description": {
     "en": "Argentine public television channel",
@@ -1135,9 +1135,9 @@
     "es"
    ],
    "youtubeChannelId": "UC7mJ2EDXFomeDIRFu5FtEbA",
-   "youtubeVideoId": "QSffKgRc-Iw",
+   "youtubeVideoId": "eNULowJdi08",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1209,7 +1209,7 @@
    "youtubeChannelId": "UCgn6r0aGRBnEQm02tE_jzbw",
    "youtubeVideoId": "NjKqhM4qKaY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q42912634",
    "description": {
     "en": "Argentine radio station",
@@ -1406,7 +1406,7 @@
     "es"
    ],
    "youtubeChannelId": "UCLAj5TzCrNbqe3LosSKHLcQ",
-   "youtubeVideoId": "3dwhtE5nDJw",
+   "youtubeVideoId": "XojDHKdDZYI",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -1444,7 +1444,7 @@
    "youtubeChannelId": "UCz9Z9Qu-eZDkDnQ6lgI1YSQ",
    "youtubeVideoId": "zfhzd0vDpZ8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -1695,7 +1695,7 @@
    "youtubeChannelId": "UCBRWjgdwXsnWMI9-VKc4hWQ",
    "youtubeVideoId": "rlTMXeqU5vY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q136328055",
    "description": {
     "en": "radio station in Argentina",

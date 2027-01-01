@@ -1,15 +1,15 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2026123118,
+ "version": 2027010100,
  "defaultTiles": [
   "gb.skynews",
   "gb.bbcnews",
   "gb.gbnews",
   "gb.talktv",
+  "gb.reuters",
   "gb.independent",
   "gb.mirror",
-  "gb.thesun",
   "gb.express",
   "gb.manchestereveningnews"
  ],
@@ -212,9 +212,9 @@
     "en"
    ],
    "youtubeChannelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-   "youtubeVideoId": "WoUyftSw590",
+   "youtubeVideoId": "HE_PqF9egwk",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q130879",
    "description": {
     "en": "international news agency",
@@ -622,7 +622,7 @@
     "en"
    ],
    "youtubeChannelId": "UC3EmxrWVl7K8xBH_UVIWY4Q",
-   "youtubeVideoId": "JK9BNo7ub8o",
+   "youtubeVideoId": "LzRyYQGIKHo",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -642,7 +642,7 @@
    "youtubeChannelId": "UCIzXayRP7-P0ANpq-nD-h5g",
    "youtubeVideoId": "mzeqXyrsvKM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q208875",
    "description": {
     "en": "British tabloid newspaper",
@@ -1126,7 +1126,7 @@
    "youtubeChannelId": "UCAPHc46G6sf7l7iVnSfuWLA",
    "youtubeVideoId": "CBpvWQaODZc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4695180",
    "description": {
     "en": "British Shia Muslim TV channel"
