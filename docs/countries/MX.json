@@ -1,14 +1,17 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2027010108,
+ "version": 2027010117,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
   "mx.adnnoticias",
   "mx.multimedios",
   "mx.imagenradio",
-  "mx.distritocomedia"
+  "mx.distritocomedia",
+  "mx.canal14",
+  "mx.imagentv",
+  "mx.radioformula"
  ],
  "channels": [
   {
@@ -353,9 +356,9 @@
     "es"
    ],
    "youtubeChannelId": "UCvKhnicGlLpJWfgAcmX8zXQ",
-   "youtubeVideoId": "p3OyklC-LJs",
+   "youtubeVideoId": "F9KOLW3dl_o",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q15623489",
    "description": {
     "en": "Mexican public TV network",
@@ -378,9 +381,9 @@
     "es"
    ],
    "youtubeChannelId": "UCl5JKSQsl-_WSU1rz7_BCJA",
-   "youtubeVideoId": "AsqNaISvKEE",
+   "youtubeVideoId": "cdMa9S9uqu8",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "dailymotionId": "x96n7we",
    "dailymotionLive": false,
    "wikidata": "Q27031787",
@@ -633,9 +636,9 @@
     "es"
    ],
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
-   "youtubeVideoId": "01NB9CdU6oQ",
+   "youtubeVideoId": "xYoKs9FDzlE",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q20847624",
    "description": {
     "en": "Mexican news/talk radio network",
@@ -712,9 +715,9 @@
     "es"
    ],
    "youtubeChannelId": "UC2Rzh4jFfYnk2VkUSDwCpyA",
-   "youtubeVideoId": "f0IafZIgfps",
+   "youtubeVideoId": "HSJJan7NlmU",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

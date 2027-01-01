@@ -1,10 +1,9 @@
 {
  "schema": 2,
  "code": "DE",
- "version": 2027010108,
+ "version": 2027010117,
  "defaultTiles": [
   "de.euronewsde",
-  "de.bild",
   "de.welt",
   "de.dwnews",
   "de.dwespanol",
@@ -218,7 +217,7 @@
    "youtubeChannelId": "UC4zcMHyrT_xyWlgy5WGpFFQ",
    "youtubeVideoId": "9L8ZRhXWL7I",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q156203",
    "description": {
     "en": "German tabloid newspaper",

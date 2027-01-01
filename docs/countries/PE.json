@@ -1,9 +1,10 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2027010108,
+ "version": 2027010117,
  "defaultTiles": [
   "pe.latina",
+  "pe.rpp",
   "pe.congreso"
  ],
  "channels": [
@@ -71,9 +72,9 @@
     "es"
    ],
    "youtubeChannelId": "UC5j8-2FT0ZMMBkmK72R4aeA",
-   "youtubeVideoId": "jpraYFe8IlU",
+   "youtubeVideoId": "gSJ9NFug6DM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q3090686",
    "description": {
     "en": "Peruvian radio network",

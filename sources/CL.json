@@ -3,11 +3,11 @@
  "languages": ["es"],
  "defaultTiles": ["meganoticias", "24horas", "chvnoticias", "t13", "cnnchile", "tvn", "chilevision", "mega", "canal13"],
  "channels": [
-  {"id": "meganoticias", "name": "Meganoticias", "category": "news", "youtubeChannelId": "UCkccyEbqhhM3uKOI6Shm-4Q", "youtubeVideoId": "88TVFI85NjM", "embeddable": true, "live": true, "liveSince": "2027-01-01T00:52:47Z"},
+  {"id": "meganoticias", "name": "Meganoticias", "category": "news", "youtubeChannelId": "UCkccyEbqhhM3uKOI6Shm-4Q", "youtubeVideoId": "-dwkfAL11jQ", "embeddable": true, "live": true, "liveSince": "2027-01-01T10:29:27Z"},
   {"id": "24horas", "name": "24 Horas (TVN)", "category": "news", "youtubeChannelId": "UCTXNz3gjAypWp3EhlIATEJQ", "youtubeVideoId": "oT6vN91Pf5w", "embeddable": true, "live": true, "liveSince": "2026-12-17T02:34:41Z", "wikidata": "Q2935885"},
   {"id": "chvnoticias", "name": "CHV Noticias", "category": "news", "youtubeChannelId": "UCRsUoZYC1ULUspipMRnMhwg", "youtubeVideoId": "5eZGpwZyJB8", "embeddable": true, "live": true, "liveSince": "2026-12-23T01:04:55Z"},
   {"id": "t13", "name": "T13", "category": "news", "youtubeChannelId": "UCsRnhjcUCR78Q3Ud6OXCTNg", "youtubeVideoId": "h5efji0_wtQ", "embeddable": true, "live": true, "liveSince": "2026-11-07T15:30:53Z"},
-  {"id": "cnnchile", "name": "CNN Chile", "category": "news", "youtubeChannelId": "UCpOAcjJNAp0Y0fhznRrXIJQ", "youtubeVideoId": "IULChx7GTPY", "embeddable": true, "live": true, "liveSince": "2026-12-31T18:14:56Z", "wikidata": "Q2931771"},
+  {"id": "cnnchile", "name": "CNN Chile", "category": "news", "youtubeChannelId": "UCpOAcjJNAp0Y0fhznRrXIJQ", "youtubeVideoId": "IULChx7GTPY", "embeddable": true, "live": false, "wikidata": "Q2931771"},
   {"id": "biobio", "name": "BioBioChile", "category": "news", "youtubeChannelId": "UCuvM3c8rmdApmk-g22shZ7w", "youtubeVideoId": "xs_KILfeOOs", "embeddable": true, "live": false, "wikidata": "Q6096198"},
   {"id": "tvn", "name": "TVN", "category": "broadcast", "youtubeChannelId": "UCaVaCaiG6qRzDiJDuEGKOhQ", "youtubeVideoId": "qyrKE-MMoOQ", "embeddable": true, "live": true, "liveSince": "2026-12-31T03:53:34Z", "wikidata": "Q597933"},
   {"id": "chilevision", "name": "Chilevisión", "category": "broadcast", "youtubeChannelId": "UC8EdTmyUaFIfZvVttJ9lgIA", "youtubeVideoId": "U_DMH55OvXM", "embeddable": true, "live": true, "liveSince": "2026-12-18T14:31:16Z"},

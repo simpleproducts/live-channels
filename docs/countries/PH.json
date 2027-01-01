@@ -1,17 +1,11 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2027010108,
+ "version": 2027010117,
  "defaultTiles": [
   "ph.untv",
-  "ph.abscbn",
-  "ph.gma",
-  "ph.onenewsph",
-  "ph.anc",
   "ph.dzrh",
-  "ph.loveradio",
-  "ph.dyvlaksyonradyo819khz",
-  "ph.yesfmmanila"
+  "ph.loveradio"
  ],
  "channels": [
   {
@@ -25,7 +19,7 @@
    "youtubeChannelId": "UCE2606prvXQc_noEqKxVJXA",
    "youtubeVideoId": "V-a-cVqzZNM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4261635",
    "description": {
     "en": "cable news TV channel of ABS-CBN Corporation",
@@ -64,7 +58,7 @@
    "youtubeChannelId": "UCqYw-CTd1dU2yGI71sEyqNw",
    "youtubeVideoId": "VmO--PONdwg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5513725",
    "description": {
     "en": "news division of GMA Network Inc.",
@@ -92,7 +86,7 @@
    "youtubeChannelId": "UCvi6hEzLM-Z_unKPSuuzKvg",
    "youtubeVideoId": "Wi46W7qdST0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -272,7 +266,7 @@
    "youtubeChannelId": "UCzEAC4xGrhpShopTYgBhGJA",
    "youtubeVideoId": "Fa1sPQbJ2X0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q55627576",
    "description": {
     "en": "news channel in the Philippines",
@@ -390,7 +384,7 @@
    "youtubeChannelId": "UCZTlGPEnQ66TFG0m6Wa3KFQ",
    "youtubeVideoId": "ipLDKO5Cgs8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3547823",
    "description": {
     "en": "radio station in Mega Manila",
@@ -414,7 +408,7 @@
    "youtubeChannelId": "UCiFx0kZFjR29u0uJxTSq5MQ",
    "youtubeVideoId": "wSNpsa29vdk",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4015057",
    "description": {
     "en": "commercial television network in the Philippines",
@@ -721,7 +715,7 @@
    "youtubeChannelId": "UCiDFC9vocweG8qWZOVSHVLw",
    "youtubeVideoId": "4zllDi4j9sM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q85755437",
    "description": {
     "en": "radio station in Palo"
@@ -792,7 +786,7 @@
    "youtubeChannelId": "UCBb8SMaygsCq8Mo0cJA0b9g",
    "youtubeVideoId": "Iyuzv8P3Vj0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q141126212",
    "description": {
     "en": "Broadcast radio network in the Philippines"

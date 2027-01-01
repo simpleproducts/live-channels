@@ -1,11 +1,10 @@
 {
  "schema": 2,
  "code": "CA",
- "version": 2027010108,
+ "version": 2027010117,
  "defaultTiles": [
   "ca.cbcnews",
   "ca.theweathernetwork",
-  "ca.citynews",
   "ca.lovenature"
  ],
  "channels": [
@@ -184,7 +183,7 @@
    "youtubeChannelId": "UCVKAcQQCO8vv87Gk62SutAg",
    "youtubeVideoId": "pqVkSHYLxEA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
