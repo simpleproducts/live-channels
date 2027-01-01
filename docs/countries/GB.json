@@ -1,13 +1,13 @@
 {
  "schema": 2,
  "code": "GB",
- "version": 2027010117,
+ "version": 2027010123,
  "defaultTiles": [
   "gb.skynews",
   "gb.bbcnews",
   "gb.gbnews",
   "gb.talktv",
-  "gb.mirror",
+  "gb.thesun",
   "gb.bbcnewsarabic",
   "gb.alhiwartv",
   "gb.timesradio",
@@ -624,7 +624,7 @@
    "youtubeChannelId": "UC3EmxrWVl7K8xBH_UVIWY4Q",
    "youtubeVideoId": "LzRyYQGIKHo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -640,9 +640,9 @@
     "en"
    ],
    "youtubeChannelId": "UCIzXayRP7-P0ANpq-nD-h5g",
-   "youtubeVideoId": "mzeqXyrsvKM",
+   "youtubeVideoId": "Om9qgVfrpr0",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q208875",
    "description": {
     "en": "British tabloid newspaper",

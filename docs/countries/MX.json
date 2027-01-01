@@ -1,16 +1,15 @@
 {
  "schema": 2,
  "code": "MX",
- "version": 2027010117,
+ "version": 2027010123,
  "defaultTiles": [
   "mx.milenio",
   "mx.aztecanoticias",
   "mx.adnnoticias",
+  "mx.heraldo",
   "mx.multimedios",
   "mx.imagenradio",
   "mx.distritocomedia",
-  "mx.canal14",
-  "mx.imagentv",
   "mx.radioformula"
  ],
  "channels": [
@@ -139,9 +138,9 @@
     "es"
    ],
    "youtubeChannelId": "UC7E9Dj_lmrJdDrH2Bg7rNqQ",
-   "youtubeVideoId": "6ZhNOnSoufs",
+   "youtubeVideoId": "rADEGwmPxzs",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q65047709",
    "description": {
     "en": "Mexican daily newspaper",
@@ -358,7 +357,7 @@
    "youtubeChannelId": "UCvKhnicGlLpJWfgAcmX8zXQ",
    "youtubeVideoId": "F9KOLW3dl_o",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q15623489",
    "description": {
     "en": "Mexican public TV network",
@@ -383,7 +382,7 @@
    "youtubeChannelId": "UCl5JKSQsl-_WSU1rz7_BCJA",
    "youtubeVideoId": "cdMa9S9uqu8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "dailymotionId": "x96n7we",
    "dailymotionLive": false,
    "wikidata": "Q27031787",
@@ -636,7 +635,7 @@
     "es"
    ],
    "youtubeChannelId": "UCzmd9Aj2wmPggWZJpLdBB8Q",
-   "youtubeVideoId": "xYoKs9FDzlE",
+   "youtubeVideoId": "nuP26ToQjfo",
    "embeddable": true,
    "live": true,
    "wikidata": "Q20847624",
@@ -717,7 +716,7 @@
    "youtubeChannelId": "UC2Rzh4jFfYnk2VkUSDwCpyA",
    "youtubeVideoId": "HSJJan7NlmU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

@@ -1,14 +1,13 @@
 {
  "schema": 2,
  "code": "PL",
- "version": 2027010117,
+ "version": 2027010123,
  "defaultTiles": [
   "pl.tvpinfo",
   "pl.republika",
   "pl.wpolsce24",
   "pl.tvpworld",
-  "pl.radiozet",
-  "pl.europeanradioforbelarus"
+  "pl.radiozet"
  ],
  "channels": [
   {
@@ -544,7 +543,7 @@
    "youtubeChannelId": "UC1v_dekbxqgQjBQ2fg39uBg",
    "youtubeVideoId": "jJtOxF4sCRE",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1374265",
    "description": {
     "en": "radio station",

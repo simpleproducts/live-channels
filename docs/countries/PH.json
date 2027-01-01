@@ -1,11 +1,13 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2027010117,
+ "version": 2027010123,
  "defaultTiles": [
   "ph.untv",
+  "ph.gma",
   "ph.dzrh",
-  "ph.loveradio"
+  "ph.teleradyo",
+  "ph.bombo"
  ],
  "channels": [
   {
@@ -56,9 +58,9 @@
     "en"
    ],
    "youtubeChannelId": "UCqYw-CTd1dU2yGI71sEyqNw",
-   "youtubeVideoId": "VmO--PONdwg",
+   "youtubeVideoId": "LrdZPB7cwUA",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q5513725",
    "description": {
     "en": "news division of GMA Network Inc.",
@@ -651,9 +653,9 @@
     "en"
    ],
    "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
-   "youtubeVideoId": "koN4xgVYcYQ",
+   "youtubeVideoId": "Pp8qMysbOQg",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -670,9 +672,9 @@
     "en"
    ],
    "youtubeChannelId": "UCVVw9u0pZ3nnWxx7WyE8YkQ",
-   "youtubeVideoId": "rl3Zqda9p9g",
+   "youtubeVideoId": "A4OxvqrQfFM",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -691,7 +693,7 @@
    "youtubeChannelId": "UC934DvzBQQnB5qBJpc50obg",
    "youtubeVideoId": "EHmIPoXUUP0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q6691186",
    "description": {
     "en": "Broadcast radio network in the Philippines",

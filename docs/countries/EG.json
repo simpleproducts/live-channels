@@ -1,16 +1,13 @@
 {
  "schema": 2,
  "code": "EG",
- "version": 2027010117,
+ "version": 2027010123,
  "defaultTiles": [
   "eg.alqahera",
   "eg.alghad",
   "eg.extranews",
   "eg.alkaherawalnas",
-  "eg.sadaelbalad",
-  "eg.alnahar",
-  "eg.masperozaman",
-  "eg.alahlytv"
+  "eg.ctvegypt"
  ],
  "channels": [
   {
@@ -115,7 +112,7 @@
    "youtubeChannelId": "UCJWuV-EkLmRrGZ4afwUBenw",
    "youtubeVideoId": "yGJeV_uoru0",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q63121712",
    "description": {
     "en": "Egyptian news website and satellite television channel",
@@ -139,7 +136,7 @@
    "youtubeChannelId": "UCtpL6HyBK-z16GbJguHf3JQ",
    "youtubeVideoId": "4eM2ygwE_wc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q3547019",
    "description": {
     "en": "Egyptian television channel",
@@ -186,7 +183,7 @@
    "youtubeChannelId": "UColf1L4k9OVGwzuwNkzEOLg",
    "youtubeVideoId": "iQOnfnCFZ2o",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q25453713",
    "description": {
     "en": "Egyptian tv channel",
@@ -233,7 +230,7 @@
    "youtubeChannelId": "UCmeqakSoEdmxEtTnCFSbunw",
    "youtubeVideoId": "iC3WN8gacl4",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q4702164",
    "description": {
     "en": "Sports television channel for Al Ahly SC Egypt",
@@ -281,9 +278,9 @@
     "ar"
    ],
    "youtubeChannelId": "UCYohbAToXhhGvZONgZ1xAGw",
-   "youtubeVideoId": "MsGdf8AnBPM",
+   "youtubeVideoId": "blZICBSGjFI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q847733",
    "description": {
     "en": "Egyptian TV channel",

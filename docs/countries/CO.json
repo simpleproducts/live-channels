@@ -1,11 +1,11 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2027010117,
+ "version": 2027010123,
  "defaultTiles": [
   "co.noticiascaracol",
   "co.noticiasrcn",
-  "co.eltiempo",
+  "co.noticiasuno",
   "co.caracoltv",
   "co.citytv",
   "co.rcnradio",
@@ -86,7 +86,7 @@
    "youtubeChannelId": "UCe5-b0fCK3eQCpwS6MT0aNw",
    "youtubeVideoId": "ACJWAUTSEuU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1324658",
    "description": {
     "en": "Colombian newspaper",
@@ -190,9 +190,9 @@
     "es"
    ],
    "youtubeChannelId": "UC3NUgxBBl05tthfGBS6kPkA",
-   "youtubeVideoId": "bPYBRAzV3eI",
+   "youtubeVideoId": "PV_4_B_eQco",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q7063021",
    "description": {
     "en": "television series",
