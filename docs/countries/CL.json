@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "CL",
- "version": 2027010123,
+ "version": 2027010206,
  "defaultTiles": [
   "cl.24horas",
   "cl.chvnoticias",
@@ -10,8 +10,7 @@
   "cl.tvn",
   "cl.chilevision",
   "cl.senado",
-  "cl.cooperativa",
-  "cl.mega"
+  "cl.cooperativa"
  ],
  "channels": [
   {
@@ -298,7 +297,7 @@
    "youtubeChannelId": "UCEpId-jtRABuZyX6D2z6FZQ",
    "youtubeVideoId": "5sR3R-WcBtM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q597946",
    "description": {
     "en": "Chilean private television network",

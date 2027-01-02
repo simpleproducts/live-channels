@@ -1,11 +1,10 @@
 {
  "schema": 2,
  "code": "CO",
- "version": 2027010123,
+ "version": 2027010206,
  "defaultTiles": [
   "co.noticiascaracol",
   "co.noticiasrcn",
-  "co.noticiasuno",
   "co.caracoltv",
   "co.citytv",
   "co.rcnradio",
@@ -192,7 +191,7 @@
    "youtubeChannelId": "UC3NUgxBBl05tthfGBS6kPkA",
    "youtubeVideoId": "PV_4_B_eQco",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7063021",
    "description": {
     "en": "television series",

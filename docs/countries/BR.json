@@ -1,17 +1,16 @@
 {
  "schema": 2,
  "code": "BR",
- "version": 2027010123,
+ "version": 2027010206,
  "defaultTiles": [
   "br.jovempan",
   "br.recordnews",
   "br.cnnbrasil",
   "br.sbtnews",
-  "br.metropoles",
-  "br.tv247",
   "br.tvthsbtvale",
   "br.canalgov",
-  "br.riotvcamara"
+  "br.riotvcamara",
+  "br.gaucha"
  ],
  "channels": [
   {
@@ -53,7 +52,7 @@
     "pt"
    ],
    "youtubeChannelId": "UCvdwhh_fDyWccR42-rReZLw",
-   "youtubeVideoId": "ymlBu7EmYuM",
+   "youtubeVideoId": "qyx7UxSgq7Y",
    "embeddable": true,
    "live": true,
    "wikidata": "Q61037218",
@@ -141,7 +140,7 @@
     "pt"
    ],
    "youtubeChannelId": "UC376n347Ob5Lwzq2WGzF1AA",
-   "youtubeVideoId": "Xk4XVM8gO7w",
+   "youtubeVideoId": "Ak6N-bEcT3k",
    "embeddable": true,
    "live": true,
    "wikidata": "Q135520615",
@@ -206,7 +205,7 @@
    "youtubeChannelId": "UC9mdw2mmn49ZuqGOpSri7Fw",
    "youtubeVideoId": "LZiUR24rujo",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q56350071",
    "description": {
     "en": "Brazilian news portal",
@@ -273,7 +272,7 @@
    "youtubeChannelId": "UCRuy5PigeeBuecKnwqhM4yg",
    "youtubeVideoId": "uW4YZ3-kLyI",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q9663951",
    "description": {
     "en": "digital newspaper",
@@ -1381,7 +1380,7 @@
    "youtubeChannelId": "UC3croy4Mmkr_CpssQihMytw",
    "youtubeVideoId": "QiF-MfOnVpw",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10377135",
    "description": {
     "en": "television station in Bahia, Brazil",
@@ -1636,7 +1635,7 @@
    "youtubeChannelId": "UCbiGwU0-W1XCDUrt3BTVrag",
    "youtubeVideoId": "W6pWCwqvLlY",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7385857",
    "description": {
     "en": "Brazilian news radio network",
@@ -1693,7 +1692,7 @@
    "youtubeChannelId": "UC9T0ZAarQHL4cJGFzORVsFg",
    "youtubeVideoId": "UQAtM_SfZ_8",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q10365899",
    "description": {
     "en": "Brazilian radio station in Minas Gerais",
@@ -1719,7 +1718,7 @@
    "youtubeChannelId": "UCF453hXTROcm9CfCERYUjtQ",
    "youtubeVideoId": "UZmC4_v3xuQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q7385855",
    "description": {
     "en": "Brazilian radio network",

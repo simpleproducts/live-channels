@@ -1,9 +1,10 @@
 {
  "schema": 2,
  "code": "AL",
- "version": 2027010123,
+ "version": 2027010206,
  "defaultTiles": [
-  "al.topchannelalbania"
+  "al.teve1",
+  "al.syritv"
  ],
  "channels": [
   {
@@ -57,7 +58,7 @@
    "youtubeChannelId": "UCyny-dfYPbE-CjAkzkZqF8A",
    "youtubeVideoId": "iFlgspfmcVc",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q968899",
    "description": {
     "en": "Albanian television network",

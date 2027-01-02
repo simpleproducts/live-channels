@@ -1,13 +1,11 @@
 {
  "schema": 2,
  "code": "PH",
- "version": 2027010123,
+ "version": 2027010206,
  "defaultTiles": [
   "ph.untv",
-  "ph.gma",
   "ph.dzrh",
-  "ph.teleradyo",
-  "ph.bombo"
+  "ph.teleradyo"
  ],
  "channels": [
   {
@@ -60,7 +58,7 @@
    "youtubeChannelId": "UCqYw-CTd1dU2yGI71sEyqNw",
    "youtubeVideoId": "LrdZPB7cwUA",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q5513725",
    "description": {
     "en": "news division of GMA Network Inc.",
@@ -653,7 +651,7 @@
     "en"
    ],
    "youtubeChannelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
-   "youtubeVideoId": "Pp8qMysbOQg",
+   "youtubeVideoId": "SJzeTyfSZic",
    "embeddable": true,
    "live": true,
    "wikidata": null,
@@ -674,7 +672,7 @@
    "youtubeChannelId": "UCVVw9u0pZ3nnWxx7WyE8YkQ",
    "youtubeVideoId": "A4OxvqrQfFM",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},

@@ -1,10 +1,9 @@
 {
  "schema": 2,
  "code": "PE",
- "version": 2027010123,
+ "version": 2027010206,
  "defaultTiles": [
   "pe.latina",
-  "pe.larepublica",
   "pe.congreso"
  ],
  "channels": [
@@ -36,7 +35,7 @@
    "youtubeChannelId": "UC-B7Xv56uNRDkj0vC3QW8Cg",
    "youtubeVideoId": "y8PWOQQ9PFg",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1330217",
    "description": {
     "en": "Peruvian newspaper",

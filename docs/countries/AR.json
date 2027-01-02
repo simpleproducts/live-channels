@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "code": "AR",
- "version": 2027010123,
+ "version": 2027010206,
  "defaultTiles": [
   "ar.tn",
   "ar.c5n",
@@ -10,8 +10,8 @@
   "ar.canal26",
   "ar.cronica",
   "ar.canalrural",
-  "ar.argentina12",
-  "ar.tvpublica"
+  "ar.tvpublica",
+  "ar.america"
  ],
  "channels": [
   {
@@ -237,7 +237,7 @@
    "youtubeChannelId": "UC1bBjOZieJWHbsFA0LwjjJA",
    "youtubeVideoId": "21UP3XoRIBU",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q97369452",
    "description": {
     "en": "Argentine news television channel",
@@ -411,7 +411,7 @@
    "youtubeChannelId": "UC0DM_mHV2u6dj8ig51GkQwg",
    "youtubeVideoId": "8fjM5Ypq6TQ",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": "Q1032473",
    "description": {
     "en": "Argentine free-to-air television network",

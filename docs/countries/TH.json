@@ -1,9 +1,16 @@
 {
  "schema": 2,
  "code": "TH",
- "version": 2027010123,
+ "version": 2027010206,
  "defaultTiles": [
+  "th.thaipbs",
+  "th.thairath",
   "th.ch7news",
+  "th.ch3news",
+  "th.tnn",
+  "th.pptv",
+  "th.amarin",
+  "th.nation",
   "th.workpoint"
  ],
  "channels": [
@@ -109,7 +116,7 @@
    "youtubeChannelId": "UC2OtDM92rLjt4mm43ED1Q-w",
    "youtubeVideoId": "THrI4vQwSak",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
@@ -209,7 +216,7 @@
    "youtubeChannelId": "UC3WyfUir0HD8sFI4AVAl6SQ",
    "youtubeVideoId": "uhdJF396M8w",
    "embeddable": true,
-   "live": true,
+   "live": false,
    "wikidata": null,
    "description": {},
    "wikipedia": {},
