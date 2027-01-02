@@ -1,10 +1,11 @@
 {
  "schema": 2,
  "code": "IL",
- "version": 2027010123,
+ "version": 2027010213,
  "defaultTiles": [
-  "il.i24he",
   "il.c14",
+  "il.i24en",
+  "il.i24ar",
   "il.9"
  ],
  "channels": [
@@ -16,9 +17,9 @@
     "en"
    ],
    "youtubeChannelId": "UCvHDpsWKADrDia0c99X37vg",
-   "youtubeVideoId": "RAykttOJhnM",
+   "youtubeVideoId": "so2SEC1e7tQ",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q13612085",
    "description": {
     "en": "International television news channel",
@@ -62,9 +63,9 @@
     "ar"
    ],
    "youtubeChannelId": "UC4LYR3v6kOIgEjrVARODP3w",
-   "youtubeVideoId": "2fS2HFWceoY",
+   "youtubeVideoId": "jPi8EFuZ4tI",
    "embeddable": true,
-   "live": false,
+   "live": true,
    "wikidata": "Q13612085",
    "description": {
     "en": "International television news channel",
@@ -99,28 +100,6 @@
    "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/LOGO_i24NEWS.png?width=256",
    "website": "https://www.i24news.tv/en",
    "city": "תל אביב-יפו"
-  },
-  {
-   "id": "il.i24he",
-   "name": "i24NEWS עברית",
-   "category": "news",
-   "languages": [
-    "he"
-   ],
-   "youtubeChannelId": "UCisowXt5wZkp2sR3rFh9lnQ",
-   "youtubeVideoId": "BmKt8YyLOwA",
-   "embeddable": true,
-   "live": true,
-   "wikidata": "Q136932915",
-   "description": {
-    "he": "הוא ערוץ חדשות ואקטואליה בעברית"
-   },
-   "wikipedia": {
-    "he": "https://he.wikipedia.org/wiki/I24NEWS_(%D7%A2%D7%91%D7%A8%D7%99%D7%AA)"
-   },
-   "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/LOGO_i24NEWS.png?width=256",
-   "website": "https://www.i24news.tv/he",
-   "city": null
   },
   {
    "id": "il.c14",
@@ -166,7 +145,7 @@
     "ru"
    ],
    "youtubeChannelId": "UCixtbfonx_QIjS1DB96zcFg",
-   "youtubeVideoId": "BdjfEmEDwo4",
+   "youtubeVideoId": "OUbjwUWEk4I",
    "embeddable": true,
    "live": true,
    "wikidata": "Q2910200",
